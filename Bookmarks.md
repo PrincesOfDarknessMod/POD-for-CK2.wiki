@@ -36,6 +36,8 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 * Icarius of Napoli, Ventrue, Italian, Icarian
 * Aelfgifu, Mekhet, German, Invictus
 
+***
+
 ##WAR OF PRINCES
 ###1230.1.1
 
@@ -161,6 +163,8 @@ Developed by ngppgn
 * Rafqa -  brujah prince of Beirut
 * Shahnazaar – a Malkavian elder living in Jerusalem
 
+***
+
 ## INVICTUS EMPIRE LAST COUNCIL 
 ### 1250.1.1
 
@@ -172,7 +176,15 @@ Shattered world, New World of Darkness, Vampire: the Requiem, Werewolf: the Fors
 * Icarius of Napoli, Ventrue, Italian, Icarian
 * Aelfgifu, Mekhet, German, Invictus
 
+***
+
 # Other Potential Bookmarks
+
+## DISAPPEARANCE OF LONGINUS 
+### 80.12.25
+
+## FOUNDATION OF THE LANCEA SANCTUM 
+### 232.3.20
 
 ## MIRACLE OF SAINT DANIEL 
 ### 286.9.22
@@ -192,32 +204,34 @@ Shattered world, New World of Darkness, Vampire: the Requiem, Werewolf: the Fors
 ## NIGHT OF ONE HUNDRED MARTYRS
 ### 947.8.30
 
-FOUNDATION OF THE LANCEA SANCTUM 
-232.3.20
+## STRIX ATTACK ALEXANDERIA 
+### 1303.1.1
 
-DISAPPEARANCE OF LONGINUS 
-80.12.25
+## RISE OF THE ICARIAN HERESY 
+### 1388.12.30
 
-DRAFTING OF THE DAMMATIC CREED 
-1750.12.30
+## DRAFTING OF THE IBLIC CREED 
+### 1420.12.30
 
-STRIX ATTACK TRANSYLVANIA 
-1.1.1738
+## EMBRACE OF DRACULA
+**Rise of the Ordo Dracul**
+### 1476.12.18
 
-ICARIAN FAILURE OF AVIGNON 
-1724.12.30
+## STRIX ATTACK MOSCOW 
+### 1547.1.1
 
-STRIX ATTACK MOSCOW 
-1547.1.1
+## ICARIAN FAILURE OF AVIGNON 
+### 1724.12.30
 
-EMBRACE OF DRACULA
-1476.12.18
+## STRIX ATTACK TRANSYLVANIA 
+### 1738.1.1
 
-DRAFTING OF THE IBLIC CREED 
-1420.12.30
+## DRAFTING OF THE DAMMATIC CREED 
+### 1750.12.30
 
-RISE OF THE ICARIAN HERESY 
-1388.12.30
 
-STRIX ATTACK ALEXANDERIA 
-1303.1.1
+
+
+
+
+
