@@ -36,6 +36,8 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 * Icarius of Napoli, Ventrue, Italian, Icarian
 * Aelfgifu, Mekhet, German, Invictus
 
+![1142 Western Europe](http://i.imgur.com/iXV6kcf.jpg)
+
 ***
 
 ##WAR OF PRINCES
