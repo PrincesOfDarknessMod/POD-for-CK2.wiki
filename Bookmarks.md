@@ -173,8 +173,31 @@ Developed by ngppgn
 Shattered world, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, etc...
 
 **Characters:**
-* Icarius of Napoli, Ventrue, Italian, Icarian
-* Aelfgifu, Mekhet, German, Invictus
+
+Princes of Italy:
+* Icarius, Prince-Archbishop of Napoli, Ventrue, Italian, Icarian
+* Ottobuono Cassian, Prince of Firenze, Ventrue, Italian, Invictus
+* Beatrice Lasombra, Princess of Pisa, Ventrue, Italian, Invictus
+* Flora Septima, Archbishop of Siena, Deava, Italian, Lancea Sanctum
+* Matilda Rafastio, Hierophant of Ravenna,  Daeva, Italian, Circle of the Crone
+* Bernardo Sangiovanni, Prince of Venezia, Mekhet, Italian, Invictus
+* Parava Irinavici, Archbishop of Lucca, Italian, Lancea Sanctum
+* Carlo Moroi, Prince of Spoleto, Gangrel, Italian, Invictus
+* Augusta Larvae, Princess of Urbino, Gangrel, Italian, Unaligned
+* Marino Baddacelli, Archbishop of Orbetello, Nosferatu, Italian, Lancea Sanctum
+* Laura Therion, Princess of Bologna, Nosferatu, Italian, The Mercy Seat
+* Flavio Campidoglio, Count of Moderna, Werewolf, Italian, Ivory Claws
+* Benedicta Cerebus, Princess of Parma, Werewolf, Elodoth, Italian, Storm Lords
+* Giovanni Orthrus, Count of Ferrara, Werewolf, Rahu, Italian, Iron Masters
+* Obizzo Grimaldi, Count of Nice, Revenant, Italian, Testament of Longinus
+* Magdalena Entrathi, Princess of Lombardy, Revenant, Italian, Testament of Longinus
+* Pio Rafastio, Count of Monferrato, Revenant, Italian, Pagan
+* Renata Angustri, Princess of Orvieto, Revenant, Italian, Pagan
+* David Schiavari, Count of Ancona, Revenant, Italian, Duolosi
+* Anastasia Avigsonne, Princess of Cagliarai, Revenant, Italian, Duolosi
+
+Elsewhere:
+* Aelfgifu, Princess of Kleve, Mekhet, German, Invictus
 
 ***
 
@@ -228,7 +251,6 @@ Shattered world, New World of Darkness, Vampire: the Requiem, Werewolf: the Fors
 
 ## DRAFTING OF THE DAMMATIC CREED 
 ### 1750.12.30
-
 
 
 
