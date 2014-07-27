@@ -8,16 +8,16 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 
 **Characters:**
 * Hardestadt, Invictus Emperor, German, Geheim, Ventrue. Invictus
-* Michael, AA Emperor, Greek, Daeva, Adamantes Athanatoi
+* Michael, Adamantes Athanatoi Emperor, Greek, Daeva, Adamantes Athanatoi
 * Bulscu Arpad, Hungarian King, Hungarian, Ventrue, Invictus
 * Vladimir Rustovitch, Voivode of Voivodes, Vlach, Ventrue, Circle of the Crone	
 * Lord Montano, Emperor of the Sea of Shadows, Italian, Lasombra, Nameless
 * Lord Mithras, Baronies of Avalon, Saxon, Ventrue, Circle of the Crone
 * Queen Salianna, Courts of Love, Frankish, Daeva, Lancea Sanctum
 * Esclarmonde the Black, Duchy of Tolouse, Occitan, Daeva, Mercy Seat
-* Baba Yaga, Crone of Volga Bulgaria, Russian Circle of the Crone Nosferatu Yagnatia	
+* Baba Yaga, Crone of Volga Bulgaria, Russian Circle of the Crone, Nosferatu, Yagnatia	
 * Odin, All-High of Midgard, Norse, Gangrel, Circle of the Crone
-* Fedi, Caliph of the al-Aminh, Levantine, Ventrue, al-Amin
+* Fedi, Caliph of the al-Amin, Levantine, Ventrue, al-Amin
 * Zubair, Caliph of the Banu Shaitan, Berber, Mekhet, Banu Shaitan
 * Baldwin, Emperor of the Ager Sanguinis, Frankish, Nosferatu, Lancea Sanctum 
 * Nephthys, Queen of Egypt, Mekhet, Khaibit, Unaligned
@@ -31,7 +31,7 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 * Rana Sutasoma, Legend of the Ivory Claws, Sutasoma, Hindustani, Werewolf
 * Galya Hukka, Legend of the Predator Kings, Hukka, Samoyed, Werewolf
 * Ella, Legend of the Bale Hounds, Scottish, Werewolf
-* Ceylan Ashina, Sulatana of Turkestan, Ivory Claw, Ashina, Werewolf
+* Ceylan Ashina, Sultana of Turkestan, Ivory Claw, Ashina, Werewolf
 * Turghil Ashina, Sultan of Rum, Anatolia, Wolf-Blooded, Gangrel, al-Amin	
 * Icarius of Napoli, Ventrue, Italian, Icarian
 * Aelfgifu, Mekhet, German, Invictus
