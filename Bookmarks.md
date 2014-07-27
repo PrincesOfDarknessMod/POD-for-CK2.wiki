@@ -37,7 +37,7 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 * Aelfgifu, Mekhet, German, Invictus
 
 ![1142 Western Europe](http://i.imgur.com/iXV6kcf.jpg)
-
+![1142 Werewolf Legends and Northern Europe ](http://i.imgur.com/EEIZYJI.jpg)
 ***
 
 ##WAR OF PRINCES
