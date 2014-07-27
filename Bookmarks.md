@@ -172,6 +172,8 @@ Developed by ngppgn
 
 Shattered world, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, etc...
 
+![Italy at 1250](http://i.imgur.com/UuH7vpI.jpg)
+
 **Characters:**
 
 Princes of Italy:
