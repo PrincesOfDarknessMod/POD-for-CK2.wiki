@@ -224,6 +224,16 @@ Elsewhere:
 ## FALL OF THE CAMARILLA 
 ### 412.12.30
 
+## BYZANTIUM
+### 543.1.1
+
+**Characters:**
+
+* Alexander, Vicar of Longius, Bishop of Constantinople, Daeva, Greek, Lancea Sanctum
+* Felix, Speaker for Clan Mekhet, Khaibit, Greek, Lancea Sanctum
+* Matrona Gulfracta, Speaker for Clan Nosferatu, Roman, Cult of Augurs 
+* Valea, Speaker for Clan Gangrel, Greek, Adamantes Athanatoi
+
 ## NIGHT OF ONE HUNDRED MARTYRS
 ### 947.8.30
 
@@ -251,9 +261,3 @@ Elsewhere:
 
 ## DRAFTING OF THE DAMMATIC CREED 
 ### 1750.12.30
-
-
-
-
-
-
