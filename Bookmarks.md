@@ -190,7 +190,7 @@ Princes of Italy:
 * Benedicta Cerebus, Princess of Parma, Werewolf, Elodoth, Italian, Storm Lords
 * Giovanni Orthrus, Count of Ferrara, Werewolf, Rahu, Italian, Iron Masters
 * Obizzo Grimaldi, Count of Nice, Revenant, Italian, Testament of Longinus
-* Magdalena Entrathi, Princess of Lombardy, Revenant, Italian, Testament of Longinus
+* Magdalena Enrathi, Princess of Lombardy, Revenant, Italian, Testament of Longinus
 * Pio Rafastio, Count of Monferrato, Revenant, Italian, Pagan
 * Renata Angustri, Princess of Orvieto, Revenant, Italian, Pagan
 * David Schiavari, Count of Ancona, Revenant, Italian, Duolosi
