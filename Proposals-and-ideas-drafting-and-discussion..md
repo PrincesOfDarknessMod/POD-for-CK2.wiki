@@ -2,31 +2,31 @@ This pageis intended to posting conceptual work: drafts of possible system for d
 
 Here are some possible categories to keep the ideas flow ordered. More can be added later, as needed.
 
-### For vampires
+# For vampires
 
 ## Masquerade system (?)
 ## The Roads
-# Road of Humanity
+### Road of Humanity
 ## Feeding system
-# Feeding-related flavour
+### Feeding-related flavour
 ## Vitae system and applications
-# Vitae system
-# Discipline-related applications
-# Blood-binding
-# Healing
+### Vitae system
+### Discipline-related applications
+### Blood-binding
+### Healing
 ## General flavour
 ## Clan-related flavour
 ## Covenant-related flavour
 
-### For werewolf
+# For werewolf
 ## Gift system and applications
 
-### For hunters
+# For hunters
 ## hunter awareness and the dawn of the Inquisition
 
-###For other supernaturals
+# For other supernaturals
 
-### General stuff
+#1  General stuff
 ## Porting vanilla content
 ## Balance
 ## Generic flavour
