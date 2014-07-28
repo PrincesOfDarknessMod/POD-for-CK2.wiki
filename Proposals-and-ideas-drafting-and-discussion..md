@@ -25,6 +25,31 @@ Here are some possible categories to keep the ideas flow ordered. More can be ad
 This can be modelled this way: a demesne law "feeding laws" that dictates wheter is legal, in a domain to feed openly before mortals, feed freely if discretly, feed only if permission is give. If the later is enacted, permision is given through a minor title. Feeding illegally is considered reason for imprisonement. Feeding openly before mortals is considered execution reason if the laws forbids it.
 
 ### Feeding-related flavour
+1. What we want to achieve: a way to depict the alimentary habits, uses and happenstances of kindred, without being repetitive or annoying.
+
+2.Features required: Most likely, only random events. Status - random isolated ideas.
+-You can't avoid draining a victim dry; moral and psychological consequences
+-You are discovered feeding by a mortal: kill the mortal (with moral consequences) or don't with discovery consequences
+-Feeding a sick person makes you feel ill
+-Feeding a drunkard
+-courtier ask for hunting rights
+-ghoul ask for blood
+-former ghould ask for blood
+-ghoul seeks another domitor
+-vassal formed a blood cult: allow, dismantle, or sabotage?
+-you formed a blood cult: cultists demands your presence
+-you formed a blood cult: cultists demands more blood
+-you formed a blood cult: cult attracted attention of another vampire
+-you formed a blood cult: cult attracted hunters
+-you formed a blood cult: cult attracted demons
+-competence due to bad hunting: mediate between two vassals
+-competence due to bad hunting: confront a vassal
+-competence due to bad hunting: competing vampires fights you!
+-competence due to bad hunting: courtiers demands blood laws change
+-abundance of blood: courtiers become careless
+-abundance of blood: courtiers denands more flexible blood laws
+-abundance of blood: encounter with another vampire. Go in peace
+-abundance of blood: encounter with another vampire. Go hunting together?
 ## Vitae system and applications
 ### Vitae system
 ### Discipline-related applications
