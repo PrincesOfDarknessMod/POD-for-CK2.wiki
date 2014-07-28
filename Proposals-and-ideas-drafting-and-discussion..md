@@ -27,32 +27,58 @@ This can be modelled this way: a demesne law "feeding laws" that dictates wheter
 ### Feeding-related flavour
 1. What we want to achieve: a way to depict the alimentary habits, uses and happenstances of kindred, without being repetitive or annoying.
 
-2.Features required: Most likely, only random events. Status - random isolated ideas. /n
--You can't avoid draining a victim dry; moral and psychological consequences /n 
--You are discovered feeding by a mortal: kill the mortal (with moral consequences) or don't with discovery consequences /n
--Feeding a sick person makes you feel ill /n
--Feeding a drunkard /n
--courtier ask for hunting rights /n
--ghoul ask for blood /n
--former ghould ask for blood /n
--ghoul seeks another domitor /n
--vassal formed a blood cult: allow, dismantle, or sabotage? /n
--you formed a blood cult: cultists demands your presence /n
--you formed a blood cult: cultists demands more blood /n
--you formed a blood cult: cult attracted attention of another vampire /n
--you formed a blood cult: cult attracted hunters /n
--you formed a blood cult: cult attracted demons /n
--competence due to bad hunting: mediate between two vassals /n
--competence due to bad hunting: confront a vassal /n
--competence due to bad hunting: competing vampires fights you! /n
--competence due to bad hunting: courtiers demands blood laws change /n
--abundance of blood: courtiers become careless /n
--abundance of blood: courtiers denands more flexible blood laws /n
--abundance of blood: encounter with another vampire. Go in peace /n
--abundance of blood: encounter with another vampire. Go hunting together? /n
--hunting frenzy: kill everyone around. Discovered by mortals /n
--hunting frenzy: kill everyone around. Discovered by other supernaturals /n
--hunting frenzy: kill everyone around. Undiscovered /n
+2.Features required: Most likely, only random events. Status - random isolated ideas.
+
+-You can't avoid draining a victim dry; moral and psychological consequences 
+
+-You are discovered feeding by a mortal: kill the mortal (with moral consequences) or don't with discovery consequences 
+
+-Feeding a sick person makes you feel ill 
+
+-Feeding a drunkard 
+
+-courtier ask for hunting rights 
+
+-ghoul ask for blood 
+
+-former ghould ask for blood 
+
+-ghoul seeks another domitor 
+
+-vassal formed a blood cult: allow, dismantle, or sabotage? 
+
+-you formed a blood cult: cultists demands your presence 
+
+-you formed a blood cult: cultists demands more blood 
+
+-you formed a blood cult: cult attracted attention of another vampire 
+
+-you formed a blood cult: cult attracted hunters 
+
+-you formed a blood cult: cult attracted demons 
+
+-competence due to bad hunting: mediate between two vassals 
+
+-competence due to bad hunting: confront a vassal 
+
+-competence due to bad hunting: competing vampires fights you!
+
+-competence due to bad hunting: courtiers demands blood laws change 
+
+-abundance of blood: courtiers become careless 
+
+-abundance of blood: courtiers denands more flexible blood laws
+
+-abundance of blood: encounter with another vampire. Go in peace 
+
+-abundance of blood: encounter with another vampire. Go hunting together? 
+
+-hunting frenzy: kill everyone around. Discovered by mortals
+
+-hunting frenzy: kill everyone around. Discovered by other supernaturals 
+
+-hunting frenzy: kill everyone around. Undiscovered 
+
 ## Vitae system and applications
 ### Vitae system
 ### Discipline-related applications
