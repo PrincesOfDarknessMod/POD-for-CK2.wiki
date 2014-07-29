@@ -295,3 +295,40 @@ This can be modelled this way: a demesne law "feeding laws" that dictates wheter
 ## Porting vanilla content
 ## Balance
 ## Generic flavour
+
+## Influence/Buildings
+
+### Castle (Rural)
+
+* Mines (mountains)
+* Farms (plains)
+* Pasture (desert)
+* Hunting (forest)
+* Mass Grave / Battlefield
+
+### City (Urban)
+
+* Slaughterhouse
+* Cemetery
+* Sewers
+
+### Temple
+
+* Pagan Blood Cult
+
+### Family Palaces 
+
+### Vampire Clan Buildings
+
+* Gangrel : Hunting Lodge
+
+* Daeva: Salon
+
+* Mekhet: Library
+
+* Nosferatu: Warrens
+
+* Ventrue: Throne Room
+
+### Werewolf Tribe Buildings
+ 
