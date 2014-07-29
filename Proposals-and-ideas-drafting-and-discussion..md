@@ -211,7 +211,7 @@ MTTH for ghoul influenced by patient, ambitious, age, etc...
 
 7) diablerie
 
-8) nuclear explosion (SPOILER: in Gehenna, Sixth Great Maelstrom was set off in the underwold by a relic atomic bomb used Stygia against the Tal'mahe'Ra fortess-city of Enoch; presumably sending all the vampires there to the Final Death [Tal'mahe'Ra](http://whitewolf.wikia.com/wiki/Tal%27mahe%27Ra) [Sixth Great Malestrom]http://whitewolf.wikia.com/wiki/Sixth_Great_Maelstrom.)
+8) nuclear explosion (SPOILER: in Gehenna, Sixth Great Maelstrom was set off in the underwold by a relic atomic bomb used Stygia against the Tal'mahe'Ra fortess-city of Enoch; presumably sending all the vampires there to the Final Death [Tal'mahe'Ra](http://whitewolf.wikia.com/wiki/Tal%27mahe%27Ra) [Sixth Great Malestrom](http://whitewolf.wikia.com/wiki/Sixth_Great_Maelstrom).)
 
 9) others?
 
