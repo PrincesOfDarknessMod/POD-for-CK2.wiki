@@ -195,6 +195,26 @@ MTTH for ghoul influenced by patient, ambitious, age, etc...
 
 2) Deny (-opinion from childe to sire)
 
+### Modify murder plots to reflect ways that vampires can be killed
+
+1) sunlight
+
+2) beheading
+
+3) fire
+
+4) supernatural claws/teeth
+
+5) magic spells
+
+6) enchanted/blessed weapons
+
+7) diablerie
+
+8) nuclear explosion <spoiler>in Gehenna, a massive malestrom was set off in the underwold by a relic atomic bomb used Stygia against the Tal'mahe'Ra fortess-city of Enoch; presumably sending all the vampires there to the True Death [Tal'mahe'Ra](http://whitewolf.wikia.com/wiki/Tal%27mahe%27Ra) </spoiler>
+
+9) others?
+
 ***
 
 ## Masquerade system (?)
