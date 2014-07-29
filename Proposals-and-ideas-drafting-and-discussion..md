@@ -207,7 +207,7 @@ MTTH for ghoul influenced by patient, ambitious, age, etc...
 
 5) magic spells
 
-6) enchanted/blessed weapons
+6) enchanted weapons, blessed weapons, holy water, werewolf glaives
 
 7) diablerie
 
