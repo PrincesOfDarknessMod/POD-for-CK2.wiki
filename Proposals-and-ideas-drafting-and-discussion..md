@@ -4,10 +4,130 @@ Here are some possible categories to keep the ideas flow ordered. More can be ad
 
 # For vampires
 
+***
+
+## Events
+
+### Masquerade Breach Event
+MMTH event for Supenatural characters 
+with modifiers: arbitrary, lunatic, patient, spy educaions, nosferatu, gangrel animal traits, obfuscate, etc...
+
+**Province gains modifier "Masquerade Breach"**
+1. lower province blood
+1. increase chance to spawn "Witch Hunters" event
+1. courtier opinion malus towards breacher
+1. courtier opinion malus towards liege
+
+**Liege:**
+1) ignore masquerade breach
+2) do something about masquerade breach
+
+**Liege:**
+A) address the supernatural
+1) ignore the supernatural
+2) chastise the supernatural
+3) get rid of the supernatural
+a) imprison the supernatural; not tyrannical
+b) banish the supernatural; not tyrannical
+c) bloodhunt supernatural (kill); not tyrannical
+
+**Liege:**
+B) Address the mortal
+1) ignore mortal
+2) placate mortal
+a) bribe mortal; chance to end Masquerade breach province modifier
+b) ghoul mortal; chance to end Masquerade breach province modifier
+c) forgetful mind (dominate_3); chance to end Masquerade breach province modifier
+d) insanity (nightmare); chance to end Masquerade breach province modifier
+3) get rid of mortal
+a) imprison mortal; not tyrranical; chance to end Masquerade breach province modifier
+b) banish mortal; not tyrannical
+c) bloodhunt mortal (kill); not tyrannical; chance to end Masquerade breach province modifier
+
+
+### Frenzy Event 
+MMTH event for vampire characters 
+with modifiers: wroth, gluttonous, lustful, gangrel, martial educations, temperate, chaste, kind, patient, etc...
+
+Chance to spawn:
+1) Breach Masquerade Event
+2) Breach Elysium Event
+3) Frenzy Kill random mortal coutier event
+4) Frenzy Wound random vampire/supernatural courtier event
+5) Frenzy Insanity Event
+
+
+### Frenzy Kill Courtier Event
+Random mortal courtier killed!
+
+**Liege:**
+1) Ignore Vampire 
+2) Chastise Vampire (+ piety)
+3) get rid of vampire
+a) imprison vampire
+b) banish vampire; tyranny
+c) bloodhunt vampire; tyranny
+
+### Frenzy Wound Vampire event
+
+**Liege:**
+1) ignore attacking vamp (negative opinion malus toward liege from victim)
+2) chastise attacking vamp (+ piety)
+3) get rid of attacking vamp
+a) imprison attacking vamp
+b) banish attacking vamp 
+c) bloodhunt attacking vamp; tyranny
+
+### Unlanded vampire courtier requests permission to embrace a mortal event
+Vamp MTTH influenced by no childer, ambitious, patient, etc... (see modifiers for Landed AI childe creation)
+
+**Liege:**
+1) Approve: +Opinion from requester; spawn new vamp character
+2) Deny: -Opinion from requester; chance to spawn Unlanded vamp courtier embraces without permision
+3) Diplomatically refuse (Diplomacy 15+)
+
+### Unlanded vamp courtier embraces without permision event
+VAMP MTTH influenced by arbitrary, patient, slothful, etc...
+1) childe remains secret (spawn new character... secret dynasty/sire)
+2) childe exposed
+
+**Liege:**
+1) Sanction the Embrace (liege gets - prestige, + opinion from sire, + opinion from childe, - opinion from other vamps)
+2) Deal with it
+
+a) the sire
+1. imprison; no tyrrany
+2. banish; no tyrrany
+3. bloodhunt; no tyrrany
+
+b) the childe
+1. imprison; no tyrrany
+2. banish; no tyrrany
+3. bloodhunt; tyranny
+
+### Ghoul requests Embrace event
+
+**Liege:**
+MTTH for ghoul influenced by patient, ambitious, age, etc...
+1) Agree
+2) Deny
+3) Diplomatically Delay (Diplomacy 10+)
+4) Forgetful Mind (Dominate 3)
+
+Unlanded vampire childe requests to join vampiric Holy Order/Mercenary Unit
+
+**Liege:**
+1) Agree
+2) Deny (-opinion from childe to sire)
+
+***
+
 ## Masquerade system (?)
 ## The Roads
 ### Road of Humanity
 ## Feeding system
+
+
 -Status: general draft (28/07/2014)
 
 1: What we want to achieve: a way to model the feeding needs of vampires, the struggle for securing blood sources, a way to pose strategic decisions in prioritising blood uses and a system flexible enough te embed into others (like disciplines and such).
