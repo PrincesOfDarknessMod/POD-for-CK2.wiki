@@ -6,6 +6,197 @@ Here are some possible categories to keep the ideas flow ordered. More can be ad
 
 ***
 
+## Traditions
+
+So, we'd create a special Traditions/Blood Laws menu (I like "Traditions" better; and it works for oWoD and nWoD).   And there in will have several options that cause at least vassal opinion modifiers for liege but perhaps also impact province blood, individual hunting, frenzy chance, etc...
+
+We may also allow some revolt cause belli for the establishment of certain traditions
+
+** The first tradition: The Masquerade
+Thou shall not reveal thy true nature to those not of the Blood. 
+Doing such shall renounce thy claims of Blood.
+
+1) Masquearde (feed discretely)
+
+2) No Masquerade (feed openly)
+
+** The second tradition: The Domain
+Thy domain is thine own concern. 
+All others owe thee respect while in it. 
+None may challenge thy word while in thy domain.
+
+1) Prince's Domain: Feeding anywhere in the county requires the Prince's permission
+
+2) Elder's Domain: permission of domain holder required to feed (Barons can grant feeding rights)
+
+3) No Domains: Feed wherever 
+
+** The third tradition: The Progeny
+Thou shall only Sire another with the permission of thine Elder. 
+If thou createst another without thine Elder’s leave, both thou and thy Progeny shall be slain.
+
+1) Prince's authorize embrace
+
+2) Elders (barons) authorize embrace
+
+2) Disallow Embrace
+
+** The fourth tradition: The Accounting
+Those thou create are thine own children. 
+Until thy Progeny shall be Released, thou shall command them in all things. 
+Their sins are thine to endure.
+
+1) Accounting: Not sure how to implement this.... if a neonate's plot gets discovered, allow for neonate and their sire to be imprisoned as criminals?
+
+2) No accounting
+
+3) Domitor accounting: Vampires are also responsible for the actions of their ghouls
+
+** The fifth tradition: The Hospitality
+Honor one another’s domain. 
+When thou comest to a foreign city, thou shall present thyself to the one who ruleth there.
+Without the word of acceptance, thou art nothing.
+
+1) Presentation: Allows minor titles like Presented.  If not presented, a vampire courtier can be imprisoned/banished with no tyranny
+
+2) No Presentation
+
+** The sixth tradition: The Destruction
+Thou art forbidden to destroy another of thy kind. 
+The right of destruction belongeth only to thine Elder. 
+Only the Eldest among thee shall call the Blood Hunt.
+
+1) Allow Destruction: Liege can execute vampire vassal prisoners
+
+2) Disallow Destruction: Liege can NOT execute vampire vassal prisoners
+
+** Diablerie/The Amaranth:
+
+1) Allow Diablerie: negative Elder vassal opinion toward Liege; positive diabolist vassal opinion towards liege.
+
+2) Disallow Diablerie: Diabolists can be imprisoned as criminals and executed with no tyranny; positive Elder vassal opinion towards Liege; negative diabolist vassal opinion towards liege
+
+** Ghouls:
+
+Allow Ghouls
+
+Disallow Ghouls
+
+** Blood Oaths:
+
+Allow Blood Oaths
+
+Disallow Blood Oaths
+
+** Vaulderie:
+
+Allow Vaulderie
+
+Disallow Vaulderie
+
+** Clan Laws:
+
+High Clans Only (Ventrue, Daeva, Mekhet)
+
+High Clan an Low Clans (Ventrue, Daeva, Mekhet, Nosferatu, Gangrel)
+
+Low Clans Only (Nosferatu, Gangrel, Mekhet?)
+
+Ventrue Only
+
+Daeva Only
+
+Mekhet Only
+
+Gangrel Only
+
+Nosferatu Only
+
+Ban Ventrue
+
+Ban Deava
+
+Ban Gangrel
+
+Ban Nosefartu
+
+Ban Mekhet
+
+** Covenant Laws:
+
+Ban Testatment of Longinus
+
+Ban Pagans
+
+Ban Belial's Brood
+
+Ban Ashirra
+
+Ban Unaligned
+
+Ban Dharma
+
+Ban Revenants
+
+Ban Werewolves
+
+
+In Vampire: the Masquerade's first and second editions, the order is Masquerade, Domain, Progeny, Accounting, Hospitality, Destruction — resulting in people referring the "First Tradition" to mean the Masquerade.
+
+In Vampire: The Dark Ages, the order is Legacy, Destruction, Progeny, Accounting, Domain, and Masquerade. Legacy refers to Cainites accepting their state as the dead, and replaces the Hospitality tradition (VTDA merges hospitality and domain).
+
+In Vampire: the Requiem:
+
+** The First Tradition: The Masquerade
+
+Accepted as the most important and basic tradition, this is the one least challenged, the Tradition that demands that vampirism must remain a secret. Before the dawn of the modern era, this Tradition was significantly less enforced, and in some cases, even scoffed at by the more haughty (and foolish) among the undead.Today, however, even the most jaded ancient knows just too well that the canaille is more than a match for them and that secrecy serves not only him, but all of the Damned.
+
+** The Second Tradition: The Progeny
+
+This Tradition prohibits the creation of new vampires. As it can be seen, most Kindred are not as strict with this Tradition, causing them to violate it in order to create new childer. While few Kindred would deny that it is wrong (or at least complicated) to perpetuate the race of the Damned, many take issue with how the Tradition is enforced tonight. Many among the unbound (and a few members of formal covenants) believe that the Curse itself is enough to limit the numbers of new undead in the world, naturally and without need of politics or hierarchy
+
+** The Third Tradition: The Amaranth
+
+Given the predatory nature of the Kindred, this Tradition is among the most violated. It is the commandment that prohibits Amaranth, the decouring of the soul of a Kindred
+
+In Vampire: The Requiem/Requiem for Rome: The laws of the Camarilla extended from its three basic traditions. These traditions were:
+
+Dominion - Essentially, if a territory was apart of the civilized world, it was apt to be used by the Kindred. The Camarilla doled out territories to the vampires as areas where they were allowed to feed, and they just as easily could take away those rights if a vampire disrespected the Camarilla.
+
+Destruction - This tradition outlawed levying Final Death against any Camarilla Kindred without the consent of the Senex.
+
+Amaranth - The last tradition, this outlawed the act of diablerie against other vampires for fear of empowering the Camarilla's enemy, the Striges.
+
+
+
+Byzantium under Timothy (V:tR/Fall of the Camarilla)
+
+** The First Tradition: Reveal Yourself Only To Your Kindred
+
+Masquerade
+
+** The Second Tradition: Spill only the Blood of the Living
+
+Disallow Embraces
+
+Disallow Ghouls
+
+Disallow Revenants
+
+Disallow Blood Oaths
+
+Disallow Vaulderie
+
+Disallow Diablerie
+
+** The Third Tradition: Do Not Worship Alongside the Living
+
+Disallow Cults, Convents, Monasteries
+
+Ban Pagans
+
+Ban Belial's Brood
+
 ## Events
 
 ### Masquerade Breach Event
