@@ -155,7 +155,7 @@ Accepted as the most important and basic tradition, this is the one least challe
 
 This Tradition prohibits the creation of new vampires. As it can be seen, most Kindred are not as strict with this Tradition, causing them to violate it in order to create new childer. While few Kindred would deny that it is wrong (or at least complicated) to perpetuate the race of the Damned, many take issue with how the Tradition is enforced tonight. Many among the unbound (and a few members of formal covenants) believe that the Curse itself is enough to limit the numbers of new undead in the world, naturally and without need of politics or hierarchy
 
-**The Third Tradition: The Amaranth
+**The Third Tradition: The Amaranth**
 
 Given the predatory nature of the Kindred, this Tradition is among the most violated. It is the commandment that prohibits Amaranth, the decouring of the soul of a Kindred
 
