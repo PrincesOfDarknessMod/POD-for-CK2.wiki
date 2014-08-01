@@ -12,7 +12,7 @@ So, we'd create a special Traditions/Blood Laws menu (I like "Traditions" better
 
 We may also allow some revolt cause belli for the establishment of certain traditions
 
-**The first tradition: The Masquerade
+**The first tradition: The Masquerade**
 Thou shall not reveal thy true nature to those not of the Blood. 
 Doing such shall renounce thy claims of Blood.
 
@@ -31,7 +31,7 @@ None may challenge thy word while in thy domain.
 
 3) No Domains: Feed wherever 
 
-**The third tradition: The Progeny
+**The third tradition: The Progeny**
 Thou shall only Sire another with the permission of thine Elder. 
 If thou createst another without thine Elder’s leave, both thou and thy Progeny shall be slain.
 
@@ -41,7 +41,7 @@ If thou createst another without thine Elder’s leave, both thou and thy Progen
 
 2) Disallow Embrace
 
-**The fourth tradition: The Accounting
+**The fourth tradition: The Accounting**
 Those thou create are thine own children. 
 Until thy Progeny shall be Released, thou shall command them in all things. 
 Their sins are thine to endure.
@@ -52,7 +52,7 @@ Their sins are thine to endure.
 
 3) Domitor accounting: Vampires are also responsible for the actions of their ghouls
 
-**The fifth tradition: The Hospitality
+**The fifth tradition: The Hospitality**
 Honor one another’s domain. 
 When thou comest to a foreign city, thou shall present thyself to the one who ruleth there.
 Without the word of acceptance, thou art nothing.
@@ -61,7 +61,7 @@ Without the word of acceptance, thou art nothing.
 
 2) No Presentation
 
-**The sixth tradition: The Destruction
+**The sixth tradition: The Destruction**
 Thou art forbidden to destroy another of thy kind. 
 The right of destruction belongeth only to thine Elder. 
 Only the Eldest among thee shall call the Blood Hunt.
@@ -70,31 +70,31 @@ Only the Eldest among thee shall call the Blood Hunt.
 
 2) Disallow Destruction: Liege can NOT execute vampire vassal prisoners
 
-**Diablerie/The Amaranth:
+**Diablerie/The Amaranth**
 
 1) Allow Diablerie: negative Elder vassal opinion toward Liege; positive diabolist vassal opinion towards liege.
 
 2) Disallow Diablerie: Diabolists can be imprisoned as criminals and executed with no tyranny; positive Elder vassal opinion towards Liege; negative diabolist vassal opinion towards liege
 
-**Ghouls:
+**Ghouls**
 
 Allow Ghouls
 
 Disallow Ghouls
 
-** Blood Oaths:
+** Blood Oaths**
 
 Allow Blood Oaths
 
 Disallow Blood Oaths
 
-**Vaulderie:
+**Vaulderie**
 
 Allow Vaulderie
 
 Disallow Vaulderie
 
-**Clan Laws:
+**Clan Laws**
 
 High Clans Only (Ventrue, Daeva, Mekhet)
 
@@ -122,7 +122,7 @@ Ban Nosefartu
 
 Ban Mekhet
 
-**Covenant Laws:
+**Covenant Laws**
 
 Ban Testatment of Longinus
 
@@ -147,11 +147,11 @@ In Vampire: The Dark Ages, the order is Legacy, Destruction, Progeny, Accounting
 
 In Vampire: the Requiem:
 
-**The First Tradition: The Masquerade
+**The First Tradition: The Masquerade**
 
 Accepted as the most important and basic tradition, this is the one least challenged, the Tradition that demands that vampirism must remain a secret. Before the dawn of the modern era, this Tradition was significantly less enforced, and in some cases, even scoffed at by the more haughty (and foolish) among the undead.Today, however, even the most jaded ancient knows just too well that the canaille is more than a match for them and that secrecy serves not only him, but all of the Damned.
 
-**The Second Tradition: The Progeny
+**The Second Tradition: The Progeny**
 
 This Tradition prohibits the creation of new vampires. As it can be seen, most Kindred are not as strict with this Tradition, causing them to violate it in order to create new childer. While few Kindred would deny that it is wrong (or at least complicated) to perpetuate the race of the Damned, many take issue with how the Tradition is enforced tonight. Many among the unbound (and a few members of formal covenants) believe that the Curse itself is enough to limit the numbers of new undead in the world, naturally and without need of politics or hierarchy
 
@@ -161,22 +161,22 @@ Given the predatory nature of the Kindred, this Tradition is among the most viol
 
 In Vampire: The Requiem/Requiem for Rome: The laws of the Camarilla extended from its three basic traditions. These traditions were:
 
-**Dominion 
+**Dominion**
 Essentially, if a territory was apart of the civilized world, it was apt to be used by the Kindred. The Camarilla doled out territories to the vampires as areas where they were allowed to feed, and they just as easily could take away those rights if a vampire disrespected the Camarilla.
 
-**Destruction 
+**Destruction**
 This tradition outlawed levying Final Death against any Camarilla Kindred without the consent of the Senex.
 
-**Amaranth
+**Amaranth**
 The last tradition, this outlawed the act of diablerie against other vampires for fear of empowering the Camarilla's enemy, the Striges.
 
 Byzantium under Timothy (V:tR/Fall of the Camarilla)
 
-**The First Tradition: Reveal Yourself Only To Your Kindred
+**The First Tradition: Reveal Yourself Only To Your Kindred**
 
 Masquerade
 
-**The Second Tradition: Spill only the Blood of the Living
+**The Second Tradition: Spill only the Blood of the Living**
 
 Disallow Embraces
 
@@ -190,7 +190,7 @@ Disallow Vaulderie
 
 Disallow Diablerie
 
-**The Third Tradition: Do Not Worship Alongside the Living
+**The Third Tradition: Do Not Worship Alongside the Living**
 
 Disallow Cults, Convents, Monasteries
 
