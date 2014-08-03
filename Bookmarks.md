@@ -24,7 +24,7 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 * Palladius, Duke of Ireland, Irish, Ventrue, Lancea Sanctum	
 * Illi, Legend of the Bone Shadows, Werewolf, Irraka, Berber
 * Freya Freki, Legend of the Blood Talons, Rahu, Freki, Norse, Werewolf
-* Legend of the Hunters in Darkness, Irraka, Bedouin, Werewolf
+* Umur, Legend of the Hunters in Darkness, Irraka, Bedouin, Werewolf
 * Ludvik Vlkodlak, Legend of the Iron Masters, Vlkodlak, Pommeranian, Ithaeur, Werewolf
 * Yevpraxia Bryachislavich, Legend of the Storm Lords, Bryachislavich, Russian, Elodoth, Werewolf
 * Khabichi Chonos, Legend of the Fire-Touched, Chonos, Mongol, Werewolf
@@ -32,7 +32,12 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 * Galya Hukka, Legend of the Predator Kings, Hukka, Samoyed, Werewolf
 * Ella, Legend of the Bale Hounds, Scottish, Werewolf
 * Ceylan Ashina, Sultana of Turkestan, Ivory Claw, Ashina, Werewolf
-* Turghil Ashina, Sultan of Rum, Anatolia, Wolf-Blooded, Gangrel, al-Amin	
+* Turghil Ashina, Sultan of Rum, Anatolia, Wolf-Blooded, Gangrel, al-Amin
+* Afanso Corajoso, Duke of Portugal, Portugese, Ventrue, Corajoso, Invictus
+* Etienne, Queen of Poitiers, Occitan, Daeva, Lancea Sanctum
+* Helene, Queen of Troyes, Champagne, Frankish, Daeva, Invictus
+* Isouda, Queen of Blois, Frankish, Daeva, Lancea Sanctum
+* Regis, Prince of Marsielle, Occitan, Daeva, Lancea Sanctum	
 * Icarius of Napoli, Ventrue, Italian, Icarian
 * Aelfgifu, Mekhet, German, Invictus
 
