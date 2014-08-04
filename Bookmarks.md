@@ -9,16 +9,16 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 **Characters:**
 
 **Vampires:**
-* Hardestadt, Invictus Emperor, German, Geheim, Ventrue. Invictus
-* Michael, Adamantes Athanatoi Emperor, Greek, Daeva, Adamantes Athanatoi
-* Bulscu Arpad, Hungarian King, Hungarian, Ventrue, Invictus
-* Vladimir Rustovitch, Voivode of Voivodes, Vlach, Ventrue, Circle of the Crone	
-* Lord Montano, Emperor of the Sea of Shadows, Italian, Lasombra, Nameless
-* Lord Mithras, Baronies of Avalon, Saxon, Ventrue, Circle of the Crone
-* Queen Salianna, Courts of Love, Frankish, Daeva, Lancea Sanctum
-* Esclarmonde the Black, Duchy of Tolouse, Occitan, Daeva, Mercy Seat
-* Baba Yaga, Crone of Volga Bulgaria, Russian Circle of the Crone, Nosferatu, Yagnatia	
-* Odin, All-High of Midgard, Norse, Gangrel, Circle of the Crone
+* [Hardestadt](http://whitewolf.wikia.com/wiki/Hardestadt_the_Elder), Invictus Emperor, German, Geheim, Ventrue. Invictus
+* [Michael](http://whitewolf.wikia.com/wiki/Michael_(Toreador)), Adamantes Athanatoi Emperor, Greek, Daeva, Adamantes Athanatoi
+* [Bulscu Arpad](http://whitewolf.wikia.com/wiki/Prince_(VTM)), Hungarian King, Hungarian, Ventrue, Invictus
+* [Vladimir Rustovich](http://whitewolf.wikia.com/wiki/Vladimir_Rustovich), Voivode of Voivodes, Vlach, Ventrue, Circle of the Crone	
+* Lord [Montano](http://whitewolf.wikia.com/wiki/Montano), Emperor of the Sea of Shadows, Italian, Lasombra, Nameless
+* Lord [Mithras](http://whitewolf.wikia.com/wiki/Mithras;), Baronies of Avalon, Saxon, Ventrue, Circle of the Crone
+* Queen [Salianna](http://whitewolf.wikia.com/wiki/Prince_(VTM)), Courts of Love, Frankish, Daeva, Lancea Sanctum
+* [Esclarmonde the Black](http://whitewolf.wikia.com/wiki/Esclarmonde_la_Noire), Duchy of Tolouse, Occitan, Daeva, Mercy Seat
+* [Baba Yaga](http://whitewolf.wikia.com/wiki/Baba_Yaga), Crone of Volga Bulgaria, Russian Circle of the Crone, Nosferatu, Yagnatia	
+* [Odin](http://whitewolf.wikia.com/wiki/Odin,_The_All-High), All-High of Midgard, Norse, Gangrel, Circle of the Crone
 * Fedi, Caliph of the al-Amin, Levantine, Ventrue, al-Amin
 * Zubair, Caliph of the Banu Shaitan, Berber, Mekhet, Banu Shaitan
 * Baldwin, Emperor of the Ager Sanguinis, Frankish, Nosferatu, Lancea Sanctum 
@@ -26,11 +26,11 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 * Palladius, Duke of Ireland, Irish, Ventrue, Lancea Sanctum
 * Turghil Ashina, Sultan of Rum, Anatolia, Wolf-Blooded, Gangrel, al-Amin
 * Afanso Corajoso, Duke of Portugal, Portugese, Ventrue, Corajoso, Invictus
-* Etienne, Queen of Poitiers, Aquitaine, Courts of Love, Occitan, Daeva, Lancea Sanctum
-* Helene, Queen of Troyes, Champagne, Burgundy, Courts of Love, Frankish, Daeva, Invictus
-* Isouda, Queen of Blois, Orleans, Berry, France, Courts of Love, Frankish, Daeva, Lancea Sanctum
-* Regis, Prince of Marsielle, Provence, Burgundy, Courst of Love, Occitan, Daeva, Lancea Sanctum	
-* Icarius of Napoli, Ventrue, Italian, Icarian
+* [Etienne](http://whitewolf.wikia.com/wiki/Prince_(VTM)), Queen of Poitiers, Aquitaine, Courts of Love, Occitan, Daeva, Lancea Sanctum
+* [Helene](http://whitewolf.wikia.com/wiki/Prince_(VTM)), Queen of Troyes, Champagne, Burgundy, Courts of Love, Frankish, Daeva, Invictus
+* [Isouda](http://whitewolf.wikia.com/wiki/Prince_(VTM)), Queen of Blois, Orleans, Berry, France, Courts of Love, Frankish, Daeva, Lancea Sanctum
+* [Regis](http://whitewolf.wikia.com/wiki/Saint_Regis), Prince of Marsielle, Provence, Burgundy, Courst of Love, Occitan, Daeva, Lancea Sanctum	
+* [Icarius](http://oldwiki.mindseyesociety.org/index.php/Icarian;) of Napoli, Ventrue, Italian, Icarian
 * Aelfgifu, Mekhet, German, Invictus
 
 **Werewolves:**	
