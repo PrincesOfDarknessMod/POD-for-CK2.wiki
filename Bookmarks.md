@@ -7,6 +7,8 @@ DIE UNBESIEGT
 Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, etc...
 
 **Characters:**
+
+**Vampires:**
 * Hardestadt, Invictus Emperor, German, Geheim, Ventrue. Invictus
 * Michael, Adamantes Athanatoi Emperor, Greek, Daeva, Adamantes Athanatoi
 * Bulscu Arpad, Hungarian King, Hungarian, Ventrue, Invictus
@@ -21,7 +23,17 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 * Zubair, Caliph of the Banu Shaitan, Berber, Mekhet, Banu Shaitan
 * Baldwin, Emperor of the Ager Sanguinis, Frankish, Nosferatu, Lancea Sanctum 
 * Nephthys, Queen of Egypt, Mekhet, Khaibit, Unaligned
-* Palladius, Duke of Ireland, Irish, Ventrue, Lancea Sanctum	
+* Palladius, Duke of Ireland, Irish, Ventrue, Lancea Sanctum
+* Turghil Ashina, Sultan of Rum, Anatolia, Wolf-Blooded, Gangrel, al-Amin
+* Afanso Corajoso, Duke of Portugal, Portugese, Ventrue, Corajoso, Invictus
+* Etienne, Queen of Poitiers, Aquitaine, Courts of Love, Occitan, Daeva, Lancea Sanctum
+* Helene, Queen of Troyes, Champagne, Burgundy, Courts of Love, Frankish, Daeva, Invictus
+* Isouda, Queen of Blois, Orleans, Berry, France, Courts of Love, Frankish, Daeva, Lancea Sanctum
+* Regis, Prince of Marsielle, Provence, Burgundy, Courst of Love, Occitan, Daeva, Lancea Sanctum	
+* Icarius of Napoli, Ventrue, Italian, Icarian
+* Aelfgifu, Mekhet, German, Invictus
+
+**Werewolves:**	
 * Illi, Legend of the Bone Shadows, Werewolf, Irraka, Berber
 * Freya Freki, Legend of the Blood Talons, Rahu, Freki, Norse, Werewolf
 * Umur, Legend of the Hunters in Darkness, Irraka, Bedouin, Werewolf
@@ -32,14 +44,6 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 * Galya Hukka, Legend of the Predator Kings, Hukka, Samoyed, Werewolf
 * Ella, Legend of the Bale Hounds, Scottish, Werewolf
 * Ceylan Ashina, Sultana of Turkestan, Ivory Claw, Ashina, Werewolf
-* Turghil Ashina, Sultan of Rum, Anatolia, Wolf-Blooded, Gangrel, al-Amin
-* Afanso Corajoso, Duke of Portugal, Portugese, Ventrue, Corajoso, Invictus
-* Etienne, Queen of Poitiers, Occitan, Daeva, Lancea Sanctum
-* Helene, Queen of Troyes, Champagne, Frankish, Daeva, Invictus
-* Isouda, Queen of Blois, Frankish, Daeva, Lancea Sanctum
-* Regis, Prince of Marsielle, Occitan, Daeva, Lancea Sanctum	
-* Icarius of Napoli, Ventrue, Italian, Icarian
-* Aelfgifu, Mekhet, German, Invictus
 
 ![1142 Western Europe](http://i.imgur.com/iXV6kcf.jpg)
 ![1142 Werewolf Legends and Northern Europe ](http://i.imgur.com/EEIZYJI.jpg)
