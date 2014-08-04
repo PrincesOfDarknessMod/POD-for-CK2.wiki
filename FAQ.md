@@ -43,7 +43,7 @@ In nWoD, the Daeva are the equivalent of the Toreador (and Toreador is a Spanish
 
 The new World of Darkness/Vampire: the Requiem makes a large use of covenants.  In the 1142/1250 bookmarks we are using Lancea Sanctum, Invictus, Circle of the Crone, Unaligned, Adamantes Athanatoi, al-Amin, Banu Shaitan, and the Forsaken (various Belial's Brood cults: The Nameless, The Mercy Seat, The Roaring Serpent, Pandaemonium, Throne of Smokeless Fire).  We make active use of the CK2 religious mechanic to represent the various covenants. VII/The Betrayed clans are represented by clan/dynasty bloodlines--but not the CK2 religious mechanics.  
 
-In oWoD, the time period of the 1230 bookmark makes less use of covenants.  The Camarilla and Sabbat are yet to form.  The covenants that exist are more informal.  They [Cainite Sects](http://darkagesvampire.wikidot.com/cainite-sects-in-the-dark-ages) are: the Autarkis, the Promethians, the Magnus Nigrum, the Furores and the Inconnu.  We will not be using the CK2 religion mechanic to represent them.
+In oWoD, the time period of the 1230 bookmark makes less use of covenants.  The Camarilla and Sabbat are yet to form.  The covenants that exist are more informal.  The [Cainite Sects](http://darkagesvampire.wikidot.com/cainite-sects-in-the-dark-ages) are: the Autarkis, the Promethians, the Magnus Nigrum, the Furores and the Inconnu.  We will not be using the CK2 religion mechanic to represent them.
 
 Instead, some [prominent Courts & Fiefdoms](http://darkagesvampire.wikidot.com/prominent-fiefdoms) are the primary political affiliations of characters; an will use the realm political mechanics of CK2.  They are: the Fiefs of the Black Cross, Baronies of Avalon, the Courts of Love, the Sea of Shadows, and the Voivodate. These political groupings will be used by both the 1230 bookmark, and also where appropriate in the 1142 bookmark (which swaps the Fiefs of the Black Cross for Invictus.)
 
@@ -68,5 +68,6 @@ Yes!  Try these:
 * [Dark Ages Wiki](http://darkagesvampire.wikidot.com/start) (old World of Darkness)
 
 **What are some other text resources?**
-*[Vampire Requiem Bloodline Inception](http://www.mindseyesociety.org/wp-content/uploads/2013/01/Bloodline-Inception-Dates.pdf) (new World of Darkness; we take a bit of liberty in the mod with these)
-*[Vampire Genealogy](http://www.patman.org/wod/genealogy/wodgenealogy.asp) (old World of Darkenss)
+
+* [Vampire Requiem Bloodline Inception](http://www.mindseyesociety.org/wp-content/uploads/2013/01/Bloodline-Inception-Dates.pdf) (new World of Darkness; we take a bit of liberty in the mod with these)
+* [Vampire Genealogy](http://www.patman.org/wod/genealogy/wodgenealogy.asp) (old World of Darkenss)
