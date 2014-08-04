@@ -34,16 +34,16 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 * Aelfgifu, Mekhet, German, Invictus
 
 **Werewolves:**	
-* Illi, Legend of the Bone Shadows, Werewolf, Irraka, Berber
-* Freya Freki, Legend of the Blood Talons, Rahu, Freki, Norse, Werewolf
-* Umur, Legend of the Hunters in Darkness, Irraka, Bedouin, Werewolf
-* Ludvik Vlkodlak, Legend of the Iron Masters, Vlkodlak, Pommeranian, Ithaeur, Werewolf
-* Yevpraxia Bryachislavich, Legend of the Storm Lords, Bryachislavich, Russian, Elodoth, Werewolf
-* Khabichi Chonos, Legend of the Fire-Touched, Chonos, Mongol, Werewolf
-* Rana Sutasoma, Legend of the Ivory Claws, Sutasoma, Hindustani, Werewolf
-* Galya Hukka, Legend of the Predator Kings, Hukka, Samoyed, Werewolf
-* Ella, Legend of the Bale Hounds, Scottish, Werewolf
-* Ceylan Ashina, Sultana of Turkestan, Ivory Claw, Ashina, Werewolf
+* Illi, Legend of the Bone Shadows, Irraka, Berber
+* Freya Freki, Legend of the Blood Talons, Rahu, Freki, Norse
+* Umur, Legend of the Hunters in Darkness, Irraka, Bedouin
+* Ludvik Vlkodlak, Legend of the Iron Masters, Vlkodlak, Pommeranian, Ithaeur
+* Yevpraxia Bryachislavich, Legend of the Storm Lords, Bryachislavich, Russian, Elodoth
+* Khabichi Chonos, Legend of the Fire-Touched, Chonos, Mongol
+* Rana Sutasoma, Legend of the Ivory Claws, Sutasoma, Hindustani
+* Galya Hukka, Legend of the Predator Kings, Hukka, Samoyed
+* Ella, Legend of the Bale Hounds, Scottish
+* Ceylan Ashina, Sultana of Turkestan, Ivory Claws, Ashina
 
 ![1142 Western Europe](http://i.imgur.com/iXV6kcf.jpg)
 ![1142 Werewolf Legends and Northern Europe ](http://i.imgur.com/EEIZYJI.jpg)
