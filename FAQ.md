@@ -1,7 +1,7 @@
 # FAQ
 ## Frequently Asked Questions
 
-** Is this based on a book?
+**Is this based on a book?**
 
 This mod is inspired by the World of Darkness roleplaying games.  
 
@@ -17,9 +17,9 @@ You may embrace up to five mortals.  Select a mortal of your court.  Go to the d
 
 You may ghoul up to five mortals.  Select a mortal of your court.  Go to the diplomacy screen. Award honorary title. Ghoul.  The mortal will transform into a ghoul.  Warning: if you grant a landed title to a ghoul, it is likely that another supernatural creature will usurp that title.
 
-**How do I increase vampiric disciplines?**
+**How do I increase vampire disciplines?**
 
-Increasing the power of vampiric disciplines costs prestige.  The decisions to increase vampiric discipline power is found at the intrigue screen.
+Increasing the power of vampire disciplines costs prestige.  The decisions to increase vampire discipline power is found at the intrigue screen.
 
 **How do I bloodbind another vampire**
 
@@ -33,3 +33,36 @@ You may only diablerize vampire prisoners.  The decision to diablerize a vampire
 
 Increasing the power of werewolf gifts costs piety.  The decisions to increase werewolf gift power is found at the intrigue screen.
 
+**What are the clan differences between new World of Darkness vs. old World of Darkness 
+
+The new World of Darkness/Vampire: the Requiem has five principle clans: Daeva, Gangrel, Mekhet, Nosferatu and Ventrue.  The old World of Darkness/Vampire: the Masquearde had thirteen principle clans: Assasmite, Brujah, Gangrel, Giovanni, Lasombra, Malkavian, Nosferatu, Ravnos, Settite, Toreador, Tremere, Tzimisce, Ventrue.  In Dark Ages: Vampire the thirteen principle clans are Assasmite, Brujah, Cappadocian (of which the Giovanni are a bloodline), Gangrel, Lasombra, Malkavian, Nosferatu, Ravnos, Settite, Toreador, Tremere, Tzimisce, Ventrue--Tremere have only just recently usurped the position of the Salurbri. 
+
+In nWoD, the Daeva are the equivalent of the Toreador (and Toreador is a Spanish Davea bloodline).  The Mekhet are an amalgamation of the "sneaky vampire" including elements from Settites, Lasombra and Giovanni.  The Khaibit are Mekhet bloodline inspired by the Settites; while the Sangiovanni are a Mekhet bloodline inspired by the Giovanni clan.  The Bruja are now a Gangrel bloodline.  Malkavians inspired the Malkov bloodline of Ventrue (and Ventrue are far more likely to development derangement than other clans).  In the 1142/1250 bookmarks, we are using the Lasombra and Tzimisce as Latin and Slavic Ventrue dynasties. 
+
+**What are the covenant differences between new World of Darkness vs. old World of Darkness?**
+
+The new World of Darkness/Vampire: the Requiem makes a large use of covenants.  In the 1142/1250 bookmarks we are using Lancea Sanctum, Invictus, Circle of the Crone, Unaligned, Adamantes Athanatoi, al-Amin, Banu Shaitan, The Forsaken (various Belial's Brood cults: The Nameless, The Mercy Seat, The Roaring Serpent, Pandaemonium, Throne of Smokeless Fire)
+
+**What about the Camarilla?**
+
+In the new World of Darkness/Vampire: the Requiem; the Camarilla refers to the ancient Roman empire Kindred Society which is well detailed in Requiem for Rome and Fall of the Camarilla books.  They do not appear in the 1142/1250 bookmarks--however some bloodlines are present.  
+
+In the old World of Darkness/Vampire: the Masquerade; the Camarilla isn't formed until after the Inquisition.
+
+Sometimes, MOD developers may make use of character histories from various Live Action Role-Playing (LARP) game chronicles from the Mind's Eye Theater society--previous known as "The Camarilla".  The [Old Camarilla Wiki](http://oldwiki.mindseyesociety.org/index.php/Main_Page) and the [Mind's Eye Society Wiki](http://wiki.mindseyesociety.org/index.php?title=Main_Page) are great resources.
+
+**Are there any other Wikis?**
+
+Yes!  Try these:
+* [The Unofficial White Wolf Wiki](http://whitewolf.wikia.com/wiki/Main_Page)
+* [WOD Canon Index](http://wodindex.wikispaces.com/) (new World of Darkness)
+* [The Edge of Darkness Wiki](http://nwod.org/wiki/index.php/Main_Page) (new World of Darkness)
+* [Beyond the Sunset Wiki](http://wiki.beyondthesunset.org.au/index.php?title=Main_Page) (new World of Darkness chronicles from the Land Down Under)
+* [The ReachMUX Wiki](http://thereachmux.org/wiki/The_World_of_Darkness) (new World of Darkness text-based online roleplaying chronicle)
+* [Isle of Darkness](http://www.islesofdarkness.com/) (new World of Darkness UK LARP)
+* [Lancea Sanctum Pastor Resource Database](http://ls-prd.wikispaces.com/) (the best source for Lancea Sanctum flavor text)
+* [Dark Ages Wiki](http://darkagesvampire.wikidot.com/start) (old World of Darkness)
+
+**What are some other text resources?**
+*[Vampire Requiem Bloodline Inception](http://www.mindseyesociety.org/wp-content/uploads/2013/01/Bloodline-Inception-Dates.pdf) (new World of Darkness; we take a bit of liberty in the mod with these)
+*[Vampire Genealogy](http://www.patman.org/wod/genealogy/wodgenealogy.asp) (old World of Darkenss)
