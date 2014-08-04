@@ -33,23 +33,27 @@ You may only diablerize vampire prisoners.  The decision to diablerize a vampire
 
 Increasing the power of werewolf gifts costs piety.  The decisions to increase werewolf gift power is found at the intrigue screen.
 
-**What are the clan differences between new World of Darkness vs. old World of Darkness 
+**What are the clan differences between new World of Darkness vs. old World of Darkness?**
 
 The new World of Darkness/Vampire: the Requiem has five principle clans: Daeva, Gangrel, Mekhet, Nosferatu and Ventrue.  The old World of Darkness/Vampire: the Masquearde had thirteen principle clans: Assasmite, Brujah, Gangrel, Giovanni, Lasombra, Malkavian, Nosferatu, Ravnos, Settite, Toreador, Tremere, Tzimisce, Ventrue.  In Dark Ages: Vampire the thirteen principle clans are Assasmite, Brujah, Cappadocian (of which the Giovanni are a bloodline), Gangrel, Lasombra, Malkavian, Nosferatu, Ravnos, Settite, Toreador, Tremere, Tzimisce, Ventrue--Tremere have only just recently usurped the position of the Salurbri. 
 
-In nWoD, the Daeva are the equivalent of the Toreador (and Toreador is a Spanish Davea bloodline).  The Mekhet are an amalgamation of the "sneaky vampire" including elements from Settites, Lasombra and Giovanni.  The Khaibit are Mekhet bloodline inspired by the Settites; while the Sangiovanni are a Mekhet bloodline inspired by the Giovanni clan.  The Bruja are now a Gangrel bloodline.  Malkavians inspired the Malkov bloodline of Ventrue (and Ventrue are far more likely to development derangement than other clans).  In the 1142/1250 bookmarks, we are using the Lasombra and Tzimisce as Latin and Slavic Ventrue dynasties. 
+In nWoD, the Daeva are the equivalent of the Toreador (and Toreador is a Spanish Davea bloodline).  The Mekhet are an amalgamation of the "sneaky vampire" including elements from Settites, Lasombra and Giovanni.  The Khaibit are Mekhet bloodline inspired by the Settites; while the Sangiovanni are a Mekhet bloodline inspired by the Giovanni clan.  The Bruja are now a Gangrel bloodline.  Malkavians inspired the Malkov bloodline of Ventrue (and Ventrue are far more likely to development derangement than other clans).  In the 1142/1250 bookmarks, we are using the Lasombra and Tzimisce as Latin and Slavic Ventrue dynasties.  We make active use of bloodline names with the CK2 dynasty mechanics. VII/The Betrayed clans are represented by clan/dynasty bloodlines--but not the CK2 religious mechanics.  Some oWoD bloodlines, ghoul families and covenants have a role as mercenaries/holy orders in the mod.
 
-**What are the covenant differences between new World of Darkness vs. old World of Darkness?**
+**What are the covenant/covenant differences between new World of Darkness vs. old World of Darkness?**
 
-The new World of Darkness/Vampire: the Requiem makes a large use of covenants.  In the 1142/1250 bookmarks we are using Lancea Sanctum, Invictus, Circle of the Crone, Unaligned, Adamantes Athanatoi, al-Amin, Banu Shaitan, The Forsaken (various Belial's Brood cults: The Nameless, The Mercy Seat, The Roaring Serpent, Pandaemonium, Throne of Smokeless Fire)
+The new World of Darkness/Vampire: the Requiem makes a large use of covenants.  In the 1142/1250 bookmarks we are using Lancea Sanctum, Invictus, Circle of the Crone, Unaligned, Adamantes Athanatoi, al-Amin, Banu Shaitan, and the Forsaken (various Belial's Brood cults: The Nameless, The Mercy Seat, The Roaring Serpent, Pandaemonium, Throne of Smokeless Fire).  We make active use of the CK2 religious mechanic to represent the various covenants. VII/The Betrayed clans are represented by clan/dynasty bloodlines--but not the CK2 religious mechanics.  
+
+In oWoD, the time period of the 1230 bookmark makes less use of covenants.  The Camarilla and Sabbat are yet to form.  The covenants that exist are more informal.  They [Cainite Sects](http://darkagesvampire.wikidot.com/cainite-sects-in-the-dark-ages) are: the Autarkis, the Promethians, the Magnus Nigrum, the Furores and the Inconnu.  We will not be using the CK2 religion mechanic to represent them.
+
+Instead, some [prominent Courts & Fiefdoms](http://darkagesvampire.wikidot.com/prominent-fiefdoms) are the primary political affiliations of characters; an will use the realm political mechanics of CK2.  They are: the Fiefs of the Black Cross, Baronies of Avalon, the Courts of Love, the Sea of Shadows, and the Voivodate. These political groupings will be used by both the 1230 bookmark, and also where appropriate in the 1142 bookmark (which swaps the Fiefs of the Black Cross for Invictus.)
 
 **What about the Camarilla?**
 
-In the new World of Darkness/Vampire: the Requiem; the Camarilla refers to the ancient Roman empire Kindred Society which is well detailed in Requiem for Rome and Fall of the Camarilla books.  They do not appear in the 1142/1250 bookmarks--however some bloodlines are present.  
+In the new World of Darkness/Vampire: the Requiem; the Camarilla refers to the ancient Roman empire Kindred Society which is well detailed in Requiem for Rome and Fall of the Camarilla books.  They do not appear in the 1142/1250 bookmarks--however some bloodlines are present. In the future, there may be a Requiem for Rome/Fall of the Camarilla Bookmark; as well as a Byzantium bookmark.
 
-In the old World of Darkness/Vampire: the Masquerade; the Camarilla isn't formed until after the Inquisition.
+In the old World of Darkness/Vampire: the Masquerade; the Camarilla isn't formed until after the Inquisition and thus after the 1230 bookmark date.
 
-Sometimes, MOD developers may make use of character histories from various Live Action Role-Playing (LARP) game chronicles from the Mind's Eye Theater society--previous known as "The Camarilla".  The [Old Camarilla Wiki](http://oldwiki.mindseyesociety.org/index.php/Main_Page) and the [Mind's Eye Society Wiki](http://wiki.mindseyesociety.org/index.php?title=Main_Page) are great resources.
+Sometimes, mod developers may make use of character histories from various Live Action Role-Playing (LARP) game chronicles from the Mind's Eye Theater society--previous known as "The Camarilla".  The [Old Camarilla Wiki](http://oldwiki.mindseyesociety.org/index.php/Main_Page) and the [Mind's Eye Society Wiki](http://wiki.mindseyesociety.org/index.php?title=Main_Page) are great resources.
 
 **Are there any other Wikis?**
 
