@@ -1,7 +1,7 @@
 # FAQ
 ## Frequently Asked Questions
 
-[[#werewolfdynasties]]Where are the Werewolf Dynasties from?
+[#werewolfdynasties](Where are the Werewolf Dynasties from?)
 
 **Is this based on a book?**
 
