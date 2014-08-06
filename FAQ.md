@@ -1,8 +1,7 @@
 # FAQ
 ## Frequently Asked Questions
 
-[Where are the Werewolf Dynasties from?](https://github.com/peregrine-collegia/POD/wiki/FAQ#werewolfdynasties)
-
+[[#werewolfdynasties]]
 
 **Is this based on a book?**
 
@@ -78,7 +77,7 @@ Yes!  Try these:
 * [Vampire Requiem Bloodline Inception](http://www.mindseyesociety.org/wp-content/uploads/2013/01/Bloodline-Inception-Dates.pdf) (new World of Darkness; we take a bit of liberty in the mod with these)
 * [Vampire Genealogy](http://www.patman.org/wod/genealogy/wodgenealogy.asp) (old World of Darkenss)
 
-**{{anchor|werewolfdynasties}}Where are the Werewolf Dynasties from?**
+<span id="werewolfdynasties">**Where are the Werewolf Dynasties from?**</span>
 
 * Norse/North Germanic: [Úlfhéðnar](http://en.wikipedia.org/wiki/%C3%9Alfh%C3%A9%C3%B0nar), [Hróðvitnir](http://en.wikipedia.org/wiki/Hr%C3%B3%C3%B0vitnir), [Mánagarmr](http://en.wikipedia.org/wiki/M%C3%A1nagarmr), [Kveldulf](http://en.wikipedia.org/wiki/Kveldulf_Bjalfason), [Hati](http://en.wikipedia.org/wiki/Hati_Hr%C3%B3%C3%B0vitnisson), [Sköll](http://en.wikipedia.org/wiki/Sk%C3%B6ll), [Geri](http://en.wikipedia.org/wiki/Geri_and_Freki), [Freki](http://en.wikipedia.org/wiki/Geri_and_Freki), [Garmr](http://en.wikipedia.org/wiki/Garmr)
 * German: [Wulfhroc "Wolf-Frock", Wolfhetan "Wolf-Hide", Isangrim "Grey-Mask", Scrutolf "Garb-Wolf",  Wolfgang "Wolf-Gait", Wolfdregil "Wolf-Runner", Vulfolaic "Wolf-Dancer"](http://en.wikipedia.org/wiki/W%C5%8Ddanaz#Migration_period)
