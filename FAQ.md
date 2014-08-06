@@ -74,3 +74,19 @@ Yes!  Try these:
 
 * [Vampire Requiem Bloodline Inception](http://www.mindseyesociety.org/wp-content/uploads/2013/01/Bloodline-Inception-Dates.pdf) (new World of Darkness; we take a bit of liberty in the mod with these)
 * [Vampire Genealogy](http://www.patman.org/wod/genealogy/wodgenealogy.asp) (old World of Darkenss)
+
+**Where are the Werewolf Dynasties from?**
+
+* Mongolian: [Chonos](http://en.wikipedia.org/wiki/Chonos)
+* Altaic/Turkish: [Ashina](http://en.wikipedia.org/wiki/Ashina_(clan))
+* Roman/Italian: [Capitolium/Campidoglio](http://en.wikipedia.org/wiki/Capitoline_Wolf), [Cerberus](http://en.wikipedia.org/wiki/Cerberus), [Orthrus](http://en.wikipedia.org/wiki/Orthus)
+* Greek: [Lykaios](http://en.wikipedia.org/wiki/Lycaon_(Arcadia)), [Kerberos](http://en.wikipedia.org/wiki/Cerberus), [Orthros](http://en.wikipedia.org/wiki/Orthus), [Leukippes](http://whitewolf.wikia.com/wiki/Leukippes), [Isthemene](http://whitewolf.wikia.com/wiki/Isthmene)
+* Norse/North Germanic: Úlfhéðnar, Hróðvitnir, Mánagarmr, Kveldulf, Hati, Sköll, Geri, Freki, Garmr
+* German: Wulfhroc "Wolf-Frock", Wolfhetan "Wolf-Hide", Isangrim "Grey-Mask", Scrutolf "Garb-Wolf",  Wolfgang "Wolf-Gait", Wolfdregil "Wolf-Runner", Vulfolaic "Wolf-Dancer"
+* Finno-Ugric: [Susi](http://en.wiktionary.org/wiki/susi), [Hukka](http://en.wiktionary.org/wiki/hukka)
+* Lithuanian: [Skalmantas](http://en.wikipedia.org/wiki/Skalmantas_(Gediminids)) founder of the [Gediminids](http://en.wikipedia.org/wiki/Gediminas)
+* Frankish/Occitan: [Bisclavret](http://en.wikipedia.org/wiki/Bisclavret)
+* Indian: (Descendants of [Bhima](http://en.wikipedia.org/wiki/Bhima) the Wolf-Stomached/Vrikodara) [Sutasoma](http://en.wikipedia.org/wiki/Upapandavas), [Malavas](http://en.wikipedia.org/wiki/Upapandavas), [Ghatotkacha](http://en.wikipedia.org/wiki/Ghatotkacha), [Barbarika](http://en.wikipedia.org/wiki/Barbarika), [Sarvaga](http://en.wikipedia.org/wiki/Upapandavas)
+* Russian:[Bryachislavich](http://en.wikipedia.org/wiki/Vseslav_of_Polotsk), [Bodark](http://bodarkpack.wordpress.com/about/), [Oborot](https://werewolfwiki.wikispaces.com/C.++Werewolf+legends+in+Eastern+Europe,+Asia,+and+the+Pacific+Rim), [Wawkalak](https://werewolfwiki.wikispaces.com/C.++Werewolf+legends+in+Eastern+Europe,+Asia,+and+the+Pacific+Rim), [Vlkodlak](https://werewolfwiki.wikispaces.com/C.++Werewolf+legends+in+Eastern+Europe,+Asia,+and+the+Pacific+Rim)
+
+Please give us your suggestions for more werewolf dynasties, particularly for cultures without dynasties.  Also, we are curious to know the ten children of Asena (the nine siblings of Ashina) and/or the siblings of Bumin Qagan and Istami. We also need werewolf dynasties for Berber, Bedouin, Levantine and Egyptian Arabic.
