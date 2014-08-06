@@ -22,7 +22,7 @@
 * Use Blood to Heal Blinded
 * Use Blood to Heal Castration
 * Use Blood to Temporarily Boost Martial (and/or other modifiers)
-* Fix vampires contracting diseases (they shouldn't)
+* <strike>Fix vampires contracting diseases (they shouldn't)</strike>
 * Werewolf Shape Shift Decision
 * Werewolf Shape Shift Portraits
 * Nosferatu Portraits
