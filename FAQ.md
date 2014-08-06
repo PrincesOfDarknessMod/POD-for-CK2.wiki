@@ -1,8 +1,6 @@
 # FAQ
 ## Frequently Asked Questions
 
-[Where are the werewolf dynasties from?](https://github.com/peregrine-collegia/POD/wiki/FAQ#werewolfdynasties)
-
 **Is this based on a book?**
 
 This mod is inspired by the World of Darkness roleplaying games.  
