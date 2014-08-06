@@ -1,7 +1,7 @@
 # FAQ
 ## Frequently Asked Questions
 
-[[#werewolfdynasties]]
+[Where are the werewolf dynasties from?](https://github.com/peregrine-collegia/POD/wiki/FAQ#werewolfdynasties)
 
 **Is this based on a book?**
 
