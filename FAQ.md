@@ -77,15 +77,16 @@ Yes!  Try these:
 
 **Where are the Werewolf Dynasties from?**
 
-* Mongolian: [Chonos](http://en.wikipedia.org/wiki/Chonos)
-* Altaic/Turkish: [Ashina](http://en.wikipedia.org/wiki/Ashina_(clan))
-* Roman/Italian: [Capitolium/Campidoglio](http://en.wikipedia.org/wiki/Capitoline_Wolf), [Cerberus](http://en.wikipedia.org/wiki/Cerberus), [Orthrus](http://en.wikipedia.org/wiki/Orthus)
-* Greek: [Lykaios](http://en.wikipedia.org/wiki/Lycaon_(Arcadia)), [Kerberos](http://en.wikipedia.org/wiki/Cerberus), [Orthros](http://en.wikipedia.org/wiki/Orthus), [Leukippes](http://whitewolf.wikia.com/wiki/Leukippes), [Isthemene](http://whitewolf.wikia.com/wiki/Isthmene)
-* Norse/North Germanic: [Úlfhéðnar](http://en.wikipedia.org/wiki/%C3%9Alfh%C3%A9%C3%B0nar), [Hróðvitnir](http://en.wikipedia.org/wiki/Hr%C3%B3%C3%B0vitnir), [Mánagarmr](http://en.wikipedia.org/wiki/M%C3%A1nagarmr), Kveldulf, [Hati](http://en.wikipedia.org/wiki/Hati_Hr%C3%B3%C3%B0vitnisson), [Sköll](http://en.wikipedia.org/wiki/Sk%C3%B6ll), [Geri](http://en.wikipedia.org/wiki/Geri_and_Freki), [Freki](http://en.wikipedia.org/wiki/Geri_and_Freki), [Garmr](http://en.wikipedia.org/wiki/Garmr)
+* Norse/North Germanic: [Úlfhéðnar](http://en.wikipedia.org/wiki/%C3%9Alfh%C3%A9%C3%B0nar), [Hróðvitnir](http://en.wikipedia.org/wiki/Hr%C3%B3%C3%B0vitnir), [Mánagarmr](http://en.wikipedia.org/wiki/M%C3%A1nagarmr), [Kveldulf](http://en.wikipedia.org/wiki/Kveldulf_Bjalfason), [Hati](http://en.wikipedia.org/wiki/Hati_Hr%C3%B3%C3%B0vitnisson), [Sköll](http://en.wikipedia.org/wiki/Sk%C3%B6ll), [Geri](http://en.wikipedia.org/wiki/Geri_and_Freki), [Freki](http://en.wikipedia.org/wiki/Geri_and_Freki), [Garmr](http://en.wikipedia.org/wiki/Garmr)
 * German: [Wulfhroc "Wolf-Frock", Wolfhetan "Wolf-Hide", Isangrim "Grey-Mask", Scrutolf "Garb-Wolf",  Wolfgang "Wolf-Gait", Wolfdregil "Wolf-Runner", Vulfolaic "Wolf-Dancer"](http://en.wikipedia.org/wiki/W%C5%8Ddanaz#Migration_period)
+* Anglo-Saxon:  [Wulfhere, Cynewulf, Ceonwulf, Wulfheard, Earnwulf, Wulfmǣr, Wulfstān and Æthelwulf](http://en.wikipedia.org/wiki/Gray_wolf#Notes)
 * Finno-Ugric: [Susi](http://en.wiktionary.org/wiki/susi), [Hukka](http://en.wiktionary.org/wiki/hukka)
 * Lithuanian: [Skalmantas](http://en.wikipedia.org/wiki/Skalmantas_(Gediminids)) founder of the [Gediminids](http://en.wikipedia.org/wiki/Gediminas)
 * Frankish/Occitan: [Bisclavret](http://en.wikipedia.org/wiki/Bisclavret)
+* Roman/Italian: [Capitolium/Campidoglio](http://en.wikipedia.org/wiki/Capitoline_Wolf), [Cerberus](http://en.wikipedia.org/wiki/Cerberus), [Orthrus](http://en.wikipedia.org/wiki/Orthus)
+* Greek: [Lykaios](http://en.wikipedia.org/wiki/Lycaon_(Arcadia)), [Kerberos](http://en.wikipedia.org/wiki/Cerberus), [Orthros](http://en.wikipedia.org/wiki/Orthus), [Leukippes](http://whitewolf.wikia.com/wiki/Leukippes), [Isthemene](http://whitewolf.wikia.com/wiki/Isthmene)
+* Mongolian: [Chonos](http://en.wikipedia.org/wiki/Chonos)
+* Altaic/Turkish: [Ashina](http://en.wikipedia.org/wiki/Ashina_(clan))
 * Indian: (Descendants of [Bhima](http://en.wikipedia.org/wiki/Bhima) the Wolf-Stomached/Vrikodara) [Sutasoma](http://en.wikipedia.org/wiki/Upapandavas), [Malavas](http://en.wikipedia.org/wiki/Upapandavas), [Ghatotkacha](http://en.wikipedia.org/wiki/Ghatotkacha), [Barbarika](http://en.wikipedia.org/wiki/Barbarika), [Sarvaga](http://en.wikipedia.org/wiki/Upapandavas)
 * Russian/Slavic: [Bryachislavich](http://en.wikipedia.org/wiki/Vseslav_of_Polotsk), [Bodark](http://bodarkpack.wordpress.com/about/), [Oborot](https://werewolfwiki.wikispaces.com/C.++Werewolf+legends+in+Eastern+Europe,+Asia,+and+the+Pacific+Rim), [Wawkalak](https://werewolfwiki.wikispaces.com/C.++Werewolf+legends+in+Eastern+Europe,+Asia,+and+the+Pacific+Rim), [Vlkodlak](https://werewolfwiki.wikispaces.com/C.++Werewolf+legends+in+Eastern+Europe,+Asia,+and+the+Pacific+Rim)
 
