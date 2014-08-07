@@ -6,8 +6,6 @@ DIE UNBESIEGT
 
 Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, etc...
 
-**Characters:**
-
 **Vampires:**
 * [Hardestadt](http://whitewolf.wikia.com/wiki/Hardestadt_the_Elder), Invictus Emperor, German, Geheim, Ventrue. Invictus
 * [Michael](http://whitewolf.wikia.com/wiki/Michael_(Toreador)), Adamantes Athanatoi Emperor, Greek, Daeva, Adamantes Athanatoi
@@ -54,8 +52,6 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 
 Kingdoms, old World of Darkness, Dark Ages: Vampire, Vampire: the Masquerade, etc...
 Developed by ngppgn
-
-**Characters:**
 
 **British islands (and its French dependencies: The Baronies of Avalon**
 * Mithras -  4th Generation Ventrue, Prince of London  and the Baronies of Avalon. Cynic, authoritative methuselah, with high diplomatical habilities. Head of his own growing cult.Road of kings.
@@ -185,9 +181,7 @@ Shattered world, New World of Darkness, Vampire: the Requiem, Werewolf: the Fors
 
 ![Italy at 1250](http://i.imgur.com/UuH7vpI.jpg)
 
-**Characters:**
-
-Princes of Italy:
+**Princes of Italy**
 * Icarius, Prince-Archbishop of Napoli, Ventrue, Italian, Icarian
 * Ottobuono Cassian, Prince of Firenze, Ventrue, Italian, Invictus
 * Beatrice Lasombra, Princess of Pisa, Ventrue, Italian, Invictus
@@ -209,7 +203,7 @@ Princes of Italy:
 * David Schiavari, Count of Ancona, Revenant, Italian, Duolosi
 * Anastasia Avigsonne, Princess of Cagliarai, Revenant, Italian, Duolosi
 
-Elsewhere:
+**Elsewhere**
 * Aelfgifu, Princess of Kleve, Mekhet, German, Invictus
 
 ***
@@ -222,7 +216,6 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 ### 64.7.25
 4 in 5 Kindred in Rome die in the Great Fire.
 
-Characters:
 **Rome**
 
 **Elsewhere**
@@ -231,8 +224,6 @@ Characters:
 
 ## DISAPPEARANCE OF LONGINUS 
 ### 80.12.25
-
-Characters:
 
 **Rome**
 
@@ -271,8 +262,6 @@ Characters:
 ## EDICT OF MILAN 
 ### 313.12.30
 
-Characters:
-
 **Rome**
 * Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui
 * first Magistrate of Lancea et Sanctum, (assassinated within a month)
@@ -293,7 +282,6 @@ Characters:
 ## MARTYRDOM OF SAINT MARON 
 ### 329.12.30
 
-Characters:
 **Rome**
 * Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui
 * Marcellarius Corbulo: Senex, Julii, Marcellarius bloodline, holding: Circus Maximus, Roman, Propinqui, Friends: Julia Sabina (e. 81 CE)
@@ -333,8 +321,6 @@ Characters:
 
 ## FALL OF THE CAMARILLA 
 ### 412.12.30
-
-**Characters:**
 
 **Rome**
 * : Legio Mortuum, Prator, Julii, Roman, Propinqui, holding: Fanum Legionis
@@ -399,8 +385,6 @@ Unlanded:
 
 ## BYZANTIUM
 ### 543.1.1
-
-**Characters:**
 
 * Alexander, Vicar of Longius, Bishop of Constantinople, Daeva, Greek, Lancea Sanctum
 * Felix, Speaker for Clan Mekhet, Khaibit, Greek, Lancea Sanctum
