@@ -74,6 +74,7 @@ Yes!  Try these:
 
 * [Vampire Requiem Bloodline Inception](http://www.mindseyesociety.org/wp-content/uploads/2013/01/Bloodline-Inception-Dates.pdf) (new World of Darkness; we take a bit of liberty in the mod with these)
 * [Vampire Genealogy](http://www.patman.org/wod/genealogy/wodgenealogy.asp) (old World of Darkenss)
+* [Blood and Circuses](http://bloodandcircuses.forumotion.com/) (new World of Darkenss/Requiem for Rome)
 
 **Where are the Werewolf Dynasties from?**
 
