@@ -223,10 +223,11 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 4 in 5 Kindred in Rome die in the Great Fire.
 
 Characters:
+**Rome**
+
+**Elsewhere**
 * Longinus (e. 27 CE)
 * Monachus (e. 60 CE)
-
-**Rome**
 
 ## DISAPPEARANCE OF LONGINUS 
 ### 80.12.25
@@ -234,7 +235,6 @@ Characters:
 Characters:
 
 **Rome**
-* Marcellarius Corbulo: Senex, Julii, Marcellarius bloodline, Roman, Propinqui (e. 81 CE)
 
 **Elsewhere**
 * Monachus (e. 60 CE)
