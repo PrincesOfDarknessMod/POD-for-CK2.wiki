@@ -239,6 +239,30 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 ## FALL OF THE CAMARILLA 
 ### 412.12.30
 
+**Characters:**
+
+**Rome**
+* Helvidius Bassianus (War Crow): Legio Mortuum, Nosferatu, Gual, brilliant strategist 
+* Tertia Julia Comitor: Senex, Julii, the baths of Caracalla, Roman, Propinqui
+* Marcellarius Corbulo: Senex, Julii, Marcellarius bloodline, Circus Maximus, Roman, Propinqui
+* Flaviana Galla, Rex Sancrorum of the Augurs, Daeva (Nosferatu), Galloi bloodline, worshipper of Cybel, castrated, fair 
+* Magistrate of the Lancea et Sanctum
+* Victrix: Legio Mortuum, Hound of the Camarilla, Gangrel, Pictish
+
+**Parthia**
+
+**Germania**
+* Monachus of the Lancea et Sanctum
+
+
+**Albion**
+
+**Hiberina**
+
+**Outer Arabia**
+
+**Outer Africa**
+
 ## BYZANTIUM
 ### 543.1.1
 
