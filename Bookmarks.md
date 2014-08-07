@@ -244,13 +244,15 @@ Characters:
 
 **Rome**
 * Marcellarius Corbulo: Senex, Julii, Marcellarius bloodline, Roman, Propinqui, Friends: Julia Sabina (e. 81 CE)
-* Julia Sabina, Senex, Julii, Roman, Propinqui, childe of Flavonius Calvus, Friends: Marcellarius Corbulo (e. 189 CE)
+* Flavonius Calvus: Senex, Julii, Roman, Propinqui
+* Julia Sabina: Senex, Julii, Roman, Propinqui, childe of Flavonius Calvus, Friends: Marcellarius Corbulo (e. 189 CE)
+* Victrix: Legio Mortuum, Centurion, Hound of the Camarilla, Gangrel, Pictish (e. 214 CE)
 
 **Thebes**
-* Thascius Hostilinus, Lancea et Sanctum, Mekhet, Egyptian (e. 246)
+* Thascius Hostilinus: Lancea et Sanctum, Mekhet, Egyptian (e. 246)
 
 **Elsewhere**
-* Monachus (e. 60 CE)
+* Monachus: Lancea et Sanctum (e. 60 CE)
 * Helvidius Bassianus (War Crow): Legio Mortuum, Nosferatu, Gual, brilliant strategist (e. 193 CE)
 
 ## MIRACLE OF SAINT DANIEL 
@@ -258,11 +260,12 @@ Characters:
 
 **Rome**
 * Marcellarius Corbulo: Senex, Julii, Marcellarius bloodline, Roman, Propinqui, Friends: Julia Sabina (e. 81 CE)
-* Julia Sabina, Senex, Julii, Roman, Propinqui, childe of Flavonius Calvus, Friends: Marcellarius Corbulo (e. 189 CE)
-* Thascius Hostilinus, Lancea et Sanctum, Mekhet, Morbus bloodline, Egyptian (e. 246)
+* Julia Sabina: Senex, Julii, Roman, Propinqui, childe of Flavonius Calvus, Friends: Marcellarius Corbulo (e. 189 CE)
+* Thascius Hostilinus: Lancea et Sanctum, Mekhet, Morbus bloodline, Egyptian (e. 246)
+* Victrix: Legio Mortuum, Centurion, Hound of the Camarilla, Gangrel, Pictish (e. 214 CE)
 
 **Elsewhere**
-* Monachus (e. 60 CE)
+* Monachus: Lancea et Sanctum (e. 60 CE)
 * Helvidius Bassianus (War Crow): Legio Mortuum, Nosferatu, Gual, brilliant strategist (e. 193 CE)
 
 ## EDICT OF MILAN 
@@ -277,11 +280,15 @@ Characters:
 * Julia Sabina, Senex, Julii, Roman, Propinqui, childe of Flavonius Calvus, Friends: Marcellarius Corbulo (e. 189 CE)
 * Thascius Hostilinus, Lancea et Sanctum, Mekhet, Morbus bloodline, Egyptian (e. 246)
 * Helvidius Bassianus (War Crow): Legio Mortuum, Equestrian, Nosferatu, Gaul, brilliant strategist (e. 193 CE)
+* Victrix: Legio Mortuum, Centurion, Hound of the Camarilla, Gangrel, Pictish (e. 214 CE)
 * Cassius Julius Vitericus, Senex, Julii, Roman, Propinqui
 * Julia Aurelia, Senex, Julii, Childe of Cassius Julius Vitericus, Roman, Propinqui, Charitable, Proud, Friends: Titus Severus, Cornelia Alba (B. 285 CE, E. 300 CE)
 * Titus Severus, Vaticinator of the Cult of Augurs, Nosferatu, Roman, friend of Julia Aurelia, Faith, Gluttonous (B. 281 CE, E. 302 CE)
 * Vergilius Ambustus, Peregrine Collegia, Gangrel, Pictish (B. 284 CE, E. 303 CE)
 * Cornelia Alba, Peregrine Collegia, Mekhet, Egyptian, Fair, Wroth, friends: Sextus Petronius Aquilinus, Vergilius Ambustus, Julia Aurelia, Fortitude, Wroth, (B. 282, E. 301 CE)
+
+**Elsewhere**
+* Monachus: Lancea et Sanctum (e. 60 CE)
 
 ## MARTYRDOM OF SAINT MARON 
 ### 329.12.30
@@ -293,6 +300,7 @@ Characters:
 * Julia Sabina, Senex, Julii, Roman, Propinqui, childe of Flavonius Calvus, Friends: Marcellarius Corbulo (e. 189 CE)
 * Thascius Hostilinus, Lancea et Sanctum, Mekhet, Morbus bloodline, Egyptian (e. 246)
 * Helvidius Bassianus (War Crow): Legio Mortuum, Equestrian, Nosferatu, Gaul, brilliant strategist (e. 193 CE)
+* Victrix: Legio Mortuum, Centurion, Hound of the Camarilla, Gangrel, Pictish (e. 214 CE)
 * Marciana Longina Rhetrix, The Missionary, Lancea et Sanctum, Mekhet, (e. 326 CE)
 * Cassius Julius Vitericus, Senex, Julii, Roman, Propinqui
 * Julia Aurelia, Senex, Julii, Childe of Cassius Julius Vitericus, Roman, Propinqui, Charitable, Proud, Friends: Titus Severus, Cornelia Alba (B. 285 CE, E. 300 CE)
@@ -300,11 +308,14 @@ Characters:
 * Vergilius Ambustus, Peregrine Collegia, Gangrel, Pictish (B. 284 CE, E. 303 CE)
 * Cornelia Alba, Peregrine Collegia, Mekhet, Egyptian, Fair, Wroth, friends: Sextus Petronius Aquilinus, Vergilius Ambustus, Julia Aurelia, Fortitude, Wroth, (B. 282, E. 301 CE)
 
+**Elsewhere**
+* Monachus: Lancea et Sanctum (e. 60 CE)
+
 ## FOUNDATION OF THE BLACK ABBEY 
 ### 335.12.30
 
 **Germania**
-* Monachus of the Lancea et Sanctum, holding: The Black Abbey
+* Monachus: Lancea et Sanctum, holding: The Black Abbey (e. 60 CE)
 
 **Rome**
 * Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui
@@ -312,6 +323,7 @@ Characters:
 * Marcellarius Corbulo: Senex, Julii, Marcellarius bloodline, holding: Circus Maximus, Roman, Propinqui, Friends: Julia Sabina (E. 81 CE)
 * Thascius Hostilinus, Magistrate of the Lancea et Sanctum, Mekhet, Morbus bloodline, holding: Saint Peter's Basilica?
 * Julia Sabina, Senex, Julii, Roman, Propinqui, childe of Flavonius Calvus, Friends: Marcellarius Corbulo (e. 189 CE)
+* Victrix: Legio Mortuum, Centurion, Hound of the Camarilla, Gangrel, Pictish (e. 214 CE)
 * Marciana Longina Rhetrix, The Missionary, Lancea et Sanctum, Mekhet, (e. 326 CE)
 * Cassius Julius Vitericus, Senex, Julii, Roman, Propinqui
 * Julia Aurelia, Senex, Julii, Childe of Cassius Julius Vitericus, Roman, Propinqui, Charitable, Proud, Friends: Titus Severus, Cornelia Alba (B. 285 CE, E. 300 CE)
@@ -373,7 +385,7 @@ Unlanded:
 * Diocese of Aegyptus: The many parts of resource-rich Egypt and Cyrenaica.
 
 **Germania**
-* Monachus of the Lancea et Sanctum, holding: The Black Abbey (E. 60 CE)
+* Monachus: Lancea et Sanctum, holding: The Black Abbey (e. 60 CE)
 
 **Parthia**
 
