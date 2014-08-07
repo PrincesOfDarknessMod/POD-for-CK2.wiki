@@ -218,20 +218,85 @@ Elsewhere:
 
 See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10-major-roman-kindred-timeline).
 
+## GREAT FIRE OR ROME
+### 64.7.25
+4 in 5 Kindred in Rome die in the Great Fire.
+
+Characters:
+* Longinus (e. 27 CE)
+* Monachus (e. 60 CE)
+
+**Rome**
+
 ## DISAPPEARANCE OF LONGINUS 
 ### 80.12.25
+
+Characters:
+
+**Rome**
+* Marcellarius Corbulo: Senex, Julii, Marcellarius bloodline, Roman, Propinqui (e. 81 CE)
+
+**Elsewhere**
+* Monachus (e. 60 CE)
 
 ## FOUNDATION OF THE LANCEA SANCTUM 
 ### 232.3.20
 
+**Rome**
+* Marcellarius Corbulo: Senex, Julii, Marcellarius bloodline, Roman, Propinqui, Friends: Julia Sabina (e. 81 CE)
+* Julia Sabina, Senex, Julii, Roman, Propinqui, childe of Flavonius Calvus, Friends: Marcellarius Corbulo (e. 189 CE)
+
+**Thebes**
+* Thascius Hostilinus, Lancea et Sanctum, Mekhet, Egyptian (e. 246)
+
+**Elsewhere**
+* Helvidius Bassianus (War Crow): Legio Mortuum, Nosferatu, Gual, brilliant strategist (e. 193 CE)
+
 ## MIRACLE OF SAINT DANIEL 
 ### 286.9.22
+
+**Rome**
+* Marcellarius Corbulo: Senex, Julii, Marcellarius bloodline, Roman, Propinqui, Friends: Julia Sabina (e. 81 CE)
+* Julia Sabina, Senex, Julii, Roman, Propinqui, childe of Flavonius Calvus, Friends: Marcellarius Corbulo (e. 189 CE)
+* Thascius Hostilinus, Lancea et Sanctum, Mekhet, Morbus bloodline, Egyptian (e. 246)
+
+**Elsewhere**
+* Helvidius Bassianus (War Crow): Legio Mortuum, Nosferatu, Gual, brilliant strategist (e. 193 CE)
 
 ## EDICT OF MILAN 
 ### 313.12.30
 
+Characters:
+
+**Rome**
+* Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui
+* first Magistrate of Lancea et Sanctum, (assassinated within a month)
+* Marcellarius Corbulo: Senex, Julii, Marcellarius bloodline, Roman, Propinqui, Friends: Julia Sabina (E. 81 CE)
+* Julia Sabina, Senex, Julii, Roman, Propinqui, childe of Flavonius Calvus, Friends: Marcellarius Corbulo (e. 189 CE)
+* Thascius Hostilinus, Lancea et Sanctum, Mekhet, Morbus bloodline, Egyptian (e. 246)
+* Helvidius Bassianus (War Crow): Legio Mortuum, Equestrian, Nosferatu, Gaul, brilliant strategist (e. 193 CE)
+* Cassius Julius Vitericus, Senex, Julii, Roman, Propinqui
+* Julia Aurelia, Senex, Julii, Childe of Cassius Julius Vitericus, Roman, Propinqui, Charitable, Proud, Friends: Titus Severus, Cornelia Alba (B. 285 CE, E. 300 CE)
+* Titus Severus, Vaticinator of the Cult of Augurs, Nosferatu, Roman, friend of Julia Aurelia, Faith, Gluttonous (B. 281 CE, E. 302 CE)
+* Vergilius Ambustus, Peregrine Collegia, Gangrel, Pictish (B. 284 CE, E. 303 CE)
+* Cornelia Alba, Peregrine Collegia, Mekhet, Egyptian, Fair, Wroth, friends: Sextus Petronius Aquilinus, Vergilius Ambustus, Julia Aurelia, Fortitude, Wroth, (B. 282, E. 301 CE)
+
 ## MARTYRDOM OF SAINT MARON 
 ### 329.12.30
+
+Characters:
+**Rome**
+* Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui
+* Marcellarius Corbulo: Senex, Julii, Marcellarius bloodline, holding: Circus Maximus, Roman, Propinqui, Friends: Julia Sabina (e. 81 CE)
+* Julia Sabina, Senex, Julii, Roman, Propinqui, childe of Flavonius Calvus, Friends: Marcellarius Corbulo (e. 189 CE)
+* Thascius Hostilinus, Lancea et Sanctum, Mekhet, Morbus bloodline, Egyptian (e. 246)
+* Helvidius Bassianus (War Crow): Legio Mortuum, Equestrian, Nosferatu, Gaul, brilliant strategist (e. 193 CE)
+* Marciana Longina Rhetrix, The Missionary, Lancea et Sanctum, Mekhet, (e. 326 CE)
+* Cassius Julius Vitericus, Senex, Julii, Roman, Propinqui
+* Julia Aurelia, Senex, Julii, Childe of Cassius Julius Vitericus, Roman, Propinqui, Charitable, Proud, Friends: Titus Severus, Cornelia Alba (B. 285 CE, E. 300 CE)
+* Titus Severus, Vaticinator of the Cult of Augurs, Nosferatu, Roman, friend of Julia Aurelia, Faith, Gluttonous (B. 281 CE, E. 302 CE)
+* Vergilius Ambustus, Peregrine Collegia, Gangrel, Pictish (B. 284 CE, E. 303 CE)
+* Cornelia Alba, Peregrine Collegia, Mekhet, Egyptian, Fair, Wroth, friends: Sextus Petronius Aquilinus, Vergilius Ambustus, Julia Aurelia, Fortitude, Wroth, (B. 282, E. 301 CE)
 
 ## FOUNDATION OF THE BLACK ABBEY 
 ### 335.12.30
@@ -242,8 +307,15 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 **Rome**
 * Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui
 * Appius Ferasius Constans, The Rex Sacrorum, holding: Templum Remi 
-* Marcellarius Corbulo: Senex, Julii, Marcellarius bloodline, holding: Circus Maximus, Roman, Propinqui
+* Marcellarius Corbulo: Senex, Julii, Marcellarius bloodline, holding: Circus Maximus, Roman, Propinqui, Friends: Julia Sabina (E. 81 CE)
 * Thascius Hostilinus, Magistrate of the Lancea et Sanctum, Mekhet, Morbus bloodline, holding: Saint Peter's Basilica?
+* Julia Sabina, Senex, Julii, Roman, Propinqui, childe of Flavonius Calvus, Friends: Marcellarius Corbulo (e. 189 CE)
+* Marciana Longina Rhetrix, The Missionary, Lancea et Sanctum, Mekhet, (e. 326 CE)
+* Cassius Julius Vitericus, Senex, Julii, Roman, Propinqui
+* Julia Aurelia, Senex, Julii, Childe of Cassius Julius Vitericus, Roman, Propinqui, Charitable, Proud, Friends: Titus Severus, Cornelia Alba (B. 285 CE, E. 300 CE)
+* Titus Severus, Vaticinator of the Cult of Augurs, Nosferatu, Roman, friend of Julia Aurelia, Faith, Gluttonous (B. 281 CE, E. 302 CE)
+* Vergilius Ambustus, Peregrine Collegia, Gangrel, Pictish (B. 284 CE, E. 303 CE)
+* Cornelia Alba, Peregrine Collegia, Mekhet, Egyptian, Fair, Wroth, friends: Sextus Petronius Aquilinus, Vergilius Ambustus, Julia Aurelia, Fortitude, Wroth, (B. 282, E. 301 CE)
 
 ## FALL OF THE CAMARILLA 
 ### 412.12.30
@@ -252,17 +324,18 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 
 **Rome**
 * : Legio Mortuum, Prator, Julii, Roman, Propinqui, holding: Fanum Legionis
-* Helvidius Bassianus (War Crow): Legio Mortuum, Equestrian, Nosferatu, Gual, brilliant strategist 
+* Helvidius Bassianus (War Crow): Legio Mortuum, Equestrian, Nosferatu, Gual, brilliant strategist (e. 193 CE)
 * Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui
-* Marcellarius Corbulo: Senex, Julii, Marcellarius bloodline, Circus Maximus, Roman, Propinqui, Friends: Julia Sabina (E. CE)
-* Flaviana Galla, Rex Sancrorum of the Augurs, Daeva (Nosferatu), Galloi bloodline, worshipper of Cybele, castrated, fair, holding: Templum Remi 
-* Thascius Hostilinus, Magistrate of the Lancea et Sanctum, Mekhet, Morbus bloodline, holding: Saint Peter's Basilica
+* Marcellarius Corbulo: Senex, Julii, Marcellarius bloodline, holding: Circus Maximus, Roman, Propinqui, Friends: Julia Sabina (E. 81 CE)
+* Flaviana Galla, Rex Sancrorum of the Augurs, Daeva (Nosferatu), Galloi bloodline, worshipper of Cybele, castrated, fair, holding: Templum Remi  (e. 234 CE)
+* Thascius Hostilinus, Magistrate of the Lancea et Sanctum, Mekhet, Morbus bloodline, holding: Saint Peter's Basilica, Egyptian (e. 246)
 * Marcus Iulius Niger, holding: Aula Niger (where ghouls are created)
 
 Unlanded:
 * Flavonius Calvus, Senex, Julii, Roman, Propinqui
 * Julia Sabina, Senex, Julii, Roman, Propinqui, childe of Flavonius Calvus, Friends: Marcellarius Corbulo (E. 189 CE)
-* Victrix: Legio Mortuum, Centurion, Hound of the Camarilla, Gangrel, Pictish
+* Victrix: Legio Mortuum, Centurion, Hound of the Camarilla, Gangrel, Pictish (e. 214 CE)
+* Marciana Longina Rhetrix, The Missionary, Lancea et Sanctum, Mekhet, (e. 326 CE)
 * Cassius Julius Vitericus, Senex, Julii, Roman, Propinqui
 * Julia Aurelia, Senex, Julii, Childe of Cassius Julius Vitericus, Roman, Propinqui, Charitable, Proud, Friends: Titus Severus, Cornelia Alba (B. 285 CE, E. 300 CE)
 * Titus Severus, Vaticinator of the Cult of Augurs, Nosferatu, Roman, friend of Julia Aurelia, Faith, Gluttonous (B. 281 CE, E. 302 CE)
@@ -298,7 +371,7 @@ Unlanded:
 * Diocese of Aegyptus: The many parts of resource-rich Egypt and Cyrenaica.
 
 **Germania**
-* Monachus of the Lancea et Sanctum, holding: The Black Abbey
+* Monachus of the Lancea et Sanctum, holding: The Black Abbey (E. 60 CE)
 
 **Parthia**
 
