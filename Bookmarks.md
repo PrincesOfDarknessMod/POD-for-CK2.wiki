@@ -250,6 +250,7 @@ Characters:
 * Thascius Hostilinus, Lancea et Sanctum, Mekhet, Egyptian (e. 246)
 
 **Elsewhere**
+* Monachus (e. 60 CE)
 * Helvidius Bassianus (War Crow): Legio Mortuum, Nosferatu, Gual, brilliant strategist (e. 193 CE)
 
 ## MIRACLE OF SAINT DANIEL 
@@ -261,6 +262,7 @@ Characters:
 * Thascius Hostilinus, Lancea et Sanctum, Mekhet, Morbus bloodline, Egyptian (e. 246)
 
 **Elsewhere**
+* Monachus (e. 60 CE)
 * Helvidius Bassianus (War Crow): Legio Mortuum, Nosferatu, Gual, brilliant strategist (e. 193 CE)
 
 ## EDICT OF MILAN 
