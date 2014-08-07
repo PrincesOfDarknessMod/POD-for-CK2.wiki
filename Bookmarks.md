@@ -372,16 +372,31 @@ Unlanded:
 
 **Germania**
 * Monachus: Lancea et Sanctum, holding: The Black Abbey (e. 60 CE)
+Gangrel
+Blood Talons
+Storm Lords
+Iron Masters
 
 **Parthia**
+Daeva
+Ivory Claws
+Fire-Touched
 
 **Albion**
+Gangrel and Nosferatu
+Balehounds
 
 **Hiberina**
+Gangrel and Nosferatu
+Balehounds
 
 **Outer Arabia**
+Mekhet
+Hunters in Darkness
 
 **Outer Africa**
+Mekhet
+Boneshadows
 
 ## BYZANTIUM
 ### 543.1.1
