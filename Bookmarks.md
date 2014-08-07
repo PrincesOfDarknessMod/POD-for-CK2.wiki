@@ -216,6 +216,8 @@ Elsewhere:
 
 # Other Potential Bookmarks
 
+See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10-major-roman-kindred-timeline).
+
 ## DISAPPEARANCE OF LONGINUS 
 ### 80.12.25
 
