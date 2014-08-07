@@ -68,7 +68,8 @@ Yes!  Try these:
 * [Isle of Darkness](http://www.islesofdarkness.com/) (new World of Darkness UK LARP)
 * [Lancea Sanctum Pastor Resource Database](http://ls-prd.wikispaces.com/) (the best source for Lancea Sanctum flavor text)
 * [Dark Ages Wiki](http://darkagesvampire.wikidot.com/start) (old World of Darkness)
-* [Fall of the Camarilla Chronicle Wiki](http://mephitjames.wikidot.com/fall-of-the-camarilla) (new World of Darkness)
+* [Fall of the Camarilla Chronicle Wiki](http://mephitjames.wikidot.com/fall-of-the-camarilla) (new World of Darkness/Requiem for Rome)
+* [Blood of Rome](https://blood-of-rome.obsidianportal.com/wikis/main-page) (new World of Darkness/Requiem for Rome)
 
 **What are some other text resources?**
 
