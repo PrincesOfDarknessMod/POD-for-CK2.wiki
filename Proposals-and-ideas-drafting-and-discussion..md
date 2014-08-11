@@ -82,7 +82,7 @@ Allow Ghouls
 
 Disallow Ghouls
 
-** Blood Oaths**
+**Blood Oaths**
 
 Allow Blood Oaths
 
