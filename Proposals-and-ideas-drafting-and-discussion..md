@@ -1,8 +1,8 @@
-This pageis intended to posting conceptual work: drafts of possible system for discussion before actual coding on them begins.
+This page is intended to posting conceptual work: drafts of possible system for discussion before actual coding on them begins.
 
 Here are some possible categories to keep the ideas flow ordered. More can be added later, as needed.
 
-# For vampires
+# Vampires
 
 ***
 
@@ -98,7 +98,7 @@ Disallow Vaulderie
 
 High Clans Only (Ventrue, Daeva, Mekhet)
 
-High Clan an Low Clans (Ventrue, Daeva, Mekhet, Nosferatu, Gangrel)
+High Clan and Low Clans (Ventrue, Daeva, Mekhet, Nosferatu, Gangrel)
 
 Low Clans Only (Nosferatu, Gangrel, Mekhet?)
 
@@ -411,6 +411,24 @@ MTTH for ghoul influenced by patient, ambitious, age, etc...
 
 ***
 
+**Strong Councils**
+
+Strong council gives vassal opinion bonus to liege.  
+Factions might form demanding strong council. 
+Option to dissolve a strong council is regarded as tyrannical (vassal opinion malus)
+
+Primogen Council (VTM): In the Camarilla made up of the eldest members of each Seven principle Camarilla Clans.
+Primogen Council (VTR): Made up of the most respected (prestige? piety?) members of each covenant in a domain,  
+Priscus Council (VTR): Informal leader of a clan in a city (eldest? prestige?)
+
+Council can:
+Veto war of aggression? (Circle of the Crone primogen will oppose a Covenant War against Crones; Gangrel priscus will oppose a Clan War against Gangrel)
+Veto council appointment?
+Veto certain Traditions decisions? (Circle of the Crone primogen will oppose banning Circle of the Crone; Gangrel priscus will oppose banning Gangrel)
+See AGOT Volantis Triarch system for code ideas.
+
+***
+
 ## Masquerade system (?)
 ## The Roads
 ### Road of Humanity
@@ -544,5 +562,11 @@ This can be modelled this way: a demesne law "feeding laws" that dictates wheter
 
 * Ventrue: Throne Room
 
+# Werewolves
+
 ### Werewolf Tribe Buildings
- 
+
+### Challenge for Leadership
+
+# Changeling
+
