@@ -1,4 +1,4 @@
-## HEILIGEN NACHT REICH  
+## HEILIGEN NACHT REICH  (VTR/NWOD)
 DIE UNBESIEGT 
 ### 1142.1.1
 
@@ -47,7 +47,7 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 ![1142 Werewolf Legends and Northern Europe ](http://i.imgur.com/EEIZYJI.jpg)
 ***
 
-##WAR OF PRINCES
+##WAR OF PRINCES (VTM/OWOD)
 ###1230.1.1
 
 Kingdoms, old World of Darkness, Dark Ages: Vampire, Vampire: the Masquerade, etc...
@@ -172,7 +172,7 @@ Developed by ngppgn
 
 ***
 
-## INVICTUS EMPIRE LAST COUNCIL 
+## INVICTUS EMPIRE LAST COUNCIL (VTR/NWOD)
 ### 1250.1.1
 
 > After only a hundred years, the Heiligen Nacth Reich der die Unbesiegt dissolves.  The pretext was a dispute between Invictus guilds of Florence and Pisa, but in truth the Kindred princes throughout the empire demanded independence to pursue their private wars against each other.  The Imperator abdicated. The Final Council’s decisions were simple. The Council accepted the abdication of the Emperor and dissolved the title. All Electors renounced those titles and renounced any idea of a central government for the Invictus. Instead, the Electors would return to running city fiefs as individual realms, so that a Guild recognized in one city had no claim vis-à-vis a Guild recognized in another.
@@ -212,7 +212,7 @@ Shattered world, New World of Darkness, Vampire: the Requiem, Werewolf: the Fors
 
 See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10-major-roman-kindred-timeline).
 
-## GREAT FIRE OR ROME
+## GREAT FIRE OR ROME (VTR/NWOD)
 ### 64.7.25
 4 in 5 Kindred in Rome die in the Great Fire.
 
@@ -222,7 +222,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * Longinus (e. 27 CE)
 * Monachus (e. 60 CE)
 
-## DISAPPEARANCE OF LONGINUS 
+## DISAPPEARANCE OF LONGINUS  (VTR/NWOD)
 ### 80.12.25
 
 **Rome**
@@ -230,7 +230,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 **Elsewhere**
 * Monachus (e. 60 CE)
 
-## FOUNDATION OF THE LANCEA SANCTUM 
+## FOUNDATION OF THE LANCEA SANCTUM  (VTR/NWOD)
 ### 232.3.20
 
 **Rome**
@@ -246,7 +246,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * Monachus: Lancea et Sanctum (e. 60 CE)
 * Helvidius Bassianus (War Crow): Legio Mortuum, Nosferatu, Gual, brilliant strategist (e. 193 CE)
 
-## MIRACLE OF SAINT DANIEL 
+## MIRACLE OF SAINT DANIEL (VTR/NWOD)
 ### 286.9.22
 
 **Rome**
@@ -259,7 +259,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * Monachus: Lancea et Sanctum (e. 60 CE)
 * Helvidius Bassianus (War Crow): Legio Mortuum, Nosferatu, Gual, brilliant strategist (e. 193 CE)
 
-## EDICT OF MILAN 
+## EDICT OF MILAN (VTR/NWOD)
 ### 313.12.30
 
 **Rome**
@@ -279,7 +279,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 **Elsewhere**
 * Monachus: Lancea et Sanctum (e. 60 CE)
 
-## MARTYRDOM OF SAINT MARON 
+## MARTYRDOM OF SAINT MARON  (VTR/NWOD)
 ### 329.12.30
 
 **Rome**
@@ -299,7 +299,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 **Elsewhere**
 * Monachus: Lancea et Sanctum (e. 60 CE)
 
-## FOUNDATION OF THE BLACK ABBEY 
+## FOUNDATION OF THE BLACK ABBEY (VTR/NWOD)
 ### 335.12.30
 
 **Germania**
@@ -319,7 +319,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * Vergilius Ambustus, Peregrine Collegia, Gangrel, Pictish (B. 284 CE, E. 303 CE)
 * Cornelia Alba, Peregrine Collegia, Mekhet, Egyptian, Fair, Wroth, friends: Sextus Petronius Aquilinus, Vergilius Ambustus, Julia Aurelia, Fortitude, Wroth, (B. 282, E. 301 CE)
 
-## FALL OF THE CAMARILLA 
+## FALL OF THE CAMARILLA (VTR/NWOD)
 ### 412.12.30
 
 **Rome**
@@ -398,7 +398,7 @@ Hunters in Darkness
 Mekhet
 Boneshadows
 
-## BYZANTIUM
+## BYZANTIUM (VTR/NWOD)
 ### 543.1.1
 
 * Alexander, Vicar of Longius, Bishop of Constantinople, Daeva, Greek, Lancea Sanctum
@@ -406,23 +406,23 @@ Boneshadows
 * Matrona Gulfracta, Speaker for Clan Nosferatu, Roman, Cult of Augurs 
 * Valea, Speaker for Clan Gangrel, Greek, Adamantes Athanatoi
 
-## NIGHT OF ONE HUNDRED MARTYRS
+## NIGHT OF ONE HUNDRED MARTYRS (VTR/NWOD)
 ### 947.8.30
 
-## STRIX ATTACK ALEXANDERIA 
+## STRIX ATTACK ALEXANDERIA (VTR/NWOD)
 ### 1303.1.1
 
-## RISE OF THE ICARIAN HERESY 
+## RISE OF THE ICARIAN HERESY (VTR/NWOD)
 ### 1388.12.30
 
-## DRAFTING OF THE IBLIC CREED 
+## DRAFTING OF THE IBLIC CREED (VTR/NWOD)
 ### 1420.12.30
 
-## EMBRACE OF DRACULA
+## EMBRACE OF DRACULA (VTR/NWOD)
 **Rise of the Ordo Dracul**
 ### 1476.12.18
 
-## CONVENTION OF THORNS, TREATY OF TYRE
+## CONVENTION OF THORNS, TREATY OF TYRE (VTM/OWOD)
 ### 1500.1.1
 
 **old World of Darkness / Vampire: the Masquerade**
@@ -480,14 +480,14 @@ Boneshadows
 * Montano (Lasombra antitribu)
 * Claudius Giovanni
 
-## STRIX ATTACK MOSCOW 
+## STRIX ATTACK MOSCOW (VTR/NWOD)
 ### 1547.1.1
 
-## ICARIAN FAILURE OF AVIGNON 
+## ICARIAN FAILURE OF AVIGNON (VTR/NWOD)
 ### 1724.12.30
 
-## STRIX ATTACK TRANSYLVANIA 
+## STRIX ATTACK TRANSYLVANIA (VTR/NWOD)
 ### 1738.1.1
 
-## DRAFTING OF THE DAMMATIC CREED 
+## DRAFTING OF THE DAMMATIC CREED (VTR/NWOD)
 ### 1750.12.30
