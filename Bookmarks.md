@@ -437,7 +437,7 @@ Boneshadows
 
 1493.10.23: The signing of the Convention of Thorns.
 
-1493: The Signing of the original code of Milan.
+1493: The signing of the original Code of Milan.
 
 1496: The signing of the Treaty of Tyre, Assamites vs Camarilla. 
 
