@@ -424,7 +424,7 @@ Boneshadows
 
 ## CONVENTION OF THORNS, TREATY OF TYRE
 ### 1500.1.1
-** old World of Darkness / Vampire: the Masquerade **
+**old World of Darkness / Vampire: the Masquerade**
 1444.4.14: Augustus Giovanni diablerizes Cappadocius
 1450: The Toreador Rafeal de Corazon makes his famous speech which leads to the Camarilla and the Masquerade.
 1486: Camarilla officially founded.  The Camarilla declare a bloodhunt against the clan Assamite 
@@ -461,7 +461,7 @@ Boneshadows
 * Karif al Numair, (Assamite antitribu)
 * Giangaleazzo, (Lasombra)
 
-**Sabbat*
+**Sabbat**
 * Gratiano de Veronese
 * Montano
 
