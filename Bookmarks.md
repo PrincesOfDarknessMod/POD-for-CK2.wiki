@@ -222,6 +222,8 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * Longinus (e. 27 CE)
 * Monachus (e. 60 CE)
 
+***
+
 ## DISAPPEARANCE OF LONGINUS  (VTR/NWOD)
 ### 80.12.25
 
@@ -229,6 +231,8 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 
 **Elsewhere**
 * Monachus (e. 60 CE)
+
+***
 
 ## FOUNDATION OF THE LANCEA SANCTUM  (VTR/NWOD)
 ### 232.3.20
@@ -246,6 +250,8 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * Monachus: Lancea et Sanctum (e. 60 CE)
 * Helvidius Bassianus (War Crow): Legio Mortuum, Nosferatu, Gual, brilliant strategist (e. 193 CE)
 
+***
+
 ## MIRACLE OF SAINT DANIEL (VTR/NWOD)
 ### 286.9.22
 
@@ -258,6 +264,8 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 **Elsewhere**
 * Monachus: Lancea et Sanctum (e. 60 CE)
 * Helvidius Bassianus (War Crow): Legio Mortuum, Nosferatu, Gual, brilliant strategist (e. 193 CE)
+
+***
 
 ## EDICT OF MILAN (VTR/NWOD)
 ### 313.12.30
@@ -279,6 +287,8 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 **Elsewhere**
 * Monachus: Lancea et Sanctum (e. 60 CE)
 
+***
+
 ## MARTYRDOM OF SAINT MARON  (VTR/NWOD)
 ### 329.12.30
 
@@ -299,6 +309,8 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 **Elsewhere**
 * Monachus: Lancea et Sanctum (e. 60 CE)
 
+***
+
 ## FOUNDATION OF THE BLACK ABBEY (VTR/NWOD)
 ### 335.12.30
 
@@ -318,6 +330,8 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * Titus Severus, Vaticinator of the Cult of Augurs, Nosferatu, Roman, friend of Julia Aurelia, Faith, Gluttonous (B. 281 CE, E. 302 CE)
 * Vergilius Ambustus, Peregrine Collegia, Gangrel, Pictish (B. 284 CE, E. 303 CE)
 * Cornelia Alba, Peregrine Collegia, Mekhet, Egyptian, Fair, Wroth, friends: Sextus Petronius Aquilinus, Vergilius Ambustus, Julia Aurelia, Fortitude, Wroth, (B. 282, E. 301 CE)
+
+***
 
 ## FALL OF THE CAMARILLA (VTR/NWOD)
 ### 412.12.30
@@ -398,6 +412,8 @@ Hunters in Darkness
 Mekhet
 Boneshadows
 
+***
+
 ## BYZANTIUM (VTR/NWOD)
 ### 543.1.1
 
@@ -406,21 +422,33 @@ Boneshadows
 * Matrona Gulfracta, Speaker for Clan Nosferatu, Roman, Cult of Augurs 
 * Valea, Speaker for Clan Gangrel, Greek, Adamantes Athanatoi
 
+***
+
 ## NIGHT OF ONE HUNDRED MARTYRS (VTR/NWOD)
 ### 947.8.30
+
+***
 
 ## STRIX ATTACK ALEXANDERIA (VTR/NWOD)
 ### 1303.1.1
 
+***
+
 ## RISE OF THE ICARIAN HERESY (VTR/NWOD)
 ### 1388.12.30
+
+***
 
 ## DRAFTING OF THE IBLIC CREED (VTR/NWOD)
 ### 1420.12.30
 
+***
+
 ## EMBRACE OF DRACULA (VTR/NWOD)
 **Rise of the Ordo Dracul**
 ### 1476.12.18
+
+***
 
 ## CONVENTION OF THORNS, TREATY OF TYRE (VTM/OWOD)
 ### 1500.1.1
@@ -488,8 +516,12 @@ The following were not at the Convention of Thorns:
 * Montano (Lasombra antitribu)
 * Claudius Giovanni
 
+***
+
 ## STRIX ATTACK MOSCOW (VTR/NWOD)
 ### 1547.1.1
+
+***
 
 ### The Paths of Enlightenment (VTM/OWOD)
 # 1666.1.1 
@@ -511,11 +543,19 @@ The following were not at the Convention of Thorns:
 
 Details from The Giovanni Chronicles II: Blood & Fire
 
+***
+
 ## ICARIAN FAILURE OF AVIGNON (VTR/NWOD)
 ### 1724.12.30
+
+***
 
 ## STRIX ATTACK TRANSYLVANIA (VTR/NWOD)
 ### 1738.1.1
 
+***
+
 ## DRAFTING OF THE DAMMATIC CREED (VTR/NWOD)
 ### 1750.12.30
+
+***
