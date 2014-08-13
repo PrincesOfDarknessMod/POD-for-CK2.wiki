@@ -424,15 +424,25 @@ Boneshadows
 
 ## CONVENTION OF THORNS, TREATY OF TYRE
 ### 1500.1.1
+
 **old World of Darkness / Vampire: the Masquerade**
+
 1444.4.14: Augustus Giovanni diablerizes Cappadocius
+
 1450: The Toreador Rafeal de Corazon makes his famous speech which leads to the Camarilla and the Masquerade.
-1486: Camarilla officially founded.  The Camarilla declare a bloodhunt against the clan Assamite 
+
+1486: Camarilla officially founded.  The Camarilla declare a bloodhunt against the clan Assamite. 
+
 1493: The 'End' of the first Anarch revolution. 
+
 1493.10.23: The signing of the Convention of Thorns.
+
 1493: The Signing of the original code of Milan.
+
 1496: The signing of the Treaty of Tyre, Assamites vs Camarilla. 
+
 1496: Most Assamites accept the 'Tremere' curse, creating two sections of the clan, the 'cursed' and the 'unconquered'.
+
 1497: The Gargoyle Revolt: Gargoyles flock to Paris.
 
 **The Founders of the Camarilla**
