@@ -422,6 +422,54 @@ Boneshadows
 **Rise of the Ordo Dracul**
 ### 1476.12.18
 
+## CONVENTION OF THORNS, TREATY OF TYRE
+### 1500.1.1
+** old World of Darkness / Vampire: the Masquerade **
+1444.4.14: Augustus Giovanni diablerizes Cappadocius
+1450: The Toreador Rafeal de Corazon makes his famous speech which leads to the Camarilla and the Masquerade.
+1486: Camarilla officially founded.  The Camarilla declare a bloodhunt against the clan Assamite 
+1493: The 'End' of the first Anarch revolution. 
+1493.10.23: The signing of the Convention of Thorns.
+1493: The Signing of the original code of Milan.
+1496: The signing of the Treaty of Tyre, Assamites vs Camarilla. 
+1496: Most Assamites accept the 'Tremere' curse, creating two sections of the clan, the 'cursed' and the 'unconquered'.
+1497: The Gargoyle Revolt: Gargoyles flock to Paris.
+
+**The Founders of the Camarilla**
+* Adana de Sforza (Brujah)
+* Milov Petrenkov (Gangrel)
+* Camilla Banes (Malkavian)
+* Josef von Bauren (Nosferatu)
+* Rafael de Corazon (Toreador)
+* Mistress Fanchon (Tremere)
+* Hardestadt the Elder/Younger (Ventrue)
+
+**The original Archons**
+* Gilbert d’Harfleur, (Ventrue)
+* Father Jean-Marc d’Harfleur, (Toreador)
+* Federico DiPadua, (Nosferatu)
+* Lilika Kairos, (Brujah)
+
+**Other Cainites at the Convention**
+* Eleanor de Valois, (Brujah)
+* Father Samuel, (Toreador)
+* Patricia of Bollingbroke, (Brujah antitribu)
+* Unmada, (Malkavian)
+* Durga Syn, (Ravnos)
+* Myca Vykos, (Tzimisce)
+* Maltheas, (Ventrue)
+* Karif al Numair, (Assamite antitribu)
+* Giangaleazzo, (Lasombra)
+
+**Sabbat*
+* Gratiano de Veronese
+* Montano
+
+**Other interesting kindred**
+* Etrius, (Tremere), who influenced the 1486 Blood Hunt against the Assamites. 
+* Montano (Lasombra antitribu)
+* Claudius Giovanni
+
 ## STRIX ATTACK MOSCOW 
 ### 1547.1.1
 
