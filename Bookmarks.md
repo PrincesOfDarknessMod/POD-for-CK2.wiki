@@ -214,9 +214,9 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 
 ## GREAT FIRE OR ROME (VTR/NWOD)
 ### 64.7.25
-4 in 5 Kindred in Rome die in the Great Fire.
 
 **Rome**
+4 in 5 Kindred in Rome die in the Great Fire.
 
 **Elsewhere**
 * Longinus (e. 27 CE)
@@ -301,10 +301,10 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * Victrix: Legio Mortuum, Centurion, Hound of the Camarilla, Gangrel, Pictish (e. 214 CE)
 * Marciana Longina Rhetrix, The Missionary, Lancea et Sanctum, Mekhet, (e. 326 CE)
 * Cassius Julius Vitericus, Senex, Julii, Roman, Propinqui
-* Julia Aurelia, Senex, Julii, Childe of Cassius Julius Vitericus, Roman, Propinqui, Charitable, Proud, Friends: Titus Severus, Cornelia Alba (B. 285 CE, E. 300 CE)
-* Titus Severus, Vaticinator of the Cult of Augurs, Nosferatu, Roman, friend of Julia Aurelia, Faith, Gluttonous (B. 281 CE, E. 302 CE)
-* Vergilius Ambustus, Peregrine Collegia, Gangrel, Pictish (B. 284 CE, E. 303 CE)
-* Cornelia Alba, Peregrine Collegia, Mekhet, Egyptian, Fair, Wroth, friends: Sextus Petronius Aquilinus, Vergilius Ambustus, Julia Aurelia, Fortitude, Wroth, (B. 282, E. 301 CE)
+* Julia Aurelia, Senex, Julii, Childe of Cassius Julius Vitericus, Roman, Propinqui, Charitable, Proud, Friends: Titus Severus, Cornelia Alba (b. 285 CE, e. 300 CE)
+* Titus Severus, Vaticinator of the Cult of Augurs, Nosferatu, Roman, friend of Julia Aurelia, Faith, Gluttonous (b. 281 CE, e. 302 CE)
+* Vergilius Ambustus, Peregrine Collegia, Gangrel, Pictish (b. 284 CE, e. 303 CE)
+* Cornelia Alba, Peregrine Collegia, Mekhet, Egyptian, Fair, Wroth, friends: Sextus Petronius Aquilinus, Vergilius Ambustus, Julia Aurelia, Fortitude, Wroth, (b. 282, e. 301 CE)
 
 **Elsewhere**
 * Monachus: Lancea et Sanctum (e. 60 CE)
@@ -326,10 +326,10 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * Victrix: Legio Mortuum, Centurion, Hound of the Camarilla, Gangrel, Pictish (e. 214 CE)
 * Marciana Longina Rhetrix, The Missionary, Lancea et Sanctum, Mekhet, (e. 326 CE)
 * Cassius Julius Vitericus, Senex, Julii, Roman, Propinqui
-* Julia Aurelia, Senex, Julii, Childe of Cassius Julius Vitericus, Roman, Propinqui, Charitable, Proud, Friends: Titus Severus, Cornelia Alba (B. 285 CE, E. 300 CE)
-* Titus Severus, Vaticinator of the Cult of Augurs, Nosferatu, Roman, friend of Julia Aurelia, Faith, Gluttonous (B. 281 CE, E. 302 CE)
-* Vergilius Ambustus, Peregrine Collegia, Gangrel, Pictish (B. 284 CE, E. 303 CE)
-* Cornelia Alba, Peregrine Collegia, Mekhet, Egyptian, Fair, Wroth, friends: Sextus Petronius Aquilinus, Vergilius Ambustus, Julia Aurelia, Fortitude, Wroth, (B. 282, E. 301 CE)
+* Julia Aurelia, Senex, Julii, Childe of Cassius Julius Vitericus, Roman, Propinqui, Charitable, Proud, Friends: Titus Severus, Cornelia Alba (b. 285 CE, e. 300 CE)
+* Titus Severus, Vaticinator of the Cult of Augurs, Nosferatu, Roman, friend of Julia Aurelia, Faith, Gluttonous (b. 281 CE, e. 302 CE)
+* Vergilius Ambustus, Peregrine Collegia, Gangrel, Pictish (b. 284 CE, e. 303 CE)
+* Cornelia Alba, Peregrine Collegia, Mekhet, Egyptian, Fair, Wroth, friends: Sextus Petronius Aquilinus, Vergilius Ambustus, Julia Aurelia, Fortitude, Wroth, (b. 282, e. 301 CE)
 
 ***
 
@@ -351,11 +351,11 @@ Unlanded:
 * Victrix: Legio Mortuum, Centurion, Hound of the Camarilla, Gangrel, Pictish (e. 214 CE)
 * Marciana Longina Rhetrix, The Missionary, Lancea et Sanctum, Mekhet, (e. 326 CE)
 * Cassius Julius Vitericus, Senex, Julii, Roman, Propinqui
-* Julia Aurelia, Senex, Julii, Childe of Cassius Julius Vitericus, Roman, Propinqui, Charitable, Proud, Friends: Titus Severus, Cornelia Alba (B. 285 CE, E. 300 CE)
-* Titus Severus, Vaticinator of the Cult of Augurs, Nosferatu, Roman, friend of Julia Aurelia, Faith, Gluttonous (B. 281 CE, E. 302 CE)
-* Vergilius Ambustus, Peregrine Collegia, Gangrel, Pictish (B. 284 CE, E. 303 CE)
-* Cornelia Alba, Peregrine Collegia, Mekhet, Egyptian, Fair, Wroth, friends: Sextus Petronius Aquilinus, Vergilius Ambustus, Julia Aurelia, Fortitude, Wroth, (B. 282, E. 301 CE)
-* Sextus Petronius Aquilinus, Legio Mortuum, Nosferatu, Roman, Envious, Temperate, friends: Cornelia Alba, Vergilius Ambustus (B. 224 CE, E. 250 CE)
+* Julia Aurelia, Senex, Julii, Childe of Cassius Julius Vitericus, Roman, Propinqui, Charitable, Proud, Friends: Titus Severus, Cornelia Alba (b. 285 CE, e. 300 CE)
+* Titus Severus, Vaticinator of the Cult of Augurs, Nosferatu, Roman, friend of Julia Aurelia, Faith, Gluttonous (b. 281 CE, e. 302 CE)
+* Vergilius Ambustus, Peregrine Collegia, Gangrel, Pictish (b. 284 CE, e. 303 CE)
+* Cornelia Alba, Peregrine Collegia, Mekhet, Egyptian, Fair, Wroth, friends: Sextus Petronius Aquilinus, Vergilius Ambustus, Julia Aurelia, Fortitude, Wroth, (b. 282, e. 301 CE)
+* Sextus Petronius Aquilinus, Legio Mortuum, Nosferatu, Roman, Envious, Temperate, friends: Cornelia Alba, Vergilius Ambustus (b. 224 CE, e. 250 CE)
 
 **Praetorian Prefecture of Galliae**
 
@@ -421,6 +421,9 @@ Boneshadows
 * Felix, Speaker for Clan Mekhet, Khaibit, Greek, Lancea Sanctum
 * Matrona Gulfracta, Speaker for Clan Nosferatu, Roman, Cult of Augurs 
 * Valea, Speaker for Clan Gangrel, Greek, Adamantes Athanatoi
+
+**Germania**
+* Monachus: Lancea et Sanctum, holding: The Black Abbey (e. 60 CE)
 
 ***
 
