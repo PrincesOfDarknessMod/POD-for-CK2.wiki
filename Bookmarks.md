@@ -430,7 +430,7 @@ Boneshadows
 ## PAX HERMETICA (MTA/CWOD)
 ### 767.12.21
 
-The Order was formally founded in 767 in the german city of Durenmar, thanks to the efforts of the wizard Bonisagus, developer of the Parma Magica, which allowed mages to meet each other without fearing an attack, and lady Trianoma, who united the disparate remnants of the old Cult of Mercury. In the Pax Hermetica, the joined Houses united their magical knowledge to form the Ars Hermetica, which would later have significant influence on the Sphere model of the Traditions.
+The [Order of Hermes](http://whitewolf.wikia.com/wiki/Order_of_Hermes) was formally founded in 767 in the german city of Durenmar, thanks to the efforts of the wizard Bonisagus, developer of the Parma Magica, which allowed mages to meet each other without fearing an attack, and lady Trianoma, who united the disparate remnants of the old Cult of Mercury. In the Pax Hermetica, the joined Houses united their magical knowledge to form the Ars Hermetica, which would later have significant influence on the Sphere model of the Traditions.
 
 754 - The Cainite Heresy was uncovered and declared anathema, due to errors made by a group in Ostia. But by now, the Cainite worship was to extensive to destroy.
 
@@ -450,29 +450,49 @@ The Order was formally founded in 767 in the german city of Durenmar, thanks to 
 
 **The founders of the Order of Hermes**
 
-* Mistress Bjornaer of the Many Shapes (House Bjornaer), Shapeshifting
-* Lord Bonisagus and Lady Trianoma (House Bonisagus), Magical Theory
-* Lord Criamon the Enigmatic (House Criamon), Enigmas
-* Mistress Boann Diedne (House Diedne), Druids
-* Lord Tempus Flambeau the Bright (House Flambeau), War Magic
-* Master Guernicus the Inviolate (House Quaesitori), Justice
-* Lord Augustus Alexander Jerbiton (House Jerbiton), Mudane Affairs
-* Lord Henri Mercere (House Mercere), Messengers
-* Lady Merinita of the Wood (House Merinita), Faeries
-* Lord Tremere (House Tremere), Hierarchy/Magical Duelling
-* Master Tytalus the Strong (House Tytalus), Will
-* Lord Verditius the Clever (House Verditius), Enchantment
+* Mistress Bjornaer of the Many Shapes ([House Bjornaer](http://whitewolf.wikia.com/wiki/House_Bjornaer)), Shapeshifting
+* Lord Bonisagus and Lady Trianoma ([House Bonisagus](http://whitewolf.wikia.com/wiki/House_Bonisagus)), Magical Theory
+* Lord Criamon the Enigmatic ([House Criamon](http://whitewolf.wikia.com/wiki/House_Criamon)), Enigmas
+* Mistress Boann Diedne ([House Diedne](http://whitewolf.wikia.com/wiki/House_Diedne)), Druids
+* Lord Tempus Flambeau the Bright ([House Flambeau](http://whitewolf.wikia.com/wiki/House_Flambeau)), War Magic
+* Master Guernicus the Inviolate ([House Quaesitori](http://whitewolf.wikia.com/wiki/House_Quaesitori)), Justice
+* Lord Augustus Alexander Jerbiton ([House Jerbiton](http://whitewolf.wikia.com/wiki/House_Jerbiton)), Mudane Affairs
+* Lord Henri Mercere ([House Mercere](http://whitewolf.wikia.com/wiki/House_Mercere)), Messengers
+* Lady Merinita of the Wood ([House Merinita](http://whitewolf.wikia.com/wiki/House_Merinita)), Faeries
+* Lord Tremere ([House Tremere](http://whitewolf.wikia.com/wiki/House_Tremere)), Hierarchy/Magical Duelling
+* Master Tytalus the Strong ([House Tytalus](http://whitewolf.wikia.com/wiki/House_Tytalus)), Will
+* Lord Verditius the Clever ([House Verditius](http://whitewolf.wikia.com/wiki/House_Verditius)), Enchantment
 
 **Other Magical Orders**
-* Messianic Voices (who eventually merge with Mithraic Singers to form the Celestial Chorus)
+* [House Fortunae](http://whitewolf.wikia.com/wiki/House_Fortunae)
+* [House Shaea](http://whitewolf.wikia.com/wiki/House_Shaea)
+* [Messianic Voices](http://whitewolf.wikia.com/wiki/Messianic_Voices) eventually merge with Mithraic Singers to form the Celestial Chorus, founded 25 CE
 * Mithraic Singers
-* Spirit-Talkers (Sheikha, Baruti, Uzoma)
-* Chakravanti
+* [Spirit-Talkers] (http://whitewolf.wikia.com/wiki/Spirit-Talkers): Sheikha, Baruti, Uzoma
 * Akashic Brotherhood (Jnani, Vajrapani)
-* Ahl-i-Batin (Darwushim, Khilwati, Ikhwan at-Tawid)
+* [Ahl-i-Batin](http://whitewolf.wikia.com/wiki/Ahl-i-Batin): Darwushim, Khilwati, Ikhwan at-Tawid, founded 500 BCE
 * Aeduna (who eventually become the Verbena)
 * Nif'ur en'Daah (Nephandi)
+* Taftani 
+* [The Cabal of Pure Thought](http://whitewolf.wikia.com/wiki/Cabal_of_Pure_Thought) founded 320 CE
+* [Collegium Praecepti](http://whitewolf.wikia.com/wiki/Artificers_(MTAs)), founded 44. BCE
+* the Aided, Celtic 
+* Pomegranate Deme, Greek, are protected by the Gregorian Knights
+* Golden Chalace, Greek
+* Madzimbabwe, African
+* The Knights of St. Gregory of Nyssa (a recognized knightly order that serves as a cover for the worshippers off Radamanthys)
+* The [Ixoi](http://whitewolf.wikia.com/wiki/Ixoi)
+* The [Valdaermen](http://whitewolf.wikia.com/wiki/Valdaermen), Nordic Rune Casters
+* The Pollottino family (a small family of "white necromancers who use Etruscan rituals, and enemies of the Giovanni family)
+The Chakravanti comprise the:
+* Lahksmists (followers of the divine principle of fortune)
+* Sapindya Sadananda (the Fellowship's warriors and assassins -- also known as the Consanguinity of Eternal Joy. Cyrrently ruled by the necromancer Helekar).
+* Natatapas (your "average" Tantrist Chakravanti, somewhat matrirachal in outlook).
+* [Brotherhood of the Rule](http://whitewolf.wikia.com/wiki/Syndicate)
+* [Solificati](http://whitewolf.wikia.com/wiki/Solificati) see also [House Solificati](http://whitewolf.wikia.com/wiki/House_Solificati)
+* [Cosian Circle](http://whitewolf.wikia.com/wiki/Progenitors_(MTAs))
 
+See also the [Ars Magica Wiki](http://arsmagica.wikia.com/)
 ***
 
 ## NIGHT OF ONE HUNDRED MARTYRS (VTR/WOD)
