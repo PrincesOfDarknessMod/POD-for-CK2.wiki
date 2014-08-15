@@ -95,3 +95,8 @@ Yes!  Try these:
 
 
 Please give us your suggestions for more werewolf dynasties, particularly for cultures without dynasties.  Also, we are curious to know the ten children of Asena (the nine siblings of Ashina) and/or the siblings of Bumin Qagan and Istami. We also need werewolf dynasties for Berber, Bedouin, Levantine and Egyptian Arabic.
+
+**Who is making this mod?**
+* flintsparc
+* ngppgn
+
