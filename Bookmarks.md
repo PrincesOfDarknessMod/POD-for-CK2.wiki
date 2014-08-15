@@ -434,18 +434,18 @@ The Order was formally founded in 767 in the german city of Durenmar, thanks to 
 
 **The founders of the Order of Hermes**
 
-* House Bjornaer, Mistress Bjornaer, Shapeshifting
-* House Bonisagus, Lord Bonisagus, Magical Theory
-* House Criamon, Lord Criamon, Enigmas
-* House Diedne, Boann Diedne, Druids
-* House Flambeau, Tempus Flambeau, War Magic
-* House Jerbiton, Augustus Jerbiton, Mundane Affairs
-* House Mercere, Henri Mercere, Messengers
-* House Merinita, Lady Merinita, Faeries
-* House Quaesitori, Guernicus, Justice
-* House Tremere, Tremere, Hierarchy/Magical Duelling
-* House Tytalus, Master Tytalus, Will
-* House Verditius, Lord Verditius, Enchantment
+* Mistress Bjornaer of the Many Shapes (House Bjornaer), Shapeshifting
+* Lord Bonisagus and Lady Trianoma (House Bonisagus), Magical Theory
+* Lord Criamon the Enigmatic (House Criamon), Enigmas
+* Mistress Boann Diedne (House Diedne), Druids
+* Lord Tempus Flambeau the Bright (House Flambeau), War Magic
+* Master Guernicus the Inviolate (House Quaesitori), Justice
+* Lord Augustus Alexander Jerbiton (House Jerbiton), Mudane Affairs
+* Lord Henri Mercere (House Mercere), Messengers
+* Lady Merinita of the Wood (House Merinita), Faeries
+* Lord Tremere (House Tremere), Hierarchy/Magical Duelling
+* Master Tytalus the Strong (House Tytalus), Will
+* Lord Verditius the Clever (House Verditius), Enchantment
 
 ***
 
