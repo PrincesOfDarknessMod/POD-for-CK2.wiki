@@ -486,33 +486,35 @@ Greater Alps (mountainous regions of Central Europe)
 * [House Shaea](http://whitewolf.wikia.com/wiki/House_Shaea)
 * [Messianic Voices](http://whitewolf.wikia.com/wiki/Messianic_Voices) eventually merge with Mithraic Singers to form the Celestial Chorus, founded 25 CE
 * Mithraic Singers
-* [Spirit-Talkers] (http://whitewolf.wikia.com/wiki/Spirit-Talkers): Sheikha, Baruti, Uzoma
-* Akashic Brotherhood (Jnani, Vajrapani)
+* [Spirit-Talkers](http://whitewolf.wikia.com/wiki/Spirit-Talkers): Sheikha, Baruti, Uzoma
+* [Akashic Brotherhood](http://www.thesubnet.com/portal/wod/mtsc/AffiliationAkB.html) (Jnani, Vajrapani)
 * [Ahl-i-Batin](http://whitewolf.wikia.com/wiki/Ahl-i-Batin): Darwushim, Khilwati, Ikhwan at-Tawid, founded 500 BCE
 * Aeduna (who eventually become the Verbena)
 * Nif'ur en'Daah (Nephandi)
 * Taftani 
 * [The Cabal of Pure Thought](http://whitewolf.wikia.com/wiki/Cabal_of_Pure_Thought) founded 320 CE
-* [Collegium Praecepti](http://whitewolf.wikia.com/wiki/Artificers_(MTAs)), founded 44. BCE
 * the Aided, Celtic 
 * Pomegranate Deme, Greek, are protected by the Gregorian Knights
 * Golden Chalace, Greek
-* Madzimbabwe, African
-* The Knights of St. Gregory of Nyssa (a recognized knightly order that serves as a cover for the worshippers off Radamanthys)
+* [Madzimbabwe](http://www.thesubnet.com/portal/wod/mtsc/AffiliationM.html), African
+* The Knights of St. Gregory of Nyssa
 * The [Ixoi](http://whitewolf.wikia.com/wiki/Ixoi)
 * The [Valdaermen](http://whitewolf.wikia.com/wiki/Valdaermen), Nordic Rune Casters
 * The Pollottino family (a small family of "white necromancers who use Etruscan rituals, and enemies of the Giovanni family)
-The Chakravanti comprise the:
+* The [Lions of Zion](http://www.thesubnet.com/portal/wod/mtsc/AffiliationLOZ.html)
+* The [Seers of Chronos](http://www.thesubnet.com/portal/wod/mtsc/AffiliationSeOC.html)
 
+The [Chakravanti](http://www.thesubnet.com/portal/wod/mtsc/AffiliationCha.html) comprise the:
 * Lahksmists (followers of the divine principle of fortune)
 * Sapindya Sadananda (the Fellowship's warriors and assassins -- also known as the Consanguinity of Eternal Joy. Cyrrently ruled by the necromancer Helekar).
 * Natatapas (your "average" Tantrist Chakravanti, somewhat matrirachal in outlook).
 
 The proto-Order of Reason:
-
 * [Brotherhood of the Rule](http://whitewolf.wikia.com/wiki/Syndicate)
-* [Solificati](http://whitewolf.wikia.com/wiki/Solificati) see also [House Solificati](http://whitewolf.wikia.com/wiki/House_Solificati)
 * [Cosian Circle](http://whitewolf.wikia.com/wiki/Progenitors_(MTAs))
+* [Collegium Praecepti](http://whitewolf.wikia.com/wiki/Artificers_(MTAs)), founded 44. BCE
+* [The Cabal of Pure Thought](http://whitewolf.wikia.com/wiki/Cabal_of_Pure_Thought) founded 320 CE
+* [Solificati](http://whitewolf.wikia.com/wiki/Solificati) see also [House Solificati](http://whitewolf.wikia.com/wiki/House_Solificati)
 
 See also the [Ars Magica Wiki](http://arsmagica.wikia.com/)
 ***
