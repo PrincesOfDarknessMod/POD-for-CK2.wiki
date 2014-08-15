@@ -432,6 +432,22 @@ Boneshadows
 
 The Order was formally founded in 767 in the german city of Durenmar, thanks to the efforts of the wizard Bonisagus, developer of the Parma Magica, which allowed mages to meet each other without fearing an attack, and lady Trianoma, who united the disparate remnants of the old Cult of Mercury. In the Pax Hermetica, the joined Houses united their magical knowledge to form the Ars Hermetica, which would later have significant influence on the Sphere model of the Traditions.
 
+754 - The Cainite Heresy was uncovered and declared anathema, due to errors made by a group in Ostia. But by now, the Cainite worship was to extensive to destroy.
+
+771: Charlemagne begins to form his empire.
+
+793: The first recorded Viking raid on England takes place off the Northumbrian coast. [WoD,p11]
+
+800: The Ahl-i-Batin reveal their Plan of Unity to the other Traditions. They form the first Council of Nine. Iteration X moves their HQ to Arabia. Algoritmi invents our modern 10 decimal math system.
+
+800: Charlemagne is crowned emperor of all Europe by Pope Leo III.
+
+800: Doissetep is taken over by usurper Mages. It is moved to Turkey.
+
+806: The sword of Nul returns. It winds up in Bayt Al-Himah "the house of wisdom" where it sits on a shelf.
+
+812: Ventrue control of Christianity reaches its height with Charlemagne.
+
 **The founders of the Order of Hermes**
 
 * Mistress Bjornaer of the Many Shapes (House Bjornaer), Shapeshifting
@@ -446,6 +462,16 @@ The Order was formally founded in 767 in the german city of Durenmar, thanks to 
 * Lord Tremere (House Tremere), Hierarchy/Magical Duelling
 * Master Tytalus the Strong (House Tytalus), Will
 * Lord Verditius the Clever (House Verditius), Enchantment
+
+**Other Magical Orders**
+* Messianic Voices (who eventually merge with Mithraic Singers to form the Celestial Chorus)
+* Mithraic Singers
+* Spirit-Talkers (Sheikha, Baruti, Uzoma)
+* Chakravanti
+* Akashic Brotherhood (Jnani, Vajrapani)
+* Ahl-i-Batin (Darwushim, Khilwati, Ikhwan at-Tawid)
+* Aeduna (who eventually become the Verbena)
+* Nif'ur en'Daah (Nephandi)
 
 ***
 
