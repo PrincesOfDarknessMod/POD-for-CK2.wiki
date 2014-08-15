@@ -448,7 +448,7 @@ The [Order of Hermes](http://whitewolf.wikia.com/wiki/Order_of_Hermes) was forma
 
 812: Ventrue control of Christianity reaches its height with Charlemagne.
 
-**The founders of the Order of Hermes**
+The founders of the **Order of Hermes**
 
 * Mistress Bjornaer of the Many Shapes ([House Bjornaer](http://whitewolf.wikia.com/wiki/House_Bjornaer)), Shapeshifting
 * Lord Bonisagus and Lady Trianoma ([House Bonisagus](http://whitewolf.wikia.com/wiki/House_Bonisagus)), Magical Theory
@@ -463,11 +463,8 @@ The [Order of Hermes](http://whitewolf.wikia.com/wiki/Order_of_Hermes) was forma
 * Master Tytalus the Strong ([House Tytalus](http://whitewolf.wikia.com/wiki/House_Tytalus)), Will
 * Lord Verditius the Clever ([House Verditius](http://whitewolf.wikia.com/wiki/House_Verditius)), Enchantment
 
-The Order oversees 13 tribunals:
-
-The 13 Tribunals:
-
-Greater Alps (mountainous regions of Central Europe)
+The Order oversees **13 Tribunals**:
+* Greater Alps (mountainous regions of Central Europe)
 * Hibernia (Ireland)
 * Iberia (Spain and Portugal)
 * Levant (the Holy Land)
