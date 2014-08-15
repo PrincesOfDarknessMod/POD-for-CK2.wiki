@@ -1,4 +1,4 @@
-## HEILIGEN NACHT REICH  (VTR/NWOD)
+## HEILIGEN NACHT REICH  (VTR/WOD)
 DIE UNBESIEGT 
 ### 1142.1.1
 
@@ -47,7 +47,7 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 ![1142 Werewolf Legends and Northern Europe ](http://i.imgur.com/EEIZYJI.jpg)
 ***
 
-##WAR OF PRINCES (VTM/OWOD)
+##WAR OF PRINCES (VTM/CWOD)
 ###1230.1.1
 
 Kingdoms, old World of Darkness, Dark Ages: Vampire, Vampire: the Masquerade, etc...
@@ -172,7 +172,7 @@ Developed by ngppgn
 
 ***
 
-## INVICTUS EMPIRE LAST COUNCIL (VTR/NWOD)
+## INVICTUS EMPIRE LAST COUNCIL (VTR/WOD)
 ### 1250.1.1
 
 > After only a hundred years, the Heiligen Nacth Reich der die Unbesiegt dissolves.  The pretext was a dispute between Invictus guilds of Florence and Pisa, but in truth the Kindred princes throughout the empire demanded independence to pursue their private wars against each other.  The Imperator abdicated. The Final Council’s decisions were simple. The Council accepted the abdication of the Emperor and dissolved the title. All Electors renounced those titles and renounced any idea of a central government for the Invictus. Instead, the Electors would return to running city fiefs as individual realms, so that a Guild recognized in one city had no claim vis-à-vis a Guild recognized in another.
@@ -212,7 +212,7 @@ Shattered world, New World of Darkness, Vampire: the Requiem, Werewolf: the Fors
 
 See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10-major-roman-kindred-timeline).
 
-## GREAT FIRE OR ROME (VTR/NWOD)
+## GREAT FIRE OR ROME (VTR/WOD)
 ### 64.7.25
 
 **Rome**
@@ -224,7 +224,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 
 ***
 
-## DISAPPEARANCE OF LONGINUS  (VTR/NWOD)
+## DISAPPEARANCE OF LONGINUS  (VTR/WOD)
 ### 80.12.25
 
 **Rome**
@@ -234,7 +234,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 
 ***
 
-## FOUNDATION OF THE LANCEA SANCTUM  (VTR/NWOD)
+## FOUNDATION OF THE LANCEA SANCTUM  (VTR/WOD)
 ### 232.3.20
 
 **Rome**
@@ -252,7 +252,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 
 ***
 
-## MIRACLE OF SAINT DANIEL (VTR/NWOD)
+## MIRACLE OF SAINT DANIEL (VTR/WOD)
 ### 286.9.22
 
 **Rome**
@@ -267,7 +267,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 
 ***
 
-## EDICT OF MILAN (VTR/NWOD)
+## EDICT OF MILAN (VTR/WOD)
 ### 313.12.30
 
 **Rome**
@@ -289,7 +289,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 
 ***
 
-## MARTYRDOM OF SAINT MARON  (VTR/NWOD)
+## MARTYRDOM OF SAINT MARON  (VTR/WOD)
 ### 329.12.30
 
 **Rome**
@@ -311,7 +311,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 
 ***
 
-## FOUNDATION OF THE BLACK ABBEY (VTR/NWOD)
+## FOUNDATION OF THE BLACK ABBEY (VTR/WOD)
 ### 335.12.30
 
 **Germania**
@@ -333,7 +333,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 
 ***
 
-## FALL OF THE CAMARILLA (VTR/NWOD)
+## FALL OF THE CAMARILLA (VTR/WOD)
 ### 412.12.30
 
 **Rome**
@@ -414,7 +414,7 @@ Boneshadows
 
 ***
 
-## BYZANTIUM (VTR/NWOD)
+## BYZANTIUM (VTR/WOD)
 ### 543.1.1
 
 * Alexander, Vicar of Longius, Bishop of Constantinople, Daeva, Greek, Lancea Sanctum
@@ -427,33 +427,54 @@ Boneshadows
 
 ***
 
-## NIGHT OF ONE HUNDRED MARTYRS (VTR/NWOD)
-### 947.8.30
+## PAX HERMETICA (MTA/CWOD)
+### 767.12.21
+
+The Order was formally founded in 767 in the german city of Durenmar, thanks to the efforts of the wizard Bonisagus, developer of the Parma Magica, which allowed mages to meet each other without fearing an attack, and lady Trianoma, who united the disparate remnants of the old Cult of Mercury. In the Pax Hermetica, the joined Houses united their magical knowledge to form the Ars Hermetica, which would later have significant influence on the Sphere model of the Traditions.
+
+**The founders of the Order of Hermes**
+
+* House Bjornaer, Mistress Bjornaer, Shapeshifting
+* House Bonisagus, Lord Bonisagus, Magical Theory
+* House Criamon, Lord Criamon, Enigmas
+* House Diedne, Boann Diedne, Druids
+* House Flambeau, Tempus Flambeau, War Magic
+* House Jerbiton, Augustus Jerbiton, Mundane Affairs
+* House Mercere, Henri Mercere, Messengers
+* House Merinita, Lady Merinita, Faeries
+* House Quaesitori, Guernicus, Justice
+* House Tremere, Tremere, Hierarchy/Magical Duelling
+* House Tytalus, Master Tytalus, Will
+* House Verditius, Lord Verditius, Enchantment
 
 ***
 
-## STRIX ATTACK ALEXANDERIA (VTR/NWOD)
+## NIGHT OF ONE HUNDRED MARTYRS (VTR/WOD)
+### 947.8.30
+***
+
+## STRIX ATTACK ALEXANDERIA (VTR/WOD)
 ### 1303.1.1
 
 ***
 
-## RISE OF THE ICARIAN HERESY (VTR/NWOD)
+## RISE OF THE ICARIAN HERESY (VTR/WOD)
 ### 1388.12.30
 
 ***
 
-## DRAFTING OF THE IBLIC CREED (VTR/NWOD)
+## DRAFTING OF THE IBLIC CREED (VTR/WOD)
 ### 1420.12.30
 
 ***
 
-## EMBRACE OF DRACULA (VTR/NWOD)
+## EMBRACE OF DRACULA (VTR/WOD)
 **Rise of the Ordo Dracul**
 ### 1476.12.18
 
 ***
 
-## CONVENTION OF THORNS, TREATY OF TYRE (VTM/OWOD)
+## CONVENTION OF THORNS, TREATY OF TYRE (VTM/CWOD)
 ### 1500.1.1
 
 **old World of Darkness / Vampire: the Masquerade**
@@ -521,12 +542,12 @@ The following were not at the Convention of Thorns:
 
 ***
 
-## STRIX ATTACK MOSCOW (VTR/NWOD)
+## STRIX ATTACK MOSCOW (VTR/WOD)
 ### 1547.1.1
 
 ***
 
-### The Paths of Enlightenment (VTM/OWOD)
+### The Paths of Enlightenment (VTM/CWOD)
 # 1666.1.1 
 **Black Monastery in Basel, Switzerland**
 
@@ -548,17 +569,17 @@ Details from The Giovanni Chronicles II: Blood & Fire
 
 ***
 
-## ICARIAN FAILURE OF AVIGNON (VTR/NWOD)
+## ICARIAN FAILURE OF AVIGNON (VTR/WOD)
 ### 1724.12.30
 
 ***
 
-## STRIX ATTACK TRANSYLVANIA (VTR/NWOD)
+## STRIX ATTACK TRANSYLVANIA (VTR/WOD)
 ### 1738.1.1
 
 ***
 
-## DRAFTING OF THE DAMMATIC CREED (VTR/NWOD)
+## DRAFTING OF THE DAMMATIC CREED (VTR/WOD)
 ### 1750.12.30
 
 ***
