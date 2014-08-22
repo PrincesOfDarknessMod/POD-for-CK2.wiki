@@ -217,6 +217,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 
 **Rome**
 4 in 5 Kindred in Rome die in the Great Fire.
+* Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui (e. 44 BCE)
 
 **Elsewhere**
 * Longinus (e. 27 CE)
@@ -228,6 +229,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 ### 80.12.25
 
 **Rome**
+* Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui (e. 44 BCE)
 
 **Elsewhere**
 * Monachus (e. 60 CE)
@@ -238,6 +240,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 ### 232.3.20
 
 **Rome**
+* Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui (e. 44 BCE)
 * Marcellarius Corbulo: Senex, Julii, Marcellarius bloodline, Roman, Propinqui, Friends: Julia Sabina (e. 81 CE)
 * Flavonius Calvus: Senex, Julii, Roman, Propinqui
 * Julia Sabina: Senex, Julii, Roman, Propinqui, childe of Flavonius Calvus, Friends: Marcellarius Corbulo (e. 189 CE)
@@ -256,6 +259,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 ### 286.9.22
 
 **Rome**
+* Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui (e. 44 BCE)
 * Marcellarius Corbulo: Senex, Julii, Marcellarius bloodline, Roman, Propinqui, Friends: Julia Sabina (e. 81 CE)
 * Julia Sabina: Senex, Julii, Roman, Propinqui, childe of Flavonius Calvus, Friends: Marcellarius Corbulo (e. 189 CE)
 * Thascius Hostilinus: Lancea et Sanctum, Mekhet, Morbus bloodline, Egyptian (e. 246)
@@ -271,7 +275,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 ### 313.12.30
 
 **Rome**
-* Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui
+* Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui (e. 44 BCE)
 * first Magistrate of Lancea et Sanctum, (assassinated within a month)
 * Marcellarius Corbulo: Senex, Julii, Marcellarius bloodline, Roman, Propinqui, Friends: Julia Sabina (E. 81 CE)
 * Julia Sabina, Senex, Julii, Roman, Propinqui, childe of Flavonius Calvus, Friends: Marcellarius Corbulo (e. 189 CE)
@@ -293,7 +297,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 ### 329.12.30
 
 **Rome**
-* Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui
+* Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui (e. 44 BCE)
 * Marcellarius Corbulo: Senex, Julii, Marcellarius bloodline, holding: Circus Maximus, Roman, Propinqui, Friends: Julia Sabina (e. 81 CE)
 * Julia Sabina, Senex, Julii, Roman, Propinqui, childe of Flavonius Calvus, Friends: Marcellarius Corbulo (e. 189 CE)
 * Thascius Hostilinus, Lancea et Sanctum, Mekhet, Morbus bloodline, Egyptian (e. 246)
@@ -318,7 +322,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * Monachus: Lancea et Sanctum, holding: The Black Abbey (e. 60 CE)
 
 **Rome**
-* Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui
+* Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui (e. 44 BCE)
 * Appius Ferasius Constans, The Rex Sacrorum, holding: Templum Remi 
 * Marcellarius Corbulo: Senex, Julii, Marcellarius bloodline, holding: Circus Maximus, Roman, Propinqui, Friends: Julia Sabina (E. 81 CE)
 * Thascius Hostilinus, Magistrate of the Lancea et Sanctum, Mekhet, Morbus bloodline, holding: Saint Peter's Basilica?
@@ -339,7 +343,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 **Rome**
 * : Legio Mortuum, Prator, Julii, Roman, Propinqui, holding: Fanum Legionis
 * Helvidius Bassianus (War Crow): Legio Mortuum, Equestrian, Nosferatu, Gual, brilliant strategist (e. 193 CE)
-* Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui
+* Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui (e. 44 BCE)
 * Marcellarius Corbulo: Senex, Julii, Marcellarius bloodline, holding: Circus Maximus, Roman, Propinqui, Friends: Julia Sabina (E. 81 CE)
 * Flaviana Galla, Rex Sancrorum of the Augurs, Daeva (Nosferatu), Galloi bloodline, worshipper of Cybele, castrated, fair, holding: Templum Remi  (e. 234 CE)
 * Thascius Hostilinus, Magistrate of the Lancea et Sanctum, Mekhet, Morbus bloodline, holding: Saint Peter's Basilica, Egyptian (e. 246)
@@ -521,7 +525,7 @@ See also the [Ars Magica Wiki](http://arsmagica.wikia.com/)
 ### 947.8.30
 ***
 
-## WAR OF THE GUILDS (WTO?CWOD)
+## WAR OF THE GUILDS (WTO/CWOD)
 ### 1096.1.1
 The War of the Guilds ran from 1096 to 1354 and was one of the major events in the history of Wraith: The Oblivion. It shaped the workings of the Guilds of Stygia, as well as the resulting allies and enemies.
 
