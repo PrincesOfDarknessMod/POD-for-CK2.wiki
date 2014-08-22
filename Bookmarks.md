@@ -526,6 +526,14 @@ See also the [Ars Magica Wiki](http://arsmagica.wikia.com/)
 
 ***
 
+## COMPACT OF THE GUILDS (WTO/CWOD)
+### 1354.1.1
+
+1347: The Second Great Maelstrom strikes the Shadowlands because of the massive number of deaths associated with the Black Plague.
+1354: The Compact of the Guilds, signed in 1354, had given them enough unifed force to rival even the Deathlords in power.  
+
+
+***
 ## RISE OF THE ICARIAN HERESY (VTR/WOD)
 ### 1388.12.30
 
@@ -612,6 +620,17 @@ The following were not at the Convention of Thorns:
 
 ## STRIX ATTACK MOSCOW (VTR/WOD)
 ### 1547.1.1
+
+***
+
+## GUILD-LEGION WAR (WTO/CWOD)
+### 1598.1.1
+
+Many Guilds, especially the Artificers, saw themselves as quite capable of leading wraithly society, even over Charon. Between their power and the constant undermining of the Heretics and Renegades, the Guilds decided to make a bid for power.
+
+On April 6, 1598, the Council of Guilds officially declared their coup d'etat. Charon's armies put up a stronger front than the Guilds were led to believe and suffered heavy casualties. Realizing that they were outgunned, the Usurers pulled out of the battles (some say suspiciously fast). With them went both the Guilds' healing powers and the Usurers' close ally, the Masquers. Other Guilds began withdrawing as well, and within a week, the coup had failed, leaving the Guilds shamed and Charon enraged.
+
+April 14th brought forth the Decree of the Breaking
 
 ***
 
