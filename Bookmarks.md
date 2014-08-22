@@ -531,20 +531,7 @@ Many Guilds fumed under their condescending attitude, particularly the Masquers.
 
 **The Dark Kingdom of Iron, Stygia**. Stygia began as the underworld for Mediterranean countries, but over the centuries has grown to claim most of the Western world.
 
-**Stygian Legions**
-* The Iron Legion, headquartered at the Seat of Shadows and overseen by the Ashen Lady. The Iron Legion is comprised of the victims of Age.
-* The Skeletal Legion, claiming those taken by Disease, headquartered on the Seat of Dust and overseen by the Skeletal Lord.
-* The Grim Legion, claiming the victims of Violence, and overseen by the Smiling Lord at the Seat of Burning Waters.
-* The Penitent Legion, claiming the victims of Madness, overseen by the Laughing Lady and quartered at the Seat of Succor.
-* The Emerald Legion, for victims of Happenstance, maintained at the Seat of Thorns by the Emerald Lord.
-* The Silent Legion is overseen by the Quiet Lord, and oversees the victims of Despair from the Seat of Silence.
-* The Legion of Paupers, quartered at the Seat of Golden Tears, administered by the Beggar Lord and comprising victims of Mystery and whoever the Beggar Lord can get away with.
-* The Legion of Fate, consisting of those chosen by Fate, and administered by the Ladies of Fate at the Isle of Eurydice.
-
-**Heretics / Shining Ones**
-* Fishers
-
-**Great Guilds**
+**Guilds**
 * Artificers
 * Masquers
 * Pardoners
@@ -558,11 +545,22 @@ Many Guilds fumed under their condescending attitude, particularly the Masquers.
 * Spooks
 * Proctors
 * Puppeteers
-
-**Lesser Guilds, not invited to sign the Compact of Guilds**
 * Alchemists
 * Mnemoi
 * Solicitors
+
+**Stygian Legions**
+* The Iron Legion, headquartered at the Seat of Shadows and overseen by the Ashen Lady. The Iron Legion is comprised of the victims of Age.
+* The Skeletal Legion, claiming those taken by Disease, headquartered on the Seat of Dust and overseen by the Skeletal Lord.
+* The Grim Legion, claiming the victims of Violence, and overseen by the Smiling Lord at the Seat of Burning Waters.
+* The Penitent Legion, claiming the victims of Madness, overseen by the Laughing Lady and quartered at the Seat of Succor.
+* The Emerald Legion, for victims of Happenstance, maintained at the Seat of Thorns by the Emerald Lord.
+* The Silent Legion is overseen by the Quiet Lord, and oversees the victims of Despair from the Seat of Silence.
+* The Legion of Paupers, quartered at the Seat of Golden Tears, administered by the Beggar Lord and comprising victims of Mystery and whoever the Beggar Lord can get away with.
+* The Legion of Fate, consisting of those chosen by Fate, and administered by the Ladies of Fate at the Isle of Eurydice.
+
+**Heretics / Shining Ones**
+* Fishers
 
 **Renegades**
 
