@@ -543,7 +543,7 @@ Around 999, larger forces of Fenrir land in Ireland, but the Fianna manage to re
 * Shadowlords, Balkans
 * Black Furies, Greece
 
-**Silver Fang Houses*
+**Silver Fang Houses**
 
 * Clan Crescent Moon, Silver Fangs, Russia, oldest and most prestigious house
 * House Austere Howl, Silver Fangs, England, France (falling to the Wyrm)
