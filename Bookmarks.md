@@ -886,8 +886,8 @@ April 14th brought forth the Decree of the Breaking
 
 ***
 
-### The Paths of Enlightenment (VTM/CWOD)
-# 1666.1.1 
+## The Paths of Enlightenment (VTM/CWOD)
+### 1666.1.1 
 **Black Monastery in Basel, Switzerland**
 
 * Lady Meridie de Chancie, 6th Gen Brujah, Path of Harmony (b. 1227? e. 1257)
