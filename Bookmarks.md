@@ -349,7 +349,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * Thascius Hostilinus, Magistrate of the Lancea et Sanctum, Mekhet, Morbus bloodline, holding: Saint Peter's Basilica, Egyptian (e. 246)
 * Marcus Iulius Niger, holding: Aula Niger (where ghouls are created)
 
-Unlanded:
+**Unlanded Romans**
 * Flavonius Calvus, Senex, Julii, Roman, Propinqui
 * Julia Sabina, Senex, Julii, Roman, Propinqui, childe of Flavonius Calvus, Friends: Marcellarius Corbulo (E. 189 CE)
 * Victrix: Legio Mortuum, Centurion, Hound of the Camarilla, Gangrel, Pictish (e. 214 CE)
@@ -362,26 +362,22 @@ Unlanded:
 * Sextus Petronius Aquilinus, Legio Mortuum, Nosferatu, Roman, Envious, Temperate, friends: Cornelia Alba, Vergilius Ambustus (b. 224 CE, e. 250 CE)
 
 **Praetorian Prefecture of Galliae**
-
 * Diocese of Galliae: Northern Gaul, the Rhine territories, and the Helvetic tribes.
 * Diocese of Viennensis: Southern Gaul south of the Loire.
 * Diocese of Hispaniae: The entire Iberian Peninsula and westernmost Roman Africa.
 * Diocese of Britannia: The portions of Britannia under Roman control.
 
 **Praetorian Prefecture of Italy and Africa**
-
 * Diocese of Italia Suburbicaria: The areas of Italy around Rome as well as the Mediterranean islands such as  Corsica, Sicily, and Sardinia.
 * Diocese of Italia Annonaria: Northern Italy and Raetia.
 * Diocese of Africa: The central part of Roman North Africa.
 
 **Praetorian Prefecture of Illyricum**
-
 * Diocese of Pannonia: The area of Pannonia, across the Adriatic Sea from Italy.
 * Diocese of Dacia: The Dacian provinces in the Transylvania area.
 * Diocsese of Macedonia: Northern and western Greek Peninsula including Crete.
 
 **Praetorian Prefecture of Oriens**
-
 * Diocese of Thrace: The easternmost Balkans and Constantinople.
 * Diocese of Asiana: Provinces of Asia Minor.
 * Diocese of Pontus: Southern shore of the Black Sea.
@@ -390,31 +386,82 @@ Unlanded:
 
 **Germania**
 * Monachus: Lancea et Sanctum, holding: The Black Abbey (e. 60 CE)
-Gangrel
-Blood Talons
-Storm Lords
-Iron Masters
+* Gangrel
+* Blood Talons
+* Storm Lords
+* Iron Masters
 
 **Parthia**
-Daeva
-Ivory Claws
-Fire-Touched
+* Daeva
+* Ivory Claws
+* Fire-Touched
 
 **Albion**
-Gangrel and Nosferatu
-Balehounds
+* Gangrel
+* Nosferatu
+* Balehounds
 
 **Hiberina**
-Gangrel and Nosferatu
-Balehounds
+* Gangrel 
+* Nosferatu
+* Balehounds
 
 **Outer Arabia**
-Mekhet
-Hunters in Darkness
+* Mekhet
+* Hunters in Darkness
 
 **Outer Africa**
-Mekhet
-Boneshadows
+* Mekhet
+* Boneshadows
+
+**Byzantium**
+* Lancea et Sanctum
+
+***
+
+## THE BARBARIANS TRIUMPHANT (WTF/WOD)
+### 480.1.1
+
+Rome has fallen.  The Camarilla has fallen.  Werewolves travel with the migrating barbarian tribes.
+
+**Germania**
+* Blood Talons
+* Storm Lords
+* Iron Masters
+* Monachus: Lancea et Sanctum, holding: The Black Abbey (e. 60 CE)
+* Gangrel
+
+
+**Parthia**
+* Ivory Claws
+* Fire-Touched
+* Daeva
+
+**Albion**
+* Gangrel
+* Nosferatu
+* Balehounds
+
+**Hiberina**
+* Balehounds
+* Gangrel 
+* Nosferatu
+
+
+**Outer Arabia**
+* Hunters in Darkness
+* Mekhet
+
+**Outer Africa**
+* Boneshadows
+* Mekhet
+
+***
+
+## THE MISTS (CTD/CWOD)
+### 500.1.1
+
+When folks started to stop believing in the Fae, and the pressure of Banality began to build. Early on in the Sundering, the Dreaming came into existence as separate areas from the Mundane World possibly as a buffer zone to keep the dreams of Mankind from changing Arcadia itself. Mid-way along in the Sundering, the Mists were established as the split grew between the mundane and the mythic, causing the records and evidence of dragons and unicorns and suchlike bygone beasts to be dismissed by the mortal mind.
 
 ***
 
@@ -530,18 +577,21 @@ See also the [Ars Magica Wiki](http://arsmagica.wikia.com/)
 ### 990.1.1
 
 960s CE - The first packs of Northern Fenrir land in Ireland with an interest in taking some Fianna Caerns, but fail to do so.
+
 980 C.E.: Vladimir I wins the throne of Russia with the help of the Varangians. Warders of Men appear in Kiev during this period.
+
 988 C.E.: Vladimir I converts to Christianity in and quickly established Christianity in Russia which opened the way for Tzimisce, Shadow Lords, and Ventrue from Europe. The church flourished despite Garou efforts, and as Vladimir was a Get of Fenris Kinfolk the Silver Fangs blamed the Get for the new church.
+
 Around 999, larger forces of Fenrir land in Ireland, but the Fianna manage to repel them.
 
 * Get of Fenris, Scandinavia
 * Fianna, Ireland
 * Black Spiral Dancers, Scotland
+* Shadowlords, Balkans
+* Black Furies, Greece
 * Warders of Men
 * Bonegnawers
 * Silent Striders
-* Shadowlords, Balkans
-* Black Furies, Greece
 
 **Silver Fang Houses**
 
@@ -553,6 +603,7 @@ Around 999, larger forces of Fenrir land in Ireland, but the Fianna manage to re
 * House Conquering Claw, a noble warrior house of the Roman era
 * House Winter Snow, holding sway over Britain, France, and Holland
 * The Ice Pack - these half-legendary, predominantly lupus Silver Fangs dwell in the Arctic regions, attending to their own business and their own wars against the Wyrm. They are considered almost mythical by the Garou Nation, but they occasionally make appearances at dramatic times.
+* Silver Spiral, Wyrm-Corrupted Silver Fangs
 
 ***
 
@@ -616,7 +667,6 @@ Many Guilds fumed under their condescending attitude, particularly the Masquers.
 * Sulabik the Death Maker
 * Vidod the Monger
 * Zyras, the All-Consuming
-
 
 ## STRIX ATTACK ALEXANDERIA (VTR/WOD)
 ### 1303.1.1
@@ -701,6 +751,39 @@ At the urging of the Archbishop of Stygia, and with the help of many Shining one
 
 ***
 
+## SORCERERS CRUSADE (MTAs/CWOD)
+### 1466.1.1
+
+**The Council of Nine Mystick Traditions**
+* Ahl-i-Batin
+* Akashic Brotherhood
+* Chakravanti (Euthanatoi)
+* Chœur Céleste (Celestial Chorus)
+* Dream-speakers
+* Order of Hermes
+* Seers of Chronos (Sahajiya)
+* Solificati
+* Verbena
+
+**The Order of Reason**
+* Artificers (High Artisans)
+* Cabal of Pure Thought (Gabrielites)
+* Celestial Masters
+* Craftmasons
+* High Guild (Grand Financiers)
+* Hippocratic Circle (Cosians)
+* Ksirafai
+* Void Seekers (Explorators)
+
+**The Disparates**
+* Lions of Zion
+* Madzimbabwe
+* Ngoma
+* Taftâni
+* Wu Lung
+
+***
+
 ## EMBRACE OF DRACULA (VTR/WOD)
 **Rise of the Ordo Dracul**
 ### 1476.12.18
@@ -775,8 +858,20 @@ The following were not at the Convention of Thorns:
 
 ***
 
+## THE INTERREGNUM (CTD/CWOD)
+### 1530.1.1
+
+The Sidhe have left the mortal world and the gates to Arcadia have closed.  The commoners must fend for themselves as changelings.
+
+***
+
 ## STRIX ATTACK MOSCOW (VTR/WOD)
 ### 1547.1.1
+
+***
+
+## ELIZABETHAN (VTR/WOD)
+### 1560.1.1
 
 ***
 
@@ -827,3 +922,8 @@ Details from The Giovanni Chronicles II: Blood & Fire
 ### 1750.12.30
 
 ***
+
+## FRENCH REVOLUTION (CTL/WOD)
+### 1789.7.14
+Changeling: The Lost 
+France during the era of powdered wigs, treachery, and flashing blades.
