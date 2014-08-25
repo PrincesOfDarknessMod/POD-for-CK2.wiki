@@ -78,6 +78,16 @@ Yes!  Try these:
 * [Blood and Circuses](http://bloodandcircuses.forumotion.com/) (new World of Darkness/Requiem for Rome)
 * [World of Darkness Timeline](http://www.patman.org/wod/resources/wodtimeline.asp) (old World of Darkness)
 
+**But I don't want to read!  Are there any videos?**
+
+Check out the Gentleman's Gamer videos:
+
+* [Vampire: the Requiem Clans](https://www.youtube.com/playlist?list=PLqARvpQDkw7DD5zcyBFWHPQdYvR_OYYWI)
+* [Vampire: the Masquearde Clans](https://www.youtube.com/playlist?list=PL5787AC90DD90D21E)
+* [Dark Ages: Vampire Chronicles](https://www.youtube.com/playlist?list=PLqARvpQDkw7C5UFy1LHb7J-JQe493ODmA)
+* [Pentex Guide to Werewolves](https://www.youtube.com/playlist?list=PLqARvpQDkw7BjG41oDd8Ks6nquXkMV9Pg)
+* [Hunter: the Vigil.  The Fall of House Munro ](https://www.youtube.com/watch?v=r99O20TqWOg&list=UU366ezryJzVHMZeoaXdD3hg)
+
 **Where are the Werewolf Dynasties from?**
 
 * Norse/North Germanic: [Úlfhéðnar](http://en.wikipedia.org/wiki/%C3%9Alfh%C3%A9%C3%B0nar), [Hróðvitnir](http://en.wikipedia.org/wiki/Hr%C3%B3%C3%B0vitnir), [Mánagarmr](http://en.wikipedia.org/wiki/M%C3%A1nagarmr), [Kveldulf](http://en.wikipedia.org/wiki/Kveldulf_Bjalfason), [Hati](http://en.wikipedia.org/wiki/Hati_Hr%C3%B3%C3%B0vitnisson), [Sköll](http://en.wikipedia.org/wiki/Sk%C3%B6ll), [Geri](http://en.wikipedia.org/wiki/Geri_and_Freki), [Freki](http://en.wikipedia.org/wiki/Geri_and_Freki), [Garmr](http://en.wikipedia.org/wiki/Garmr)
