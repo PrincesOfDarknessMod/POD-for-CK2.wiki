@@ -86,7 +86,6 @@ Check out the Gentleman Gamer's videos:
 * [Vampire: the Masquearde Clans](https://www.youtube.com/playlist?list=PL5787AC90DD90D21E)
 * [Dark Ages: Vampire Chronicles](https://www.youtube.com/playlist?list=PLqARvpQDkw7C5UFy1LHb7J-JQe493ODmA)
 * [Pentex Guide to Werewolves](https://www.youtube.com/playlist?list=PLqARvpQDkw7BjG41oDd8Ks6nquXkMV9Pg)
-* [Hunter: the Vigil.  The Fall of House Munro ](https://www.youtube.com/watch?v=r99O20TqWOg&list=UU366ezryJzVHMZeoaXdD3hg)
 
 **Where are the Werewolf Dynasties from?**
 
