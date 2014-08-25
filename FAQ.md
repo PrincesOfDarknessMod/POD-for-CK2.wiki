@@ -108,7 +108,7 @@ Please give us your suggestions for more werewolf dynasties, particularly for cu
 
 **What are these new eastern covenants?**
 
-While several dynasties were named in Ancient Mythologies/Ancient Bloodlines for India, there was not any information related to covenants outside of a simple caste system.  Mod developers created covenants based on inversions of traditional religions in the area:  [Prati-vasudeva](http://jainsquare.com/2011/06/21/who-are-vasudevas/)-dharma (Jainism), [Asura](http://en.wikipedia.org/wiki/Asura)-dharma (Buddhism) and [Mara](http://en.wikipedia.org/wiki/Mara_(demon))-dharma.  In Persia, we have an inversion of Zoroastrianism --[Aka Manah](http://en.wikipedia.org/wiki/Aka_Manah), the religion of the [Daeva](http://en.wikipedia.org/wiki/Daeva#In_Zoroastrian_tradition).
+While several dynasties were named in Ancient Mythologies/Ancient Bloodlines for India, there was not any information related to covenants outside of a simple caste system.  Mod developers created covenants based on inversions of traditional religions in the area:  [Prati-vasudeva](http://jainsquare.com/2011/06/21/who-are-vasudevas/)-dharma (Jainism), [Asura](http://en.wikipedia.org/wiki/Asura)-dharma (Buddhism) and [Mara](http://en.wikipedia.org/wiki/Mara_(demon))-dharma.  In Persia, we have an inversion of Zoroastrianism--[Aka Manah](http://en.wikipedia.org/wiki/Aka_Manah), the religion of the [Daeva](http://en.wikipedia.org/wiki/Daeva#In_Zoroastrian_tradition).
 
 **Who is making this mod?**
 * flintsparc: code, 1142 Empires (VTR/WTF/NWOD) bookmark, 1250 shattered world (VTR/WTF/WOD) bookmark, graphics (icons, flags, COAs) 
