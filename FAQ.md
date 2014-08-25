@@ -80,7 +80,7 @@ Yes!  Try these:
 
 **But I don't want to read!  Are there any videos?**
 
-Check out the Gentleman's Gamer videos:
+Check out the Gentleman Gamer's videos:
 
 * [Vampire: the Requiem Clans](https://www.youtube.com/playlist?list=PLqARvpQDkw7DD5zcyBFWHPQdYvR_OYYWI)
 * [Vampire: the Masquearde Clans](https://www.youtube.com/playlist?list=PL5787AC90DD90D21E)
