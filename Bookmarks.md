@@ -449,12 +449,30 @@ Rome has fallen.  The Camarilla has fallen.  Werewolves travel with the migratin
 
 
 **Outer Arabia**
+* [Himyar](http://en.wikipedia.org/wiki/Himyarite#From_300_until_the_advent_of_Islam_in_Yemen)
+
+In the fifth century, several kings of Ḥimyar are known to have converted to Judaism. The political context was the position of Arabia between the competing empires of Christian Byzantium and Zoroastrian Persia. Neutrality, and good trade relations with both empires, was essential to the prosperity of the Arabian trade routes. Scholars speculate that the choice of Judaism may have been an attempt at maintaining neutrality
+
 * Hunters in Darkness
 * Mekhet
 
+![Aksum & Himyar](http://upload.wikimedia.org/wikipedia/commons/c/c2/Map_of_Aksum_and_South_Arabia_ca._230_AD.jpg), Dammatic
+
+In the fifth century, several kings of Ḥimyar are known to have converted to Judaism. The political context was the position of Arabia between the competing empires of Christian Byzantium and Zoroastrian Persia. Neutrality, and good trade relations with both empires, was essential to the prosperity of the Arabian trade routes. Scholars speculate that the choice of Judaism may have been an attempt at maintaining neutrality.
+
 **Outer Africa**
+* [Aksum](http://en.wikipedia.org/wiki/Kingdom_of_Aksum#Empire): Lancea et Sanctum
+
+It converted to Christianity in 325 or 328 under King Ezana and was the first state ever to use the image of the cross on its coins. By 350, they conquered the Kingdom of Kush. At its height, Aksum controlled northern Ethiopia, Eritrea, northern Sudan, southern Egypt, Djibouti, Western Yemen, and southern Saudi Arabia.
+
+* [Semien](http://en.wikipedia.org/wiki/Kingdom_of_Semien): Dammatic
+
+The Jewish kingdom of Beta Israel was initially established after Ezana was crowned as the Emperor of Axum (in 325 CE). Ezana, who was educated in his childhood by the missioner Frumentius, declared Christianity as the religion of the Ethiopian empire after he was crowned. The inhabitants who practiced Judaism and refused to convert to Christianity began revolting – this group was referred to as "Beta Israel" by the emperor. The Beta Israel kingdom was eventually established after a civil war between the Jewish population and the Christian population. The Jewish community of Ethiopia may have originated after the Exodus (1250–1200 BCE), Menelik (950 BCE), or the Tribe of Dan (900 BCE)
+
+
 * Boneshadows
 * Mekhet
+* Laibon
 
 ***
 
@@ -462,6 +480,8 @@ Rome has fallen.  The Camarilla has fallen.  Werewolves travel with the migratin
 ### 500.1.1
 
 When folks started to stop believing in the Fae, and the pressure of Banality began to build. Early on in the Sundering, the Dreaming came into existence as separate areas from the Mundane World possibly as a buffer zone to keep the dreams of Mankind from changing Arcadia itself. Mid-way along in the Sundering, the Mists were established as the split grew between the mundane and the mythic, causing the records and evidence of dragons and unicorns and suchlike bygone beasts to be dismissed by the mortal mind.
+
+[500 CE Map](http://upload.wikimedia.org/wikipedia/commons/2/2b/East-Hem_500ad.jpg)
 
 ***
 
@@ -475,6 +495,19 @@ When folks started to stop believing in the Fae, and the pressure of Banality be
 
 **Germania**
 * Monachus: Lancea et Sanctum, holding: The Black Abbey (e. 60 CE)
+
+**Outer Arabia**
+* [Himyar](http://en.wikipedia.org/wiki/Himyarite#From_300_until_the_advent_of_Islam_in_Yemen), Dammatic
+* Hunters in Darkness
+* Mekhet
+
+
+**Outer Africa**
+* [Aksum](http://en.wikipedia.org/wiki/Kingdom_of_Aksum#Empire): Lancea et Sanctum
+* [Semien](http://en.wikipedia.org/wiki/Kingdom_of_Semien): Dammatic
+* Boneshadows
+* Mekhet
+* Laibon
 
 ***
 
