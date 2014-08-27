@@ -221,6 +221,8 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 ## GREAT FIRE OR ROME (VTR/WOD)
 ### 64.7.25
 
+[World Map 50 CE](http://worldhistorymaps.info/images/East-Hem_050ad.jpg)
+
 **Rome**
 4 in 5 Kindred in Rome die in the Great Fire.
 * Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui (e. 44 BCE)
@@ -233,8 +235,6 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 
 ## DISAPPEARANCE OF LONGINUS  (VTR/WOD)
 ### 80.12.25
-
-[World Map 50 CE](http://worldhistorymaps.info/images/East-Hem_050ad.jpg)
 
 **Rome**
 * Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui (e. 44 BCE)
@@ -471,8 +471,6 @@ In the fifth century, several kings of Ḥimyar are known to have converted to J
 * Mekhet
 
 ![Aksum & Himyar](http://upload.wikimedia.org/wikipedia/commons/c/c2/Map_of_Aksum_and_South_Arabia_ca._230_AD.jpg)
-
-In the fifth century, several kings of Ḥimyar are known to have converted to Judaism. The political context was the position of Arabia between the competing empires of Christian Byzantium and Zoroastrian Persia. Neutrality, and good trade relations with both empires, was essential to the prosperity of the Arabian trade routes. Scholars speculate that the choice of Judaism may have been an attempt at maintaining neutrality.
 
 **Outer Africa**
 * [Aksum](http://en.wikipedia.org/wiki/Kingdom_of_Aksum#Empire): Lancea et Sanctum
