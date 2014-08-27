@@ -173,6 +173,8 @@ Developed by ngppgn
 * Varsik –4th Bashirite Ravnos – Paragon of the road of paradox. Lives in Jerusalem. Rival of Rufus and el-Ghaduba
 * Rafqa -  brujah prince of Beirut
 * Shahnazaar – a Malkavian elder living in Jerusalem
+* [Suleiman ibn Abdullah](http://whitewolf.wikia.com/wiki/Suleiman_ibn_Abdullah), Mullah of the Ashirra, 7th Generation Lasombra, in Medina (e. 299)
+* [Antonius](http://whitewolf.wikia.com/wiki/Antonius_(Cairo)), 5th Generation Ventrue, Prince of Cairo (b. 110, e. 130)
 
 ***
 
@@ -939,6 +941,8 @@ Primarily in Spain (Lasombra), Romania & Balkans (Tzimisce) and Scandinavia (var
 * Claudius Giovanni
 
 **Ashirra**
+* [Suleiman ibn Abdullah](http://whitewolf.wikia.com/wiki/Suleiman_ibn_Abdullah), Mullah of the Ashirra, 7th Generation Lasombra, in Medina (e. 299)
+* [Mukhtar Bey](http://whitewolf.wikia.com/wiki/Mukhtar_Bey), 7th Generation Caitiff, Prince of Cairo (e. 1354)
 * Banu Haqim (Assamites)
 * Bay't Majnoon (Malkavian)
 * Bay't Mujrim (Ravnos)
@@ -950,6 +954,15 @@ Primarily in Spain (Lasombra), Romania & Balkans (Tzimisce) and Scandinavia (var
 * Wah'Sheen (Gangrel)
 
 **Followers of Set**
+* Italy & Greece, [Cult of Typhon Trismegistus](http://whitewolf.wikia.com/wiki/Cult_of_Typhon_Trismegistus)
+* El Kharga Oasis, Egypt, [Cult of Taweret](http://whitewolf.wikia.com/wiki/Cult_of_Taweret)
+* Egypt, [Cohort of Wepwawet](http://whitewolf.wikia.com/wiki/Cohort_of_Wepwawet)
+* Cairo, Egypt, [House of Eclipse](http://whitewolf.wikia.com/wiki/House_of_Eclipse)
+* Faiyum, Egypt, [Abd'al-Sobek](http://whitewolf.wikia.com/wiki/Abd%27al-Sobek)
+* Oyo, Yoruba, [Children of Damballah](http://whitewolf.wikia.com/wiki/Children_of_Damballah)
+* Oslo, Norway, [Hall of Jormungandr](http://whitewolf.wikia.com/wiki/Hall_of_Jormungandr)
+* Constantinople, [Children of Judas](http://whitewolf.wikia.com/wiki/Children_of_Judas_(VTM))
+* Europe, [Church of the Black Magdalene](http://whitewolf.wikia.com/wiki/Church_of_the_Black_Magdalene) 
 
 **Mayaparisataya (Path of Paradox)**
 * Ravnos of India
