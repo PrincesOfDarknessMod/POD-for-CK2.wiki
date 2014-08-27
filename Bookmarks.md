@@ -512,8 +512,10 @@ When folks started to stop believing in the Fae, and the pressure of Banality be
 **Germania**
 * Monachus: Lancea et Sanctum, holding: The Black Abbey (e. 60 CE)
 
-**Avar Khaganate**
+**[Avar Khaganate](http://en.wikipedia.org/wiki/Avar_Khaganate) (567-804)**
 * Fire-Touched
+![Avar Khaganate](http://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Khunz_Wolf_3b.svg/320px-Khunz_Wolf_3b.svg.png)
+
 
 **Outer Arabia**
 * [Himyar](http://en.wikipedia.org/wiki/Himyarite#From_300_until_the_advent_of_Islam_in_Yemen), Dammatic
