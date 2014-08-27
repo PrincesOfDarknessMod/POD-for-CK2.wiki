@@ -57,7 +57,7 @@ Developed by ngppgn
 
 [World Map 1200 CE](http://worldhistorymaps.info/images/East-Hem_1200ad.jpg)
 
-**British islands (and its French dependencies: The Baronies of Avalon**
+**British islands (and its French dependencies): The Baronies of Avalon**
 * Mithras -  4th Generation Ventrue, Prince of London  and the Baronies of Avalon. Cynic, authoritative methuselah, with high diplomatical habilities. Head of his own growing cult.Road of kings.
 * Melusine d'Anjou - 7th Generation Toreador, "Queen" of winchester (Clams Anjou, Poitou and Gascony). Rival of Mithras, elder.
 * Meerlinda - 5th Generation Tremere, regent of the Lions Gate chantry in Durham, member of the Inner Circle. Calm, magnetic, skillful diplomatic elder.
@@ -99,7 +99,7 @@ Developed by ngppgn
 * Jervais bani Tremere – Tremere primogen of Júrgen, there is a chantry in Magdeburg. Jurgen's opinion of him is low, but improving
 * Albin the Ghost – Caitiff, at court in Magdeburg, spying for Hardstadt
 
-**Iberia: The shadow Reconquista**
+**Iberia: The Shadow Reconquista**
 
 * Badr -8º Gen. Lasombra , Road of heaven. Zealous sultan of Granada, one of main supporters of Ashirra
 * Guillermo -9º Gen. Brujah – has conquered the princedom of Coimbra, making it a safe haven for all kinds of vampires
@@ -110,7 +110,7 @@ Developed by ngppgn
 * Roque – 6º Gen. Malkavian – longlasting Prince of Pamplona, well balanced for a Malkavian. The french want him down due to the flow of malkavians in France.
 * Afonso Luis Monçáda “keeper of the faith” -  6º gen. Lasombra, ancilla,Road of the Night. Scheming and ruthless, his only weakness are his strong feelings toward his childe Lucita.
 
-**Italy: the city-states and the Sea of Shadows**
+**Italy: the City-States and the Sea of Shadows**
 
 * Montano . 4º Gen. Lasombra. First childe of the clan founder of the magisters. Rules Castel d'Ombro in Sicily, seat of his clan in Siracusa. Head of the Amici noctis.
 * Anicius the golden – 8º Gen lasombra – Guelph prince of Florence and lombard leader
@@ -123,7 +123,7 @@ Developed by ngppgn
 * Livia da Ravenna -7º Gen ventrue- Prince of Ravenna. Road of humanity,Ghibelline. Diablerised her sire, the Greek Ventrue Aristophokles
 * Tomasso Brexiano – 8th Gen Lasombra – Prince of Negroponte (under venice). Trying to remain out of other's attention. Has a feud against the islamic lasombra.
 
-**The slavic lands: dominions of the Fiends**
+**The Slavic lands: Dominions of the Fiends**
 
 * Bela Rusenko – 7º Gen. Cappadocian. Road of sin – Prince of sofia. Mad. Want to unleash dark forces, in the form of the demon Kupala. Former disciple of the malkavian Octavio Formed blood bonded with Amalia, who is now in Bulgaria and is a penintent in the Road of heaven. He aims, like Octavio, to become the host of Kopala.
 * Darvag Grozny – 6º Gen. Tzimisce – Diabolised a Nosferatu (he vas previously 7º Gen). Claims Kiev as his land, for the right to dstroy it.
@@ -136,7 +136,7 @@ Developed by ngppgn
 * Yitzhak ben Avraham – 6º Gen.Brujah, Road of haven. 144 years. Jewish – ashen rabbi of Krakov. Wants to unify Poland and make it a haven for jewish people. Has used Razkoljna's absence to gain power. Kind. Has a good amount of followers as ashen priest.
 * Vasili Taltos – A Ravnos in the road of kings, spy for Yorak of the cathedral of flesh
 
-**Scandinavia: frozen crowns and void thrones**
+**Scandinavia: Frozen Crowns and Void Thrones**
 
 * Rosenkrantz the Eder - 6th Gen. Ventrue – Contender to the Princedom of Bergen. Influences the royal family in Norway
 * Absalon -7th Gen Nosferatu – Contender to the princedom of Copenhagen and designer o the treaty of Arkona
@@ -151,7 +151,7 @@ Developed by ngppgn
 * Lacplesis the Brear-slayer – Pagan Gangrel leader in Livonia, anti-chirstian. Huge, high martial, can shapeshit into a bear
 * Vala – Tzimisce anti-christian leader in livonia, allied with Lacplesis. Ambitious and ruthless
 
-**Greece: the fragments of a shattered empire**
+**Greece: the Fragments of a Shattered Empire**
 
 * Alfonzo - 7th Lasombra – Latin prince of Constantinopla. Unsecure position, relying in latin cainites. Ruthless. Cainite heressy bishop. Disliked by the Crimson Curia for prioritizing power before spirituallity (not zealous, thus)
 * Anna Commena “Prince in waiting”- 7th Ventrue, Road of humanity, , Greek Prince of Nicaea. Seeks to destroy Alfonzo and seize Constantinople. High learning, scholarship-related traits.
@@ -160,7 +160,7 @@ Developed by ngppgn
 * Natalya Svyatoslav -  7th Brujah, Road of Humanity, noble background, – Slavic prince of Thessalonica. Seeks to seize Constantinopla to save the hope for a new Carthage (probably has Promethean sympathies ?). High stewardship
 * Gabriella of Genoa – non-heretical Lasombra, supported by some elders as a replacement for Alfonzo
 
-**Outremer: crusader kinred**
+**Outremer: Crusader Kindred**
 * Qwiyya el-Ghaduba - 5th Salubri warrior – Artificer of the Diet of Olives and power behind the throne in jerusalem
 * Lucius Trebius Rufus - 6th Ventrue – Nominal prince of Jerusalem. Resents the Diet, is gathering support between christian and waiting his time to strike. Connections within the Hospitaliers. Rival of Rusticci.
 * Étienne de Faubergé - 5th Bashirite Ravnos son of Varsik– Prince of acre, vassal of Jürgen until the Diet of Olives. Zealous christian
@@ -408,7 +408,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * Iron Masters
 
 **Parthia**
-* Daeva
+* Aka Manah, the Daeva
 * Ivory Claws
 * Fire-Touched
 
@@ -450,9 +450,9 @@ Rome has fallen.  The Camarilla has fallen.  Werewolves travel with the migratin
 * Gangrel
 
 **Parthia**
+* Aka Manah, the Daeva
 * Ivory Claws
 * Fire-Touched
-* Daeva
 
 **Albion**
 * Gangrel
@@ -923,6 +923,7 @@ At the urging of the Archbishop of Stygia, and with the help of many Shining one
 The following were not at the Convention of Thorns:
 
 **Sabbat**
+Primarily in Spain (Lasombra), Romania & Balkans (Tzimisce) and Scandinavia (various antitribu)
 * Gratiano de Veronese, Lasombra
 * Lady Vadislava, 6th Gen Tzimisce (b. 1430? e. 1460)
 * Haakon Mortensen, 7th Gen Gangrel (b. 1350? e. 1385)
@@ -936,6 +937,14 @@ The following were not at the Convention of Thorns:
 * Etrius, (Tremere), who influenced the 1486 Blood Hunt against the Assamites. 
 * Montano (Lasombra antitribu)
 * Claudius Giovanni
+
+**Ottoman Empire**
+* Assamites
+* Ashirra
+
+**North Africa**
+* Settites
+* Ashirra
 
 ***
 
