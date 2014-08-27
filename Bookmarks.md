@@ -353,6 +353,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 ### 412.12.30
 
 [World Map 400 CE](http://worldhistorymaps.info/images/East-Hem_400ad.jpg)
+[European Map 400 CE](http://history-world.org/e400.jpg)
 
 **Rome**
 * : Legio Mortuum, Prator, Julii, Roman, Propinqui, holding: Fanum Legionis
@@ -493,8 +494,8 @@ The Jewish kingdom of Beta Israel was initially established after Ezana was crow
 
 When folks started to stop believing in the Fae, and the pressure of Banality began to build. Early on in the Sundering, the Dreaming came into existence as separate areas from the Mundane World possibly as a buffer zone to keep the dreams of Mankind from changing Arcadia itself. Mid-way along in the Sundering, the Mists were established as the split grew between the mundane and the mythic, causing the records and evidence of dragons and unicorns and suchlike bygone beasts to be dismissed by the mortal mind.
 
-[500 CE Map](http://upload.wikimedia.org/wikipedia/commons/2/2b/East-Hem_500ad.jpg)
-
+[World Map 500 CE](http://upload.wikimedia.org/wikipedia/commons/2/2b/East-Hem_500ad.jpg)
+[European Map 500 CE](http://history-world.org/e500.jpg)
 ***
 
 ## BYZANTIUM (VTR/WOD)
@@ -532,6 +533,7 @@ When folks started to stop believing in the Fae, and the pressure of Banality be
 ### 767.12.21
 
 [World Map 700 CE](http://worldhistorymaps.info/images/East-Hem_700ad.jpg)
+[European Map 700 CE](http://history-world.org/e700.jpg)
 
 The [Order of Hermes](http://whitewolf.wikia.com/wiki/Order_of_Hermes) was formally founded in 767 in the german city of Durenmar, thanks to the efforts of the wizard Bonisagus, developer of the Parma Magica, which allowed mages to meet each other without fearing an attack, and lady Trianoma, who united the disparate remnants of the old Cult of Mercury. In the Pax Hermetica, the joined Houses united their magical knowledge to form the Ars Hermetica, which would later have significant influence on the Sphere model of the Traditions.
 
@@ -624,7 +626,7 @@ See also the [Ars Magica Wiki](http://arsmagica.wikia.com/)
 ### 947.8.30
 
 [World Map 900 CE](http://worldhistorymaps.info/images/East-Hem_900ad.jpg)
-
+[European Map 900 CE](http://history-world.org/e900.jpg)
 ***
 
 ## WAR OF THE FENRIR (WTA/CWOD)
@@ -639,7 +641,7 @@ See also the [Ars Magica Wiki](http://arsmagica.wikia.com/)
 Around 999, larger forces of Fenrir land in Ireland, but the Fianna manage to repel them.
 
 [World Map 1000 CE](http://worldhistorymaps.info/images/East-Hem_1000ad.jpg)
-
+[European Map 1000 CE](http://history-world.org/e1000.jpg)
 * Get of Fenris, Scandinavia
 * Fianna, Ireland
 * Black Spiral Dancers, Scotland
@@ -667,6 +669,7 @@ Around 999, larger forces of Fenrir land in Ireland, but the Fianna manage to re
 ### 1096.1.1
 
 [World Map 1100 CE](http://worldhistorymaps.info/images/East-Hem_1100ad.jpg)
+[European Map 1100 CE](http://history-world.org/e1100.jpg)
 
 The War of the Guilds ran from 1096 to 1354 and was one of the major events in the history of Wraith: The Oblivion. It shaped the workings of the Guilds of Stygia, as well as the resulting allies and enemies.
 
@@ -736,6 +739,7 @@ Many Guilds fumed under their condescending attitude, particularly the Masquers.
 ### 1354.1.1
 
 [World Map 1300 CE](http://worldhistorymaps.info/images/East-Hem_1300ad.jpg)
+[European Map 1300 CE](http://history-world.org/e1300.jpg)
 
 1347: The Second Great Maelstrom strikes the Shadowlands because of the massive number of deaths associated with the Black Plague.  When the Black Plague struck, the Hierarchy was firmly in place. At first there was only a trickle of souls from the terrible sickness. Then the roar of the Second Maelstrom heralded the thousands of souls claimed by the Black Plague.
 This time, Stygia held against the Maelstrom, and the roads stayed open. The soul trade was brisk. Accordingly, Charon sought to further the building of the Stygian Kingdom by increasing taxes against the Shining Ones. Especially did he tax the Fishers, who had grown powerful.
@@ -816,6 +820,7 @@ At the urging of the Archbishop of Stygia, and with the help of many Shining one
 ### 1466.1.1
 
 [World Map 1400 CE](http://worldhistorymaps.info/images/East-Hem_1400ad.jpg)
+[European Map 1400 CE](http://history-world.org/e1400.jpg)
 
 **The Council of Nine Mystick Traditions**
 * Ahl-i-Batin
@@ -877,6 +882,7 @@ At the urging of the Archbishop of Stygia, and with the help of many Shining one
 1497: The Gargoyle Revolt: Gargoyles flock to Paris.
 
 [World Map 1500 CE](http://worldhistorymaps.info/images/East-Hem_1500ad.jpg)
+[European Map 1500 CE](http://history-world.org/e1500.jpg)
 
 **The Founders of the Camarilla**
 * Adana de Sforza (Brujah)
