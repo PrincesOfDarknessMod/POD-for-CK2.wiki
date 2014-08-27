@@ -6,6 +6,8 @@ DIE UNBESIEGT
 
 Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, etc...
 
+[World Map 1100 CE](http://worldhistorymaps.info/images/East-Hem_1100ad.jpg)
+
 **Vampires:**
 * [Hardestadt](http://whitewolf.wikia.com/wiki/Hardestadt_the_Elder), Invictus Emperor, German, Geheim, Ventrue. Invictus
 * [Michael](http://whitewolf.wikia.com/wiki/Michael_(Toreador)), Adamantes Athanatoi Emperor, Greek, Daeva, Adamantes Athanatoi
@@ -52,6 +54,8 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 
 Kingdoms, old World of Darkness, Dark Ages: Vampire, Vampire: the Masquerade, etc...
 Developed by ngppgn
+
+[World Map 1200 CE](http://worldhistorymaps.info/images/East-Hem_1200ad.jpg)
 
 **British islands (and its French dependencies: The Baronies of Avalon**
 * Mithras -  4th Generation Ventrue, Prince of London  and the Baronies of Avalon. Cynic, authoritative methuselah, with high diplomatical habilities. Head of his own growing cult.Road of kings.
@@ -179,6 +183,8 @@ Developed by ngppgn
 
 Shattered world, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, etc...
 
+[World Map 1200 CE](http://worldhistorymaps.info/images/East-Hem_1200ad.jpg)
+
 ![Italy at 1250](http://i.imgur.com/UuH7vpI.jpg)
 
 **Princes of Italy**
@@ -228,6 +234,8 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 ## DISAPPEARANCE OF LONGINUS  (VTR/WOD)
 ### 80.12.25
 
+[World Map 50 CE](http://worldhistorymaps.info/images/East-Hem_050ad.jpg)
+
 **Rome**
 * Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui (e. 44 BCE)
 
@@ -238,6 +246,8 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 
 ## FOUNDATION OF THE LANCEA SANCTUM  (VTR/WOD)
 ### 232.3.20
+
+[World Map 200 CE](http://worldhistorymaps.info/images/East-Hem_200ad.jpg)
 
 **Rome**
 * Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui (e. 44 BCE)
@@ -273,6 +283,8 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 
 ## EDICT OF MILAN (VTR/WOD)
 ### 313.12.30
+
+[World Map 300 CE](http://worldhistorymaps.info/images/East-Hem_300ad.jpg)
 
 **Rome**
 * Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui (e. 44 BCE)
@@ -339,6 +351,8 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 
 ## FALL OF THE CAMARILLA (VTR/WOD)
 ### 412.12.30
+
+[World Map 400 CE](http://worldhistorymaps.info/images/East-Hem_400ad.jpg)
 
 **Rome**
 * : Legio Mortuum, Prator, Julii, Roman, Propinqui, holding: Fanum Legionis
@@ -424,13 +438,14 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 
 Rome has fallen.  The Camarilla has fallen.  Werewolves travel with the migrating barbarian tribes.
 
+[World Map 480 CE](http://worldhistorymaps.info/images/East-Hem_480ad.jpg)
+
 **Germania**
 * Blood Talons
 * Storm Lords
 * Iron Masters
 * Monachus: Lancea et Sanctum, holding: The Black Abbey (e. 60 CE)
 * Gangrel
-
 
 **Parthia**
 * Ivory Claws
@@ -447,16 +462,15 @@ Rome has fallen.  The Camarilla has fallen.  Werewolves travel with the migratin
 * Gangrel 
 * Nosferatu
 
-
 **Outer Arabia**
-* [Himyar](http://en.wikipedia.org/wiki/Himyarite#From_300_until_the_advent_of_Islam_in_Yemen)
+* [Himyar](http://en.wikipedia.org/wiki/Himyarite#From_300_until_the_advent_of_Islam_in_Yemen), Dammatic
 
 In the fifth century, several kings of Ḥimyar are known to have converted to Judaism. The political context was the position of Arabia between the competing empires of Christian Byzantium and Zoroastrian Persia. Neutrality, and good trade relations with both empires, was essential to the prosperity of the Arabian trade routes. Scholars speculate that the choice of Judaism may have been an attempt at maintaining neutrality
 
 * Hunters in Darkness
 * Mekhet
 
-![Aksum & Himyar](http://upload.wikimedia.org/wikipedia/commons/c/c2/Map_of_Aksum_and_South_Arabia_ca._230_AD.jpg), Dammatic
+![Aksum & Himyar](http://upload.wikimedia.org/wikipedia/commons/c/c2/Map_of_Aksum_and_South_Arabia_ca._230_AD.jpg)
 
 In the fifth century, several kings of Ḥimyar are known to have converted to Judaism. The political context was the position of Arabia between the competing empires of Christian Byzantium and Zoroastrian Persia. Neutrality, and good trade relations with both empires, was essential to the prosperity of the Arabian trade routes. Scholars speculate that the choice of Judaism may have been an attempt at maintaining neutrality.
 
@@ -488,6 +502,9 @@ When folks started to stop believing in the Fae, and the pressure of Banality be
 ## BYZANTIUM (VTR/WOD)
 ### 543.1.1
 
+[World Map 565 CE](http://worldhistorymaps.info/images/East-Hem_565ad.jpg)
+
+**Byzantium**
 * Alexander, Vicar of Longius, Bishop of Constantinople, Daeva, Greek, Lancea Sanctum
 * Felix, Speaker for Clan Mekhet, Khaibit, Greek, Lancea Sanctum
 * Matrona Gulfracta, Speaker for Clan Nosferatu, Roman, Cult of Augurs 
@@ -496,11 +513,13 @@ When folks started to stop believing in the Fae, and the pressure of Banality be
 **Germania**
 * Monachus: Lancea et Sanctum, holding: The Black Abbey (e. 60 CE)
 
+**Avar Khaganate**
+* Fire-Touched
+
 **Outer Arabia**
 * [Himyar](http://en.wikipedia.org/wiki/Himyarite#From_300_until_the_advent_of_Islam_in_Yemen), Dammatic
 * Hunters in Darkness
 * Mekhet
-
 
 **Outer Africa**
 * [Aksum](http://en.wikipedia.org/wiki/Kingdom_of_Aksum#Empire): Lancea et Sanctum
@@ -513,6 +532,8 @@ When folks started to stop believing in the Fae, and the pressure of Banality be
 
 ## PAX HERMETICA (MTA/CWOD)
 ### 767.12.21
+
+[World Map 700 CE](http://worldhistorymaps.info/images/East-Hem_700ad.jpg)
 
 The [Order of Hermes](http://whitewolf.wikia.com/wiki/Order_of_Hermes) was formally founded in 767 in the german city of Durenmar, thanks to the efforts of the wizard Bonisagus, developer of the Parma Magica, which allowed mages to meet each other without fearing an attack, and lady Trianoma, who united the disparate remnants of the old Cult of Mercury. In the Pax Hermetica, the joined Houses united their magical knowledge to form the Ars Hermetica, which would later have significant influence on the Sphere model of the Traditions.
 
@@ -604,6 +625,8 @@ See also the [Ars Magica Wiki](http://arsmagica.wikia.com/)
 ## NIGHT OF ONE HUNDRED MARTYRS (VTR/WOD)
 ### 947.8.30
 
+[World Map 900 CE](http://worldhistorymaps.info/images/East-Hem_900ad.jpg)
+
 ***
 
 ## WAR OF THE FENRIR (WTA/CWOD)
@@ -616,6 +639,8 @@ See also the [Ars Magica Wiki](http://arsmagica.wikia.com/)
 988 C.E.: Vladimir I converts to Christianity in and quickly established Christianity in Russia which opened the way for Tzimisce, Shadow Lords, and Ventrue from Europe. The church flourished despite Garou efforts, and as Vladimir was a Get of Fenris Kinfolk the Silver Fangs blamed the Get for the new church.
 
 Around 999, larger forces of Fenrir land in Ireland, but the Fianna manage to repel them.
+
+[World Map 1000 CE](http://worldhistorymaps.info/images/East-Hem_1000ad.jpg)
 
 * Get of Fenris, Scandinavia
 * Fianna, Ireland
@@ -642,6 +667,9 @@ Around 999, larger forces of Fenrir land in Ireland, but the Fianna manage to re
 
 ## WAR OF THE GUILDS (WTO/CWOD)
 ### 1096.1.1
+
+[World Map 1100 CE](http://worldhistorymaps.info/images/East-Hem_1100ad.jpg)
+
 The War of the Guilds ran from 1096 to 1354 and was one of the major events in the history of Wraith: The Oblivion. It shaped the workings of the Guilds of Stygia, as well as the resulting allies and enemies.
 
 It began with a boast from the Artificers. The Artificers already considered themselves the first Guild to officially form (although the Pardoners and Oracles would probably have something to say about that). They were in control of one of Stygia's more lucrative and powerful businesses, soulforging. They worked closely with Charon and his government. And so, they naturally considered themselves the head of all Guilds for their superiority in age, finance, and power.
@@ -708,6 +736,8 @@ Many Guilds fumed under their condescending attitude, particularly the Masquers.
 
 ## COMPACT OF THE GUILDS (WTO/CWOD)
 ### 1354.1.1
+
+[World Map 1300 CE](http://worldhistorymaps.info/images/East-Hem_1300ad.jpg)
 
 1347: The Second Great Maelstrom strikes the Shadowlands because of the massive number of deaths associated with the Black Plague.  When the Black Plague struck, the Hierarchy was firmly in place. At first there was only a trickle of souls from the terrible sickness. Then the roar of the Second Maelstrom heralded the thousands of souls claimed by the Black Plague.
 This time, Stygia held against the Maelstrom, and the roads stayed open. The soul trade was brisk. Accordingly, Charon sought to further the building of the Stygian Kingdom by increasing taxes against the Shining Ones. Especially did he tax the Fishers, who had grown powerful.
@@ -787,6 +817,8 @@ At the urging of the Archbishop of Stygia, and with the help of many Shining one
 ## SORCERERS CRUSADE (MTAs/CWOD)
 ### 1466.1.1
 
+[World Map 1400 CE](http://worldhistorymaps.info/images/East-Hem_1400ad.jpg)
+
 **The Council of Nine Mystick Traditions**
 * Ahl-i-Batin
 * Akashic Brotherhood
@@ -845,6 +877,8 @@ At the urging of the Archbishop of Stygia, and with the help of many Shining one
 1496: Most Assamites accept the 'Tremere' curse, creating two sections of the clan, the 'cursed' and the 'unconquered'.
 
 1497: The Gargoyle Revolt: Gargoyles flock to Paris.
+
+[World Map 1500 CE](http://worldhistorymaps.info/images/East-Hem_1500ad.jpg)
 
 **The Founders of the Camarilla**
 * Adana de Sforza (Brujah)
