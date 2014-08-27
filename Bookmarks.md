@@ -938,13 +938,19 @@ Primarily in Spain (Lasombra), Romania & Balkans (Tzimisce) and Scandinavia (var
 * Montano (Lasombra antitribu)
 * Claudius Giovanni
 
-**Ottoman Empire**
-* Assamites
-* Ashirra
+**Ashirra**
+* Banu Haqim (Assamites)
+* Bay't Majnoon (Malkavian)
+* Bay't Mujrim (Ravnos)
+* Bay't Mushakis (Brujah)
+* Bay't Mutasharid (Nosferatu)
+* el Hijazi (Ventrue)
+* Qabilat al-Khayal (Lasombra)
+* Rayeen al-Fen (Toreador)
+* Wah'Sheen (Gangrel)
 
-**North Africa**
-* Settites
-* Ashirra
+**Followers of Set**
+
 
 ***
 
