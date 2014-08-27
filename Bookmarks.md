@@ -949,6 +949,8 @@ On April 6, 1598, the Council of Guilds officially declared their coup d'etat. C
 
 April 14th brought forth the Decree of the Breaking
 
+[World Map 1600 CE](http://history-world.org/e1600.jpg)
+
 ***
 
 ## The Paths of Enlightenment (VTM/CWOD)
