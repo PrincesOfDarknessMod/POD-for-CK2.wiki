@@ -951,6 +951,8 @@ Primarily in Spain (Lasombra), Romania & Balkans (Tzimisce) and Scandinavia (var
 
 **Followers of Set**
 
+**Mayaparisataya (Path of Paradox)**
+* Ravnos of India
 
 ***
 
