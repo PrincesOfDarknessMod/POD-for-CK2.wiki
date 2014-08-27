@@ -396,7 +396,8 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * Diocese of Thrace: The easternmost Balkans and Constantinople.
 * Diocese of Asiana: Provinces of Asia Minor.
 * Diocese of Pontus: Southern shore of the Black Sea.
-* Diocese of Oriens: The easternmost provinces of the Empire including Arabia, Syria, and Palestine.
+* Diocese of Oriens: The easternmost provinces of the Empire including Arabia, Syria, and Palestine. Including: [Samaria](http://en.wikipedia.org/wiki/Samaritan_Revolts#556_Samaritan_revolt) (Lilithian)
+
 * Diocese of Aegyptus: The many parts of resource-rich Egypt and Cyrenaica.
 
 **Germania**
@@ -463,8 +464,11 @@ Rome has fallen.  The Camarilla has fallen.  Werewolves travel with the migratin
 * Gangrel 
 * Nosferatu
 
+**[Samaria](http://en.wikipedia.org/wiki/Samaritan_Revolts#556_Samaritan_revolt)**
+* Lilithian
+
 **Outer Arabia**
-* [Himyar](http://en.wikipedia.org/wiki/Himyarite#From_300_until_the_advent_of_Islam_in_Yemen), Dammatic
+* [Himyar](http://en.wikipedia.org/wiki/Himyarite#From_300_until_the_advent_of_Islam_in_Yemen), Lilithian (Dammatic)
 
 In the fifth century, several kings of Ḥimyar are known to have converted to Judaism. The political context was the position of Arabia between the competing empires of Christian Byzantium and Zoroastrian Persia. Neutrality, and good trade relations with both empires, was essential to the prosperity of the Arabian trade routes. Scholars speculate that the choice of Judaism may have been an attempt at maintaining neutrality
 
@@ -478,7 +482,7 @@ In the fifth century, several kings of Ḥimyar are known to have converted to J
 
 It converted to Christianity in 325 or 328 under King Ezana and was the first state ever to use the image of the cross on its coins. By 350, they conquered the Kingdom of Kush. At its height, Aksum controlled northern Ethiopia, Eritrea, northern Sudan, southern Egypt, Djibouti, Western Yemen, and southern Saudi Arabia.
 
-* [Semien](http://en.wikipedia.org/wiki/Kingdom_of_Semien): Dammatic
+* [Semien](http://en.wikipedia.org/wiki/Kingdom_of_Semien): Lilithian
 
 The Jewish kingdom of Beta Israel was initially established after Ezana was crowned as the Emperor of Axum (in 325 CE). Ezana, who was educated in his childhood by the missioner Frumentius, declared Christianity as the religion of the Ethiopian empire after he was crowned. The inhabitants who practiced Judaism and refused to convert to Christianity began revolting – this group was referred to as "Beta Israel" by the emperor. The Beta Israel kingdom was eventually established after a civil war between the Jewish population and the Christian population. The Jewish community of Ethiopia may have originated after the Exodus (1250–1200 BCE), Menelik (950 BCE), or the Tribe of Dan (900 BCE)
 
@@ -509,6 +513,9 @@ When folks started to stop believing in the Fae, and the pressure of Banality be
 * Matrona Gulfracta, Speaker for Clan Nosferatu, Roman, Cult of Augurs 
 * Valea, Speaker for Clan Gangrel, Greek, Adamantes Athanatoi
 
+**[Samaria](http://en.wikipedia.org/wiki/Samaritan_Revolts#556_Samaritan_revolt)**
+* Lilithian
+
 **Germania**
 * Monachus: Lancea et Sanctum, holding: The Black Abbey (e. 60 CE)
 
@@ -519,13 +526,13 @@ When folks started to stop believing in the Fae, and the pressure of Banality be
 
 
 **Outer Arabia**
-* [Himyar](http://en.wikipedia.org/wiki/Himyarite#From_300_until_the_advent_of_Islam_in_Yemen), Dammatic
+* [Himyar](http://en.wikipedia.org/wiki/Himyarite#From_300_until_the_advent_of_Islam_in_Yemen), Lilithian
 * Hunters in Darkness
 * Mekhet
 
 **Outer Africa**
 * [Aksum](http://en.wikipedia.org/wiki/Kingdom_of_Aksum#Empire): Lancea et Sanctum
-* [Semien](http://en.wikipedia.org/wiki/Kingdom_of_Semien): Dammatic
+* [Semien](http://en.wikipedia.org/wiki/Kingdom_of_Semien): Lilithian
 * Boneshadows
 * Mekhet
 * Laibon
