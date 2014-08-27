@@ -949,7 +949,7 @@ On April 6, 1598, the Council of Guilds officially declared their coup d'etat. C
 
 April 14th brought forth the Decree of the Breaking
 
-[World Map 1600 CE](http://history-world.org/e1600.jpg)
+[European Map 1600 CE](http://history-world.org/e1600.jpg)
 
 ***
 
@@ -977,6 +977,8 @@ Details from The Giovanni Chronicles II: Blood & Fire
 
 ## ICARIAN FAILURE OF AVIGNON (VTR/WOD)
 ### 1724.12.30
+
+[European Map 1700](http://history-world.org/e1700.jpg)
 
 ***
 
