@@ -9,7 +9,7 @@
 
 Around 999 CE, larger forces of Fenrir land in Ireland, but the Fianna manage to repel them.
 
-1169 - Irish Fianna and Silver Fangs reach an accord as to Ireland itself; the Silver Fangs swear that they shall take no caerns in Ireland, and in return the Fianna would stay out of the way of the Silver Fangs' Norman Kinfolk
+1169 CE: Irish Fianna and Silver Fangs reach an accord as to Ireland itself; the Silver Fangs swear that they shall take no caerns in Ireland, and in return the Fianna would stay out of the way of the Silver Fangs' Norman Kinfolk
 
 [World Map 1000 CE](http://worldhistorymaps.info/images/East-Hem_1000ad.jpg)
 
