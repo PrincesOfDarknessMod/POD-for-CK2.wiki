@@ -5,6 +5,8 @@
 
 [European Map 400 CE](http://history-world.org/e400.jpg)
 
+[Spread of Christianity 400 and 600 CE](http://www.worldreligions.psu.edu/images/artimages/maps/Map_-_Spread_of_Christianity_400-600.jpg)
+
 **Rome**
 * : Legio Mortuum, Prator, Julii, Roman, Propinqui, holding: Fanum Legionis
 * Helvidius Bassianus (War Crow): Legio Mortuum, Equestrian, Nosferatu, Gual, brilliant strategist (e. 193 CE)
