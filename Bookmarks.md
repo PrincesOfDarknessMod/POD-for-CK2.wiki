@@ -26,7 +26,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 
 **World of Darkness**
 * [947 Night of One Hundred Martyrs](https://github.com/peregrine-collegia/POD/wiki/Bookmark-947) (VTR/WOD)
-* Strix Attack Alexanderia (VTR/WOD)
+* 1303 Strix Attack Alexanderia (VTR/WOD)
 * 1388 The Icarian Heresy (VTR/WOD)
 * 1420 The Iblic Creed (VTR/WOD)
 * 1476 Dracula (VTR/WOD)
