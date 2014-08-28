@@ -1,0 +1,34 @@
+## CONSTANTINOPLE (VTR/RFR/WOD)
+### 543.1.1
+
+[World Map 565 CE](http://worldhistorymaps.info/images/East-Hem_565ad.jpg)
+
+**Constantinople**
+* Alexander, Vicar of Longius, Bishop of Constantinople, Daeva, Greek, Lancea Sanctum
+* Felix, Speaker for Clan Mekhet, Khaibit, Greek, Lancea Sanctum
+* Matrona Gulfracta, Speaker for Clan Nosferatu, Roman, Cult of Augurs 
+* Valea, Speaker for Clan Gangrel, Greek, Adamantes Athanatoi
+
+**[Samaria](http://en.wikipedia.org/wiki/Samaritan_Revolts#556_Samaritan_revolt)**
+* Shedim
+
+**Germania**
+* Monachus: Lancea et Sanctum, holding: The Black Abbey (e. 60 CE)
+
+**[Avar Khaganate](http://en.wikipedia.org/wiki/Avar_Khaganate) (567-804)**
+* Fire-Touched
+
+![Avar Khaganate](http://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Khunz_Wolf_3b.svg/320px-Khunz_Wolf_3b.svg.png)
+
+
+**Outer Arabia**
+* [Himyar](http://en.wikipedia.org/wiki/Himyarite#From_300_until_the_advent_of_Islam_in_Yemen), Shedim
+* Hunters in Darkness
+* Mekhet
+
+**Outer Africa**
+* [Aksum](http://en.wikipedia.org/wiki/Kingdom_of_Aksum#Empire): Lancea et Sanctum
+* [Semien](http://en.wikipedia.org/wiki/Kingdom_of_Semien): Shedim
+* Boneshadows
+* Mekhet
+* Laibon
