@@ -38,6 +38,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * 1789 French Revolution Changeling: the Lost, Dark Eras Changeling (CTL/DEC/WOD)
 
 **Classic World of Darkness**
+* 200 Dance of the Black Spiral: White Howlers Descend into Malfeas (WTA/CWOD)
 * [500 The Mists](https://github.com/peregrine-collegia/POD/wiki/Bookmark-500) Changeling: The Dreaming. Dark Ages Fae (CTD/DAF/CWOD)
 * [757 Pax Hermetica](https://github.com/peregrine-collegia/POD/wiki/Bookmark-767) Mage: the Awakening (MTA/CWOD)
 * [990 War of the Fenrir](https://github.com/peregrine-collegia/POD/wiki/Bookmark-990) Werewolf: the Apocalypse, Dark Ages Werewolf (WTA/DAW/CWOD)
