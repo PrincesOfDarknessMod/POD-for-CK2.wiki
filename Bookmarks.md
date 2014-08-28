@@ -45,6 +45,6 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * [1354 Compact of the Guilds](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1096) (WTO/CWOD)
 * [1466 Sorcerers Crusade](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1466) (MTA/CWOD)
 * [1500 Convention of Thorns](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1500) Treaty of Tyre, Camarilla and the Sabbat (VTM/CWOD)
-* [1530 The Interrgnum] The Sidhe have closed the gates of Arcadia. (CTD/CWOD)
+* 1530 The Interrgnum The Sidhe have closed the gates of Arcadia. (CTD/CWOD)
 * [1598 Breaking of the Guilds](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1598) Guilds rebel against Charon (WTO/CWOD)
 * [1666 Paths of Enlightenment](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1666) (VTM/CWOD)
