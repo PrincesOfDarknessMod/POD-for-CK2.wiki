@@ -2,6 +2,7 @@
 ### 1096.1.1
 
 [World Map 1100 CE](http://worldhistorymaps.info/images/East-Hem_1100ad.jpg)
+
 [European Map 1100 CE](http://history-world.org/e1100.jpg)
 
 The War of the Guilds ran from 1096 to 1354 and was one of the major events in the history of Wraith: The Oblivion. It shaped the workings of the Guilds of Stygia, as well as the resulting allies and enemies.
