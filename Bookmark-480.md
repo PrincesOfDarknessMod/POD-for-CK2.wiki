@@ -18,10 +18,16 @@ Rome has fallen.  The Camarilla has fallen.  Werewolves travel with the migratin
 * Vandals: Blood Talons
 * Burgundians: 
 * Gepids:
+* Scirii: defeated by the huns, then serving them, Odoacer
+* Rugii: defeated by the huns, then serving them, convert to Arianism, defeated by Odoacer, joined with Ostrogoths, defeated and wiped out by ERE in Gothic War
+* Heruli: subjugated to the Ostrogoths, subjugated to the Huns, independence, joined Odoacer, deafted by the Lombards, returned to Scandinavia
 
 **Southern Germanic**
 * Alemanni (Suebi):
 * Suebi: highly mobile nomads, no crops, warlike.  Blood Talons
+
+* Franks
+* Merovingian
 
 * Angles:
 * Jutes:
