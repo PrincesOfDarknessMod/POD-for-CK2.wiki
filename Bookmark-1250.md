@@ -1,0 +1,35 @@
+## LAST COUNCIL OF THE INVICTUS EMPIRE (VTR/WOD)
+### 1250.1.1
+
+> After only a hundred years, the Heiligen Nacth Reich der die Unbesiegt dissolves.  The pretext was a dispute between Invictus guilds of Florence and Pisa, but in truth the Kindred princes throughout the empire demanded independence to pursue their private wars against each other.  The Imperator abdicated. The Final Council’s decisions were simple. The Council accepted the abdication of the Emperor and dissolved the title. All Electors renounced those titles and renounced any idea of a central government for the Invictus. Instead, the Electors would return to running city fiefs as individual realms, so that a Guild recognized in one city had no claim vis-à-vis a Guild recognized in another.
+
+Shattered world, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, etc...
+
+[World Map 1200 CE](http://worldhistorymaps.info/images/East-Hem_1200ad.jpg)
+
+![Italy at 1250](http://i.imgur.com/UuH7vpI.jpg)
+
+**Princes of Italy**
+* Icarius, Prince-Archbishop of Napoli, Ventrue, Italian, Icarian
+* Ottobuono Cassian, Prince of Firenze, Ventrue, Italian, Invictus
+* Beatrice Lasombra, Princess of Pisa, Ventrue, Italian, Invictus
+* Flora Septima, Archbishop of Siena, Deava, Italian, Lancea Sanctum
+* Matilda Rafastio, Hierophant of Ravenna,  Daeva, Italian, Circle of the Crone
+* Bernardo Sangiovanni, Prince of Venezia, Mekhet, Italian, Invictus
+* Parava Irinavici, Archbishop of Lucca, Italian, Lancea Sanctum
+* Carlo Moroi, Prince of Spoleto, Gangrel, Italian, Invictus
+* Augusta Larvae, Princess of Urbino, Gangrel, Italian, Unaligned
+* Marino Baddacelli, Archbishop of Orbetello, Nosferatu, Italian, Lancea Sanctum
+* Laura Therion, Princess of Bologna, Nosferatu, Italian, The Mercy Seat
+* Flavio Campidoglio, Count of Moderna, Werewolf, Italian, Ivory Claws
+* Benedicta Cerebus, Princess of Parma, Werewolf, Elodoth, Italian, Storm Lords
+* Giovanni Orthrus, Count of Ferrara, Werewolf, Rahu, Italian, Iron Masters
+* Obizzo Grimaldi, Count of Nice, Revenant, Italian, Testament of Longinus
+* Magdalena Enrathi, Princess of Lombardy, Revenant, Italian, Testament of Longinus
+* Pio Rafastio, Count of Monferrato, Revenant, Italian, Pagan
+* Renata Angustri, Princess of Orvieto, Revenant, Italian, Pagan
+* David Schiavari, Count of Ancona, Revenant, Italian, Duolosi
+* Anastasia Avigsonne, Princess of Cagliarai, Revenant, Italian, Duolosi
+
+**Elsewhere**
+* Aelfgifu, Princess of Kleve, Mekhet, German, Invictus
