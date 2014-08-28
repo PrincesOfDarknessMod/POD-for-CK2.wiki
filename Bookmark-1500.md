@@ -22,6 +22,7 @@
 1497: The Gargoyle Revolt: Gargoyles flock to Paris.
 
 [World Map 1500 CE](http://worldhistorymaps.info/images/East-Hem_1500ad.jpg)
+
 [European Map 1500 CE](http://history-world.org/e1500.jpg)
 
 **The Founders of the Camarilla**
