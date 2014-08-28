@@ -22,6 +22,9 @@
 
 ![Avar Khaganate](http://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Khunz_Wolf_3b.svg/320px-Khunz_Wolf_3b.svg.png)
 
+**Slavic Migrations**
+* Storm Lords
+* Tzimisce
 
 **Outer Arabia**
 * [Himyar](http://en.wikipedia.org/wiki/Himyarite#From_300_until_the_advent_of_Islam_in_Yemen), Shedim
