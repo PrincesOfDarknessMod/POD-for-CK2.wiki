@@ -5,6 +5,37 @@ Rome has fallen.  The Camarilla has fallen.  Werewolves travel with the migratin
 
 [World Map 480 CE](http://worldhistorymaps.info/images/East-Hem_480ad.jpg)
 
+[Invasions of the Roman Empire](http://en.wikipedia.org/wiki/File:Invasions_of_the_Roman_Empire_1.png)
+
+![Central Europe 5th Century](http://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Central_Europe_5th_Century.jpg/640px-Central_Europe_5th_Century.jpg)
+
+**Migrational Tribes**
+
+**East Germanic**
+* Ostrogoths: Blood Talons
+* Visgoths: Blood Talons
+* Lombards: Iron Masters
+* Vandals: Blood Talons
+* Burgundians: 
+* Gepids:
+
+**Southern Germanic**
+* Alemanni (Suebi):
+* Suebi: highly mobile nomads, no crops, warlike.  Blood Talons
+
+* Angles:
+* Jutes:
+* Saxons:
+
+* Franks
+
+**Iranian**
+* Alans: Ivory Claws
+
+**Turkish**
+* Huns: Fire-Touched
+
+
 **Germania**
 * Blood Talons
 * Storm Lords
