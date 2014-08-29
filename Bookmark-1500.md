@@ -28,6 +28,8 @@
 [European Map 1500 CE](http://history-world.org/e1500.jpg)
 
 **The Founders of the Camarilla**
+
+The Inner Circle
 * [Adana de Sforza](http://whitewolf.wikia.com/wiki/Adana_de_Sforza) (Brujah)
 * [Milov Petrenkov](http://whitewolf.wikia.com/wiki/Milov_Petrenkov) (Gangrel)
 * [Camilla Banes](http://whitewolf.wikia.com/wiki/Camilla_Banes) (Malkavian)
