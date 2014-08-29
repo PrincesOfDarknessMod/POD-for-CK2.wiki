@@ -85,5 +85,6 @@ The [Chakravanti](http://www.thesubnet.com/portal/wod/mtsc/AffiliationCha.html) 
 * Venice 110K Italian
 * Florence 110K Italian
 * Genoa 100K Italian
+* Ghent 60K Flemish
 * London 50K English
 * Rome 17K Italian
