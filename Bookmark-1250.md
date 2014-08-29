@@ -46,8 +46,11 @@ Shattered world, New World of Darkness, Vampire: the Requiem, Werewolf: the Fors
 * Milan 150K Italian
 * Palermo 150K Italian
 * Paris 80K-160K French
+* Pisa 50K Italian
+* Siena 50K Italian
 * Acre 40K Frankish
 * Naples 30K Italian
+* Lucca 20-30K Italian
 * Rome 17K-20K Italian
-* Pisa 15-20K Italian
+* Arezzo 17-18K Itailan
 * London 10-20K English
