@@ -21,29 +21,40 @@
 
 1497: The Gargoyle Revolt: Gargoyles flock to Paris.
 
+1504: Justicars appointed.
+
 [World Map 1500 CE](http://worldhistorymaps.info/images/East-Hem_1500ad.jpg)
 
 [European Map 1500 CE](http://history-world.org/e1500.jpg)
 
 **The Founders of the Camarilla**
-* Adana de Sforza (Brujah)
-* Milov Petrenkov (Gangrel)
-* Camilla Banes (Malkavian)
-* Josef von Bauren (Nosferatu)
-* Rafael de Corazon (Toreador)
-* Mistress Fanchon (Tremere)
-* Hardestadt the Elder/Younger (Ventrue)
+* [Adana de Sforza](http://whitewolf.wikia.com/wiki/Adana_de_Sforza) (Brujah)
+* [Milov Petrenkov](http://whitewolf.wikia.com/wiki/Milov_Petrenkov) (Gangrel)
+* [Camilla Banes](http://whitewolf.wikia.com/wiki/Camilla_Banes) (Malkavian)
+* [Josef von Bauren](http://whitewolf.wikia.com/wiki/Josef_von_Bauren) (Nosferatu)
+* [Rafael de Corazon](http://whitewolf.wikia.com/wiki/Rafael_de_Corazon) (Toreador)
+* [Mistress Fanchon](http://whitewolf.wikia.com/wiki/Mistress_Fanchon) (Tremere)
+* [Hardestadt the Younger](http://whitewolf.wikia.com/wiki/Hardestadt_the_Younger) (Ventrue)
 
 **The original Archons**
-* Gilbert d’Harfleur, (Ventrue)
-* Father Jean-Marc d’Harfleur, (Toreador)
-* Federico DiPadua, (Nosferatu)
-* Lilika Kairos, (Brujah)
+* [Gilbert d’Harfleur](http://whitewolf.wikia.com/wiki/Gilbert_d%E2%80%99Harfleur) (Ventrue)
+* [Father Jean-Marc d’Harfleur](http://whitewolf.wikia.com/wiki/Father_Jean-Marc_d%E2%80%99Harfleur) (Toreador)
+* [Federico DiPadua](http://whitewolf.wikia.com/wiki/Federico_DiPadua) (Nosferatu)
+* [Lilika Kairos](http://whitewolf.wikia.com/wiki/Lilika_Kairos) (Brujah)
+
+**The First Justicars**
+* Targin (Brujah)
+* Griga (Gangrel)
+* Lethe (Malkavian)
+* Anachriss (Nosferatu)
+* Lenore Braundice (Toreador)
+* Holtz (Tremere)
+* Democritus (Ventrue)
 
 **Other Cainites at the Convention**
 * Eleanor de Valois, (Brujah)
 * Father Samuel, (Toreador)
-* Patricia of Bollingbroke, (Brujah antitribu)
+* [Patricia of Bollingbroke](http://whitewolf.wikia.com/wiki/Tyler), (Brujah antitribu)
 * Unmada, (Malkavian)
 * Durga Syn, (Ravnos)
 * Myca Vykos, (Tzimisce)
