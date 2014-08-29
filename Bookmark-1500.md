@@ -31,7 +31,7 @@
 * Cairo 400K Egyptian
 * Fes 305K 60K Maghreb
 * Tabriz 250K Persian
-* Constantinople 200K Greek
+* Istanbul 200K Turkish
 * Paris 185K French
 * Granada 165K Spanish
 * Genoa 150K Italian
