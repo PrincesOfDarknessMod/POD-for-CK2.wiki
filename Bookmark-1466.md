@@ -56,3 +56,21 @@ Eloine bani Verbena
 * Wu Lung
 
 **Major Cities**
+1466 CE Sorcerers Crusade
+Cairo 380K Egyptian
+Constantinople 200K Greek
+Tabriz 200K Persian
+Paris 185K French
+Granada 165K Spanish
+Paris 150K French
+Bursa 130K Turkish Anatolia
+Venice 120K Italian
+Samarkand 130K Tajik(Persian)
+Fes 125K Maghreb
+Milan 125K Italian
+Moscow 100K Russian
+Genoa 80K Italian
+London 50-100K English
+Florence 45K Italian
+Bruges 40K Flemish Flanders
+Seville 15K-60K Spanish
