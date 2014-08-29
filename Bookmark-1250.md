@@ -37,7 +37,7 @@ Shattered world, New World of Darkness, Vampire: the Requiem, Werewolf: the Fors
 **Major Cities**
 * Baghdad 250K Levantine
 * Cairo 200-250K Egyptian
-* Constantinope 150K-250K Greek
+* Constantinople 150K-250K Greek
 * Fes 200K Maghreb
 * Florence 110K Italian
 * Genoa 100K Italian
