@@ -42,6 +42,7 @@
 
 [World Map 300 CE](http://worldhistorymaps.info/images/East-Hem_300ad.jpg)
 
+[Spread of Christianity 325-600 CE](http://en.wikipedia.org/wiki/File:Spread_of_Christianity_to_AD_600_(1).png)
 **Rome**
 * Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui (e. 44 BCE)
 * first Magistrate of Lancea et Sanctum, (assassinated within a month)
