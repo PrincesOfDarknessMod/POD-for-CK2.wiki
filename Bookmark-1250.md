@@ -43,9 +43,9 @@ Shattered world, New World of Darkness, Vampire: the Requiem, Werewolf: the Fors
 * Genoa 100K Italian
 * Marrakech 125K Maghreb
 * Milan 150K Italian
-* Paris 80K-160K French
 * Palermo 150K Italian
-* Rome 17K-20K Italian
+* Paris 80K-160K French
 * Venice 45K Italian
 * Acre 40K Frankish
+* Rome 17K-20K Italian
 * London 10-20K English
