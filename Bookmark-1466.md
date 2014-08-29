@@ -69,6 +69,7 @@
 * Milan 125K Italian
 * Moscow 100K Russian
 * Genoa 80K Italian
+* Ghent 70K Flemish
 * London 50-100K English
 * Florence 45K Italian
 * Bruges 40K Flemish Flanders
