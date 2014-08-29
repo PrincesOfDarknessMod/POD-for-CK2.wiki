@@ -76,4 +76,14 @@ The [Chakravanti](http://www.thesubnet.com/portal/wod/mtsc/AffiliationCha.html) 
 * Natatapas (your "average" Tantrist Chakravanti, somewhat matriarchal in outlook).
 
 **Major Cities**
-* Florence 90K Italian
+* Cairo 400K Egyptian
+* Paris 228K French
+* Fes 150K Maghreb
+* Milan 150K Italian
+* Sarai 120K Mongol
+* Tabriz 125K Persian
+* Venice 110K Italian
+* Florence 110K Italian
+* Genoa 100K Italian
+* London 50K English
+* Rome 17K Italian
