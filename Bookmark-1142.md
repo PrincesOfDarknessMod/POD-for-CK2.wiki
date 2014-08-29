@@ -64,4 +64,6 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 * Genoa 80K Italian
 * Naples 30K Italian
 * Acre 25K Frankish
+* Florence 15-20K Italian
+* Pisa 15-20K Italian
 * London 5-10K English
