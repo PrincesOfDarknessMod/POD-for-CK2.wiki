@@ -44,6 +44,8 @@
 
 [Spread of Christianity 325-600 CE](http://en.wikipedia.org/wiki/File:Spread_of_Christianity_to_AD_600_(1).png)
 
+[Spread of Christianity 250-406 CE](http://www.animatedmaps.div.ed.ac.uk/divinity_map/ad250.html)
+
 **Rome**
 * Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui (e. 44 BCE)
 * first Magistrate of Lancea et Sanctum, (assassinated within a month)
