@@ -49,4 +49,5 @@ Shattered world, New World of Darkness, Vampire: the Requiem, Werewolf: the Fors
 * Acre 40K Frankish
 * Naples 30K Italian
 * Rome 17K-20K Italian
+* Pisa 15-20K Italian
 * London 10-20K English
