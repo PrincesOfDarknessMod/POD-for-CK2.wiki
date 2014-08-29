@@ -114,9 +114,9 @@ Developed by ngppgn
 **Outremer: Crusader Kindred**
 * Qwiyya el-Ghaduba - 5th Salubri warrior – Artificer of the Diet of Olives and power behind the throne in jerusalem
 * Lucius Trebius Rufus - 6th Ventrue – Nominal prince of Jerusalem. Resents the Diet, is gathering support between christian and waiting his time to strike. Connections within the Hospitaliers. Rival of Rusticci.
-* Étienne de Faubergé - 5th Bashirite Ravnos son of Varsik– Prince of acre, vassal of Jürgen until the Diet of Olives. Zealous christian
+* [Étienne de Faubergé](http://whitewolf.wikia.com/wiki/Etienne_de_Fauberg%C3%A9) - 5th Bashirite Ravnos son of Varsik– Prince of acre, vassal of Jürgen until the Diet of Olives. Zealous christian
 * Ahmed ibn Zhayyat - 7th vizier assamite, Road of Haven– Crhistian primce of Tripoli and titular liege of Antioch. Founder of the Spear of Destiny. His child Zacariah is the right hand of Zarathustra. Hated by many assamites. Mystical trait, and friend of Zarathustra.
-* Zarathustra - 5th Lasombra – Prince of Antioch since before Christ and actual overlord of Tripoli. Philosopher. Supports the Diet
+* [Zarathustra](http://whitewolf.wikia.com/wiki/Zarathustra) - 5th Lasombra – Prince of Antioch since before Christ and actual overlord of Tripoli. Philosopher. Supports the Diet
 * Tanith - 5th Baali– Shadow ruler of Tyre, for two millenia. Powerfull player. Trying to woo Nehemiah of Cyprus to her cause. Leader of the keepers of mystery. Had a syrian childe named Shutatara, with high hability with languages and an innate curiosity and tendency to knowledge (who is mute),  that btrayed her flying for Cyprus. partner or allied of Mary the Black, who refuges in Tyre after murdering Michael the patriarch
 * Nehemiah - 6th Brujah-  Lord of the Domain of Cyprus. Dinisterested in politics and crusadings. Enforces the Old Ways in his dominions.
 * Etheria – Brujah ruler of Bethlehem – In 1099 offered safe haven to refugees from Jerusalem. Diablerised by the Assamite Habeeba al-Sikkeen
