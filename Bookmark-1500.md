@@ -33,6 +33,7 @@
 * Tabriz 250K Persian
 * Istanbul 200K Turkish
 * Paris 185K French
+* Ghent 175K Flemish
 * Granada 165K Spanish
 * Genoa 150K Italian
 * Bursa 130K Turkish Anatolia
