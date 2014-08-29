@@ -10,7 +10,7 @@ The [Order of Hermes](http://whitewolf.wikia.com/wiki/Order_of_Hermes) was forma
 
 771: Charlemagne begins to form his empire.
 
-793: The first recorded Viking raid on England takes place off the Northumbrian coast. [WoD,p11]
+793: The first recorded Viking raid on England takes place off the Northumbrian coast. 
 
 800: The Ahl-i-Batin reveal their Plan of Unity to the other Traditions. They form the first Council of Nine. Iteration X moves their HQ to Arabia. Algoritmi invents our modern 10 decimal math system.
 
