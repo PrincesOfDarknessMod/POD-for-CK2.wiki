@@ -74,4 +74,6 @@ The [Chakravanti](http://www.thesubnet.com/portal/wod/mtsc/AffiliationCha.html) 
 * Lahksmists (followers of the divine principle of fortune)
 * Sapindya Sadananda (the Fellowship's warriors and assassins -- also known as the Consanguinity of Eternal Joy. Cyrrently ruled by the necromancer Helekar).
 * Natatapas (your "average" Tantrist Chakravanti, somewhat matriarchal in outlook).
+
 **Major Cities**
+* Florence 90K Italian
