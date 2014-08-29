@@ -136,3 +136,16 @@ At the urging of the Archbishop of Stygia, and with the help of many Shining one
 * Sulabik the Death Maker
 * Vidod the Monger
 * Zyras, the All-Consuming
+
+**Major Cities**
+* Cairo 400K Egyptian
+* Paris 228K French
+* Fes 150K Maghreb
+* Milan 150K Italian
+* Sarai 120K Mongol
+* Tabriz 125K Persian
+* Venice 110K Italian
+* Florence 110K Italian
+* Genoa 100K Italian
+* London 50K English
+* Rome 17K Italian
