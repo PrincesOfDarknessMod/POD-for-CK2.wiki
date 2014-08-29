@@ -27,6 +27,24 @@
 
 [European Map 1500 CE](http://history-world.org/e1500.jpg)
 
+**Major Cities**
+* Cairo 400K Egyptian
+* Fes 305K 60K Maghreb
+* Tabriz 250K Persian
+* Constantinople 200K Greek
+* Paris 185K French
+* Granada 165K Spanish
+* Genoa 150K Italian
+* Bursa 130K Turkish Anatolia
+* Samarkand 130K Tajik(Persian)
+* Venice 110K Italian
+* Moscow 100K Russian
+* Milan 80K Italian
+* London 50-100K English
+* Seville 60K Spanish
+* Bruges 40K Flemish Flanders
+
+
 **The Founders of the Camarilla**
 
 The Inner Circle
