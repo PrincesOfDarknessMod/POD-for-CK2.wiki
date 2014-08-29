@@ -47,3 +47,20 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 
 ![1142 Western Europe](http://i.imgur.com/iXV6kcf.jpg)
 ![1142 Werewolf Legends and Northern Europe ](http://i.imgur.com/EEIZYJI.jpg)
+
+**Major Cities**
+* Cordoba 200-450K Andalusian
+* Constantinople 200K-250K Greek
+* Merv 200K Turkmenistan
+* Ani 100K-200K Armenia
+* Baghdad 150K Levantine
+* Cairo 150K Egyptian
+* Marrakech 150K Maghreb
+* Cairo 135K Egyptian
+* Baghdad 125K Levantine
+* Nishapur 125K Persian
+* Fes 125K Maghreb
+* Al-Hasa 110K Bedouin
+* Genoa 80K Italian
+* Acre 25K Frankish
+* London 5-10K English
