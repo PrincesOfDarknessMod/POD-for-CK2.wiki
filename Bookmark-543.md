@@ -5,6 +5,13 @@
 
 [Spread of Christianity 500 CE](http://images.classwell.com/mcd_xhtml_ebooks/2005_world_history/images/mcd_awh2005_0618376798_p171_f1.jpg)
 
+**Major Cities**
+* Constantinople 400-450K Greek
+* Ctesiphon 400K Persian
+* Antioch 150K
+* Alexandria 125K Egyptian
+* Carthage 100K Roman
+
 **Constantinople**
 * Alexander, Vicar of Longius, Bishop of Constantinople, Daeva, Greek, Lancea Sanctum
 * Felix, Speaker for Clan Mekhet, Khaibit, Greek, Lancea Sanctum
