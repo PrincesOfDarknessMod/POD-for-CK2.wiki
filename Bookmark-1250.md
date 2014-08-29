@@ -33,3 +33,19 @@ Shattered world, New World of Darkness, Vampire: the Requiem, Werewolf: the Fors
 
 **Elsewhere**
 * Aelfgifu, Princess of Kleve, Mekhet, German, Invictus
+
+**Major Cities**
+* Baghdad 250K Levantine
+* Cairo 200-250K Egyptian
+* Constantinope 150K-250K Greek
+* Fes 200K Maghreb
+* Florence 110K Italian
+* Genoa 100K Italian
+* Marrakech 125K Maghreb
+* Milan 150K Italian
+* Paris 80K-160K French
+* Palermo 150K Italian
+* Rome 17K-20K Italian
+* Venice 45K Italian
+* Acre 40K Frankish
+* London 10-20K English
