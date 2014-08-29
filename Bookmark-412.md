@@ -13,6 +13,7 @@
 * Ctesiphon 250K Persian
 * Antioch 150K
 * Alexandria 125K Egyptian
+* Neapolis 35K Roman
 
 **Rome**
 * : Legio Mortuum, Prator, Julii, Roman, Propinqui, holding: Fanum Legionis
