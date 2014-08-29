@@ -21,17 +21,17 @@ March 25, 1325 CE: Declaration of the Ivory Tower, Order of Reason formalized. C
 
 **Order of Hermes**
 
-* [House Bjornaer](http://whitewolf.wikia.com/wiki/House_Bjornaer)), Shapeshifting
-* [House Bonisagus](http://whitewolf.wikia.com/wiki/House_Bonisagus)), Magical Theory
-* [House Criamon](http://whitewolf.wikia.com/wiki/House_Criamon)), Enigmas
-* [House Diedne](http://whitewolf.wikia.com/wiki/House_Diedne)), Druids
-* [House Flambeau](http://whitewolf.wikia.com/wiki/House_Flambeau)), War Magic
-* [House Quaesitori](http://whitewolf.wikia.com/wiki/House_Quaesitori)), Justice
-* [House Jerbiton](http://whitewolf.wikia.com/wiki/House_Jerbiton)), Mudane Affairs
-* [House Mercere](http://whitewolf.wikia.com/wiki/House_Mercere)), Messengers
-* [House Merinita](http://whitewolf.wikia.com/wiki/House_Merinita)), Faeries
-* [House Tytalus](http://whitewolf.wikia.com/wiki/House_Tytalus)), Will
-* [House Verditius](http://whitewolf.wikia.com/wiki/House_Verditius)), Enchantment
+* [House Bjornaer](http://whitewolf.wikia.com/wiki/House_Bjornaer), Shapeshifting
+* [House Bonisagus](http://whitewolf.wikia.com/wiki/House_Bonisagus), Magical Theory
+* [House Criamon](http://whitewolf.wikia.com/wiki/House_Criamon), Enigmas
+* [House Diedne](http://whitewolf.wikia.com/wiki/House_Diedne), Druids
+* [House Flambeau](http://whitewolf.wikia.com/wiki/House_Flambeau), War Magic
+* [House Quaesitori](http://whitewolf.wikia.com/wiki/House_Quaesitori), Justice
+* [House Jerbiton](http://whitewolf.wikia.com/wiki/House_Jerbiton), Mudane Affairs
+* [House Mercere](http://whitewolf.wikia.com/wiki/House_Mercere), Messengers
+* [House Merinita](http://whitewolf.wikia.com/wiki/House_Merinita), Faeries
+* [House Tytalus](http://whitewolf.wikia.com/wiki/House_Tytalus), Will
+* [House Verditius](http://whitewolf.wikia.com/wiki/House_Verditius), Enchantment
 
 The Order oversees **13 Tribunals**:
 * Greater Alps (mountainous regions of Central Europe)
