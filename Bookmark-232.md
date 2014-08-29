@@ -5,6 +5,17 @@
 
 [Senatorial and Imperial Provinces of Rome 117 CE](http://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/RomanEmpire_117.svg/1280px-RomanEmpire_117.svg.png)
 
+**Major cities**
+* Rome 1,000K Roman
+* Ephesus 250K-400K Greek
+* Alexandria 250K Egyptian
+* Athens 10K-250K Greek (sacked by Heruli in 267 CE, and then Alaric in 396 CE)
+* Seleucia 150K-250K Levantine/Persian
+* Antioch 150K 
+* Carthage 100K Roman
+* Smyrna 90K Greek
+* Salona 60K Dalmatian
+
 **Rome**
 * Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui (e. 44 BCE)
 * Marcellarius Corbulo: Senex, Julii, Marcellarius bloodline, Roman, Propinqui, Friends: Julia Sabina (e. 81 CE)
