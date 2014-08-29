@@ -23,9 +23,9 @@ Chakravanti (Euthanatoi), represented by Chalech (founded)
 Chœur Céleste, represented by Valoran
 Dream-speakers, represented by Star-of-Eagles (founded)
 Order of Hermes, represented by Magister Baldric LaSalle
-Seers of Chronos (Sahajiya), represented by Sh'zar the Seer
+Seers of Chronos (Sahajiya), represented by [Sh'zar the Seer](http://whitewolf.wikia.com/wiki/Sh%27zar)
 Solificati, represented by Diplomate Luis de Estes
-Verbenae, represented by Nightshade of Harrogate
+Verbenae, represented by [Nightshade](http://whitewolf.wikia.com/wiki/Nightshade) of Harrogate
 
 **First Cabal of the Nine**
 Fall Breeze bani Akashic Brotherhood
