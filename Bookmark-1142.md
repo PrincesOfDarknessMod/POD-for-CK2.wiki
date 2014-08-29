@@ -62,5 +62,6 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 * Fes 125K Maghreb
 * Al-Hasa 110K Bedouin
 * Genoa 80K Italian
+* Naples 30K Italian
 * Acre 25K Frankish
 * London 5-10K English
