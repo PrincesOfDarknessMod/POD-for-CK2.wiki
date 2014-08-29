@@ -128,3 +128,18 @@ Developed by ngppgn
 * [Antonius](http://whitewolf.wikia.com/wiki/Antonius_(Cairo)), 5th Generation Ventrue, Prince of Cairo (b. 110, e. 130)
 
 ![Dark Ages Map](http://home.comcast.net/~vienna1230/maps/da1230_map.jpg)
+
+**Major Cities**
+* Baghdad 250K Levantine
+* Cairo 200-250K Egyptian
+* Fes 200K Maghreb
+* Constantinople 150K-250K Greek
+* Marrakech 150K Maghreb
+* Milan 150K Italian
+* Palermo 150K Italian
+* Paris 80K-160K French
+* Genoa 80K Italian
+* Venice 45K Italian
+* Acre 40K Frankish
+* Rome 17K-20K Italian
+* London 10-20K English
