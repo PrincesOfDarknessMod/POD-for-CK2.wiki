@@ -35,3 +35,14 @@ Around 999 CE, larger forces of Fenrir land in Ireland, but the Fianna manage to
 * House Winter Snow, holding sway over Britain, France, and Holland
 * The Ice Pack - these half-legendary, predominantly lupus Silver Fangs dwell in the Arctic regions, attending to their own business and their own wars against the Wyrm. They are considered almost mythical by the Garou Nation, but they occasionally make appearances at dramatic times.
 * Silver Spiral, Wyrm-Corrupted Silver Fangs
+
+**Major Cities**
+
+* Baghdad 900K-2000K Levantine
+* Constantinople 300K Greek
+* Cordoba 175K-200K Andalusian
+* Alexandria 175K Egyptian
+* Fustat 150K Egyptian
+* Cairo 135K Egyptian
+* Baghdad 125K Levantine
+* Nishapur 125K Persian
