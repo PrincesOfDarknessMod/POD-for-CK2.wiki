@@ -90,3 +90,10 @@ The Jewish kingdom of Beta Israel was initially established after Ezana was crow
 * Boneshadows
 * Mekhet
 * Laibon
+
+**Major Cities**
+* Constantinople 400-450K Greek
+* Ctesiphon 400K Persian
+* Antioch 150K
+* Alexandria 125K Egyptian
+* Carthage 100K Roman
