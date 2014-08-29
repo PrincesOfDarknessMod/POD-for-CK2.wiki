@@ -141,5 +141,6 @@ Developed by ngppgn
 * Genoa 80K Italian
 * Venice 45K Italian
 * Acre 40K Frankish
+* Naples 30K Italian
 * Rome 17K-20K Italian
 * London 10-20K English
