@@ -22,6 +22,13 @@ The [Order of Hermes](http://whitewolf.wikia.com/wiki/Order_of_Hermes) was forma
 
 812: Ventrue control of Christianity reaches its height with Charlemagne.
 
+**Major Cities**
+* Baghdad 700K Levantine
+* Constantinople 225K Greek
+* Alexandria 94K Egyptian
+* Aleppo 72K Levantine
+* Ray 68K Persian
+
 The founders of the **Order of Hermes**
 
 * Mistress Bjornaer of the Many Shapes ([House Bjornaer](http://whitewolf.wikia.com/wiki/House_Bjornaer)), Shapeshifting
