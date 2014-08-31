@@ -18,6 +18,9 @@
 * Matrona Gulfracta, Speaker for Clan Nosferatu, Roman, Cult of Augurs 
 * Valea, Speaker for Clan Gangrel, Greek, Adamantes Athanatoi
 
+**Eranshahr (Parthia/Persia/Iran)**
+* Akatash, Bambisnan Bambisn of the Ahrimanites, Aka Manah, Daeva, Persian
+
 **[Samaria](http://en.wikipedia.org/wiki/Samaritan_Revolts#556_Samaritan_revolt)**
 * Shedim
 
