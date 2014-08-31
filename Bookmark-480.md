@@ -49,11 +49,6 @@ Rome has fallen.  The Camarilla has fallen.  Werewolves travel with the migratin
 * Monachus: Lancea et Sanctum, holding: The Black Abbey (e. 60 CE)
 * Gangrel
 
-**Parthia**
-* Aka Manah, the Daeva
-* Ivory Claws
-* Fire-Touched
-
 **Albion**
 * Gangrel
 * Nosferatu
