@@ -60,6 +60,8 @@
 
 * Diocese of Aegyptus: The many parts of resource-rich Egypt and Cyrenaica.
 
+
+
 **Germania**
 * Monachus: Lancea et Sanctum, holding: The Black Abbey (e. 60 CE)
 * Gangrel
@@ -67,10 +69,8 @@
 * Storm Lords
 * Iron Masters
 
-**Parthia**
-* Aka Manah, the Daeva
-* Ivory Claws
-* Fire-Touched
+**Eranshahr (Parthia/Persia/Iran)**
+* Akatash, Bambisnan Bambisn of the Ahrimanites, Aka Manah, Daeva, Persian
 
 **Albion**
 * Gangrel
