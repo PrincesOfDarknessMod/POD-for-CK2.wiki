@@ -26,7 +26,7 @@
 **Thebes**
 * Thascius Hostilinus: Lancea et Sanctum, Mekhet, Egyptian (e. 246)
 
-** Eranshahr (Parthia/Persia/Iran)**
+**Eranshahr (Parthia/Persia/Iran)**
 * Akatash, Bambisnan Bambisn of the Ahrimanites, Aka Manah, Daeva, Persian
 
 **Elsewhere**
@@ -45,7 +45,7 @@
 * Thascius Hostilinus: Lancea et Sanctum, Mekhet, Morbus bloodline, Egyptian (e. 246)
 * Victrix: Legio Mortuum, Centurion, Hound of the Camarilla, Gangrel, Pictish (e. 214 CE)
 
-** Eranshahr (Parthia/Persia/Iran)**
+**Eranshahr (Parthia/Persia/Iran)**
 * Akatash, Bambisnan Bambisn of the Ahrimanites, Aka Manah, Daeva, Persian
 
 **Elsewhere**
@@ -77,7 +77,7 @@
 * Vergilius Ambustus, Peregrine Collegia, Gangrel, Pictish (B. 284 CE, E. 303 CE)
 * Cornelia Alba, Peregrine Collegia, Mekhet, Egyptian, Fair, Wroth, friends: Sextus Petronius Aquilinus, Vergilius Ambustus, Julia Aurelia, Fortitude, Wroth, (B. 282, E. 301 CE)
 
-** Eranshahr (Parthia/Persia/Iran)**
+**Eranshahr (Parthia/Persia/Iran)**
 * Akatash, Bambisnan Bambisn of the Ahrimanites, Aka Manah, Daeva, Persian
 
 **Elsewhere**
@@ -126,5 +126,5 @@
 * Vergilius Ambustus, Peregrine Collegia, Gangrel, Pictish (b. 284 CE, e. 303 CE)
 * Cornelia Alba, Peregrine Collegia, Mekhet, Egyptian, Fair, Wroth, friends: Sextus Petronius Aquilinus, Vergilius Ambustus, Julia Aurelia, Fortitude, Wroth, (b. 282, e. 301 CE)
 
-** Eranshahr (Parthia/Persia/Iran)**
+**Eranshahr (Parthia/Persia/Iran)**
 * Akatash, Bambisnan Bambisn of the Ahrimanites, Aka Manah, Daeva, Persian
