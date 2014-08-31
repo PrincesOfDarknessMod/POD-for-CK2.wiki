@@ -35,8 +35,8 @@ Rome has fallen.  The Camarilla has fallen.  Werewolves travel with the migratin
 
 * Franks
 
-**Iranian**
-* Alans: Ivory Claws
+**Eranshahr (Parthia/Persia/Iran)**
+* Akatash, Bambisnan Bambisn of the Ahrimanites, Aka Manah, Daeva, Persian
 
 **Turkish**
 * Huns: Fire-Touched
