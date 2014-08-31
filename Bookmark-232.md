@@ -26,6 +26,9 @@
 **Thebes**
 * Thascius Hostilinus: Lancea et Sanctum, Mekhet, Egyptian (e. 246)
 
+** Eranshahr (Parthia/Persia/Iran)**
+* Akatash, Bambisnan Bambisn of the Ahrimanites, Aka Manah, Daeva, Persian
+
 **Elsewhere**
 * Monachus: Lancea et Sanctum (e. 60 CE)
 * Helvidius Bassianus (War Crow): Legio Mortuum, Nosferatu, Gual, brilliant strategist (e. 193 CE)
@@ -41,6 +44,9 @@
 * Julia Sabina: Senex, Julii, Roman, Propinqui, childe of Flavonius Calvus, Friends: Marcellarius Corbulo (e. 189 CE)
 * Thascius Hostilinus: Lancea et Sanctum, Mekhet, Morbus bloodline, Egyptian (e. 246)
 * Victrix: Legio Mortuum, Centurion, Hound of the Camarilla, Gangrel, Pictish (e. 214 CE)
+
+** Eranshahr (Parthia/Persia/Iran)**
+* Akatash, Bambisnan Bambisn of the Ahrimanites, Aka Manah, Daeva, Persian
 
 **Elsewhere**
 * Monachus: Lancea et Sanctum (e. 60 CE)
@@ -70,6 +76,9 @@
 * Titus Severus, Vaticinator of the Cult of Augurs, Nosferatu, Roman, friend of Julia Aurelia, Faith, Gluttonous (B. 281 CE, E. 302 CE)
 * Vergilius Ambustus, Peregrine Collegia, Gangrel, Pictish (B. 284 CE, E. 303 CE)
 * Cornelia Alba, Peregrine Collegia, Mekhet, Egyptian, Fair, Wroth, friends: Sextus Petronius Aquilinus, Vergilius Ambustus, Julia Aurelia, Fortitude, Wroth, (B. 282, E. 301 CE)
+
+** Eranshahr (Parthia/Persia/Iran)**
+* Akatash, Bambisnan Bambisn of the Ahrimanites, Aka Manah, Daeva, Persian
 
 **Elsewhere**
 * Monachus: Lancea et Sanctum (e. 60 CE)
@@ -116,3 +125,6 @@
 * Titus Severus, Vaticinator of the Cult of Augurs, Nosferatu, Roman, friend of Julia Aurelia, Faith, Gluttonous (b. 281 CE, e. 302 CE)
 * Vergilius Ambustus, Peregrine Collegia, Gangrel, Pictish (b. 284 CE, e. 303 CE)
 * Cornelia Alba, Peregrine Collegia, Mekhet, Egyptian, Fair, Wroth, friends: Sextus Petronius Aquilinus, Vergilius Ambustus, Julia Aurelia, Fortitude, Wroth, (b. 282, e. 301 CE)
+
+** Eranshahr (Parthia/Persia/Iran)**
+* Akatash, Bambisnan Bambisn of the Ahrimanites, Aka Manah, Daeva, Persian
