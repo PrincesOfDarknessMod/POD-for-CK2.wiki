@@ -20,6 +20,7 @@
 * Tertia Julia Comitor: Senex, Julii, holding: Baths of Caracalla, Roman, Propinqui (e. 44 BCE)
 * Marcellarius Corbulo: Senex, Julii, Marcellarius bloodline, Roman, Propinqui, Friends: Julia Sabina (e. 81 CE)
 * Flavonius Calvus: Senex, Julii, Roman, Propinqui
+* Marcus Iulius Niger, holding: Aula Niger (where ghouls are created)
 * Julia Sabina: Senex, Julii, Roman, Propinqui, childe of Flavonius Calvus, Friends: Marcellarius Corbulo (e. 189 CE)
 * Victrix: Legio Mortuum, Centurion, Hound of the Camarilla, Gangrel, Pictish (e. 214 CE)
 
