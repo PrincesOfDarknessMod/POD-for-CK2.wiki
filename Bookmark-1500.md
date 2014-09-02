@@ -1,6 +1,8 @@
 ## CONVENTION OF THORNS, TREATY OF TYRE (VTM/CWOD)
 ### 1500.1.1
 
+![Development Screenshot](http://i.imgur.com/i761JAS.jpg)
+
 **old World of Darkness / Vampire: the Masquerade**
 
 1444.4.14: Augustus Giovanni diablerizes Cappadocius
