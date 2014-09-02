@@ -1,6 +1,8 @@
 ## FOUNDATION OF THE LANCEA SANCTUM  (VTR/WOD)
 ### 232.3.20
 
+![Development Screenshot](http://i.imgur.com/Je7uR9w.jpg)
+
 [World Map 200 CE](http://worldhistorymaps.info/images/East-Hem_200ad.jpg)
 
 [Senatorial and Imperial Provinces of Rome 117 CE](http://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/RomanEmpire_117.svg/1280px-RomanEmpire_117.svg.png)
