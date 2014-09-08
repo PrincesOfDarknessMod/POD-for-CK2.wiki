@@ -101,8 +101,9 @@ Primarily in Spain (Lasombra), Romania & Balkans (Tzimisce)
 * Julian Sanders, 7th Gen Brujah antitribu (b. 1455 e. 1485)
 * Mateusz Grybowsky, 6th Gen Nosferatu antitribu (b. 1362? e. 1397)
 * Lord Theron, 6th Gen Malkavian antitribu (b. 1455 e. 1490)
-* Lady Veradis, 6th Gen Assamite antitribu (b. 1404? e. 1439)
-* Lord Alexandre, 6th Gen Lasombra (b. 1297? e. 1350)
+* Lady [Veradis](http://whitewolf.wikia.com/wiki/Veradis), 6th Gen Assamite antitribu (b. 1404? e. 1439)
+* Lord [Alexandre](http://whitewolf.wikia.com/wiki/Path_of_Power_and_the_Inner_Voice), 6th Gen Lasombra (b. 1297? e. 1350)
+* [Juan Carlos](http://whitewolf.wikia.com/wiki/Juan_Carlos)
 
 **Other interesting kindred**
 * Eleanor de Valois, (Brujah)
@@ -137,7 +138,6 @@ Primarily in Spain (Lasombra), Romania & Balkans (Tzimisce)
 * [Tegyrius](http://whitewolf.wikia.com/wiki/Tegyrius), (Assamite)
 * [Thetmes](http://whitewolf.wikia.com/wiki/Thetmes), (Assamite)
 * [Izhim wafi adb'Azrael ur-Baal](http://whitewolf.wikia.com/wiki/Izhim_ur-Baal), (Assamite antitribu)
-* [Veradis](http://whitewolf.wikia.com/wiki/Veradis), (Assamite antitribu)
 
 **[Ashirra](http://whitewolf.wikia.com/wiki/Ashirra)**
 * [Suleiman ibn Abdullah](http://whitewolf.wikia.com/wiki/Suleiman_ibn_Abdullah), Mullah of the Ashirra, 7th Generation Lasombra, in Medina (e. 299)
