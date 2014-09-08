@@ -87,8 +87,9 @@ The Inner Circle
 * [Durga Syn](http://whitewolf.wikia.com/wiki/Durga_Syn), (Ravnos)
 * [Myca Vykos](http://whitewolf.wikia.com/wiki/Sascha_Vykos), (Tzimisce)
 * [Maltheas](http://whitewolf.wikia.com/wiki/Maltheas), (Ventrue), Monitor of the [Inconnu](http://whitewolf.wikia.com/wiki/Inconnu)
-* Karif al Numair, (Assamite antitribu)
+* [Karif al-Numair](http://whitewolf.wikia.com/wiki/Karif_al-Numair), (Assamite antitribu)
 * Archbishop [Giangaleazzo](http://whitewolf.wikia.com/wiki/Giangaleazzo) of Milan, (Lasombra)
+* [Antara ibn Shaddad ibn Amr](http://whitewolf.wikia.com/wiki/Antara), (Assamite)
 
 **The [Great Prank](http://whitewolf.wikia.com/wiki/Great_Prank)**
 * [Addemar](http://whitewolf.wikia.com/wiki/Addemar), (Malkavian)
@@ -111,8 +112,33 @@ Primarily in Spain (Lasombra), Romania & Balkans (Tzimisce) and Scandinavia (var
 **Other interesting kindred**
 * [Etrius](http://whitewolf.wikia.com/wiki/Etrius), (Tremere), who influenced the 1486 Blood Hunt against the Assamites. 
 * [Montano](http://whitewolf.wikia.com/wiki/Montano), (Lasombra antitribu)
+* Cardinal [Ambrosio Luis Monçada](http://whitewolf.wikia.com/wiki/Ambrosio_Luis_Mon%C3%A7ada) of Madrid, (Lasombra)
+* [Lucita de Aragon](http://whitewolf.wikia.com/wiki/Lucita_de_Aragon), (Lasombra antitribu)
 * [Claudius Giovanni](http://whitewolf.wikia.com/wiki/Claudius_Giovanni), (Giovanni)
+* [Ambrogino Giovanni](http://whitewolf.wikia.com/wiki/Ambrogino_Giovanni), (Giovanni)
+* [Ignazio Giovanni](http://whitewolf.wikia.com/wiki/Ignazio_Giovanni), (Giovanni)
+* [Justus Giovanni](http://whitewolf.wikia.com/wiki/Justus_Giovanni), (Giovanni)
+* [Pietro Giovanni](http://whitewolf.wikia.com/wiki/Pietro_Giovanni), (Giovanni)
+* [Lucretia Giovanni](http://whitewolf.wikia.com/wiki/Lucretia_Giovanni), (Giovanni)
+* [Mario Giovanni](http://whitewolf.wikia.com/wiki/Mario_Giovanni), (Giovanni)
 * [Gratiano de Veronese](http://whitewolf.wikia.com/wiki/Gratiano), (Lasombra)
+* [Gustav Breidenstein](http://whitewolf.wikia.com/wiki/Gustav_Breidenstein), (Ventrue)
+* [Wilhelm Waldburg](http://whitewolf.wikia.com/wiki/Wilhelm_Waldburg), (Ventrue)
+* [Karl Schrekt](http://whitewolf.wikia.com/wiki/Karl_Schrekt), (Tremere)
+* [François Villon](http://whitewolf.wikia.com/wiki/Fran%C3%A7ois_Villon), (Toreador)
+* [Violetta](http://whitewolf.wikia.com/wiki/Violetta), (Toreador)
+* [Jamal](http://whitewolf.wikia.com/wiki/Jamal), (Assamite), [The Eldest](http://whitewolf.wikia.com/wiki/Eldest_(Assamite)) in 1497
+* [Abdalkutba](http://whitewolf.wikia.com/wiki/Abdalkutba), (Assamite), Inconnu
+* [Al-Ashrad](http://whitewolf.wikia.com/wiki/Al-Ashrad), (Assamite)
+* [Dastur Anosh](http://whitewolf.wikia.com/wiki/Dastur_Anosh), (Assamite antitribu)
+* [Bistakh](http://whitewolf.wikia.com/wiki/Bistakh) of Damascus, (Assamite)
+* [Gabriel Chavez](http://whitewolf.wikia.com/wiki/Gabriel_Chavez), (Assamite)
+* [Tariq the Silent](http://whitewolf.wikia.com/wiki/Tariq,_the_Silent), (Assamite)
+* [Djuhah](http://whitewolf.wikia.com/wiki/Djuhah), (Assamite antitribu)
+* [Tegyrius](http://whitewolf.wikia.com/wiki/Tegyrius), (Assamite)
+* [Thetmes](http://whitewolf.wikia.com/wiki/Thetmes), (Assamite)
+* [Izhim wafi adb'Azrael ur-Baal](http://whitewolf.wikia.com/wiki/Izhim_ur-Baal), (Assamite antitribu)
+* [Veradis](http://whitewolf.wikia.com/wiki/Veradis), (Assamite antitribu)
 
 **[Ashirra](http://whitewolf.wikia.com/wiki/Ashirra)**
 * [Suleiman ibn Abdullah](http://whitewolf.wikia.com/wiki/Suleiman_ibn_Abdullah), Mullah of the Ashirra, 7th Generation Lasombra, in Medina (e. 299)
