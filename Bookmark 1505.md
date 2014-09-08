@@ -28,6 +28,7 @@
 1504: Justicars appointed.
 
 1528: [Promise of 1528](http://whitewolf.wikia.com/wiki/Promise_of_1528).
+
 [World Map 1500 CE](http://worldhistorymaps.info/images/East-Hem_1500ad.jpg)
 
 [European Map 1500 CE](http://history-world.org/e1500.jpg)
