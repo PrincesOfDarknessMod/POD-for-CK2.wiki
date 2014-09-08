@@ -78,20 +78,16 @@ The Inner Circle
 * Holtz (Tremere)
 * Democritus (Ventrue)
 
-**Other Cainites at the Convention**
-* Eleanor de Valois, (Brujah)
-* Father Samuel, (Toreador)
-* [Patricia of Bollingbroke](http://whitewolf.wikia.com/wiki/Tyler), (Brujah antitribu)
+**The [Great Prank](http://whitewolf.wikia.com/wiki/Great_Prank)**
 * [Unmada](http://whitewolf.wikia.com/wiki/Unmada), (Malkavian)
-* [Vasantasena](http://whitewolf.wikia.com/wiki/Vasantasena), (Malkavian)
-* [Durga Syn](http://whitewolf.wikia.com/wiki/Durga_Syn), (Ravnos)
-* [Myca Vykos](http://whitewolf.wikia.com/wiki/Sascha_Vykos), (Tzimisce)
-* [Maltheas](http://whitewolf.wikia.com/wiki/Maltheas), (Ventrue), Monitor of the [Inconnu](http://whitewolf.wikia.com/wiki/Inconnu)
-* [Karif al-Numair](http://whitewolf.wikia.com/wiki/Karif_al-Numair), (Assamite antitribu)
-* Archbishop [Giangaleazzo](http://whitewolf.wikia.com/wiki/Giangaleazzo) of Milan, (Lasombra)
-* [Antara ibn Shaddad ibn Amr](http://whitewolf.wikia.com/wiki/Antara), (Assamite)
+* [Addemar](http://whitewolf.wikia.com/wiki/Addemar), (Malkavian)
+* the [Black Hag](http://whitewolf.wikia.com/wiki/Black_Hag), (Malkavian)
+* [Brude](http://whitewolf.wikia.com/wiki/Brude), (Malkavian)
+* the [Dionysian](http://whitewolf.wikia.com/wiki/Dionysian), (Malkavian)
+* [Tryphosa](http://whitewolf.wikia.com/wiki/Tryphosa), (Malkavian)
 
 **The [Great Prank](http://whitewolf.wikia.com/wiki/Great_Prank)**
+* [Unmada](http://whitewolf.wikia.com/wiki/Unmada), (Malkavian)
 * [Addemar](http://whitewolf.wikia.com/wiki/Addemar), (Malkavian)
 * the [Black Hag](http://whitewolf.wikia.com/wiki/Black_Hag), (Malkavian)
 * [Brude](http://whitewolf.wikia.com/wiki/Brude), (Malkavian)
@@ -100,7 +96,14 @@ The Inner Circle
 
 **Sabbat**
 Primarily in Spain (Lasombra), Romania & Balkans (Tzimisce) and Scandinavia (various antitribu)
-* Gratiano de Veronese, Lasombra
+* Cardinal [Ambrosio Luis Monçada](http://whitewolf.wikia.com/wiki/Ambrosio_Luis_Mon%C3%A7ada) of Madrid, (Lasombra)
+* [Myca Vykos](http://whitewolf.wikia.com/wiki/Sascha_Vykos), (Tzimisce)
+* [Vasantasena](http://whitewolf.wikia.com/wiki/Vasantasena), (Malkavian antitribu)
+* Archbishop [Giangaleazzo](http://whitewolf.wikia.com/wiki/Giangaleazzo) of Milan, (Lasombra)
+* [Gratiano de Veronese](http://whitewolf.wikia.com/wiki/Gratiano), (Lasombra)
+* [Karif al-Numair](http://whitewolf.wikia.com/wiki/Karif_al-Numair), (Assamite antitribu)
+* [Dastur Anosh](http://whitewolf.wikia.com/wiki/Dastur_Anosh), (Assamite antitribu)
+* [Djuhah](http://whitewolf.wikia.com/wiki/Djuhah), (Assamite antitribu)
 * Lady Vadislava, 6th Gen Tzimisce (b. 1430? e. 1460)
 * Haakon Mortensen, 7th Gen Gangrel (b. 1350? e. 1385)
 * Julian Sanders, 7th Gen Brujah antitribu (b. 1455 e. 1485)
@@ -110,10 +113,20 @@ Primarily in Spain (Lasombra), Romania & Balkans (Tzimisce) and Scandinavia (var
 * Lord Alexandre, 6th Gen Lasombra (b. 1297? e. 1350)
 
 **Other interesting kindred**
-* [Etrius](http://whitewolf.wikia.com/wiki/Etrius), (Tremere), who influenced the 1486 Blood Hunt against the Assamites. 
+* Eleanor de Valois, (Brujah)
+* [Patricia of Bollingbroke](http://whitewolf.wikia.com/wiki/Tyler), (Brujah antitribu)
 * [Montano](http://whitewolf.wikia.com/wiki/Montano), (Lasombra antitribu)
-* Cardinal [Ambrosio Luis Monçada](http://whitewolf.wikia.com/wiki/Ambrosio_Luis_Mon%C3%A7ada) of Madrid, (Lasombra)
 * [Lucita de Aragon](http://whitewolf.wikia.com/wiki/Lucita_de_Aragon), (Lasombra antitribu)
+* [Durga Syn](http://whitewolf.wikia.com/wiki/Durga_Syn), (Ravnos)
+* Father Samuel, (Toreador)
+* [François Villon](http://whitewolf.wikia.com/wiki/Fran%C3%A7ois_Villon), (Toreador)
+* [Violetta](http://whitewolf.wikia.com/wiki/Violetta), (Toreador)
+* [Etrius](http://whitewolf.wikia.com/wiki/Etrius), (Tremere), who influenced the 1486 Blood Hunt against the Assamites. 
+* [Karl Schrekt](http://whitewolf.wikia.com/wiki/Karl_Schrekt), (Tremere)
+* [Gustav Breidenstein](http://whitewolf.wikia.com/wiki/Gustav_Breidenstein), (Ventrue)
+* [Wilhelm Waldburg](http://whitewolf.wikia.com/wiki/Wilhelm_Waldburg), (Ventrue)
+
+**Giovanni**
 * [Claudius Giovanni](http://whitewolf.wikia.com/wiki/Claudius_Giovanni), (Giovanni)
 * [Ambrogino Giovanni](http://whitewolf.wikia.com/wiki/Ambrogino_Giovanni), (Giovanni)
 * [Ignazio Giovanni](http://whitewolf.wikia.com/wiki/Ignazio_Giovanni), (Giovanni)
@@ -121,20 +134,14 @@ Primarily in Spain (Lasombra), Romania & Balkans (Tzimisce) and Scandinavia (var
 * [Pietro Giovanni](http://whitewolf.wikia.com/wiki/Pietro_Giovanni), (Giovanni)
 * [Lucretia Giovanni](http://whitewolf.wikia.com/wiki/Lucretia_Giovanni), (Giovanni)
 * [Mario Giovanni](http://whitewolf.wikia.com/wiki/Mario_Giovanni), (Giovanni)
-* [Gratiano de Veronese](http://whitewolf.wikia.com/wiki/Gratiano), (Lasombra)
-* [Gustav Breidenstein](http://whitewolf.wikia.com/wiki/Gustav_Breidenstein), (Ventrue)
-* [Wilhelm Waldburg](http://whitewolf.wikia.com/wiki/Wilhelm_Waldburg), (Ventrue)
-* [Karl Schrekt](http://whitewolf.wikia.com/wiki/Karl_Schrekt), (Tremere)
-* [François Villon](http://whitewolf.wikia.com/wiki/Fran%C3%A7ois_Villon), (Toreador)
-* [Violetta](http://whitewolf.wikia.com/wiki/Violetta), (Toreador)
+
+**Assamites**
 * [Jamal](http://whitewolf.wikia.com/wiki/Jamal), (Assamite), [The Eldest](http://whitewolf.wikia.com/wiki/Eldest_(Assamite)) in 1497
-* [Abdalkutba](http://whitewolf.wikia.com/wiki/Abdalkutba), (Assamite), Inconnu
+* [Antara ibn Shaddad ibn Amr](http://whitewolf.wikia.com/wiki/Antara), (Assamite)
 * [Al-Ashrad](http://whitewolf.wikia.com/wiki/Al-Ashrad), (Assamite)
-* [Dastur Anosh](http://whitewolf.wikia.com/wiki/Dastur_Anosh), (Assamite antitribu)
 * [Bistakh](http://whitewolf.wikia.com/wiki/Bistakh) of Damascus, (Assamite)
 * [Gabriel Chavez](http://whitewolf.wikia.com/wiki/Gabriel_Chavez), (Assamite)
 * [Tariq the Silent](http://whitewolf.wikia.com/wiki/Tariq,_the_Silent), (Assamite)
-* [Djuhah](http://whitewolf.wikia.com/wiki/Djuhah), (Assamite antitribu)
 * [Tegyrius](http://whitewolf.wikia.com/wiki/Tegyrius), (Assamite)
 * [Thetmes](http://whitewolf.wikia.com/wiki/Thetmes), (Assamite)
 * [Izhim wafi adb'Azrael ur-Baal](http://whitewolf.wikia.com/wiki/Izhim_ur-Baal), (Assamite antitribu)
@@ -163,6 +170,10 @@ Primarily in Spain (Lasombra), Romania & Balkans (Tzimisce) and Scandinavia (var
 * Oslo, Norway, [Hall of Jormungandr](http://whitewolf.wikia.com/wiki/Hall_of_Jormungandr)
 * Constantinople, [Children of Judas](http://whitewolf.wikia.com/wiki/Children_of_Judas_(VTM))
 * Europe, [Church of the Black Magdalene](http://whitewolf.wikia.com/wiki/Church_of_the_Black_Magdalene) 
+
+**[Inconnu](http://whitewolf.wikia.com/wiki/Inconnu)**
+* [Maltheas](http://whitewolf.wikia.com/wiki/Maltheas), (Ventrue), Monitor of the Inconnu
+* [Abdalkutba](http://whitewolf.wikia.com/wiki/Abdalkutba), (Assamite), Inconnu
 
 **Mayaparisataya (Path of Paradox)**
 * Ravnos of India
