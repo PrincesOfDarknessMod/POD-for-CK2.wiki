@@ -25,7 +25,7 @@
 
 1497: The Gargoyle Revolt: Gargoyles flock to Paris.
 
-1504: Justicars appointed.
+1504: [Justicars](http://whitewolf.wikia.com/wiki/Justicar) appointed.
 
 1528: [Promise of 1528](http://whitewolf.wikia.com/wiki/Promise_of_1528).
 
@@ -52,9 +52,9 @@
 * Bruges 40K Flemish Flanders
 
 
-**The Founders of the Camarilla**
+**The [Founders](http://whitewolf.wikia.com/wiki/Founders_(VTM)) of the Camarilla**
 
-The Inner Circle
+[The Inner Circle](http://whitewolf.wikia.com/wiki/Inner_Circle_(Camarilla))
 * [Adana de Sforza](http://whitewolf.wikia.com/wiki/Adana_de_Sforza) (Brujah)
 * [Milov Petrenkov](http://whitewolf.wikia.com/wiki/Milov_Petrenkov) (Gangrel)
 * [Camilla Banes](http://whitewolf.wikia.com/wiki/Camilla_Banes) (Malkavian)
@@ -69,7 +69,7 @@ The Inner Circle
 * [Federico DiPadua](http://whitewolf.wikia.com/wiki/Federico_DiPadua) (Nosferatu)
 * [Lilika Kairos](http://whitewolf.wikia.com/wiki/Lilika_Kairos) (Brujah)
 
-**The First Justicars**
+**The First [Justicars](http://whitewolf.wikia.com/wiki/Justicar)**
 * Targin (Brujah)
 * Griga (Gangrel)
 * Lethe (Malkavian)
@@ -95,7 +95,8 @@ The Inner Circle
 * [Tryphosa](http://whitewolf.wikia.com/wiki/Tryphosa), (Malkavian)
 
 **Sabbat**
-Primarily in Spain (Lasombra), Romania & Balkans (Tzimisce) and Scandinavia (various antitribu)
+
+Primarily in Spain (Lasombra), Romania & Balkans (Tzimisce)
 * Cardinal [Ambrosio Luis Monçada](http://whitewolf.wikia.com/wiki/Ambrosio_Luis_Mon%C3%A7ada) of Madrid, (Lasombra)
 * [Myca Vykos](http://whitewolf.wikia.com/wiki/Sascha_Vykos), (Tzimisce)
 * [Vasantasena](http://whitewolf.wikia.com/wiki/Vasantasena), (Malkavian antitribu)
