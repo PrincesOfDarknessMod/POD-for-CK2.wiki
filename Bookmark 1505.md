@@ -51,7 +51,6 @@
 * Seville 60K Spanish
 * Bruges 40K Flemish Flanders
 
-
 **The [Founders](http://whitewolf.wikia.com/wiki/Founders_(VTM)) of the Camarilla**
 
 [The Inner Circle](http://whitewolf.wikia.com/wiki/Inner_Circle_(Camarilla))
@@ -77,14 +76,6 @@
 * Lenore Braundice (Toreador)
 * Holtz (Tremere)
 * Democritus (Ventrue)
-
-**The [Great Prank](http://whitewolf.wikia.com/wiki/Great_Prank)**
-* [Unmada](http://whitewolf.wikia.com/wiki/Unmada), (Malkavian)
-* [Addemar](http://whitewolf.wikia.com/wiki/Addemar), (Malkavian)
-* the [Black Hag](http://whitewolf.wikia.com/wiki/Black_Hag), (Malkavian)
-* [Brude](http://whitewolf.wikia.com/wiki/Brude), (Malkavian)
-* the [Dionysian](http://whitewolf.wikia.com/wiki/Dionysian), (Malkavian)
-* [Tryphosa](http://whitewolf.wikia.com/wiki/Tryphosa), (Malkavian)
 
 **The [Great Prank](http://whitewolf.wikia.com/wiki/Great_Prank)**
 * [Unmada](http://whitewolf.wikia.com/wiki/Unmada), (Malkavian)
