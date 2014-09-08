@@ -9,15 +9,17 @@
 
 1450: The Toreador Rafeal de Corazon makes his famous speech which leads to the Camarilla and the Masquerade.
 
-1486: Camarilla officially founded.  The Camarilla declare a bloodhunt against the clan Assamite. 
+1486: [Camarilla](http://whitewolf.wikia.com/wiki/Camarilla_(VTM)) officially founded.  The Camarilla declare a bloodhunt against the clan Assamite. 
 
-1493: The 'End' of the first Anarch revolution. 
+1493: The 'End' of the first [Anarch Revolt](http://whitewolf.wikia.com/wiki/Anarch_Revolt). 
 
-1493.10.23: The signing of the Convention of Thorns.
+1493.10.23: The signing of the [Convention of Thorns](http://whitewolf.wikia.com/wiki/Convention_of_Thorns).
 
-1493: The signing of the original Code of Milan.
+1493: [The Great Prank](http://whitewolf.wikia.com/wiki/Great_Prank)
 
-1496: The signing of the Treaty of Tyre, Assamites vs Camarilla. 
+1493: The original [Code of Milan](http://whitewolf.wikia.com/wiki/Code_of_Milan). Foundation of the [Sabbat](http://whitewolf.wikia.com/wiki/Sabbat).
+
+1496: The [Treaty of Tyre](http://whitewolf.wikia.com/wiki/Treaty_of_Tyre), End of the Camarilla bloodhunt against the Assamites. 
 
 1496: Most Assamites accept the 'Tremere' curse, creating two sections of the clan, the 'cursed' and the 'unconquered'.
 
@@ -25,6 +27,7 @@
 
 1504: Justicars appointed.
 
+1528: [Promise of 1528](http://whitewolf.wikia.com/wiki/Promise_of_1528).
 [World Map 1500 CE](http://worldhistorymaps.info/images/East-Hem_1500ad.jpg)
 
 [European Map 1500 CE](http://history-world.org/e1500.jpg)
@@ -78,14 +81,20 @@ The Inner Circle
 * Eleanor de Valois, (Brujah)
 * Father Samuel, (Toreador)
 * [Patricia of Bollingbroke](http://whitewolf.wikia.com/wiki/Tyler), (Brujah antitribu)
-* Unmada, (Malkavian)
-* Durga Syn, (Ravnos)
-* Myca Vykos, (Tzimisce)
-* Maltheas, (Ventrue)
+* [Unmada](http://whitewolf.wikia.com/wiki/Unmada), (Malkavian)
+* [Vasantasena](http://whitewolf.wikia.com/wiki/Vasantasena), (Malkavian)
+* [Durga Syn](http://whitewolf.wikia.com/wiki/Durga_Syn), (Ravnos)
+* [Myca Vykos](http://whitewolf.wikia.com/wiki/Sascha_Vykos), (Tzimisce)
+* [Maltheas](http://whitewolf.wikia.com/wiki/Maltheas), (Ventrue), Monitor of the [Inconnu](http://whitewolf.wikia.com/wiki/Inconnu)
 * Karif al Numair, (Assamite antitribu)
-* Giangaleazzo, (Lasombra)
+* Archbishop [Giangaleazzo](http://whitewolf.wikia.com/wiki/Giangaleazzo) of Milan, (Lasombra)
 
-The following were not at the Convention of Thorns:
+**The [Great Prank](http://whitewolf.wikia.com/wiki/Great_Prank)**
+* [Addemar](http://whitewolf.wikia.com/wiki/Addemar), (Malkavian)
+* the [Black Hag](http://whitewolf.wikia.com/wiki/Black_Hag), (Malkavian)
+* [Brude](http://whitewolf.wikia.com/wiki/Brude), (Malkavian)
+* the [Dionysian](http://whitewolf.wikia.com/wiki/Dionysian), (Malkavian)
+* [Tryphosa](http://whitewolf.wikia.com/wiki/Tryphosa), (Malkavian)
 
 **Sabbat**
 Primarily in Spain (Lasombra), Romania & Balkans (Tzimisce) and Scandinavia (various antitribu)
@@ -99,11 +108,12 @@ Primarily in Spain (Lasombra), Romania & Balkans (Tzimisce) and Scandinavia (var
 * Lord Alexandre, 6th Gen Lasombra (b. 1297? e. 1350)
 
 **Other interesting kindred**
-* Etrius, (Tremere), who influenced the 1486 Blood Hunt against the Assamites. 
-* Montano (Lasombra antitribu)
-* Claudius Giovanni
+* [Etrius](http://whitewolf.wikia.com/wiki/Etrius), (Tremere), who influenced the 1486 Blood Hunt against the Assamites. 
+* [Montano](http://whitewolf.wikia.com/wiki/Montano), (Lasombra antitribu)
+* [Claudius Giovanni](http://whitewolf.wikia.com/wiki/Claudius_Giovanni), (Giovanni)
+* [Gratiano de Veronese](http://whitewolf.wikia.com/wiki/Gratiano), (Lasombra)
 
-**Ashirra**
+**[Ashirra](http://whitewolf.wikia.com/wiki/Ashirra)**
 * [Suleiman ibn Abdullah](http://whitewolf.wikia.com/wiki/Suleiman_ibn_Abdullah), Mullah of the Ashirra, 7th Generation Lasombra, in Medina (e. 299)
 * [Mukhtar Bey](http://whitewolf.wikia.com/wiki/Mukhtar_Bey), 7th Generation Caitiff, Prince of Cairo (e. 1354)
 * Banu Haqim (Assamites)
