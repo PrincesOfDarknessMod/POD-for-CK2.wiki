@@ -1,0 +1,131 @@
+## CONVENTION OF THORNS, TREATY OF TYRE (VTM/CWOD)
+### 1500.1.1
+
+![Development Screenshot](http://i.imgur.com/i761JAS.jpg)
+
+**old World of Darkness / Vampire: the Masquerade**
+
+1444.4.14: Augustus Giovanni diablerizes Cappadocius
+
+1450: The Toreador Rafeal de Corazon makes his famous speech which leads to the Camarilla and the Masquerade.
+
+1486: Camarilla officially founded.  The Camarilla declare a bloodhunt against the clan Assamite. 
+
+1493: The 'End' of the first Anarch revolution. 
+
+1493.10.23: The signing of the Convention of Thorns.
+
+1493: The signing of the original Code of Milan.
+
+1496: The signing of the Treaty of Tyre, Assamites vs Camarilla. 
+
+1496: Most Assamites accept the 'Tremere' curse, creating two sections of the clan, the 'cursed' and the 'unconquered'.
+
+1497: The Gargoyle Revolt: Gargoyles flock to Paris.
+
+1504: Justicars appointed.
+
+[World Map 1500 CE](http://worldhistorymaps.info/images/East-Hem_1500ad.jpg)
+
+[European Map 1500 CE](http://history-world.org/e1500.jpg)
+
+**Major Cities**
+* Cairo 400K Egyptian
+* Fes 305K 60K Maghreb
+* Tabriz 250K Persian
+* Istanbul 200K Turkish
+* Paris 185K French
+* Ghent 175K Flemish
+* Granada 165K Spanish
+* Genoa 150K Italian
+* Bursa 130K Turkish Anatolia
+* Samarkand 130K Tajik(Persian)
+* Venice 110K Italian
+* Moscow 100K Russian
+* Milan 80K Italian
+* London 50-100K English
+* Seville 60K Spanish
+* Bruges 40K Flemish Flanders
+
+
+**The Founders of the Camarilla**
+
+The Inner Circle
+* [Adana de Sforza](http://whitewolf.wikia.com/wiki/Adana_de_Sforza) (Brujah)
+* [Milov Petrenkov](http://whitewolf.wikia.com/wiki/Milov_Petrenkov) (Gangrel)
+* [Camilla Banes](http://whitewolf.wikia.com/wiki/Camilla_Banes) (Malkavian)
+* [Josef von Bauren](http://whitewolf.wikia.com/wiki/Josef_von_Bauren) (Nosferatu)
+* [Rafael de Corazon](http://whitewolf.wikia.com/wiki/Rafael_de_Corazon) (Toreador)
+* [Mistress Fanchon](http://whitewolf.wikia.com/wiki/Mistress_Fanchon) (Tremere)
+* [Hardestadt the Younger](http://whitewolf.wikia.com/wiki/Hardestadt_the_Younger) (Ventrue)
+
+**The original Archons**
+* [Gilbert d’Harfleur](http://whitewolf.wikia.com/wiki/Gilbert_d%E2%80%99Harfleur) (Ventrue)
+* [Father Jean-Marc d’Harfleur](http://whitewolf.wikia.com/wiki/Father_Jean-Marc_d%E2%80%99Harfleur) (Toreador)
+* [Federico DiPadua](http://whitewolf.wikia.com/wiki/Federico_DiPadua) (Nosferatu)
+* [Lilika Kairos](http://whitewolf.wikia.com/wiki/Lilika_Kairos) (Brujah)
+
+**The First Justicars**
+* Targin (Brujah)
+* Griga (Gangrel)
+* Lethe (Malkavian)
+* Anachriss (Nosferatu)
+* Lenore Braundice (Toreador)
+* Holtz (Tremere)
+* Democritus (Ventrue)
+
+**Other Cainites at the Convention**
+* Eleanor de Valois, (Brujah)
+* Father Samuel, (Toreador)
+* [Patricia of Bollingbroke](http://whitewolf.wikia.com/wiki/Tyler), (Brujah antitribu)
+* Unmada, (Malkavian)
+* Durga Syn, (Ravnos)
+* Myca Vykos, (Tzimisce)
+* Maltheas, (Ventrue)
+* Karif al Numair, (Assamite antitribu)
+* Giangaleazzo, (Lasombra)
+
+The following were not at the Convention of Thorns:
+
+**Sabbat**
+Primarily in Spain (Lasombra), Romania & Balkans (Tzimisce) and Scandinavia (various antitribu)
+* Gratiano de Veronese, Lasombra
+* Lady Vadislava, 6th Gen Tzimisce (b. 1430? e. 1460)
+* Haakon Mortensen, 7th Gen Gangrel (b. 1350? e. 1385)
+* Julian Sanders, 7th Gen Brujah antitribu (b. 1455 e. 1485)
+* Mateusz Grybowsky, 6th Gen Nosferatu antitribu (b. 1362? e. 1397)
+* Lord Theron, 6th Gen Malkavian antitribu (b. 1455 e. 1490)
+* Lady Veradis, 6th Gen Assamite antitribu (b. 1404? e. 1439)
+* Lord Alexandre, 6th Gen Lasombra (b. 1297? e. 1350)
+
+**Other interesting kindred**
+* Etrius, (Tremere), who influenced the 1486 Blood Hunt against the Assamites. 
+* Montano (Lasombra antitribu)
+* Claudius Giovanni
+
+**Ashirra**
+* [Suleiman ibn Abdullah](http://whitewolf.wikia.com/wiki/Suleiman_ibn_Abdullah), Mullah of the Ashirra, 7th Generation Lasombra, in Medina (e. 299)
+* [Mukhtar Bey](http://whitewolf.wikia.com/wiki/Mukhtar_Bey), 7th Generation Caitiff, Prince of Cairo (e. 1354)
+* Banu Haqim (Assamites)
+* Bay't Majnoon (Malkavian)
+* Bay't Mujrim (Ravnos)
+* Bay't Mushakis (Brujah)
+* Bay't Mutasharid (Nosferatu)
+* el Hijazi (Ventrue)
+* Qabilat al-Khayal (Lasombra)
+* Rayeen al-Fen (Toreador)
+* Wah'Sheen (Gangrel)
+
+**Followers of Set**
+* Italy & Greece, [Cult of Typhon Trismegistus](http://whitewolf.wikia.com/wiki/Cult_of_Typhon_Trismegistus)
+* El Kharga Oasis, Egypt, [Cult of Taweret](http://whitewolf.wikia.com/wiki/Cult_of_Taweret)
+* Egypt, [Cohort of Wepwawet](http://whitewolf.wikia.com/wiki/Cohort_of_Wepwawet)
+* Cairo, Egypt, [House of Eclipse](http://whitewolf.wikia.com/wiki/House_of_Eclipse)
+* Faiyum, Egypt, [Abd'al-Sobek](http://whitewolf.wikia.com/wiki/Abd%27al-Sobek)
+* Oyo, Yoruba, [Children of Damballah](http://whitewolf.wikia.com/wiki/Children_of_Damballah)
+* Oslo, Norway, [Hall of Jormungandr](http://whitewolf.wikia.com/wiki/Hall_of_Jormungandr)
+* Constantinople, [Children of Judas](http://whitewolf.wikia.com/wiki/Children_of_Judas_(VTM))
+* Europe, [Church of the Black Magdalene](http://whitewolf.wikia.com/wiki/Church_of_the_Black_Magdalene) 
+
+**Mayaparisataya (Path of Paradox)**
+* Ravnos of India
