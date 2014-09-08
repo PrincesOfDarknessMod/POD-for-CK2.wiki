@@ -4,7 +4,7 @@
 
 **Classic World of Darkness**
 * [1230 CE War of Princes](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1230)(DAV/VTM/WTA/CWOD)
-* [1505 CE Convention of Thorns](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1500) Treaty of Tyre, Camarilla and the Sabbat (VTM/CWOD)
+* [1505 CE Convention of Thorns](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1505) Treaty of Tyre, Camarilla and the Sabbat (VTM/CWOD)
 
 ***
 
