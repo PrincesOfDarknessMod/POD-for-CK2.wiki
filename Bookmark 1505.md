@@ -1,5 +1,5 @@
 ## CONVENTION OF THORNS, TREATY OF TYRE (VTM/CWOD)
-### 1500.1.1
+### 1505.1.1
 
 ![Development Screenshot](http://i.imgur.com/i761JAS.jpg)
 
