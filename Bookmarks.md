@@ -4,6 +4,7 @@
 
 **Classic World of Darkness**
 * [1230 CE War of Princes](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1230)(DAV/VTM/WTA/CWOD)
+* [1505 CE Convention of Thorns](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1500) Treaty of Tyre, Camarilla and the Sabbat (VTM/CWOD)
 
 ***
 
@@ -47,7 +48,6 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * [1325 CE The Ivory Tower](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1325) Order of Reason forms (MTA/CWOD)
 * [1354 CE Compact of the Guilds](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1096) (WTO/CWOD)
 * [1466 CE Sorcerers Crusade](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1466) (MTA/CWOD)
-* [1500 CE Convention of Thorns](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1500) Treaty of Tyre, Camarilla and the Sabbat (VTM/CWOD)
 * 1530 CE The Interregnum The Sidhe have closed the gates of Arcadia. (CTD/CWOD)
 * [1598 CE Breaking of the Guilds](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1598) Guilds rebel against Charon (WTO/CWOD)
 * [1666 CE Paths of Enlightenment](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1666) (VTM/CWOD)
