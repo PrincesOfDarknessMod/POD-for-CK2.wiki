@@ -70,9 +70,10 @@
 * [Wilhelm Waldburg](http://whitewolf.wikia.com/wiki/Wilhelm_Waldburg), Ventrue
 * Eleanor de Valois, Brujah
 * [Montano](http://whitewolf.wikia.com/wiki/Montano), Lasombra antitribu
-* [Lucita de Aragon](http://whitewolf.wikia.com/wiki/Lucita_de_Aragon), Lasombra antitribu
+* [Lucita de Aragon](http://whitewolf.wikia.com/wiki/Lucita_de_Aragon), Archon, Lasombra antitribu
 * [Violetta](http://whitewolf.wikia.com/wiki/Violetta), Archon, Toreador
 * [Karl Schrekt](http://whitewolf.wikia.com/wiki/Karl_Schrekt), Archon, Tremere
+* [Anatole](http://whitewolf.wikia.com/wiki/Anatole), Malkavian
 
 **Sabbat**
 * Cardinal [Ambrosio Luis Monçada](http://whitewolf.wikia.com/wiki/Ambrosio_Luis_Mon%C3%A7ada) of Madrid, Lasombra
