@@ -67,6 +67,7 @@
 * [François Villon](http://whitewolf.wikia.com/wiki/Fran%C3%A7ois_Villon), Prince of Paris, Toreador
 * [Gustav Breidenstein](http://whitewolf.wikia.com/wiki/Gustav_Breidenstein), Prince of Berlin, Ventrue
 * [Lotharius](http://whitewolf.wikia.com/wiki/Lotharius), Magus Prince of Vienna, Tremere
+* [Karsh](http://whitewolf.wikia.com/wiki/Karsh), [Warlord of the Camarilla](http://whitewolf.wikia.com/wiki/Warlord_of_the_Camarilla), Gangrel
 * [Wilhelm Waldburg](http://whitewolf.wikia.com/wiki/Wilhelm_Waldburg), Ventrue
 * Eleanor de Valois, Brujah
 * [Montano](http://whitewolf.wikia.com/wiki/Montano), Lasombra antitribu
@@ -89,6 +90,8 @@
 * [Ecaterina](http://whitewolf.wikia.com/wiki/Ecaterina) the Wise, Brujah antitribu
 * [Santiago DeSoto](http://whitewolf.wikia.com/wiki/Santiago_DeSoto), Brujah antitribu
 * [Melinda Galbraith](http://whitewolf.wikia.com/wiki/Melinda_Galbraith), Toreador antitribu
+* [Lucretia von Hardtz](http://whitewolf.wikia.com/wiki/Lucretia_von_Hardtz), Ventrue antitribu
+* [Petaniqua](http://whitewolf.wikia.com/wiki/Petaniqua), Malkavian antitribu
 * Lady Vadislava, 6th Gen Tzimisce (b. 1430? e. 1460)
 * Haakon Mortensen, 7th Gen Gangrel (b. 1350? e. 1385)
 * Julian Sanders, 7th Gen Brujah antitribu (b. 1455 e. 1485)
@@ -113,6 +116,7 @@
 * [Ferox](http://whitewolf.wikia.com/wiki/Ferox), The Rock Lord, Gargoyle
 * [Goratrix](http://whitewolf.wikia.com/wiki/Goratrix), Tremere
 * [Rufus](http://whitewolf.wikia.com/wiki/Rufus), Gangrel
+* [Janek Ritka](http://whitewolf.wikia.com/wiki/Janek_Ritka), Voivode of [Kokorin Castle](http://en.wikipedia.org/wiki/Koko%C5%99%C3%ADn_Castle) Old Clan Tzimisce
 
 **Giovanni**
 * [Claudius Giovanni](http://whitewolf.wikia.com/wiki/Claudius_Giovanni), Giovanni
