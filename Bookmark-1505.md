@@ -9,7 +9,7 @@
 * [The Pact of Nikanuuranu](http://whitewolf.wikia.com/wiki/Nikanuuranu)
 * 1450: The Toreador Rafeal de Corazon makes his famous speech which leads to the Camarilla and the Masquerade.
 * 1486: [Camarilla](http://whitewolf.wikia.com/wiki/Camarilla_(VTM)) officially founded.  The Camarilla declare a bloodhunt against the clan Assamite. 
-* 1489: [Montmartre Pact](http://whitewolf.wikia.com/wiki/Montmartre_Pact) creates peace for the Tremere with the Gangrel and Nosferatu; in exchange for destruction of the gargoyle creation rite and release of all gargoyles.
+* 1489: [Montmartre Pact](http://whitewolf.wikia.com/wiki/Montmartre_Pact) creates peace for the Tremere with the Gangrel and Nosferatu; in exchange for destruction of the [gargoyle creation rite](http://whitewolf.wikia.com/wiki/Gargoyle_Creation_Ritual) and release of all gargoyles.
 * 1493: The 'End' of the first [Anarch Revolt](http://whitewolf.wikia.com/wiki/Anarch_Revolt). 
 * 1493.10.23: The signing of the [Convention of Thorns](http://whitewolf.wikia.com/wiki/Convention_of_Thorns).
 * 1493: [The Great Prank](http://whitewolf.wikia.com/wiki/Great_Prank)
@@ -17,6 +17,7 @@
 * 1495: The embrace of [Dracula](http://whitewolf.wikia.com/wiki/Vlad_Tepes_(VTM)).
 * 1496: The [Treaty of Tyre](http://whitewolf.wikia.com/wiki/Treaty_of_Tyre), End of the Camarilla bloodhunt against the Assamites. 
 * 1496: Most Assamites accept the 'Tremere' curse, creating two sections of the clan, the 'cursed' and the 'unconquered'.
+* 1497: The [Gargoyle Revolt](http://whitewolf.wikia.com/wiki/Gargoyle_Revolt).
 * 1504: [Justicars](http://whitewolf.wikia.com/wiki/Justicar) appointed.
 * 1528: [Promise of 1528](http://whitewolf.wikia.com/wiki/Promise_of_1528).
 
@@ -53,6 +54,13 @@
 * [Brude](http://whitewolf.wikia.com/wiki/Brude), (Malkavian)
 * the [Dionysian](http://whitewolf.wikia.com/wiki/Dionysian), (Malkavian)
 * [Tryphosa](http://whitewolf.wikia.com/wiki/Tryphosa), (Malkavian)
+
+**The Tremere [Inner Council of Seven](http://whitewolf.wikia.com/wiki/Council_of_Seven)**
+* [Etrius](http://whitewolf.wikia.com/wiki/Etrius), Tremere, who influenced the 1486 Blood Hunt against the Assamites. 
+* [Meerlinda](http://whitewolf.wikia.com/wiki/Meerlinda), Tremere
+* [Abetorius](http://whitewolf.wikia.com/wiki/Abetorius), Tremere
+* [Grimgroth](http://whitewolf.wikia.com/wiki/Grimgroth), Tremere
+* [Elaine de Calinot](http://whitewolf.wikia.com/wiki/Elaine_de_Calinot), Tremere
 
 **Sabbat**
 * Cardinal [Ambrosio Luis Monçada](http://whitewolf.wikia.com/wiki/Ambrosio_Luis_Mon%C3%A7ada) of Madrid, Lasombra
@@ -93,10 +101,11 @@
 * Father Samuel, Toreador
 * [François Villon](http://whitewolf.wikia.com/wiki/Fran%C3%A7ois_Villon), Toreador
 * [Violetta](http://whitewolf.wikia.com/wiki/Violetta), Toreador
-* [Etrius](http://whitewolf.wikia.com/wiki/Etrius), Tremere, who influenced the 1486 Blood Hunt against the Assamites. 
 * [Karl Schrekt](http://whitewolf.wikia.com/wiki/Karl_Schrekt), Tremere
 * [Gustav Breidenstein](http://whitewolf.wikia.com/wiki/Gustav_Breidenstein), Ventrue
 * [Wilhelm Waldburg](http://whitewolf.wikia.com/wiki/Wilhelm_Waldburg), Ventrue
+* [Ferox](http://whitewolf.wikia.com/wiki/Ferox), The Rock Lord, Gargoyle
+* [Goratrix](http://whitewolf.wikia.com/wiki/Goratrix), Tremere
 
 **Giovanni**
 * [Claudius Giovanni](http://whitewolf.wikia.com/wiki/Claudius_Giovanni), Giovanni
@@ -159,7 +168,6 @@
 * Anastazi, Old Clan Tzimisce 
 * [Cretheus](http://whitewolf.wikia.com/wiki/Cretheus), Ventrue 
 * [Hilderic](http://whitewolf.wikia.com/wiki/Hilderic), Ventrue 
-
 
 **Mayaparisataya (Path of Paradox)**
 * Ravnos of India
