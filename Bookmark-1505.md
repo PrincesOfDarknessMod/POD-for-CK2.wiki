@@ -66,6 +66,7 @@
 * Lord [Mithras](http://whitewolf.wikia.com/wiki/Mithras;), Baronies of Avalon, Saxon, Ventrue, Circle of the Crone
 * [François Villon](http://whitewolf.wikia.com/wiki/Fran%C3%A7ois_Villon), Prince of Paris, Toreador
 * [Gustav Breidenstein](http://whitewolf.wikia.com/wiki/Gustav_Breidenstein), Prince of Berlin, Ventrue
+* [Lotharius](http://whitewolf.wikia.com/wiki/Lotharius), Magus Prince of Vienna, Tremere
 * [Wilhelm Waldburg](http://whitewolf.wikia.com/wiki/Wilhelm_Waldburg), Ventrue
 * Eleanor de Valois, Brujah
 * [Montano](http://whitewolf.wikia.com/wiki/Montano), Lasombra antitribu
