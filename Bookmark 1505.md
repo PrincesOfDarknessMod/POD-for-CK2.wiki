@@ -71,7 +71,7 @@
 * Eleanor de Valois, Brujah
 * [Montano](http://whitewolf.wikia.com/wiki/Montano), Lasombra antitribu
 * [Lucita de Aragon](http://whitewolf.wikia.com/wiki/Lucita_de_Aragon), Lasombra antitribu
-* [Violetta](http://whitewolf.wikia.com/wiki/Violetta), Toreador
+* [Violetta](http://whitewolf.wikia.com/wiki/Violetta), Archon, Toreador
 * [Karl Schrekt](http://whitewolf.wikia.com/wiki/Karl_Schrekt), Archon, Tremere
 
 **Sabbat**
