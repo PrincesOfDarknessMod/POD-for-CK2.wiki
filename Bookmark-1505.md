@@ -12,6 +12,7 @@
 * 1493.10.23: The signing of the [Convention of Thorns](http://whitewolf.wikia.com/wiki/Convention_of_Thorns).
 * 1493: [The Great Prank](http://whitewolf.wikia.com/wiki/Great_Prank)
 * 1493: The original [Code of Milan](http://whitewolf.wikia.com/wiki/Code_of_Milan). Foundation of the [Sabbat](http://whitewolf.wikia.com/wiki/Sabbat).
+* 1495: The embrace of [Dracula](http://whitewolf.wikia.com/wiki/Vlad_Tepes_(VTM)).
 * 1496: The [Treaty of Tyre](http://whitewolf.wikia.com/wiki/Treaty_of_Tyre), End of the Camarilla bloodhunt against the Assamites. 
 * 1496: Most Assamites accept the 'Tremere' curse, creating two sections of the clan, the 'cursed' and the 'unconquered'.
 * 1497: The Gargoyle Revolt: Gargoyles flock to Paris.
@@ -20,7 +21,7 @@
 
 **The [Founders](http://whitewolf.wikia.com/wiki/Founders_(VTM)) of the Camarilla**
 
-[The Inner Circle](http://whitewolf.wikia.com/wiki/Inner_Circle_(Camarilla))
+**[The Inner Circle](http://whitewolf.wikia.com/wiki/Inner_Circle_(Camarilla))**
 * [Adana de Sforza](http://whitewolf.wikia.com/wiki/Adana_de_Sforza) (Brujah)
 * [Milov Petrenkov](http://whitewolf.wikia.com/wiki/Milov_Petrenkov) (Gangrel)
 * [Camilla Banes](http://whitewolf.wikia.com/wiki/Camilla_Banes) (Malkavian)
@@ -53,12 +54,12 @@
 * [Tryphosa](http://whitewolf.wikia.com/wiki/Tryphosa), (Malkavian)
 
 **Sabbat**
-
-Primarily in Spain (Lasombra), Romania & Balkans (Tzimisce)
 * Cardinal [Ambrosio Luis Monçada](http://whitewolf.wikia.com/wiki/Ambrosio_Luis_Mon%C3%A7ada) of Madrid, Lasombra
 * [Myca Vykos](http://whitewolf.wikia.com/wiki/Sascha_Vykos), Priscus, Tzimisce
 * [Velya](http://whitewolf.wikia.com/wiki/Velya) "The Flayer", Cardinal of  Land Beyond the Forest, Tzimisce
 * [Radu Bistri](http://whitewolf.wikia.com/wiki/Radu_Bistri), Tzimisce
+* [Lambach Ruthven](http://whitewolf.wikia.com/wiki/Lambach), Tzimisce
+* [Vlad Tepes](http://whitewolf.wikia.com/wiki/Vlad_Tepes_(VTM)), Tzimisce
 * [Vasantasena](http://whitewolf.wikia.com/wiki/Vasantasena), Malkavian antitribu
 * Archbishop [Giangaleazzo](http://whitewolf.wikia.com/wiki/Giangaleazzo) of Milan, Lasombra
 * [Gratiano de Veronese](http://whitewolf.wikia.com/wiki/Gratiano), Lasombra
@@ -140,8 +141,24 @@ Primarily in Spain (Lasombra), Romania & Balkans (Tzimisce)
 * Europe, [Church of the Black Magdalene](http://whitewolf.wikia.com/wiki/Church_of_the_Black_Magdalene) 
 
 **[Inconnu](http://whitewolf.wikia.com/wiki/Inconnu)**
+
+* [Guillame](http://whitewolf.wikia.com/wiki/Inconnu), Prince of Switzerland, Brujah
 * [Maltheas](http://whitewolf.wikia.com/wiki/Maltheas), (Ventrue), Monitor of the Inconnu
-* [Abdalkutba](http://whitewolf.wikia.com/wiki/Abdalkutba), (Assamite), Inconnu
+
+[The Pact of Nikanuuranu](http://whitewolf.wikia.com/wiki/Nikanuuranu)
+* [Danika Ruthven](http://whitewolf.wikia.com/wiki/Danika_Ruthven), Old Clan Tzimisce, Host of [Hunedoara Castle](http://whitewolf.wikia.com/wiki/Lair_of_the_Hidden)
+* [Abdalkutba](http://whitewolf.wikia.com/wiki/Abdalkutba), Assamite
+* Eshmunamash, Brujah 
+* Drenis, Cappadocian 
+* [Pentweret](http://whitewolf.wikia.com/wiki/Pentweret), Follower of Set
+* Zamra Matoub, Lasombra antitribu
+* Demetrius, Malkavian 
+* Bufo, Nosferatu
+* [Mahtiel](http://whitewolf.wikia.com/wiki/Mahtiel), Salubri 
+* Anastazi, Old Clan Tzimisce 
+* [Cretheus](http://whitewolf.wikia.com/wiki/Cretheus), Ventrue 
+* [Hilderic](http://whitewolf.wikia.com/wiki/Hilderic), Ventrue 
+
 
 **Mayaparisataya (Path of Paradox)**
 * Ravnos of India
