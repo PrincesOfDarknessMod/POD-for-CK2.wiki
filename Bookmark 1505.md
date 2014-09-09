@@ -29,28 +29,6 @@
 
 1528: [Promise of 1528](http://whitewolf.wikia.com/wiki/Promise_of_1528).
 
-[World Map 1500 CE](http://worldhistorymaps.info/images/East-Hem_1500ad.jpg)
-
-[European Map 1500 CE](http://history-world.org/e1500.jpg)
-
-**Major Cities**
-* Cairo 400K Egyptian
-* Fes 305K 60K Maghreb
-* Tabriz 250K Persian
-* Istanbul 200K Turkish
-* Paris 185K French
-* Ghent 175K Flemish
-* Granada 165K Spanish
-* Genoa 150K Italian
-* Bursa 130K Turkish Anatolia
-* Samarkand 130K Tajik(Persian)
-* Venice 110K Italian
-* Moscow 100K Russian
-* Milan 80K Italian
-* London 50-100K English
-* Seville 60K Spanish
-* Bruges 40K Flemish Flanders
-
 **The [Founders](http://whitewolf.wikia.com/wiki/Founders_(VTM)) of the Camarilla**
 
 [The Inner Circle](http://whitewolf.wikia.com/wiki/Inner_Circle_(Camarilla))
@@ -178,3 +156,25 @@ Primarily in Spain (Lasombra), Romania & Balkans (Tzimisce)
 
 **Mayaparisataya (Path of Paradox)**
 * Ravnos of India
+
+**Major Cities**
+* Cairo 400K Egyptian
+* Fes 305K 60K Maghreb
+* Tabriz 250K Persian
+* Istanbul 200K Turkish
+* Paris 185K French
+* Ghent 175K Flemish
+* Granada 165K Spanish
+* Genoa 150K Italian
+* Bursa 130K Turkish Anatolia
+* Samarkand 130K Tajik(Persian)
+* Venice 110K Italian
+* Moscow 100K Russian
+* Milan 80K Italian
+* London 50-100K English
+* Seville 60K Spanish
+* Bruges 40K Flemish Flanders
+
+[World Map 1500 CE](http://worldhistorymaps.info/images/East-Hem_1500ad.jpg)
+
+[European Map 1500 CE](http://history-world.org/e1500.jpg)
