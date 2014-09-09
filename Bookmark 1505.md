@@ -88,12 +88,12 @@
 **Sabbat**
 
 Primarily in Spain (Lasombra), Romania & Balkans (Tzimisce)
-* Cardinal [Ambrosio Luis Monçada](http://whitewolf.wikia.com/wiki/Ambrosio_Luis_Mon%C3%A7ada) of Madrid, (Lasombra)
-* [Myca Vykos](http://whitewolf.wikia.com/wiki/Sascha_Vykos), (Tzimisce)
-* [Vasantasena](http://whitewolf.wikia.com/wiki/Vasantasena), (Malkavian antitribu)
-* Archbishop [Giangaleazzo](http://whitewolf.wikia.com/wiki/Giangaleazzo) of Milan, (Lasombra)
-* [Gratiano de Veronese](http://whitewolf.wikia.com/wiki/Gratiano), (Lasombra)
-* [Santiago DeSoto](http://whitewolf.wikia.com/wiki/Santiago_DeSoto), (Brujah antitribu)
+* Cardinal [Ambrosio Luis Monçada](http://whitewolf.wikia.com/wiki/Ambrosio_Luis_Mon%C3%A7ada) of Madrid, Lasombra
+* [Myca Vykos](http://whitewolf.wikia.com/wiki/Sascha_Vykos), Tzimisce
+* [Vasantasena](http://whitewolf.wikia.com/wiki/Vasantasena), Malkavian antitribu
+* Archbishop [Giangaleazzo](http://whitewolf.wikia.com/wiki/Giangaleazzo) of Milan, Lasombra
+* [Gratiano de Veronese](http://whitewolf.wikia.com/wiki/Gratiano), Lasombra
+* [Santiago DeSoto](http://whitewolf.wikia.com/wiki/Santiago_DeSoto), Brujah antitribu
 * Lady Vadislava, 6th Gen Tzimisce (b. 1430? e. 1460)
 * Haakon Mortensen, 7th Gen Gangrel (b. 1350? e. 1385)
 * Julian Sanders, 7th Gen Brujah antitribu (b. 1455 e. 1485)
@@ -101,38 +101,38 @@ Primarily in Spain (Lasombra), Romania & Balkans (Tzimisce)
 * Lord Theron, 6th Gen Malkavian antitribu (b. 1455 e. 1490)
 * Lady [Veradis](http://whitewolf.wikia.com/wiki/Veradis), 6th Gen Assamite antitribu (b. 1404? e. 1439)
 * Lord [Alexandre](http://whitewolf.wikia.com/wiki/Path_of_Power_and_the_Inner_Voice), 6th Gen Lasombra (b. 1297? e. 1350)
-* [Juan Carlos](http://whitewolf.wikia.com/wiki/Juan_Carlos), (Brujah antitribu)
+* [Juan Carlos](http://whitewolf.wikia.com/wiki/Juan_Carlos), Brujah antitribu
 
-**The Black Hand**
+**[The Black Hand](http://whitewolf.wikia.com/wiki/Black_Hand)**
 * [Dastur Anosh](http://whitewolf.wikia.com/wiki/Dastur_Anosh), Assamite antitribu, Persian
 * [Izhim wafi adb'Azrael ur-Baal](http://whitewolf.wikia.com/wiki/Izhim_ur-Baal), Assamite antitribu, Levantine
 * [Jalan-Aajav](http://whitewolf.wikia.com/wiki/Jalan-Aajav) "Aajav-Khan", Gangrel antitribu, Mongol
 * [Appius Claudius Corvus](http://whitewolf.wikia.com/wiki/Appius_Claudius_Corvus), Lasombra, Roman
 * [Djuhah](http://whitewolf.wikia.com/wiki/Djuhah), Assamite antitribu, Turkish
-* [Karif al-Numair](http://whitewolf.wikia.com/wiki/Karif_al-Numair), Assamite antitribu
+* [Karif al-Numair](http://whitewolf.wikia.com/wiki/Karif_al-Numair), Assamite antitribu, Levantine
 
 **Other interesting kindred**
-* Eleanor de Valois, (Brujah)
-* [Patricia of Bollingbroke](http://whitewolf.wikia.com/wiki/Tyler), (Brujah antitribu)
-* [Montano](http://whitewolf.wikia.com/wiki/Montano), (Lasombra antitribu)
-* [Lucita de Aragon](http://whitewolf.wikia.com/wiki/Lucita_de_Aragon), (Lasombra antitribu)
-* [Durga Syn](http://whitewolf.wikia.com/wiki/Durga_Syn), (Ravnos)
-* Father Samuel, (Toreador)
-* [François Villon](http://whitewolf.wikia.com/wiki/Fran%C3%A7ois_Villon), (Toreador)
-* [Violetta](http://whitewolf.wikia.com/wiki/Violetta), (Toreador)
-* [Etrius](http://whitewolf.wikia.com/wiki/Etrius), (Tremere), who influenced the 1486 Blood Hunt against the Assamites. 
-* [Karl Schrekt](http://whitewolf.wikia.com/wiki/Karl_Schrekt), (Tremere)
-* [Gustav Breidenstein](http://whitewolf.wikia.com/wiki/Gustav_Breidenstein), (Ventrue)
-* [Wilhelm Waldburg](http://whitewolf.wikia.com/wiki/Wilhelm_Waldburg), (Ventrue)
+* Eleanor de Valois, Brujah
+* [Patricia of Bollingbroke](http://whitewolf.wikia.com/wiki/Tyler), Brujah antitribu
+* [Montano](http://whitewolf.wikia.com/wiki/Montano), Lasombra antitribu
+* [Lucita de Aragon](http://whitewolf.wikia.com/wiki/Lucita_de_Aragon), Lasombra antitribu
+* [Durga Syn](http://whitewolf.wikia.com/wiki/Durga_Syn), Ravnos
+* Father Samuel, Toreador
+* [François Villon](http://whitewolf.wikia.com/wiki/Fran%C3%A7ois_Villon), Toreador
+* [Violetta](http://whitewolf.wikia.com/wiki/Violetta), Toreador
+* [Etrius](http://whitewolf.wikia.com/wiki/Etrius), Tremere, who influenced the 1486 Blood Hunt against the Assamites. 
+* [Karl Schrekt](http://whitewolf.wikia.com/wiki/Karl_Schrekt), Tremere
+* [Gustav Breidenstein](http://whitewolf.wikia.com/wiki/Gustav_Breidenstein), Ventrue
+* [Wilhelm Waldburg](http://whitewolf.wikia.com/wiki/Wilhelm_Waldburg), Ventrue
 
 **Giovanni**
-* [Claudius Giovanni](http://whitewolf.wikia.com/wiki/Claudius_Giovanni), (Giovanni)
-* [Ambrogino Giovanni](http://whitewolf.wikia.com/wiki/Ambrogino_Giovanni), (Giovanni)
-* [Ignazio Giovanni](http://whitewolf.wikia.com/wiki/Ignazio_Giovanni), (Giovanni)
-* [Justus Giovanni](http://whitewolf.wikia.com/wiki/Justus_Giovanni), (Giovanni)
-* [Pietro Giovanni](http://whitewolf.wikia.com/wiki/Pietro_Giovanni), (Giovanni)
-* [Lucretia Giovanni](http://whitewolf.wikia.com/wiki/Lucretia_Giovanni), (Giovanni)
-* [Mario Giovanni](http://whitewolf.wikia.com/wiki/Mario_Giovanni), (Giovanni)
+* [Claudius Giovanni](http://whitewolf.wikia.com/wiki/Claudius_Giovanni), Giovanni
+* [Ambrogino Giovanni](http://whitewolf.wikia.com/wiki/Ambrogino_Giovanni), Giovanni
+* [Ignazio Giovanni](http://whitewolf.wikia.com/wiki/Ignazio_Giovanni), Giovanni
+* [Justus Giovanni](http://whitewolf.wikia.com/wiki/Justus_Giovanni), Giovanni
+* [Pietro Giovanni](http://whitewolf.wikia.com/wiki/Pietro_Giovanni), Giovanni
+* [Lucretia Giovanni](http://whitewolf.wikia.com/wiki/Lucretia_Giovanni), Giovanni
+* [Mario Giovanni](http://whitewolf.wikia.com/wiki/Mario_Giovanni), Giovanni
 
 **Assamites**
 * [Jamal](http://whitewolf.wikia.com/wiki/Jamal), (Assamite), [The Eldest](http://whitewolf.wikia.com/wiki/Eldest_(Assamite)) in 1497
