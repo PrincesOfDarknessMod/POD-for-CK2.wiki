@@ -93,15 +93,16 @@
 * [Karif al-Numair](http://whitewolf.wikia.com/wiki/Karif_al-Numair), Assamite antitribu, Levantine
 
 **Other interesting kindred**
+* Lord [Mithras](http://whitewolf.wikia.com/wiki/Mithras;), Baronies of Avalon, Saxon, Ventrue, Circle of the Crone
+* [François Villon](http://whitewolf.wikia.com/wiki/Fran%C3%A7ois_Villon), Prince of Paris, Toreador
 * Eleanor de Valois, Brujah
 * [Patricia of Bollingbroke](http://whitewolf.wikia.com/wiki/Tyler), Brujah antitribu
 * [Montano](http://whitewolf.wikia.com/wiki/Montano), Lasombra antitribu
 * [Lucita de Aragon](http://whitewolf.wikia.com/wiki/Lucita_de_Aragon), Lasombra antitribu
 * [Durga Syn](http://whitewolf.wikia.com/wiki/Durga_Syn), Ravnos
 * Father Samuel, Toreador
-* [François Villon](http://whitewolf.wikia.com/wiki/Fran%C3%A7ois_Villon), Toreador
 * [Violetta](http://whitewolf.wikia.com/wiki/Violetta), Toreador
-* [Karl Schrekt](http://whitewolf.wikia.com/wiki/Karl_Schrekt), Tremere
+* [Karl Schrekt](http://whitewolf.wikia.com/wiki/Karl_Schrekt), Archon, Tremere
 * [Gustav Breidenstein](http://whitewolf.wikia.com/wiki/Gustav_Breidenstein), Ventrue
 * [Wilhelm Waldburg](http://whitewolf.wikia.com/wiki/Wilhelm_Waldburg), Ventrue
 * [Ferox](http://whitewolf.wikia.com/wiki/Ferox), The Rock Lord, Gargoyle
