@@ -93,9 +93,6 @@ Primarily in Spain (Lasombra), Romania & Balkans (Tzimisce)
 * [Vasantasena](http://whitewolf.wikia.com/wiki/Vasantasena), (Malkavian antitribu)
 * Archbishop [Giangaleazzo](http://whitewolf.wikia.com/wiki/Giangaleazzo) of Milan, (Lasombra)
 * [Gratiano de Veronese](http://whitewolf.wikia.com/wiki/Gratiano), (Lasombra)
-* [Karif al-Numair](http://whitewolf.wikia.com/wiki/Karif_al-Numair), (Assamite antitribu)
-* [Dastur Anosh](http://whitewolf.wikia.com/wiki/Dastur_Anosh), (Assamite antitribu)
-* [Djuhah](http://whitewolf.wikia.com/wiki/Djuhah), (Assamite antitribu)
 * [Santiago DeSoto](http://whitewolf.wikia.com/wiki/Santiago_DeSoto), (Brujah antitribu)
 * Lady Vadislava, 6th Gen Tzimisce (b. 1430? e. 1460)
 * Haakon Mortensen, 7th Gen Gangrel (b. 1350? e. 1385)
@@ -105,6 +102,14 @@ Primarily in Spain (Lasombra), Romania & Balkans (Tzimisce)
 * Lady [Veradis](http://whitewolf.wikia.com/wiki/Veradis), 6th Gen Assamite antitribu (b. 1404? e. 1439)
 * Lord [Alexandre](http://whitewolf.wikia.com/wiki/Path_of_Power_and_the_Inner_Voice), 6th Gen Lasombra (b. 1297? e. 1350)
 * [Juan Carlos](http://whitewolf.wikia.com/wiki/Juan_Carlos), (Brujah antitribu)
+
+**The Black Hand**
+* [Dastur Anosh](http://whitewolf.wikia.com/wiki/Dastur_Anosh), Assamite antitribu, Persian
+* [Izhim wafi adb'Azrael ur-Baal](http://whitewolf.wikia.com/wiki/Izhim_ur-Baal), Assamite antitribu, Levantine
+* [Jalan-Aajav](http://whitewolf.wikia.com/wiki/Jalan-Aajav) "Aajav-Khan", Gangrel antitribu, Mongol
+* [Appius Claudius Corvus](http://whitewolf.wikia.com/wiki/Appius_Claudius_Corvus), Lasombra, Roman
+* [Djuhah](http://whitewolf.wikia.com/wiki/Djuhah), Assamite antitribu, Turkish
+* [Karif al-Numair](http://whitewolf.wikia.com/wiki/Karif_al-Numair), Assamite antitribu
 
 **Other interesting kindred**
 * Eleanor de Valois, (Brujah)
@@ -138,7 +143,6 @@ Primarily in Spain (Lasombra), Romania & Balkans (Tzimisce)
 * [Tariq the Silent](http://whitewolf.wikia.com/wiki/Tariq,_the_Silent), (Assamite)
 * [Tegyrius](http://whitewolf.wikia.com/wiki/Tegyrius), (Assamite)
 * [Thetmes](http://whitewolf.wikia.com/wiki/Thetmes), (Assamite)
-* [Izhim wafi adb'Azrael ur-Baal](http://whitewolf.wikia.com/wiki/Izhim_ur-Baal), (Assamite antitribu)
 
 **[Ashirra](http://whitewolf.wikia.com/wiki/Ashirra)**
 * [Suleiman ibn Abdullah](http://whitewolf.wikia.com/wiki/Suleiman_ibn_Abdullah), Mullah of the Ashirra, 7th Generation Lasombra, in Medina (e. 299)
