@@ -86,6 +86,7 @@
 * Archbishop [Giangaleazzo](http://whitewolf.wikia.com/wiki/Giangaleazzo) of Milan, Lasombra
 * [Gratiano de Veronese](http://whitewolf.wikia.com/wiki/Gratiano), Lasombra
 * [Charles Delmare](http://whitewolf.wikia.com/wiki/Charles_VI) "Charles VI", Lasombra, Frankish
+* [Ecaterina](http://whitewolf.wikia.com/wiki/Ecaterina) the Wise, Brujah antitribu
 * [Santiago DeSoto](http://whitewolf.wikia.com/wiki/Santiago_DeSoto), Brujah antitribu
 * [Melinda Galbraith](http://whitewolf.wikia.com/wiki/Melinda_Galbraith), Toreador antitribu
 * Lady Vadislava, 6th Gen Tzimisce (b. 1430? e. 1460)
@@ -111,6 +112,7 @@
 * Father Samuel, Toreador
 * [Ferox](http://whitewolf.wikia.com/wiki/Ferox), The Rock Lord, Gargoyle
 * [Goratrix](http://whitewolf.wikia.com/wiki/Goratrix), Tremere
+* [Rufus](http://whitewolf.wikia.com/wiki/Rufus), Gangrel
 
 **Giovanni**
 * [Claudius Giovanni](http://whitewolf.wikia.com/wiki/Claudius_Giovanni), Giovanni
