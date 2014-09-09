@@ -63,7 +63,7 @@
 * [Elaine de Calinot](http://whitewolf.wikia.com/wiki/Elaine_de_Calinot), Tremere
 
 **Other interesting Camarilla**
-* Lord [Mithras](http://whitewolf.wikia.com/wiki/Mithras;), Pince of London, Ventrue
+* Lord [Mithras](http://whitewolf.wikia.com/wiki/Mithras;), Prince of London, Ventrue
 * [François Villon](http://whitewolf.wikia.com/wiki/Fran%C3%A7ois_Villon), Prince of Paris, Toreador
 * [Gustav Breidenstein](http://whitewolf.wikia.com/wiki/Gustav_Breidenstein), Prince of Berlin, Ventrue
 * [Lotharius](http://whitewolf.wikia.com/wiki/Lotharius), Magus Prince of Vienna, Tremere
