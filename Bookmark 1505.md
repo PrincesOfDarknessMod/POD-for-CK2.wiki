@@ -65,13 +65,13 @@
 **Other interesting Camarilla**
 * Lord [Mithras](http://whitewolf.wikia.com/wiki/Mithras;), Baronies of Avalon, Saxon, Ventrue, Circle of the Crone
 * [François Villon](http://whitewolf.wikia.com/wiki/Fran%C3%A7ois_Villon), Prince of Paris, Toreador
+* [Gustav Breidenstein](http://whitewolf.wikia.com/wiki/Gustav_Breidenstein), Prince of Berlin, Ventrue
+* [Wilhelm Waldburg](http://whitewolf.wikia.com/wiki/Wilhelm_Waldburg), Ventrue
 * Eleanor de Valois, Brujah
 * [Montano](http://whitewolf.wikia.com/wiki/Montano), Lasombra antitribu
 * [Lucita de Aragon](http://whitewolf.wikia.com/wiki/Lucita_de_Aragon), Lasombra antitribu
 * [Violetta](http://whitewolf.wikia.com/wiki/Violetta), Toreador
 * [Karl Schrekt](http://whitewolf.wikia.com/wiki/Karl_Schrekt), Archon, Tremere
-* [Gustav Breidenstein](http://whitewolf.wikia.com/wiki/Gustav_Breidenstein), Ventrue
-* [Wilhelm Waldburg](http://whitewolf.wikia.com/wiki/Wilhelm_Waldburg), Ventrue
 
 **Sabbat**
 * Cardinal [Ambrosio Luis Monçada](http://whitewolf.wikia.com/wiki/Ambrosio_Luis_Mon%C3%A7ada) of Madrid, Lasombra
