@@ -89,11 +89,15 @@
 
 Primarily in Spain (Lasombra), Romania & Balkans (Tzimisce)
 * Cardinal [Ambrosio Luis Monçada](http://whitewolf.wikia.com/wiki/Ambrosio_Luis_Mon%C3%A7ada) of Madrid, Lasombra
-* [Myca Vykos](http://whitewolf.wikia.com/wiki/Sascha_Vykos), Tzimisce
+* [Myca Vykos](http://whitewolf.wikia.com/wiki/Sascha_Vykos), Priscus, Tzimisce
+* [Velya](http://whitewolf.wikia.com/wiki/Velya) "The Flayer", Cardinal of  Land Beyond the Forest, Tzimisce
+* [Radu Bistri](http://whitewolf.wikia.com/wiki/Radu_Bistri), Tzimisce
 * [Vasantasena](http://whitewolf.wikia.com/wiki/Vasantasena), Malkavian antitribu
 * Archbishop [Giangaleazzo](http://whitewolf.wikia.com/wiki/Giangaleazzo) of Milan, Lasombra
 * [Gratiano de Veronese](http://whitewolf.wikia.com/wiki/Gratiano), Lasombra
+* [Charles Delmare](http://whitewolf.wikia.com/wiki/Charles_VI) "Charles VI", Lasombra, Frankish
 * [Santiago DeSoto](http://whitewolf.wikia.com/wiki/Santiago_DeSoto), Brujah antitribu
+* [Melinda Galbraith](http://whitewolf.wikia.com/wiki/Melinda_Galbraith), Toreador antitribu
 * Lady Vadislava, 6th Gen Tzimisce (b. 1430? e. 1460)
 * Haakon Mortensen, 7th Gen Gangrel (b. 1350? e. 1385)
 * Julian Sanders, 7th Gen Brujah antitribu (b. 1455 e. 1485)
