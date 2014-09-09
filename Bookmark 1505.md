@@ -6,8 +6,10 @@
 **old World of Darkness / Vampire: the Masquerade**
 
 * 1444.4.14: Augustus Giovanni diablerizes Cappadocius
+* [The Pact of Nikanuuranu](http://whitewolf.wikia.com/wiki/Nikanuuranu)
 * 1450: The Toreador Rafeal de Corazon makes his famous speech which leads to the Camarilla and the Masquerade.
 * 1486: [Camarilla](http://whitewolf.wikia.com/wiki/Camarilla_(VTM)) officially founded.  The Camarilla declare a bloodhunt against the clan Assamite. 
+* 1489: [Montmartre Pact](http://whitewolf.wikia.com/wiki/Montmartre_Pact) creates peace for the Tremere with the Gangrel and Nosferatu; in exchange for destruction of the gargoyle creation rite and release of all gargoyles.
 * 1493: The 'End' of the first [Anarch Revolt](http://whitewolf.wikia.com/wiki/Anarch_Revolt). 
 * 1493.10.23: The signing of the [Convention of Thorns](http://whitewolf.wikia.com/wiki/Convention_of_Thorns).
 * 1493: [The Great Prank](http://whitewolf.wikia.com/wiki/Great_Prank)
@@ -15,7 +17,6 @@
 * 1495: The embrace of [Dracula](http://whitewolf.wikia.com/wiki/Vlad_Tepes_(VTM)).
 * 1496: The [Treaty of Tyre](http://whitewolf.wikia.com/wiki/Treaty_of_Tyre), End of the Camarilla bloodhunt against the Assamites. 
 * 1496: Most Assamites accept the 'Tremere' curse, creating two sections of the clan, the 'cursed' and the 'unconquered'.
-* 1497: The Gargoyle Revolt: Gargoyles flock to Paris.
 * 1504: [Justicars](http://whitewolf.wikia.com/wiki/Justicar) appointed.
 * 1528: [Promise of 1528](http://whitewolf.wikia.com/wiki/Promise_of_1528).
 
