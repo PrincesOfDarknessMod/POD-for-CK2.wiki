@@ -79,6 +79,8 @@
 * [Parovich](http://whitewolf.wikia.com/wiki/Parovich), Nosferatu
 * [Malgorzata](http://whitewolf.wikia.com/wiki/Malgorzata), Tremere
 * [Nicolai Antonescu](http://whitewolf.wikia.com/wiki/Nicolai_Antonescu), Tremere
+* [Stephen Lenoir](http://whitewolf.wikia.com/wiki/Stephen_Lenoir), Lasombra antitribu
+* [Marc deBarbant](http://whitewolf.wikia.com/wiki/Marc_deBrabant), Gangrel
 
 **Sabbat**
 * Cardinal [Ambrosio Luis Monçada](http://whitewolf.wikia.com/wiki/Ambrosio_Luis_Mon%C3%A7ada) of Madrid, Lasombra
@@ -107,6 +109,8 @@
 * [Juan Carlos](http://whitewolf.wikia.com/wiki/Juan_Carlos), Brujah antitribu
 * [Archibald Streck](http://whitewolf.wikia.com/wiki/Archibald_Streck), Brujah antitribu
 * [Vincent Day](http://whitewolf.wikia.com/wiki/Vincent_Day), Ventrue antitribu
+* [Dominique Touraine](http://whitewolf.wikia.com/wiki/Dominique_Touraine), Ventrue antitribu
+* [Giacomo Giuccardini](http://whitewolf.wikia.com/wiki/Giacomo_Giuccardini), Lasombra
 
 **[The Black Hand](http://whitewolf.wikia.com/wiki/Black_Hand)**
 * [Dastur Anosh](http://whitewolf.wikia.com/wiki/Dastur_Anosh), Assamite antitribu, Persian
@@ -127,6 +131,7 @@
 * [Rufus](http://whitewolf.wikia.com/wiki/Rufus), Gangrel
 * [Janek Ritka](http://whitewolf.wikia.com/wiki/Janek_Ritka), Voivode of [Kokorin Castle](http://en.wikipedia.org/wiki/Koko%C5%99%C3%ADn_Castle) Old Clan Tzimisce
 * [Marcellus Rufus](http://whitewolf.wikia.com/wiki/Marcellus_Rufus), Lasombra antitribu, Autarkis
+* [Nasch](http://whitewolf.wikia.com/wiki/Nasch), Ventrue
 
 **Giovanni**
 * [Claudius Giovanni](http://whitewolf.wikia.com/wiki/Claudius_Giovanni), Giovanni
