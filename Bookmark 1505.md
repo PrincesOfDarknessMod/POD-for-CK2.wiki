@@ -67,6 +67,7 @@
 * [François Villon](http://whitewolf.wikia.com/wiki/Fran%C3%A7ois_Villon), Prince of Paris, Toreador
 * [Gustav Breidenstein](http://whitewolf.wikia.com/wiki/Gustav_Breidenstein), Prince of Berlin, Ventrue
 * [Lotharius](http://whitewolf.wikia.com/wiki/Lotharius), Magus Prince of Vienna, Tremere
+* [Nastasio](http://whitewolf.wikia.com/wiki/Nastasio), Prince of Oviedo, Ventrue 
 * [Karsh](http://whitewolf.wikia.com/wiki/Karsh), [Warlord of the Camarilla](http://whitewolf.wikia.com/wiki/Warlord_of_the_Camarilla), Gangrel
 * [Wilhelm Waldburg](http://whitewolf.wikia.com/wiki/Wilhelm_Waldburg), Ventrue
 * Eleanor de Valois, Brujah
@@ -75,6 +76,9 @@
 * [Violetta](http://whitewolf.wikia.com/wiki/Violetta), Archon, Toreador
 * [Karl Schrekt](http://whitewolf.wikia.com/wiki/Karl_Schrekt), Archon, Tremere
 * [Anatole](http://whitewolf.wikia.com/wiki/Anatole), Malkavian
+* [Parovich](http://whitewolf.wikia.com/wiki/Parovich), Nosferatu
+* [Malgorzata](http://whitewolf.wikia.com/wiki/Malgorzata), Tremere
+* [Nicolai Antonescu](http://whitewolf.wikia.com/wiki/Nicolai_Antonescu), Tremere
 
 **Sabbat**
 * Cardinal [Ambrosio Luis Monçada](http://whitewolf.wikia.com/wiki/Ambrosio_Luis_Mon%C3%A7ada) of Madrid, Lasombra
@@ -86,6 +90,7 @@
 * [Vasantasena](http://whitewolf.wikia.com/wiki/Vasantasena), Malkavian antitribu
 * Archbishop [Giangaleazzo](http://whitewolf.wikia.com/wiki/Giangaleazzo) of Milan, Lasombra
 * [Gratiano de Veronese](http://whitewolf.wikia.com/wiki/Gratiano), Lasombra
+* [Elieser de Polanco](http://whitewolf.wikia.com/wiki/Elieser_de_Polanco), Arch Bishop of Toledo, Lasombra
 * [Charles Delmare](http://whitewolf.wikia.com/wiki/Charles_VI) "Charles VI", Lasombra, Frankish
 * [Ecaterina](http://whitewolf.wikia.com/wiki/Ecaterina) the Wise, Brujah antitribu
 * [Santiago DeSoto](http://whitewolf.wikia.com/wiki/Santiago_DeSoto), Brujah antitribu
@@ -100,6 +105,8 @@
 * Lady [Veradis](http://whitewolf.wikia.com/wiki/Veradis), 6th Gen Assamite antitribu (b. 1404? e. 1439)
 * Lord [Alexandre](http://whitewolf.wikia.com/wiki/Path_of_Power_and_the_Inner_Voice), 6th Gen Lasombra (b. 1297? e. 1350)
 * [Juan Carlos](http://whitewolf.wikia.com/wiki/Juan_Carlos), Brujah antitribu
+* [Archibald Streck](http://whitewolf.wikia.com/wiki/Archibald_Streck), Brujah antitribu
+* [Vincent Day](http://whitewolf.wikia.com/wiki/Vincent_Day), Ventrue antitribu
 
 **[The Black Hand](http://whitewolf.wikia.com/wiki/Black_Hand)**
 * [Dastur Anosh](http://whitewolf.wikia.com/wiki/Dastur_Anosh), Assamite antitribu, Persian
@@ -110,13 +117,16 @@
 * [Karif al-Numair](http://whitewolf.wikia.com/wiki/Karif_al-Numair), Assamite antitribu, Levantine
 
 **Interesting Independents**
+* [Robin Leeland](http://whitewolf.wikia.com/wiki/Robin_Leeland), Prince of Nottingham, Brujah
 * [Patricia of Bollingbroke](http://whitewolf.wikia.com/wiki/Tyler), Brujah antitribu
 * [Durga Syn](http://whitewolf.wikia.com/wiki/Durga_Syn), Ravnos
 * Father Samuel, Toreador
 * [Ferox](http://whitewolf.wikia.com/wiki/Ferox), The Rock Lord, Gargoyle
+* [Virstania](http://whitewolf.wikia.com/wiki/Virstania), Mother of Gargoyles, Tremere
 * [Goratrix](http://whitewolf.wikia.com/wiki/Goratrix), Tremere
 * [Rufus](http://whitewolf.wikia.com/wiki/Rufus), Gangrel
 * [Janek Ritka](http://whitewolf.wikia.com/wiki/Janek_Ritka), Voivode of [Kokorin Castle](http://en.wikipedia.org/wiki/Koko%C5%99%C3%ADn_Castle) Old Clan Tzimisce
+* [Marcellus Rufus](http://whitewolf.wikia.com/wiki/Marcellus_Rufus), Lasombra antitribu, Autarkis
 
 **Giovanni**
 * [Claudius Giovanni](http://whitewolf.wikia.com/wiki/Claudius_Giovanni), Giovanni
@@ -179,6 +189,7 @@
 * Anastazi, Old Clan Tzimisce 
 * [Cretheus](http://whitewolf.wikia.com/wiki/Cretheus), Ventrue 
 * [Hilderic](http://whitewolf.wikia.com/wiki/Hilderic), Ventrue 
+* [Fatima](http://whitewolf.wikia.com/wiki/Fatima), Assamite
 
 **Mayaparisataya (Path of Paradox)**
 * Ravnos of India
