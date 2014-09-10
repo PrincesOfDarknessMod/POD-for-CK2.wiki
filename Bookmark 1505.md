@@ -182,7 +182,7 @@
 * [Maltheas](http://whitewolf.wikia.com/wiki/Maltheas), (Ventrue), Monitor of the Inconnu
 
 [The Pact of Nikanuuranu](http://whitewolf.wikia.com/wiki/Nikanuuranu)
-* [Danika Ruthven](http://whitewolf.wikia.com/wiki/Danika_Ruthven), Old Clan Tzimisce, Host of [Hunedoara Castle](http://whitewolf.wikia.com/wiki/Lair_of_the_Hidden)
+* [Danika Ruthven](http://whitewolf.wikia.com/wiki/Danika_Ruthven), Old Clan Tzimisce, Host of [Hunedoara Castle](http://whitewolf.wikia.com/wiki/Lair_of_the_Hidden) (Feher?)
 * [Abdalkutba](http://whitewolf.wikia.com/wiki/Abdalkutba), Assamite
 * Eshmunamash, Brujah 
 * Drenis, Cappadocian 
