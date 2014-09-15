@@ -89,6 +89,7 @@
 * [Radu Bistri](http://whitewolf.wikia.com/wiki/Radu_Bistri), Tzimisce
 * [Lambach Ruthven](http://whitewolf.wikia.com/wiki/Lambach), Tzimisce
 * [Vlad Tepes](http://whitewolf.wikia.com/wiki/Vlad_Tepes_(VTM)), Tzimisce
+* [Zara Slatikov](http://whitewolf.wikia.com/wiki/Zara_Slatikov), Tzimisce
 * [Vasantasena](http://whitewolf.wikia.com/wiki/Vasantasena), Malkavian antitribu
 * Archbishop [Giangaleazzo](http://whitewolf.wikia.com/wiki/Giangaleazzo) of Milan, Lasombra
 * [Gratiano de Veronese](http://whitewolf.wikia.com/wiki/Gratiano), Lasombra
