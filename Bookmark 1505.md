@@ -197,7 +197,7 @@
 * [Fatima](http://whitewolf.wikia.com/wiki/Fatima), Assamite
 
 **[Oradea League](http://whitewolf.wikia.com/wiki/Oradea_League)**
-*[Hedeon Yaroslavich](http://whitewolf.wikia.com/wiki/Hedeon_Yaroslavich), Old Clan Tzimisce
+* [Hedeon Yaroslavich](http://whitewolf.wikia.com/wiki/Hedeon_Yaroslavich), Old Clan Tzimisce
 
 **Mayaparisataya (Path of Paradox)**
 * Ravnos of India
