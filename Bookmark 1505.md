@@ -124,7 +124,6 @@
 **Interesting Independents**
 * [Robin Leeland](http://whitewolf.wikia.com/wiki/Robin_Leeland), Prince of Nottingham, Brujah
 * [Patricia of Bollingbroke](http://whitewolf.wikia.com/wiki/Tyler), Brujah antitribu
-* [Durga Syn](http://whitewolf.wikia.com/wiki/Durga_Syn), Ravnos
 * Father Samuel, Toreador
 * [Ferox](http://whitewolf.wikia.com/wiki/Ferox), The Rock Lord, Gargoyle
 * [Virstania](http://whitewolf.wikia.com/wiki/Virstania), Mother of Gargoyles, Tremere
@@ -201,7 +200,11 @@
 * [Hedeon Yaroslavich](http://whitewolf.wikia.com/wiki/Hedeon_Yaroslavich), Old Clan Tzimisce
 
 **Mayaparisataya (Path of Paradox)**
-* Ravnos of India
+* [Chandraputra](http://whitewolf.wikia.com/wiki/Chandraputra), Ravnos
+* [Gayal](http://whitewolf.wikia.com/wiki/Gayal), Ravnos
+* [Phaedyme](http://whitewolf.wikia.com/wiki/Black_Mother), Ravnos
+* [Ramessu](http://whitewolf.wikia.com/wiki/Ramessu), Ravnos
+* [Durga Syn](http://whitewolf.wikia.com/wiki/Durga_Syn), Ravnos
 
 **Major Cities**
 * Cairo 400K Egyptian
