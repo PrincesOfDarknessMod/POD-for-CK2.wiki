@@ -172,9 +172,10 @@
 * Cairo, Egypt, [House of Eclipse](http://whitewolf.wikia.com/wiki/House_of_Eclipse)
 * Faiyum, Egypt, [Abd'al-Sobek](http://whitewolf.wikia.com/wiki/Abd%27al-Sobek)
 * Oyo, Yoruba, [Children of Damballah](http://whitewolf.wikia.com/wiki/Children_of_Damballah)
-* Oslo, Norway, [Hall of Jormungandr](http://whitewolf.wikia.com/wiki/Hall_of_Jormungandr)
+* [Arnulf Jormungandrsson](http://whitewolf.wikia.com/wiki/Arnulf_Jormungandrsson), Oslo, Norway, [Hall of Jormungandr](http://whitewolf.wikia.com/wiki/Hall_of_Jormungandr)0
 * Constantinople, [Children of Judas](http://whitewolf.wikia.com/wiki/Children_of_Judas_(VTM))
 * Europe, [Church of the Black Magdalene](http://whitewolf.wikia.com/wiki/Church_of_the_Black_Magdalene) 
+* [Luqman ibn Wahid al Basim](http://whitewolf.wikia.com/wiki/Luqman_ibn_Wahid_al_Basim)
 
 **[Inconnu](http://whitewolf.wikia.com/wiki/Inconnu)**
 
