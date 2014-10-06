@@ -9,6 +9,8 @@ The 1142 and 1250 bookmarks are World of Darkness (WOD) regard as canon in the f
 
 The 1230 bookmark is Classic World of Darkness (CWOD) regard as canon in the following order of precedence: Dark Ages: Vampire (2002), Dark Ages: Europe,  DAV: Players Guide to High Clans, DAV: Players Guide to Low Clans, Veils of Night, Transylvania by Night, Constantinople by Night, Jerusalem by Night, Iberia by Night, Dark Ages: Inquisitor, Ashen Cults, The Ashen Knight, The Ashen Thief, Under the Black Cross, Bitter Crusade, Dark Ages: Werewolf,  Libellus Sanguinis series, Transylvania Chronicles series, Giovanni Chronicles series, Dark Ages Clan Novels series and other old World of Darkness resources. The 1230 bookmark may also take on minor elements from new World of Darkness such as vampire dynasty names. 
   
+The 1505 bookmark is Classic World of Darkness (CWOD) regard as cannon in the following order of precedence: Vampire: the Masquerade, the Giovanni Chronicles series, Dark Ages: Vampire (2002), Dark Ages: Europe,  DAV: Players Guide to High Clans, DAV: Players Guide to Low Clans, Veils of Night, Transylvania by Night, Constantinople by Night, Jerusalem by Night, Iberia by Night, Dark Ages: Inquisitor, Ashen Cults, The Ashen Knight, The Ashen Thief, Under the Black Cross, Bitter Crusade, Dark Ages: Werewolf,  Libellus Sanguinis series, Transylvania Chronicles series, Dark Ages Clan Novels series and other old World of Darkness resources.
+
 **How do I embrace a vampire?**
 
 You may embrace up to five mortals.  Select a mortal of your court.  Go to the diplomacy screen. Award honorary title. Embrace mortal.  The mortal will transform into a fledgling and then quickly become a vampire of your clan with you as their parent.
@@ -53,7 +55,7 @@ Some [prominent Courts & Fiefdoms](http://darkagesvampire.wikidot.com/prominent-
 
 In the new World of Darkness/Vampire: the Requiem; the Camarilla refers to the ancient Roman empire Kindred Society which is well detailed in Requiem for Rome and Fall of the Camarilla books.  They do not appear in the 1142/1250 bookmarks--however some bloodlines are present. In the future, there may be a Requiem for Rome/Fall of the Camarilla Bookmark; as well as a Byzantium bookmark.
 
-In the old World of Darkness/Vampire: the Masquerade; the Camarilla isn't formed until after the Inquisition and thus after the 1230 bookmark date.  We may create a 1500 bookmark after the Convention of Thorns, Code of Milan and the Treaty of Tyre when the Camarilla, Sabbat and Anarch covenants exist in something similar to their modern form.  
+In the old World of Darkness/Vampire: the Masquerade; the Camarilla isn't formed until after the Inquisition and thus after the 1230 bookmark date.  The 1505 bookmark is after the Convention of Thorns, Code of Milan and the Treaty of Tyre when the Camarilla, Sabbat and Anarch covenants exist in something similar to their modern form.  
 
 Sometimes, mod developers may make use of character histories from various Live Action Role-Playing (LARP) game chronicles from the Mind's Eye Theater society--previous known as "The Camarilla".  The [Old Camarilla Wiki](http://oldwiki.mindseyesociety.org/index.php/Main_Page) and the [Mind's Eye Society Wiki](http://wiki.mindseyesociety.org/index.php?title=Main_Page) are great resources.
 
