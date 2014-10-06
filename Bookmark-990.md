@@ -46,3 +46,4 @@ Around 999 CE, larger forces of Fenrir land in Ireland, but the Fianna manage to
 * Cairo 135K Egyptian
 * Baghdad 125K Levantine
 * Nishapur 125K Persian
+* Rome 30K Italian
