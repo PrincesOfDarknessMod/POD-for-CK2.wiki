@@ -92,3 +92,4 @@ The Jewish kingdom of Beta Israel was initially established after Ezana was crow
 * Antioch 150K
 * Alexandria 125K Egyptian
 * Carthage 100K Roman
+* Rome 100K Roman
