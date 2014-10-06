@@ -5,16 +5,16 @@
 
 [European Map 1400 CE](http://history-world.org/e1400.jpg)
 
-**The Council of Nine Mystick Traditions**
-* Ahl-i-Batin
-* Akashic Brotherhood
-* Chakravanti (Euthanatoi)
-* Chœur Céleste (Celestial Chorus)
-* Dream-speakers
-* Order of Hermes
-* Seers of Chronos (Sahajiya)
-* Solificati
-* Verbena
+**The [Council of Nine Mystick Traditions](http://whitewolf.wikia.com/wiki/Council_of_Nine_Mystic_Traditions)**
+* [Ahl-i-Batin](http://whitewolf.wikia.com/wiki/Ahl-i-Batin)
+* [Akashic Brotherhood](http://whitewolf.wikia.com/wiki/Akashic_Brotherhood)
+* [Chakravanti](http://whitewolf.wikia.com/wiki/Chakravanti) (Euthanatoi)
+* [Chœur Céleste](http://whitewolf.wikia.com/wiki/Ch%C5%93ur_C%C3%A9leste) (Celestial Chorus)
+* [Dream-speakers](http://whitewolf.wikia.com/wiki/Dream-speakers)
+* [Order of Hermes](http://whitewolf.wikia.com/wiki/Order_of_Hermes)
+* [Seers of Chronos](http://whitewolf.wikia.com/wiki/Seers_of_Chronos) (Sahajiya)
+* [Solificati](http://whitewolf.wikia.com/wiki/Solificati)
+* [Verbena](http://whitewolf.wikia.com/wiki/Verbenae)
 
 **Primi of the Council of Nine**
 * Ahl-i-Batin (Batini), represented by Ali-beh-shaar
@@ -38,22 +38,23 @@
 * Heylel Teomim bani Solificati
 * Eloine bani Verbena
 
-**The Order of Reason**
-* Artificers (High Artisans)
-* Cabal of Pure Thought (Gabrielites)
-* Celestial Masters
-* Craftmasons
-* High Guild (Grand Financiers)
-* Hippocratic Circle (Cosians)
-* Ksirafai
-* Void Seekers (Explorators)
+**The [Order of Reason](http://whitewolf.wikia.com/wiki/Order_of_Reason)**
+* [Artificers](http://whitewolf.wikia.com/wiki/Artificers_(MTAs) (High Artisans)
+* [Cabal of Pure Thought](http://whitewolf.wikia.com/wiki/Cabal_of_Pure_Thought) (Gabrielites)
+* [Celestial Masters](http://whitewolf.wikia.com/wiki/Celestial_Masters)
+* [Craftmasons](http://whitewolf.wikia.com/wiki/Craftmasons)
+* [High Guild](http://whitewolf.wikia.com/wiki/High_Guild)(Grand Financiers)
+* [Hippocratic Circle](http://whitewolf.wikia.com/wiki/Hippocratic_Circle)(Cosians)
+* [Ksirafai](http://whitewolf.wikia.com/wiki/Ksirafai)
+* [Void Seekers](http://whitewolf.wikia.com/wiki/Void_Seekers)(Explorators)
+
 
 **The Disparates**
-* Lions of Zion
-* Madzimbabwe
-* Ngoma
-* Taftâni
-* Wu Lung
+* [Lions of Zion](http://whitewolf.wikia.com/wiki/Lions_of_Zion)
+* [Madzimbabwe](http://whitewolf.wikia.com/wiki/Madzimbabwe)
+* [Ngoma](http://whitewolf.wikia.com/wiki/Ngoma)
+* [Taftâni](http://whitewolf.wikia.com/wiki/Taft%C3%A2ni)
+* [Wu Lung](http://whitewolf.wikia.com/wiki/Wu_Lung)
 
 **Major Cities**
 * Cairo 380K Egyptian
