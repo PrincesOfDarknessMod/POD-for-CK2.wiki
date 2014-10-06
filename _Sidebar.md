@@ -5,3 +5,5 @@
 [FAQ](https://github.com/peregrine-collegia/POD/wiki/FAQ)
 
 [TO DO](https://github.com/peregrine-collegia/POD/wiki/To-Do-List)
+
+[WISH](https://github.com/peregrine-collegia/POD/wiki/Wish-List)
