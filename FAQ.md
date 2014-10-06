@@ -114,6 +114,6 @@ Please give us your suggestions for more werewolf dynasties, particularly for cu
 While several dynasties were named in Ancient Mythologies/Ancient Bloodlines for India, there was not any information related to covenants outside of a simple caste system.  Mod developers created covenants based on inversions of traditional religions in the area:  [Prati-vasudeva](http://jainsquare.com/2011/06/21/who-are-vasudevas/)-dharma (Jainism), [Asura](http://en.wikipedia.org/wiki/Asura)-dharma (Buddhism) and [Mara](http://en.wikipedia.org/wiki/Mara_(demon))-dharma.  In Persia, we have an inversion of Zoroastrianism--[Aka Manah](http://en.wikipedia.org/wiki/Aka_Manah), the religion of the [Daeva](http://en.wikipedia.org/wiki/Daeva#In_Zoroastrian_tradition).  Jewish and Samaritan vampires are combined into [Shedim](http://en.wikipedia.org/wiki/Vampire_folklore_by_region#Jewish_traditions)--which later join the Lancea Sanctum as the Dammatic Creed, the Livian Hersey, or the Circle of the Crone.
 
 **Who is making this mod?**
-* flintsparc: code, 1142 Empires (VTR/WTF/NWOD) bookmark, 1250 shattered world (VTR/WTF/WOD) bookmark, graphics (icons, flags, COAs) 
+* flintsparc: code, 1142 Empires (VTR/WTF/NWOD) bookmark, 1250 shattered world (VTR/WTF/WOD) bookmark, 1505 Convention of Thorns (VTM/WTA) bookmark, graphics (icons, flags, COAs) 
 * ngpgn: code cleanup, vitae code, 1230 War of Princes (DAV/VTM/CWOD) bookmark, character screen, testing
 * Dragonovith: graphics: werewolf gift icons 
