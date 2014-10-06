@@ -30,6 +30,6 @@
 * Objective: Golconda
 * Objective: Become Human
 * Objective: Rule for a century
-* Fix religion icon strips
+* <strike>Fix religion icon strips</strike>
 * Expand vampire and werewolf coat of arms
 * Unlanded Vampire Childe/Werewolf requests to join Holy Order/Mercenary Band Event
