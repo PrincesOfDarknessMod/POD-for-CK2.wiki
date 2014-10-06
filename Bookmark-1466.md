@@ -71,6 +71,7 @@
 * Genoa 80K Italian
 * Ghent 70K Flemish
 * London 50-100K English
+* Rome 50K Italian
 * Florence 45K Italian
 * Bruges 40K Flemish Flanders
 * Seville 15K-60K Spanish
