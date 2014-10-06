@@ -38,7 +38,7 @@
 * Heylel Teomim bani Solificati
 * Eloine bani Verbena
 
-**The [Order of Reason](http://whitewolf.wikia.com/wiki/Order_of_Reason)*** 
+**The [Order of Reason](http://whitewolf.wikia.com/wiki/Order_of_Reason)** 
 * [Artificers](http://whitewolf.wikia.com/wiki/Artificers_(MTAs)) (High Artisans) 
 * [Cabal of Pure Thought](http://whitewolf.wikia.com/wiki/Cabal_of_Pure_Thought) (Gabrielites)
 * [Celestial Masters](http://whitewolf.wikia.com/wiki/Celestial_Masters)
