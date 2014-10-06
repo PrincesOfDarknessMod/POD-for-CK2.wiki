@@ -16,4 +16,4 @@
 * Baghdad 125K Levantine
 * Nishapur 125K Persian
 * Al-Hasa 110K Bedouin
-* Rome 50K Italian
+* Rome 30K Italian
