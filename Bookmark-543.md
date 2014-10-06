@@ -11,6 +11,7 @@
 * Antioch 150K
 * Alexandria 125K Egyptian
 * Carthage 100K Roman
+* Rome 50K Roman
 
 **Constantinople**
 * Alexander, Vicar of Longius, Bishop of Constantinople, Daeva, Greek, Lancea Sanctum
