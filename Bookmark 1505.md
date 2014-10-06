@@ -223,6 +223,7 @@
 * Milan 80K Italian
 * London 50-100K English
 * Seville 60K Spanish
+* Rome 50K Italian
 * Bruges 40K Flemish Flanders
 
 [World Map 1500 CE](http://worldhistorymaps.info/images/East-Hem_1500ad.jpg)
