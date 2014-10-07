@@ -1,3 +1,5 @@
+[TALK](http://forum.paradoxplaza.com/forum/showthread.php?681815-MOD-Kings-of-Darkness)
+
 [WHAT](https://github.com/peregrine-collegia/POD/wiki)
 
 [WHEN WHO WHERE](https://github.com/peregrine-collegia/POD/wiki/Bookmarks)
