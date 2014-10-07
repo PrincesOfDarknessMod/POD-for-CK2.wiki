@@ -15,4 +15,4 @@
 [WISH](https://github.com/peregrine-collegia/POD/wiki/Wish-List)
 
 
-![5 Dark Age Covenants](http://i.imgur.com/8yxwus0.png)
+![5 Dark Age Covenants](http://i.imgur.com/8yxwus0.png)(https://github.com/peregrine-collegia/POD/wiki)
