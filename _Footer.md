@@ -1,0 +1,1 @@
+[Princes of Darkness development forum](http://forum.paradoxplaza.com/forum/showthread.php?681815-MOD-Kings-of-Darkness)
