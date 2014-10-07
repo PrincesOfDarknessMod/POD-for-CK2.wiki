@@ -24,36 +24,36 @@
 **The [Founders](http://whitewolf.wikia.com/wiki/Founders_(VTM)) of the Camarilla**
 
 **[The Inner Circle](http://whitewolf.wikia.com/wiki/Inner_Circle_(Camarilla))**
-* [Adana de Sforza](http://whitewolf.wikia.com/wiki/Adana_de_Sforza) (Brujah)
-* [Milov Petrenkov](http://whitewolf.wikia.com/wiki/Milov_Petrenkov) (Gangrel)
-* [Camilla Banes](http://whitewolf.wikia.com/wiki/Camilla_Banes) (Malkavian)
-* [Josef von Bauren](http://whitewolf.wikia.com/wiki/Josef_von_Bauren) (Nosferatu)
-* [Rafael de Corazon](http://whitewolf.wikia.com/wiki/Rafael_de_Corazon) (Toreador)
-* [Mistress Fanchon](http://whitewolf.wikia.com/wiki/Mistress_Fanchon) (Tremere)
-* [Hardestadt the Younger](http://whitewolf.wikia.com/wiki/Hardestadt_the_Younger) (Ventrue)
+* [Adana de Sforza](http://whitewolf.wikia.com/wiki/Adana_de_Sforza), Brujah
+* [Milov Petrenkov](http://whitewolf.wikia.com/wiki/Milov_Petrenkov), Gangrel
+* [Camilla Banes](http://whitewolf.wikia.com/wiki/Camilla_Banes), Malkavian
+* [Josef von Bauren](http://whitewolf.wikia.com/wiki/Josef_von_Bauren), Nosferatu
+* [Rafael de Corazon](http://whitewolf.wikia.com/wiki/Rafael_de_Corazon), Toreador
+* [Mistress Fanchon](http://whitewolf.wikia.com/wiki/Mistress_Fanchon), Tremere
+* [Hardestadt the Younger](http://whitewolf.wikia.com/wiki/Hardestadt_the_Younger), Ventrue
 
 **The original Archons**
-* [Gilbert d’Harfleur](http://whitewolf.wikia.com/wiki/Gilbert_d%E2%80%99Harfleur) (Ventrue)
-* [Father Jean-Marc d’Harfleur](http://whitewolf.wikia.com/wiki/Father_Jean-Marc_d%E2%80%99Harfleur) (Toreador)
-* [Federico DiPadua](http://whitewolf.wikia.com/wiki/Federico_DiPadua) (Nosferatu)
-* [Lilika Kairos](http://whitewolf.wikia.com/wiki/Lilika_Kairos) (Brujah)
+* [Gilbert d’Harfleur](http://whitewolf.wikia.com/wiki/Gilbert_d%E2%80%99Harfleur), Ventrue
+* [Father Jean-Marc d’Harfleur](http://whitewolf.wikia.com/wiki/Father_Jean-Marc_d%E2%80%99Harfleur), Toreador
+* [Federico DiPadua](http://whitewolf.wikia.com/wiki/Federico_DiPadua), Nosferatu
+* [Lilika Kairos](http://whitewolf.wikia.com/wiki/Lilika_Kairos), Brujah
 
 **The First [Justicars](http://whitewolf.wikia.com/wiki/Justicar)**
-* Targin (Brujah)
-* Griga (Gangrel)
-* Lethe (Malkavian)
-* Anachriss (Nosferatu)
-* Lenore Braundice (Toreador)
-* Holtz (Tremere)
-* Democritus (Ventrue)
+* Targin, Brujah
+* Griga, Gangrel
+* Lethe, Malkavian
+* Anachriss, Nosferatu
+* Lenore Braundice, Toreador
+* Holtz, Tremere
+* Democritus, Ventrue
 
 **The [Great Prank](http://whitewolf.wikia.com/wiki/Great_Prank)**
-* [Unmada](http://whitewolf.wikia.com/wiki/Unmada), (Malkavian)
-* [Addemar](http://whitewolf.wikia.com/wiki/Addemar), (Malkavian)
-* the [Black Hag](http://whitewolf.wikia.com/wiki/Black_Hag), (Malkavian)
-* [Brude](http://whitewolf.wikia.com/wiki/Brude), (Malkavian)
-* the [Dionysian](http://whitewolf.wikia.com/wiki/Dionysian), (Malkavian)
-* [Tryphosa](http://whitewolf.wikia.com/wiki/Tryphosa), (Malkavian)
+* [Unmada](http://whitewolf.wikia.com/wiki/Unmada), Malkavian
+* [Addemar](http://whitewolf.wikia.com/wiki/Addemar), Malkavian
+* the [Black Hag](http://whitewolf.wikia.com/wiki/Black_Hag), Malkavian
+* [Brude](http://whitewolf.wikia.com/wiki/Brude), Malkavian
+* the [Dionysian](http://whitewolf.wikia.com/wiki/Dionysian), Malkavian
+* [Tryphosa](http://whitewolf.wikia.com/wiki/Tryphosa), Malkavian
 
 **The Tremere [Inner Council of Seven](http://whitewolf.wikia.com/wiki/Council_of_Seven)**
 * [Etrius](http://whitewolf.wikia.com/wiki/Etrius), Tremere, who influenced the 1486 Blood Hunt against the Assamites. 
