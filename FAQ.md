@@ -119,6 +119,10 @@ Try this [playlist](https://www.youtube.com/watch?v=MWpkvj2PZdI&list=PLiNRTdSDh6
 
 There is also a [playlist](https://www.youtube.com/watch?v=n5Io-6q2_kY&list=PLiNRTdSDh6-WIBhfCxXzW0pTIyip8pAgD) for Requiem for Rome.
 
+**I want MORE Dark Ages!**
+
+Check out the kickstarter for the [V20 Dark Ages](https://www.kickstarter.com/projects/200664283/deluxe-v20-dark-ages)
+
 **Who is making this mod?**
 * flintsparc: code, 1142 Empires (VTR/WTF/NWOD) bookmark, 1250 shattered world (VTR/WTF/WOD) bookmark, 1505 Convention of Thorns (VTM/WTA) bookmark, graphics (icons, flags, COAs) 
 * ngpgn: code cleanup, vitae code, 1230 War of Princes (DAV/VTM/CWOD) bookmark, character screen, testing
