@@ -56,7 +56,7 @@
 * [Tryphosa](http://whitewolf.wikia.com/wiki/Tryphosa), Malkavian
 
 **The Tremere [Inner Council of Seven](http://whitewolf.wikia.com/wiki/Council_of_Seven)**
-* [Etrius](http://whitewolf.wikia.com/wiki/Etrius), Tremere, who influenced the 1486 Blood Hunt against the Assamites. 
+* [Etrius](http://whitewolf.wikia.com/wiki/Etrius), Tremere
 * [Meerlinda](http://whitewolf.wikia.com/wiki/Meerlinda), Tremere
 * [Abetorius](http://whitewolf.wikia.com/wiki/Abetorius), Tremere
 * [Grimgroth](http://whitewolf.wikia.com/wiki/Grimgroth), Tremere
