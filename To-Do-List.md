@@ -15,12 +15,12 @@
 * Mage: the Awakening (MtAw) path traits
 * Mage: the Awakening (MtAw) arcana traits
 * MtAw orders religious icon strips
-* DAV Road traits
+* DAV Road/Path traits
 * Hunter Endowment traits
 * <strike>Fix vampire/werewolf religion icon strips</strike>
 
 **Coding**
-* DAV Road system for tracking morality, Road related event chains
+* DAV Road/Path system for tracking morality, Road related event chains
 * Duel Engine customized for WOD/CWOD
 * Changes improvement values for VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)
 * <strike>Limit Religious Conversion (Vampires should only convert to Vampire covenants. Werewolves should only convert to Werewolf tribes).</strike>
