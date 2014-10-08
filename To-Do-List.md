@@ -42,6 +42,8 @@
 * Unlanded Vampire Courtier Embraces Childe Without Permission Event
 * Ghoul Courtier Requests Embrace from Liege Event
 * Unlanded Vampire Childe/Werewolf requests to join Holy Order/Mercenary Band Event
+* Vampire Blood Feast Event Chain
+* Werewolf Moot Event Chain
 
 **Decisions**
 * Prisoner Decision: Stake Vampire
