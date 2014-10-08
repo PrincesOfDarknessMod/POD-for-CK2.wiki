@@ -6,6 +6,7 @@ DIE UNBESIEGT
 
 Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, etc...
 
+![1142 Western Europe](http://i.imgur.com/iXV6kcf.jpg)
 [World Map 1100 CE](http://worldhistorymaps.info/images/East-Hem_1100ad.jpg)
 
 **Vampires:**
@@ -45,7 +46,6 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 * Ella, Legend of the Bale Hounds, Scottish
 * Ceylan Ashina, Sultana of Turkestan, Ivory Claws, Ashina
 
-![1142 Western Europe](http://i.imgur.com/iXV6kcf.jpg)
 ![1142 Werewolf Legends and Northern Europe ](http://i.imgur.com/EEIZYJI.jpg)
 
 **Major Cities**
