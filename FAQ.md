@@ -53,7 +53,7 @@ The World of Darkness(WOD)/Vampire: the Requiem has five principle clans: Daeva,
 
 In WOD, the Daeva are the equivalent of the Toreador (and Toreador is a Spanish Davea bloodline).  The Mekhet are an amalgamation of the "sneaky vampire" including elements from Settites, Lasombra and Giovanni.  The Khaibit are Mekhet bloodline inspired by the Settites; while the Sangiovanni are a Mekhet bloodline inspired by the Giovanni clan.  The Bruja are now a Gangrel bloodline.  Malkavians inspired the Malkov bloodline of Ventrue (and Ventrue are far more likely to development derangement than other clans).  In the 1142/1250 bookmarks, we are using the Lasombra and Tzimisce as Latin and Slavic Ventrue dynasties.  We make active use of bloodline names with the CK2 dynasty mechanics. VII/The Betrayed clans are represented by clan/dynasty bloodlines--but not the CK2 religious mechanics.  Some CWOD bloodlines, ghoul families and covenants have a role as mercenaries/holy orders in the mod.
 
-**What are the covenant/covenant differences between World of Darkness vs. Classic World of Darkness?**
+**What are the covenant/sect differences between World of Darkness vs. Classic World of Darkness?**
 
 The World of Darkness/Vampire: the Requiem makes a large use of covenants.  In the 1142/1250 bookmarks we are using Lancea Sanctum, Invictus, Circle of the Crone, Unaligned, Adamantes Athanatoi, al-Amin, Banu Shaitan, and the Forsworn (various Belial's Brood cults: The Nameless, The Mercy Seat, The Roaring Serpent, Pandaemonium, Throne of Smokeless Fire).  We make active use of the CK2 religious mechanic to represent the various covenants. VII/The Betrayed clans are represented by clan/dynasty bloodlines--but not the CK2 religious mechanics.  
 
