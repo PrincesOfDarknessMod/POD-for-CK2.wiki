@@ -1,4 +1,3 @@
-
 **Characters**
 * [1230](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1230) characters (many of which would carry over to 1505)
 * [1505](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1505) characters
@@ -17,11 +16,13 @@
 * Mage: the Awakening (MtAw) arcana traits
 * MtAw orders religious icon strips
 * DAV Road traits
+* Hunter Endowment traits
 * <strike>Fix vampire/werewolf religion icon strips</strike>
 
 **Coding**
 * DAV Road system for tracking morality, Road related event chains
 * Duel Engine customized for WOD/CWOD
+* Changes improvement values for VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)
 * <strike>Limit Religious Conversion (Vampires should only convert to Vampire covenants. Werewolves should only convert to Werewolf tribes).</strike>
 * <strike>Disable Cultural Conversion (Humanity/Events control culture, not Vampires.)</strike>
 * <strike>Fix vampires contracting diseases (they shouldn't)</strike>
@@ -51,6 +52,10 @@
 * Use Blood to Heal Castration
 * Use Blood to Temporarily Boost Martial (and/or other modifiers)
 * Werewolf Shape Shift Decision
+* Train VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)
+* Train MtA spheres
+* Train MtAw arcana 
+* Train Hunter Endowments
 
 **Plots & Objectives**
 * Summon Plot (Kidnap for Majesty)
