@@ -1,5 +1,32 @@
+
+**Characters**
+* [1230](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1230) characters (many of which would carry over to 1505)
+* [1505](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1505) characters
+* Interesting NWOD characters
+* Remove Pope, Khans, non-Supernatural holy orders, etc...
+
+**Graphics**
+* Nosferatu portraits
+* Tzimisce Vicissitude form portraits: Zulo, Chiropteran, Dracul forms
+* Werewolf Gauru form portraits
+* Werewolf Coat of Arms
+* Vampire Coat of Arms
+* Mage: the Ascension (MtAs) sphere traits
+* MtAs factions religious icon strips
+* Mage: the Awakening (MtAw) path traits
+* Mage: the Awakening (MtAw) arcana traits
+* MtAw orders religious icon strips
+* DAV Road traits
+* <strike>Fix vampire/werewolf religion icon strips</strike>
+
+**Coding**
+* DAV Road system for tracking morality, Road related event chains
+* Duel Engine customized for WOD/CWOD
 * <strike>Limit Religious Conversion (Vampires should only convert to Vampire covenants. Werewolves should only convert to Werewolf tribes).</strike>
 * <strike>Disable Cultural Conversion (Humanity/Events control culture, not Vampires.)</strike>
+* <strike>Fix vampires contracting diseases (they shouldn't)</strike>
+
+**Events**
 * Frenzy Event
 * Masquerade Breach Event
 * Elysium Violation Event
@@ -13,23 +40,21 @@
 * Unlanded Vampire Courtier Requests to Embrace Childe Event
 * Unlanded Vampire Courtier Embraces Childe Without Permission Event
 * Ghoul Courtier Requests Embrace from Liege Event
+* Unlanded Vampire Childe/Werewolf requests to join Holy Order/Mercenary Band Event
+
+**Decisions**
 * Prisoner Decision: Stake Vampire
 * Prisoner Decision: Unstake Vampire
-* Summon Plot (Kidnap for Majesty)
-* Bloodbind Plot
 * Use Blood to Heal Wounded
 * Use Blood to Heal Maimed
 * Use Blood to Heal Blinded
 * Use Blood to Heal Castration
 * Use Blood to Temporarily Boost Martial (and/or other modifiers)
-* <strike>Fix vampires contracting diseases (they shouldn't)</strike>
 * Werewolf Shape Shift Decision
-* Werewolf Shape Shift Portraits
-* Nosferatu Portraits
-* Remove Pope, Khans, non-Supernatural holy orders, etc...
+
+**Plots & Objectives**
+* Summon Plot (Kidnap for Majesty)
+* Bloodbind Plot
 * Objective: Golconda
 * Objective: Become Human
 * Objective: Rule for a century
-* <strike>Fix religion icon strips</strike>
-* Expand vampire and werewolf coat of arms
-* Unlanded Vampire Childe/Werewolf requests to join Holy Order/Mercenary Band Event
