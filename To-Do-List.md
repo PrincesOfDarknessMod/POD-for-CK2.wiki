@@ -27,7 +27,7 @@
 * <strike>Disable Cultural Conversion (Humanity/Events control culture, not Vampires.)</strike>
 * <strike>Fix vampires contracting diseases (they shouldn't)</strike>
 
-**Common/Religion**
+**Religion**
 * MtAs Conventions/Fellowships
 * MtAw Orders
 
