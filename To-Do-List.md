@@ -15,7 +15,7 @@
 * Mage: the Ascension (MtAs) sphere traits
 * MtAs factions religious icon strips
 * Mage: the Awakening (MtAw) path traits
-* Mage: the Awakening (MtAw) arcana traits
+* MtAw arcana traits
 * MtAw orders religious icon strips
 * DAV Road/Path traits
 * Hunter Endowment traits
