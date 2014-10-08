@@ -1,7 +1,9 @@
-**Character Histories**
+**Character History**
 * [1230](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1230) characters (many of which would carry over to 1505)
 * [1505](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1505) characters
 * Interesting NWOD characters
+
+**Title History**
 * Remove Pope, Khans, non-Supernatural holy orders, etc...
 
 **Graphics**
@@ -30,6 +32,7 @@
 **Religion**
 * MtAs Conventions/Fellowships
 * MtAw Orders
+* Remove vanilla religions?
 
 **Events**
 * Frenzy Event
