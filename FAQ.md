@@ -35,6 +35,18 @@ You may only diablerize vampire prisoners.  The decision to diablerize a vampire
 
 Increasing the power of werewolf gifts costs piety.  The decisions to increase werewolf gift power is found at the intrigue screen.
 
+**All the randomly generated characters are wrong.  They don't have any supernatural traits.  Why does the game slow down on January 21st?**
+
+It takes some time for new characters to get assigned their mortal/supernatural traits by event.  At start up, the majority of these traits are assigned on or around January 21st of the start year.  When a new character is created (such as through the employment steward/present debutante decision) it will take a few days for an event to trigger to assign them mortal/supernatural traits.
+
+The game will seem to almost slow to a halt on January 21st, but it will resume regular speed within about thirty seconds.  Just wait for it to process--don't pause the game.
+
+**The empire/king tier vassal holdings seem smaller than they should be and wrong.  Why is that?**
+
+This usually occurs because the player has clicked on two ore more bookmark dates before hitting play.  The game doesn't gracefully handle jumping between bookmarks on the loading screen.  To avoid this, restart the game and select only the bookmark you want to play and hit "play" button.
+
+We will try to compensate for this limitation by providing indepth information and maps about each bookmark here in the [wiki](https://github.com/peregrine-collegia/POD/wiki/Bookmarks).
+
 **What are the clan differences between  World of Darkness (WOD) vs. Classic World of Darkness (CWOD)?**
 
 The World of Darkness(WOD)/Vampire: the Requiem has five principle clans: Daeva, Gangrel, Mekhet, Nosferatu and Ventrue.  The Classic World of Darkness(CWOD)/Vampire: the Masquearde had thirteen principle clans: Assasmite, Brujah, Gangrel, Giovanni, Lasombra, Malkavian, Nosferatu, Ravnos, Settite, Toreador, Tremere, Tzimisce, Ventrue.  In Dark Ages: Vampire the thirteen principle clans are Assasmite, Brujah, Cappadocian (of which the Giovanni are a bloodline), Gangrel, Lasombra, Malkavian, Nosferatu, Ravnos, Settite, Toreador, Tremere, Tzimisce, Ventrue--Tremere have only just recently usurped the position of the Salurbri. 
