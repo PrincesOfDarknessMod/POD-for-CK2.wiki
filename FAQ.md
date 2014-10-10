@@ -84,6 +84,7 @@ Yes!  Try these:
 * [Dark Ages Wiki](http://darkagesvampire.wikidot.com/start) (old World of Darkness)
 * [Fall of the Camarilla Chronicle Wiki](http://mephitjames.wikidot.com/fall-of-the-camarilla) (new World of Darkness/Requiem for Rome)
 * [Blood of Rome](https://blood-of-rome.obsidianportal.com/wikis/main-page) (new World of Darkness/Requiem for Rome)
+* [WODpedia](http://wodpedia.wikidot.com/)(classic World of Darkness in the year 2076)
 
 **What are some other text resources?**
 
