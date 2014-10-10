@@ -4,7 +4,7 @@
 * Interesting NWOD characters
 
 **Title History**
-* Remove Pope, Khans, non-Supernatural holy orders, etc...
+* Remove Pope, Khans, non-Supernatural holy orders, etc... (this will mean addressing issues with events tied to those titles)
 
 **Graphics**
 * Nosferatu portraits
