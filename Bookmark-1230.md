@@ -114,6 +114,7 @@ Developed by ngppgn
 * Gabriella of Genoa – non-heretical Lasombra, supported by some elders as a replacement for Alfonzo
 
 **Outremer: Crusader Kindred**
+* [Sha'hiri](http://whitewolf.wikia.com/wiki/Sha%27hiri), [The Old Man of the Mountain](http://whitewolf.wikia.com/wiki/Old_Man_of_the_Mountain), Eldest of the Assamites
 * Qwiyya el-Ghaduba - 5th Salubri warrior – Artificer of the Diet of Olives and power behind the throne in jerusalem
 * Lucius Trebius Rufus - 6th Ventrue – Nominal prince of Jerusalem. Resents the Diet, is gathering support between christian and waiting his time to strike. Connections within the Hospitaliers. Rival of Rusticci.
 * [Étienne de Faubergé](http://whitewolf.wikia.com/wiki/Etienne_de_Fauberg%C3%A9) - 5th Bashirite Ravnos son of Varsik– Prince of acre, vassal of Jürgen until the Diet of Olives. Zealous christian
