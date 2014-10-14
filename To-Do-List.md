@@ -27,6 +27,7 @@
 * Changes improvement values for VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)
 * Buildings/Influence for Masquerade Clans
 * Tribal holdings special boost for Werewolves (Caerns?) and Gangrel
+* Revenant discipline assignment and training.  Also fix disciplines for embraced revenants.
 * <strike>Limit Religious Conversion (Vampires should only convert to Vampire covenants. Werewolves should only convert to Werewolf tribes).</strike>
 * <strike>Disable Cultural Conversion (Humanity/Events control culture, not Vampires.)</strike>
 * <strike>Fix vampires contracting diseases (they shouldn't)</strike>
@@ -37,7 +38,8 @@
 * Remove vanilla religions?
 
 **Events**
-* Revenant death around 250.
+* <strike>Revenant death around 250.</strike>
+* <strike>Reduce child revenant frequency.</strike>
 * Frenzy Event
 * Masquerade Breach Event
 * Elysium Violation Event
