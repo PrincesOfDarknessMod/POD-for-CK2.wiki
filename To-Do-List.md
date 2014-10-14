@@ -25,6 +25,8 @@
 * DAV Road/Path system for tracking morality, Road related event chains
 * Duel Engine customized for WOD/CWOD
 * Changes improvement values for VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)
+* Buildings/Influence for Masquerade Clans
+* Tribal holdings special boost for Werewolves (Caerns?) and Gangrel
 * <strike>Limit Religious Conversion (Vampires should only convert to Vampire covenants. Werewolves should only convert to Werewolf tribes).</strike>
 * <strike>Disable Cultural Conversion (Humanity/Events control culture, not Vampires.)</strike>
 * <strike>Fix vampires contracting diseases (they shouldn't)</strike>
@@ -35,6 +37,7 @@
 * Remove vanilla religions?
 
 **Events**
+* Revenant death around 250.
 * Frenzy Event
 * Masquerade Breach Event
 * Elysium Violation Event
