@@ -6,7 +6,7 @@ DIE UNBESIEGT
 
 Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, etc...
 
-![1142 Western Europe](http://i.imgur.com/iXV6kcf.jpg)
+![1142](http://i.imgur.com/aEKQMgb.jpg)
 [World Map 1100 CE](http://worldhistorymaps.info/images/East-Hem_1100ad.jpg)
 
 **Vampires:**
