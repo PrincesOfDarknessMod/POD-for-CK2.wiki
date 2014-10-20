@@ -37,7 +37,7 @@ Developed by ngppgn
 * Salianna - 5º Gen. Toreador. Matriarch of the Courts of love, based in Paris. Allied with both England and Germany. Supports Geoffrey.
 * “Saint” Regis -8º Gen. toreador. Prince of Marseille. Road of heaven. . Gerdener, cynical. Struggle between his supporters, the Furores, some Ravnos syberites and the mortals. Supports ashen cults, Templar and Hospitaliers. Has several children ghouls, has low road rating, has a feud against the Ravnos sybarites.
 
-![](http://i.imgur.com/dKlopBV.jpg)
+![](http://i.imgur.com/r1p9ehA.jpg)
 
 **Germany: The Fiefs of the Black Cross**
 
