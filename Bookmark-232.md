@@ -1,7 +1,7 @@
 ## FOUNDATION OF THE LANCEA SANCTUM  (VTR/WOD)
 ### 232.3.20
 
-![Development Screenshot](http://i.imgur.com/Je7uR9w.jpg)
+![Development Screenshot](http://i.imgur.com/pBzNDGH.jpg)
 
 [World Map 200 CE](http://worldhistorymaps.info/images/East-Hem_200ad.jpg)
 
