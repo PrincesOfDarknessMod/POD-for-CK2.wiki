@@ -1,7 +1,7 @@
 ## CONVENTION OF THORNS, TREATY OF TYRE (VTM/CWOD)
 ### 1505.1.1
 
-![Development Screenshot](http://i.imgur.com/i761JAS.jpg)
+![Development Screenshot](http://i.imgur.com/J9f6sYr.jpg)
 
 **old World of Darkness / Vampire: the Masquerade**
 
