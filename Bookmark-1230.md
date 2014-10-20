@@ -37,6 +37,8 @@ Developed by ngppgn
 * Salianna - 5º Gen. Toreador. Matriarch of the Courts of love, based in Paris. Allied with both England and Germany. Supports Geoffrey.
 * “Saint” Regis -8º Gen. toreador. Prince of Marseille. Road of heaven. . Gerdener, cynical. Struggle between his supporters, the Furores, some Ravnos syberites and the mortals. Supports ashen cults, Templar and Hospitaliers. Has several children ghouls, has low road rating, has a feud against the Ravnos sybarites.
 
+![](http://i.imgur.com/dKlopBV.jpg)
+
 **Germany: The Fiefs of the Black Cross**
 
 * High lord Hardestadt the Elder – 5º Gen. Ventrue – Bavarian  High lord of the Fiefs. Must have high intrigue, for he has escaped several plots.
@@ -112,6 +114,8 @@ Developed by ngppgn
 * Herleva - 8th Brujah – Morman Prince of Durazzo, opposed by greek cainites. Sicilian sympathies.
 * Natalya Svyatoslav -  7th Brujah, Road of Humanity, noble background, – Slavic prince of Thessalonica. Seeks to seize Constantinopla to save the hope for a new Carthage (probably has Promethean sympathies ?). High stewardship
 * Gabriella of Genoa – non-heretical Lasombra, supported by some elders as a replacement for Alfonzo
+
+![](http://i.imgur.com/dKlopBV.jpg)
 
 **Outremer: Crusader Kindred**
 * [Sha'hiri](http://whitewolf.wikia.com/wiki/Sha%27hiri), [The Old Man of the Mountain](http://whitewolf.wikia.com/wiki/Old_Man_of_the_Mountain), Eldest of the Assamites
