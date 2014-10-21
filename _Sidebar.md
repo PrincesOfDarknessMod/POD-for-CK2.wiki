@@ -1,6 +1,6 @@
 **Princes of Darkness**
 
-[TALK](http://forum.paradoxplaza.com/forum/showthread.php?681815-MOD-Kings-of-Darkness)
+[TALK](http://forum.paradoxplaza.com/forum/showthread.php?808621-MOD-Princes-of-Darkness-(Vampires-Werewolves-etc...))
 
 [FAQ](https://github.com/peregrine-collegia/POD/wiki/FAQ)
 
