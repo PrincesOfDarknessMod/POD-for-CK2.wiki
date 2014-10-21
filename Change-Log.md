@@ -1,4 +1,4 @@
-<nowiki>Princes of Darkness
+ <nowiki>Princes of Darkness
 Change Log
 
 Team:
