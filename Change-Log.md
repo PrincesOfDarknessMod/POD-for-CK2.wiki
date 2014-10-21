@@ -1,4 +1,4 @@
-`Princes of Darkness
+Princes of Darkness
 Change Log
 
 Team:
@@ -211,7 +211,7 @@ Kinfolk: special influence that adds light infantry for werewolves to balance va
 
 Version 0.1.5
 
-* * * Please be sure do delete your existing Princes_of_Darkness cache files if any (probably located at C:\Users\YOURUSERNAME\Documents\Paradox Interactive\Crusader Kings II\Princes of Darkness * * *
+Please be sure do delete your existing Princes_of_Darkness cache files if any (probably located at C:\Users\YOURUSERNAME\Documents\Paradox Interactive\Crusader Kings II\Princes of Darkness * * *
 Casus Belli Holy War restricted: nominal piety cost, many different traits will allow for holy war.
 Also, you may find that a baron has an independent barony in your county that you will have a county claim upon that you can wage war and then grant to a more worthy vassal.
 The levy and garrison sizes of castles, temples, cities, holy orders and mercenaries has been greatly reduced. Costs have been increased. Supernaturals of Princes of Darkness command very few mortals, but in the future will have powerful special unit retinues.  Adventure unit spawns have also been nerfed.  Combat should be short and sharp!  Balance suggestions welcome!
@@ -340,4 +340,3 @@ Added Revenant/Ghoul Family babies
 Version 0.1  
 Developmental Release
 Patched for Crusader Kings 2.1.3 and Rajas of India DLC
-`
