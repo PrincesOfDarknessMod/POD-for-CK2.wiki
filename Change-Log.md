@@ -1,4 +1,4 @@
-Princes of Darkness
+<nowiki>Princes of Darkness
 Change Log
 
 Team:
@@ -340,3 +340,4 @@ Added Revenant/Ghoul Family babies
 Version 0.1  
 Developmental Release
 Patched for Crusader Kings 2.1.3 and Rajas of India DLC
+</nowiki>
