@@ -32,7 +32,7 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 * [Isouda](http://whitewolf.wikia.com/wiki/Prince_(VTM)), Queen of Blois, Orleans, Berry, France, Courts of Love, Frankish, Daeva, Lancea Sanctum
 * [Regis](http://whitewolf.wikia.com/wiki/Saint_Regis), Prince of Marsielle, Provence, Burgundy, Courst of Love, Occitan, Daeva, Lancea Sanctum	
 * [Icarius](http://oldwiki.mindseyesociety.org/index.php/Icarian;) of Napoli, Ventrue, Italian, Icarian
-* Aelfgifu, Mekhet, German, Invictus
+* Æthelgifu, Queen of London and England, Weihan Cynn ("Woods-Witches"), Mekhet, Saxon, daughter of [Æthelstan](http://en.wikipedia.org/wiki/%C3%86thelstan), Embraced between 956-1002 CE. Allied to the Invictus.
 
 **Werewolves:**	
 * Illi, Legend of the Bone Shadows, Irraka, Berber
