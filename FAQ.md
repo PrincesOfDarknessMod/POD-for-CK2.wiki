@@ -128,6 +128,9 @@ Please give us your suggestions for more werewolf dynasties, particularly for cu
 
 While several dynasties were named in Ancient Mythologies/Ancient Bloodlines for India, there was not any information related to covenants outside of a simple caste system.  Mod developers created covenants based on inversions of traditional religions in the area:  [Prati-vasudeva](http://jainsquare.com/2011/06/21/who-are-vasudevas/)-dharma (Jainism), [Asura](http://en.wikipedia.org/wiki/Asura)-dharma (Buddhism) and [Mara](http://en.wikipedia.org/wiki/Mara_(demon))-dharma.  In Persia, we have an inversion of Zoroastrianism--[Aka Manah](http://en.wikipedia.org/wiki/Aka_Manah), the religion of the [Daeva](http://en.wikipedia.org/wiki/Daeva#In_Zoroastrian_tradition).  Jewish and Samaritan vampires are combined into [Shedim](http://en.wikipedia.org/wiki/Vampire_folklore_by_region#Jewish_traditions)(Lilithian)--which later join the Lancea Sanctum as the Dammatic Creed, the Livian Hersey, or the Circle of the Crone.
 
+** Early Crones in the World of Darkness **
+The Circle of the Crone is a modern amalgamation of various vampire cults.  In the Roman and Medieval era, they were not allied-but were actually rivals.  They will be grouped together in a pagan vampire group that allows warfare between them.  The celtic pagans will group together as Fuil-Beannaithe--"Blood Blessed" as referenced in Dark Eras.  The germanic pagans particularly the Saxons will group together as Weihan Cynn--"Wood Witches" as referenced in Dark Eras.  Roman-Hellenic pagans will group together as the Cult of Augurs as referenced in Requiem for Rome. 
+
 **I'm tired of the default CK2 music, is there anything more Vampire Dark Ages I can listen to?**
 
 Try this [playlist](https://www.youtube.com/watch?v=MWpkvj2PZdI&list=PLiNRTdSDh6-V95pON4UGM9OosyGU8VmJs) from Onyx Path Publishing for Dark Ages.
