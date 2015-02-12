@@ -1,11 +1,11 @@
 **Characters**
-Paul Michael Hill, Prince of London and England, Invictus, "The Faithless" coterie, Irish
-Ieldra Æthelgifu, Queen of Edinburgh and Scotland, Weihan Cynn ("Woods-Witches"), Mekhet, Saxon, daughter of [http://en.wikipedia.org/wiki/%C3%86thelstan](Æthelstan), Embraced between 956-1002 CE. Claim on London.
-Carmilla, Prince of Dublin and Ireland, Daeva
-Charles Emerson, Westminster Creed, Lancea Sanctum
-Kismet, childe of Carmilla, former prince of London, Daeva, Turkish, Claim on London.
-Tarquin St. John, former Archbishop of London, in torpor and staked, Mekhet, Claim on London.
-Benjamin Cahill, Ventrue, embraced in 1593. Claim on London.
+* Paul Michael Hill, Prince of London and England, Invictus, "The Faithless" coterie, Irish
+* Ieldra Æthelgifu, Queen of Edinburgh and Scotland, Weihan Cynn ("Woods-Witches"), Mekhet, Saxon, daughter of [http://en.wikipedia.org/wiki/%C3%86thelstan](Æthelstan), Embraced between 956-1002 CE. Claim on London.
+* Carmilla, Prince of Dublin and Ireland, Daeva
+* Charles Emerson, Westminster Creed, Lancea Sanctum
+* Kismet, childe of Carmilla, former prince of London, Daeva, Turkish, Claim on London.
+* Tarquin St. John, former Archbishop of London, in torpor and staked, Mekhet, Claim on London.
+* Benjamin Cahill, Ventrue, embraced in 1593. Claim on London.
 
 **Factions**
 * Dygol Kepen--"Secret Keepers", Weihan Cynn 
