@@ -2,6 +2,7 @@
 * [1142 CE Nacht Reich](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1142) (VTR/WTF/WOD) The Age of Vampiric Empires and Werewolf Legends.
 * [1250 CE Last Council of the Invictus Empire](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1250) (VTR/WTF/WOD) Shattered World. 
 
+
 **Classic World of Darkness**
 * [1230 CE War of Princes](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1230)(DAV/VTM/WTA/CWOD)
 * [1505 CE Convention of Thorns](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1505) Treaty of Tyre, Camarilla and the Sabbat (VTM/CWOD)
@@ -32,7 +33,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * 1420 CE The Iblic Creed (VTR/WOD)
 * 1476 CE Dracula (VTR/WOD)
 * 1547 CE Strix Attack Moscow (VTR/WOD)
-* 1560 CE Elizabethan Dark Eras (VTR/DE/WOD)
+* [1593 CE Requiem for Regina](https://github.com/peregrine-collegia/POD/wiki/Requiem-for-Regina-1593) (VTR/DE/WOD) Elizabethean Dark Era
 * 1724 CE Icarian Failure at Avignon (VTR/WOD)
 * 1738 CE Strix Attack Transylvania (VTR/WOD)
 * 1750 CE Dammatic Creed (VTR/WOD)
