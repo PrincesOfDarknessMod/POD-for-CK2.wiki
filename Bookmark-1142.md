@@ -14,7 +14,7 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 * Palladius, Duke of Ireland, Irish, Ventrue, Lancea Sanctum
 * Afanso Corajoso, Duke of Portugal, Portugese, Ventrue, Corajoso, Invictus
 * [Icarius](http://oldwiki.mindseyesociety.org/index.php/Icarian;) of Napoli, Ventrue, Italian, Icarian, Lancea Sanctum
-* * [Cædmon](http://en.wikipedia.org/wiki/C%C3%A6dmon) the Lloegyrwys, Archbishop of the Lancea Sanctum, Saxon, originally from Lincolnshire. Embraced 680 CE?
+* [Cædmon](http://en.wikipedia.org/wiki/C%C3%A6dmon) the Lloegyrwys, Archbishop of the Lancea Sanctum, Saxon, originally from Lincolnshire. Embraced 680 CE?
 
 **Vampires:**
 * Fedi, Caliph of the al-Amin, Levantine, Ventrue, al-Amin
