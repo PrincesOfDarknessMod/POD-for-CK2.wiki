@@ -10,12 +10,14 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 [World Map 1100 CE](http://worldhistorymaps.info/images/East-Hem_1100ad.jpg)
 
 **Vampires:**
+* Æthelgifu, Queen of London and England, Weihan Cynn ("Woods-Witches"), Mekhet, Saxon, daughter of [Æthelstan](http://en.wikipedia.org/wiki/%C3%86thelstan), Embraced between 956-1002 CE. Allied to the Invictus.
+* [Icarius](http://oldwiki.mindseyesociety.org/index.php/Icarian;) of Napoli, Ventrue, Italian, Icarian
+
 * [Hardestadt](http://whitewolf.wikia.com/wiki/Hardestadt_the_Elder), Invictus Emperor, German, Geheim, Ventrue. Invictus
 * [Michael](http://whitewolf.wikia.com/wiki/Michael_(Toreador)), Adamantes Athanatoi Emperor, Greek, Daeva, Adamantes Athanatoi
 * [Bulscu Arpad](http://whitewolf.wikia.com/wiki/Prince_(VTM)), Hungarian King, Hungarian, Ventrue, Invictus
 * [Vladimir Rustovich](http://whitewolf.wikia.com/wiki/Vladimir_Rustovich), Voivode of Voivodes, Vlach, Ventrue, Circle of the Crone	
 * Lord [Montano](http://whitewolf.wikia.com/wiki/Montano), Emperor of the Sea of Shadows, Italian, Lasombra, Nameless
-* Lord [Mithras](http://whitewolf.wikia.com/wiki/Mithras;), Baronies of Avalon, Saxon, Ventrue, Circle of the Crone
 * Queen [Salianna](http://whitewolf.wikia.com/wiki/Prince_(VTM)), Courts of Love, Frankish, Daeva, Lancea Sanctum
 * [Esclarmonde the Black](http://whitewolf.wikia.com/wiki/Esclarmonde_la_Noire), Duchy of Tolouse, Occitan, Daeva, Mercy Seat
 * [Baba Yaga](http://whitewolf.wikia.com/wiki/Baba_Yaga), Crone of Volga Bulgaria, Russian Circle of the Crone, Nosferatu, Yagnatia	
@@ -25,14 +27,24 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 * Baldwin, Emperor of the Ager Sanguinis, Frankish, Nosferatu, Lancea Sanctum 
 * Nephthys, Queen of Egypt, Mekhet, Khaibit, Unaligned
 * Palladius, Duke of Ireland, Irish, Ventrue, Lancea Sanctum
-* Turghil Ashina, Sultan of Rum, Anatolia, Wolf-Blooded, Gangrel, al-Amin
 * Afanso Corajoso, Duke of Portugal, Portugese, Ventrue, Corajoso, Invictus
+* [Icarius](http://oldwiki.mindseyesociety.org/index.php/Icarian;) of Napoli, Ventrue, Italian, Icarian
+* Turghil Ashina, Sultan of Rum, Anatolia, Wolf-Blooded, Gangrel, al-Amin
+
+**Dark Ages Vampire characters to be replaced:**
+* [Hardestadt](http://whitewolf.wikia.com/wiki/Hardestadt_the_Elder), Invictus Emperor, German, Geheim, Ventrue. Invictus
+* [Michael](http://whitewolf.wikia.com/wiki/Michael_(Toreador)), Adamantes Athanatoi Emperor, Greek, Daeva, Adamantes Athanatoi
+* [Bulscu Arpad](http://whitewolf.wikia.com/wiki/Prince_(VTM)), Hungarian King, Hungarian, Ventrue, Invictus
+* [Vladimir Rustovich](http://whitewolf.wikia.com/wiki/Vladimir_Rustovich), Voivode of Voivodes, Vlach, Ventrue, Circle of the Crone	
+* Lord [Montano](http://whitewolf.wikia.com/wiki/Montano), Emperor of the Sea of Shadows, Italian, Lasombra, Nameless
+* Queen [Salianna](http://whitewolf.wikia.com/wiki/Prince_(VTM)), Courts of Love, Frankish, Daeva, Lancea Sanctum
+* [Esclarmonde the Black](http://whitewolf.wikia.com/wiki/Esclarmonde_la_Noire), Duchy of Tolouse, Occitan, Daeva, Mercy Seat
+* [Baba Yaga](http://whitewolf.wikia.com/wiki/Baba_Yaga), Crone of Volga Bulgaria, Russian Circle of the Crone, Nosferatu, Yagnatia	
+* [Odin](http://whitewolf.wikia.com/wiki/Odin,_The_All-High), All-High of Midgard, Norse, Gangrel, Circle of the Crone
 * [Etienne](http://whitewolf.wikia.com/wiki/Prince_(VTM)), Queen of Poitiers, Aquitaine, Courts of Love, Occitan, Daeva, Lancea Sanctum
 * [Helene](http://whitewolf.wikia.com/wiki/Prince_(VTM)), Queen of Troyes, Champagne, Burgundy, Courts of Love, Frankish, Daeva, Invictus
 * [Isouda](http://whitewolf.wikia.com/wiki/Prince_(VTM)), Queen of Blois, Orleans, Berry, France, Courts of Love, Frankish, Daeva, Lancea Sanctum
 * [Regis](http://whitewolf.wikia.com/wiki/Saint_Regis), Prince of Marsielle, Provence, Burgundy, Courst of Love, Occitan, Daeva, Lancea Sanctum	
-* [Icarius](http://oldwiki.mindseyesociety.org/index.php/Icarian;) of Napoli, Ventrue, Italian, Icarian
-* Æthelgifu, Queen of London and England, Weihan Cynn ("Woods-Witches"), Mekhet, Saxon, daughter of [Æthelstan](http://en.wikipedia.org/wiki/%C3%86thelstan), Embraced between 956-1002 CE. Allied to the Invictus.
 
 **Werewolves:**	
 * Illi, Legend of the Bone Shadows, Irraka, Berber
