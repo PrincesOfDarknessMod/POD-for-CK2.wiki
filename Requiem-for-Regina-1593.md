@@ -1,6 +1,6 @@
 **Characters**
-* Ieldra Æthelgifu, Queen of the Weihan Cynn ("Woods-Witches"), Mekhet, Saxon, daughter of [Æthelstan](http://en.wikipedia.org/wiki/%C3%86thelstan), Embraced between 956-1002 CE. 
-* Cædmon the Lloegyrwys, Archbishop of the Lancea et Sanctum, Saxon, originally from Lincolnshire
+* Ieldra Æthelgifu, Queen of the Weihan Cynn ("Woods-Witches"), Mekhet, Saxon, daughter of [Æthelstan](http://en.wikipedia.org/wiki/%C3%86thelstan), Embraced between 956-1002 CE? 
+* [Cædmon](http://en.wikipedia.org/wiki/C%C3%A6dmon) the Lloegyrwys, Archbishop of the Lancea et Sanctum, Saxon, originally from Lincolnshire. Embraced 680 CE?
 * Richard Bithewaye, Power Broker of the Invictus
 * Felix, Posing as Lord Francis Walsingham
 * Adam Nomen, once Invictus, now of The School of Night
