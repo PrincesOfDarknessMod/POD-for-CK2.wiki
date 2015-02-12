@@ -1,15 +1,15 @@
 **Characters**
-* Ieldra Æthelgifu, Queen of the Weihan Cynn ("Woods-Witches"), Mekhet, 
-* Cædmon the Lloegyrwys, Archbishop of the Lancea et Sanctum
+* Ieldra Æthelgifu, Queen of the Weihan Cynn ("Woods-Witches"), Mekhet, Saxon, daughter of [http://en.wikipedia.org/wiki/%C3%86thelstan](Æthelstan), Embraced between 956-1002 CE. 
+* Cædmon the Lloegyrwys, Archbishop of the Lancea et Sanctum, Saxon, originally from Lincolnshire
 * Richard Bithewaye, Power Broker of the Invictus
 * Felix, Posing as Lord Francis Walsingham
-* Adam Nomen, Once Invictus, now of The School of Night
+* Adam Nomen, once Invictus, now of The School of Night
 
 
 **Factions**
 * Dygol Kepen--"Secret Keepers", Weihan Cynn 
 * Qalandariyyah, Iberian Sufi mystics, Weihan Cynn faction
-* Fuil-Beannaithe, Celtic crones
+* Fuil-Beannaithe--"Blood Blessed", Irish/Celtic
 * Canes Pugnaces--"War Dogs", Invictus
 * Keepers of the Word, Lancea Sanctum
 * Keepers of the Flame, Lancea Sanctum
