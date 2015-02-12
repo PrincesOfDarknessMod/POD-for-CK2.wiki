@@ -10,7 +10,6 @@ Shattered world, New World of Darkness, Vampire: the Requiem, Werewolf: the Fors
 ![Italy at 1250](http://i.imgur.com/UuH7vpI.jpg)
 
 **Princes of Italy**
-* Icarius, Prince-Archbishop of Napoli, Ventrue, Italian, Icarian
 * [Icarius](http://oldwiki.mindseyesociety.org/index.php/Icarian;), Prince-Archbishop of Napoli, Ventrue, Italian, Icarian, Lancea Sanctum
 * Ottobuono Cassian, Prince of Firenze, Ventrue, Italian, Invictus
 * Beatrice Lasombra, Princess of Pisa, Ventrue, Italian, Invictus
