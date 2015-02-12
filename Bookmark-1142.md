@@ -35,6 +35,8 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 * Ella, Legend of the Bale Hounds, Scottish
 * Ceylan Ashina, Sultana of Turkestan, Ivory Claws, Ashina
 
+![1142 Werewolf Legends and Northern Europe ](http://i.imgur.com/EEIZYJI.jpg)
+
 **Dark Ages Vampire characters to be replaced:**
 * [Hardestadt](http://whitewolf.wikia.com/wiki/Hardestadt_the_Elder), Invictus Emperor, German, Geheim, Ventrue. Invictus
 * [Michael](http://whitewolf.wikia.com/wiki/Michael_(Toreador)), Adamantes Athanatoi Emperor, Greek, Daeva, Adamantes Athanatoi
@@ -49,8 +51,6 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 * [Helene](http://whitewolf.wikia.com/wiki/Prince_(VTM)), Queen of Troyes, Champagne, Burgundy, Courts of Love, Frankish, Daeva, Invictus
 * [Isouda](http://whitewolf.wikia.com/wiki/Prince_(VTM)), Queen of Blois, Orleans, Berry, France, Courts of Love, Frankish, Daeva, Lancea Sanctum
 * [Regis](http://whitewolf.wikia.com/wiki/Saint_Regis), Prince of Marsielle, Provence, Burgundy, Courst of Love, Occitan, Daeva, Lancea Sanctum	
-
-![1142 Werewolf Legends and Northern Europe ](http://i.imgur.com/EEIZYJI.jpg)
 
 **Major Cities**
 * Cordoba 200-450K Andalusian
