@@ -11,6 +11,7 @@ Shattered world, New World of Darkness, Vampire: the Requiem, Werewolf: the Fors
 
 **Princes of Italy**
 * Icarius, Prince-Archbishop of Napoli, Ventrue, Italian, Icarian
+* [Icarius](http://oldwiki.mindseyesociety.org/index.php/Icarian;), Prince-Archbishop of Napoli, Ventrue, Italian, Icarian, Lancea Sanctum
 * Ottobuono Cassian, Prince of Firenze, Ventrue, Italian, Invictus
 * Beatrice Lasombra, Princess of Pisa, Ventrue, Italian, Invictus
 * Flora Septima, Archbishop of Siena, Deava, Italian, Lancea Sanctum
@@ -33,6 +34,10 @@ Shattered world, New World of Darkness, Vampire: the Requiem, Werewolf: the Fors
 
 **Elsewhere**
 * Æthelgifu, Queen of London and England, Weihan Cynn ("Woods-Witches"), Mekhet, Saxon, daughter of [Æthelstan](http://en.wikipedia.org/wiki/%C3%86thelstan), Embraced between 956-1002 CE.
+* Palladius, Duke of Ireland, Irish, Ventrue, Lancea Sanctum
+* Afanso Corajoso, Duke of Portugal, Portugese, Ventrue, Corajoso, Invictus
+* [Cædmon](http://en.wikipedia.org/wiki/C%C3%A6dmon) the Lloegyrwys, Archbishop of the Lancea Sanctum, Saxon, originally from Lincolnshire. Embraced 680 CE?
+
 
 **Major Cities**
 * Baghdad 250K Levantine
