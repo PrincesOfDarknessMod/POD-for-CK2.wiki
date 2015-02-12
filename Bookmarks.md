@@ -36,7 +36,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * [1593 CE Requiem for Regina](https://github.com/peregrine-collegia/POD/wiki/Requiem-for-Regina-1593) (VTR/DE/WOD) Elizabethean Dark Era
 * 1724 CE Icarian Failure at Avignon (VTR/WOD)
 * 1738 CE Strix Attack Transylvania (VTR/WOD)
-* 1750 CE Dammatic Creed (VTR/WOD)
+* [1750 CE Westminister and Dammatic Creeds](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1750) (VTR/DE/WOD)
 * 1789 CE French Revolution Changeling: the Lost, Dark Eras Changeling (CTL/DEC/WOD)
 
 **Classic World of Darkness**
