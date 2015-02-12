@@ -32,7 +32,7 @@ Shattered world, New World of Darkness, Vampire: the Requiem, Werewolf: the Fors
 * Anastasia Avigsonne, Princess of Cagliarai, Revenant, Italian, Duolosi
 
 **Elsewhere**
-* Aelfgifu, Æthelgifu, Queen of London and England, Weihan Cynn ("Woods-Witches"), Mekhet, Saxon, daughter of [Æthelstan](http://en.wikipedia.org/wiki/%C3%86thelstan), Embraced between 956-1002 CE.
+* Æthelgifu, Queen of London and England, Weihan Cynn ("Woods-Witches"), Mekhet, Saxon, daughter of [Æthelstan](http://en.wikipedia.org/wiki/%C3%86thelstan), Embraced between 956-1002 CE.
 
 **Major Cities**
 * Baghdad 250K Levantine
