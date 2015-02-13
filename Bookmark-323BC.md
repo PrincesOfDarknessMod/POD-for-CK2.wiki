@@ -1,3 +1,6 @@
+# To The Strongest
+## Mage the Awakening at the death of Alexander the Great
+
 **Darshanas**
 * Jnanashakti: Gnostikon: School of Wisdom.  Eventually becomes The Mysterium
 * Mahanizaryani: Omphalos: School of the Great Ladder.  Guide the flock.  Silver Ladder. 
