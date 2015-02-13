@@ -1,6 +1,9 @@
 # To The Strongest
 ## Mage the Awakening at the death of Alexander the Great
 
+[Map of Alexander's Empire in 323 BCE](http://worldhistorymaps.info/images/Alexander_323bc.jpg)
+[Map of 300 BCE](http://worldhistorymaps.info/images/East-Hem_300bc.jpg)
+
 **Darshanas**
 * Jnanashakti: Gnostikon: School of Wisdom.  Eventually becomes The Mysterium
 * Mahanizaryani: Omphalos: School of the Great Ladder.  Guide the flock.  Silver Ladder. 
