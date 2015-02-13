@@ -13,12 +13,10 @@
 * Nagaraja: turn evildoers negative emotions against selves.  Indian Mahanizaryani
 * Khatwangi: "Bears of the Rod", Indian Samashti
 * Banapani: "Arrows in Hand", Indian Vajrastra
-
 * Gnostikon: Greek Jnanashakti
 * Cthnonaoidoi: "poets of the underworld", Greek Mahanizaryani
 * Phulakeion: "Guardians". Greek Samashti
 * Diadochi: Greek Vajrastra --> eventually become Seers of the Throne.
-
 * Kaldu: "Chaldeans", Persian Jnanashakti
 * Dasturs: religous judges, Persian Mahanizaryani
 * Maari: "Snakes", Persian Samashti
