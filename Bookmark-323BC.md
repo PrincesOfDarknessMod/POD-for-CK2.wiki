@@ -40,7 +40,7 @@ Legacies:
 * Storm Keepers
 
 ### Karpani 
-**The False Magi **
+**The False Magi**
 Poets of Flame and Corruption.  Persian.
 	
 Factions:
@@ -72,7 +72,6 @@ Legacies:
 worshippers of the abyss, demons. 
 Demons called Annunaki in Babylon.  
 Concentrated in Babylon.  
-
 
 ### Pharmakons
 **The Mad**
