@@ -27,7 +27,7 @@
 See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10-major-roman-kindred-timeline).
 
 **World of Darkness**
-* [323 BCE To the Strongest](https://github.com/peregrine-collegia/POD/wiki/Bookmark-323BC)(MtAw/DE/WOD)
+* [323 BCE To the Strongest](https://github.com/peregrine-collegia/POD/wiki/Bookmark-323BC) (MtAw/DE/WOD)
 * [947 CE Night of One Hundred Martyrs](https://github.com/peregrine-collegia/POD/wiki/Bookmark-947) (VTR/WOD)
 * 1303 CE Strix Attack Alexanderia (VTR/WOD)
 * 1388 CE The Icarian Heresy (VTR/WOD)
