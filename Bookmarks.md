@@ -27,6 +27,7 @@
 See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10-major-roman-kindred-timeline).
 
 **World of Darkness**
+* [323 BCE To the Strongest](https://github.com/peregrine-collegia/POD/wiki/Bookmark-323BC)(MtAw/DE/WOD)
 * [947 CE Night of One Hundred Martyrs](https://github.com/peregrine-collegia/POD/wiki/Bookmark-947) (VTR/WOD)
 * 1303 CE Strix Attack Alexanderia (VTR/WOD)
 * 1388 CE The Icarian Heresy (VTR/WOD)
@@ -37,7 +38,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * 1724 CE Icarian Failure at Avignon (VTR/WOD)
 * 1738 CE Strix Attack Transylvania (VTR/WOD)
 * [1750 CE Westminister and Dammatic Creeds](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1750) (VTR/DE/WOD)
-* 1789 CE French Revolution Changeling: the Lost, Dark Eras Changeling (CTL/DEC/WOD)
+* 1789 CE French Revolution Changeling: the Lost, Dark Eras Changeling (CTL/DE/WOD)
 
 **Classic World of Darkness**
 * 200 CE Dance of the Black Spiral: White Howlers Descend into Malfeas (WTA/CWOD)
