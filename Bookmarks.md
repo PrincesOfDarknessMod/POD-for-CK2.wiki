@@ -43,7 +43,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 **Classic World of Darkness**
 * 200 CE Dance of the Black Spiral: White Howlers Descend into Malfeas (WTA/CWOD)
 * [500 CE The Mists](https://github.com/peregrine-collegia/POD/wiki/Bookmark-500) Changeling: The Dreaming. Dark Ages Fae (CTD/DAF/CWOD)
-* [757 CE Pax Hermetica](https://github.com/peregrine-collegia/POD/wiki/Bookmark-767) Mage: the Awakening (MTA/CWOD)
+* [767 CE Pax Hermetica](https://github.com/peregrine-collegia/POD/wiki/Bookmark-767) Mage: the Awakening (MTA/CWOD)
 * [990 CE War of the Fenrir](https://github.com/peregrine-collegia/POD/wiki/Bookmark-990) Werewolf: the Apocalypse, Dark Ages Werewolf (WTA/DAW/CWOD)
 * [1096 CE War of the Guilds](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1096) Wraith: the Oblivion (WTO/CWOD)
 * 1202 CE Massasa War: Vampire Tremere battle Order of Hermes (VTM/DAV/MTA/CWOD)
