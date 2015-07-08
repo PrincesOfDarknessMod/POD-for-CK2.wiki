@@ -58,6 +58,7 @@
 * Werewolf Moot Event Chain
 
 **Decisions**
+* Prisoner Decision: Drain Victim: (Temporary modifiers)
 * Prisoner Decision: Stake Vampire
 * Prisoner Decision: Unstake Vampire
 * Use Blood to Heal Wounded
