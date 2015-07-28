@@ -5,32 +5,60 @@ Compatible with all DLC including Way of Life, Charlemagne and Horse Lords
 No DLC required
 
 Had to make many changes to get things working after Way of Life.  
+
 For now, AI vampires spawn a random character to embrace, rather than choosing a spouse or councillor.   I may revisit this for the AI later. 
+
 Player vampires still get to chose their childer. 
+
 Speculation is that set_mother/set_father/dynasty commands on pre-existing characters was causing crash at save.  
+
 Rewrote training vampire disciplines and werewolf gifts.  This removed ngpgn's training disciplines for now.  It will probably return with cleaner spacing.  
+
 For now, AI are not deciding on raising disciplines/gifts.  In the future, AI will get a different set of events to manage discipline/gift/etc... growth; perhaps even an annual check.
+
 Removed all previous versions custom /history/titles /history/provinces and /history/characters--more than 6000 files; 
+
 Baseline of cleared characters from Kingdoms Abound Titular Generator was causing crash. 
-Changed vampire prisoner decisions to targetted decisions that provide a timed character modifier upon draining.  Different modifiers for every different supernatural type drained.
+
+Changed vampire prisoner decisions to targetted decisions that provide a timed character modifier upon draining.  
+
+Different modifiers for every different supernatural type drained.
+
 Removed vitae code for now. 
+
 Created new storyteller scripts that change province religion based on bookmark.
+
 Adapted CK2Plus shattered world decision for a bookmark event for 1250 NWOD shattered world bookmark.
+
 Added abdication of child rulers.
+
 Added Weihan Cynn and Fuil-Beannaithe vampire covenants for Saxon/English and Celtic pagans respectively.
+
 Added supernatural government types.  
+
 Corrected spellings of Setite and Inconnu. 
-Revised conversion script to limit conversions to supernatural specific religions per supernatural type; and also limit clans to join their particular Camarilla clan faction when joining the Camarilla.  
+
+Revised conversion script to limit conversions to supernatural specific religions per supernatural type; and also 
+limit clans to join their particular Camarilla clan faction when joining the Camarilla.  
+
 I need to add an event that changes antitribu trait on conversion.
+
 Removed custom red vampire character GUI.  
+
 Modified religion icon strip and edited covenants appropriately.
+
 Updated defines.lua
 
 Known issues:
+
 Much localization needs to be done.
+
 In Vampire: The Masquerade diablerie, blood potency does improve, but generation improvement is not in the code yet.
+
 Norway likes to remain Catholic, the South Caspian area likes to remain Shia/Sunni.   
+
 Feudal government tends to reemerge over time, even though I have an event to stomp it out.  
+
 The King of Norway gives up their crown, but his counties don't split up to individual counts in the broken world scenarios.
 
 Version 0.1.7.1 hotfix
