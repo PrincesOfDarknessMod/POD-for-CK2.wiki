@@ -54,3 +54,6 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * 1530 CE The Interregnum The Sidhe have closed the gates of Arcadia. (CTD/CWOD)
 * [1598 CE Breaking of the Guilds](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1598) Guilds rebel against Charon (WTO/CWOD)
 * [1666 CE Paths of Enlightenment](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1666) (VTM/CWOD)
+
+**Ars Magica**
+* [1220 Ars Magica](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1220) (Ars Magica/MTA/CWOD)
