@@ -13,7 +13,7 @@
 * [Dream-speakers](http://whitewolf.wikia.com/wiki/Dream-speakers)
 * [Order of Hermes](http://whitewolf.wikia.com/wiki/Order_of_Hermes)
 * [Seers of Chronos](http://whitewolf.wikia.com/wiki/Seers_of_Chronos) (Sahajiya)
-* [Solificati](http://whitewolf.wikia.com/wiki/Solificati)
+* [Solificati](http://whitewolf.wikia.com/wiki/Solificati) see also [House Solificati](http://whitewolf.wikia.com/wiki/House_Solificati)
 * [Verbena](http://whitewolf.wikia.com/wiki/Verbenae)
 
 **Primi of the Council of Nine**
