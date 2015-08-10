@@ -42,7 +42,6 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 
 **Classic World of Darkness**
 * 200 CE Dance of the Black Spiral: White Howlers Descend into Malfeas (WTA/CWOD)
-* [410 CE Sack of Rome: Dark Age of Magick](https://github.com/peregrine-collegia/POD/wiki/Bookmark-410) (MTA/CWOD)
 * [500 CE The Mists](https://github.com/peregrine-collegia/POD/wiki/Bookmark-500) Changeling: The Dreaming. Dark Ages Fae (CTD/DAF/CWOD)
 * [990 CE War of the Fenrir](https://github.com/peregrine-collegia/POD/wiki/Bookmark-990) Werewolf: the Apocalypse, Dark Ages Werewolf (WTA/DAW/CWOD)
 * [1096 CE War of the Guilds](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1096) Wraith: the Oblivion (WTO/CWOD)
@@ -54,6 +53,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * [1666 CE Paths of Enlightenment](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1666) (VTM/CWOD)
 
 **Ars Magica / Mage: the Ascencion**
+* [410 CE Dark Age of Magick](https://github.com/peregrine-collegia/POD/wiki/Bookmark-410) (MTA/CWOD)
 * [767 CE Pax Hermetica](https://github.com/peregrine-collegia/POD/wiki/Bookmark-767) Mage: the Awakening (MTA/CWOD)
 * [1003 CE Schism War](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1003) (Ars Magica/MTA/CWOD)
 * [1211 CE Massasa War](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1211) (Ars Magica/MTA/CWOD/VTM/DAV/WTA)
