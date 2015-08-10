@@ -4,6 +4,7 @@
 
 
 [Ars Magica Wiki: Schism War](http://arsmagica.wikia.com/wiki/Schism_War)
+
 [Project Redcap: Schism War](http://www.redcap.org/page/Schism_War)
 
 **Order of Hermes**
