@@ -7,7 +7,6 @@
 * [House Bjornaer](http://whitewolf.wikia.com/wiki/House_Bjornaer), Shapeshifting
 * [House Bonisagus](http://whitewolf.wikia.com/wiki/House_Bonisagus), Magical Theory
 * [House Criamon](http://whitewolf.wikia.com/wiki/House_Criamon), Enigmas
-* [House Diedne](http://whitewolf.wikia.com/wiki/House_Diedne), Druids
 * [House Flambeau](http://whitewolf.wikia.com/wiki/House_Flambeau), War Magic
 * [House Quaesitori](http://whitewolf.wikia.com/wiki/House_Quaesitori), Justice
 * [House Jerbiton](http://whitewolf.wikia.com/wiki/House_Jerbiton), Mudane Affairs
@@ -38,5 +37,7 @@ The Order oversees **13 Tribunals**:
 **Infernalists**
 * [House Tytalus](http://whitewolf.wikia.com/wiki/House_Tytalus), Will
 
+**Destroyed?**
+* [House Diedne](http://whitewolf.wikia.com/wiki/House_Diedne), Druids, Suspected of Infernalism
 
 ![Mythic Europe Map](http://vignette2.wikia.nocookie.net/arsmagica/images/3/3d/Tribunalmap2.jpg/revision/latest?cb=20080627185800&path-prefix=en)
