@@ -2,16 +2,21 @@
 
 ![](http://i.imgur.com/Qor8Afi.jpg)
 
+1022 CE: Goratrix announces his success to Tremere. Tremere gathers his six closest friends and heads to Goratrix Chantry, much to the objection of Etrius. Within hours they were all vampires. They began the conversion of the other Mages of their House secretly.
+
+1133: Tremere discovers the havens of several sleeping Antediluvians. He chooses and drains Saulot. He and the Seven become Third and Fourth Generation vampires.
+
 1160 C.E.: The Kitab al Alacir resurfaces in Moorish Spain.
 
 1188 C.E.: Lorenzo Golo, bani Golo et Ex Miscellanea splits from the Order of Hermes and founds the Natural Philosopher's Guild with Gabrielite Simon de Laurent. In 1190, after Laurent's excommunication, the guild fragments. In 1193, it is absorbed by larger Artisan guilds. In 1195, Golo dies in an airship explosion.
 
+1199 CE: The Order of Hermes discovers that the Tremere have nearly all become vampires.
+
+1202 CE: The First Massasa War is declared.
+
 1206-1280 C.E.: The life of Albertus Magnus.
 
-1210 C.E.: The Craftmasons absorb several French trade and artisan guilds, begin to plan attack against the Order of Hermes at Mistridge.
-
-1210 C.E.: The Craftmasons attack and destroy the Hermetic Covenant at Mistridge, France.
-
+1210 C.E.: The Craftmasons absorb several French trade and artisan guilds, begin to plan attack against the Order of Hermes at Mistridge.  The Craftmasons attack and destroy the Hermetic Covenant at Mistridge, France.
 
 **Order of Hermes**
 
@@ -23,9 +28,8 @@
 * [House Jerbiton](http://whitewolf.wikia.com/wiki/House_Jerbiton), Mudane Affairs
 * [House Mercere](http://whitewolf.wikia.com/wiki/House_Mercere), Messengers
 * [House Merinita](http://whitewolf.wikia.com/wiki/House_Merinita), Faeries
-* Lord Tremere ([House Tremere](http://whitewolf.wikia.com/wiki/House_Tremere)), Hierarchy/Magical Duelling
-* Master Tytalus the Strong ([House Tytalus](http://whitewolf.wikia.com/wiki/House_Tytalus)), Will
-* Lord Verditius the Clever ([House Verditius](http://whitewolf.wikia.com/wiki/House_Verditius)), Enchantment
+* [House Tytalus](http://whitewolf.wikia.com/wiki/House_Tytalus), Will
+* [House Verditius](http://whitewolf.wikia.com/wiki/House_Verditius), Enchantment
 
 The Order oversees **13 Tribunals**:
 * Greater Alps (mountainous regions of Central Europe)
@@ -43,10 +47,7 @@ The Order oversees **13 Tribunals**:
 * Transylvania (Parts of Eastern Europe)
 
 **Vampires**
-* [House Tremere](http://whitewolf.wikia.com/wiki/House_Tremere), Hierarchy/Magical Duelling
-
-**Infernalists**
-* [House Tytalus](http://whitewolf.wikia.com/wiki/House_Tytalus), Will
+* [House Tremere](http://whitewolf.wikia.com/wiki/House_Tremere), Hierarchy/Magical Duelling 
 
 **Destroyed?**
 * [House Diedne](http://whitewolf.wikia.com/wiki/House_Diedne), Druids, Suspected of Infernalism
@@ -83,6 +84,7 @@ The [Chakravanti](http://www.thesubnet.com/portal/wod/mtsc/AffiliationCha.html) 
 * The [Brotherhood of the Rule](http://whitewolf.wikia.com/wiki/Syndicate)
 * The [Cosian Circle](http://whitewolf.wikia.com/wiki/Progenitors_(MTAs))
 * The [Collegium Praecepti](http://whitewolf.wikia.com/wiki/Artificers_(MTAs)), founded 44. BCE
+* [Craftmasons](http://whitewolf.wikia.com/wiki/Craftmasons)
 * The [Cabal of Pure Thought](http://whitewolf.wikia.com/wiki/Cabal_of_Pure_Thought) founded 320 CE
 * The [Void Seekers](http://whitewolf.wikia.com/wiki/Void_Seekers)
 
