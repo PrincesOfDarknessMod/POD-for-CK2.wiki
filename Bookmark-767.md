@@ -76,13 +76,13 @@ The Order oversees **13 Tribunals**:
 * The [Ixoi](http://whitewolf.wikia.com/wiki/Ixoi)
 * The [Valdaermen](http://whitewolf.wikia.com/wiki/Valdaermen), Nordic Rune Casters
 * The [Pomegranate Deme](http://whitewolf.wikia.com/wiki/Fellowship/Euthanatos), Greek, are protected by the Gregorian Knights
-* The [Pollottino family](http://whitewolf.wikia.com/wiki/Fellowship/Euthanatos)
-* The [Knights of St. Gregory of Nyssa](http://whitewolf.wikia.com/wiki/Fellowship/Euthanatos)
+* The [Pollottino family](http://whitewolf.wikia.com/wiki/Fellowship/Euthanatos), Etruscan, Roman, Italian
+* The [Knights of St. Gregory of Nyssa](http://whitewolf.wikia.com/wiki/Fellowship/Euthanatos), founded after 378 CE.
 * The [Seers of Chronos](http://www.thesubnet.com/portal/wod/mtsc/AffiliationSeOC.html)
 * The [Lions of Zion](http://www.thesubnet.com/portal/wod/mtsc/AffiliationLOZ.html)
 
 
-The [Chakravanti](http://www.thesubnet.com/portal/wod/mtsc/AffiliationCha.html) comprise the:
+The [Chakravanti](http://www.thesubnet.com/portal/wod/mtsc/AffiliationCha.html) (Euthanatosi) comprise the:
 * Lahksmists (followers of the divine principle of fortune)
 * Sapindya Sadananda (the Fellowship's warriors and assassins -- also known as the Consanguinity of Eternal Joy. Cyrrently ruled by the necromancer Helekar).
 * Natatapas (your "average" Tantrist Chakravanti, somewhat matriarchal in outlook).
