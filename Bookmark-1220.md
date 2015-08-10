@@ -2,6 +2,19 @@
 
 ![](http://i.imgur.com/Qor8Afi.jpg)
 
+![](http://i.imgur.com/Qor8Afi.jpg)
+
+1160 C.E.: The Kitab al Alacir resurfaces in Moorish Spain.
+
+1188 C.E.: Lorenzo Golo, bani Golo et Ex Miscellanea splits from the Order of Hermes and founds the Natural Philosopher's Guild with Gabrielite Simon de Laurent. In 1190, after Laurent's excommunication, the guild fragments. In 1193, it is absorbed by larger Artisan guilds. In 1195, Golo dies in an airship explosion.
+
+1206-1280 C.E.: The life of Albertus Magnus.
+
+1210 C.E.: The Craftmasons absorb several French trade and artisan guilds, begin to plan attack against the Order of Hermes at Mistridge.
+
+1210 C.E.: The Craftmasons attack and destroy the Hermetic Covenant at Mistridge, France.
+
+
 **Order of Hermes**
 
 * [House Bjornaer](http://whitewolf.wikia.com/wiki/House_Bjornaer), Shapeshifting
@@ -40,4 +53,38 @@ The Order oversees **13 Tribunals**:
 **Destroyed?**
 * [House Diedne](http://whitewolf.wikia.com/wiki/House_Diedne), Druids, Suspected of Infernalism
 
+**Other Magical Orders**
+* [House Fortunae](http://whitewolf.wikia.com/wiki/House_Fortunae)
+* [House Shaea](http://whitewolf.wikia.com/wiki/House_Shaea)
+* [Messianic Voices](http://whitewolf.wikia.com/wiki/Messianic_Voices) eventually merge with Mithraic Singers to form the Celestial Chorus, founded 25 CE
+* Mithraic Singers
+* [Spirit-Talkers](http://whitewolf.wikia.com/wiki/Spirit-Talkers): Sheikha, Baruti, Uzoma
+* [Akashic Brotherhood](http://www.thesubnet.com/portal/wod/mtsc/AffiliationAkB.html) (Jnani, Vajrapani)
+* [Ahl-i-Batin](http://whitewolf.wikia.com/wiki/Ahl-i-Batin): Darwushim, Khilwati, Ikhwan at-Tawid, founded 500 BCE
+* [Aeduna](http://whitewolf.wikia.com/wiki/Verbena)
+* [Nif'ur en'Daah](http://whitewolf.wikia.com/wiki/Nephandi) (Nephandi)
+* [Taftani](http://whitewolf.wikia.com/wiki/Taft%C3%A2ni) 
+* the Aided, Celtic 
+* The [Golden Chalice](http://whitewolf.wikia.com/wiki/Euthanatoi), Greek
+* [Madzimbabwe](http://www.thesubnet.com/portal/wod/mtsc/AffiliationM.html), African
+* The [Ixoi](http://whitewolf.wikia.com/wiki/Ixoi)
+* The [Valdaermen](http://whitewolf.wikia.com/wiki/Valdaermen), Nordic Rune Casters
+* The [Pomegranate Deme](http://whitewolf.wikia.com/wiki/Fellowship/Euthanatos), Greek, are protected by the Gregorian Knights
+* The [Pollottino family](http://whitewolf.wikia.com/wiki/Fellowship/Euthanatos)
+* The [Knights of St. Gregory of Nyssa](http://whitewolf.wikia.com/wiki/Fellowship/Euthanatos)
+* The [Seers of Chronos](http://www.thesubnet.com/portal/wod/mtsc/AffiliationSeOC.html)
+* The [Lions of Zion](http://www.thesubnet.com/portal/wod/mtsc/AffiliationLOZ.html)
+
+The [Chakravanti](http://www.thesubnet.com/portal/wod/mtsc/AffiliationCha.html) comprise the:
+* Lahksmists (followers of the divine principle of fortune)
+* Sapindya Sadananda (the Fellowship's warriors and assassins -- also known as the Consanguinity of Eternal Joy. Cyrrently ruled by the necromancer Helekar).
+* Natatapas (your "average" Tantrist Chakravanti, somewhat matriarchal in outlook).
+
+The proto-Order of Reason:
+* The [Brotherhood of the Rule](http://whitewolf.wikia.com/wiki/Syndicate)
+* The [Cosian Circle](http://whitewolf.wikia.com/wiki/Progenitors_(MTAs))
+* The [Collegium Praecepti](http://whitewolf.wikia.com/wiki/Artificers_(MTAs)), founded 44. BCE
+* The [Cabal of Pure Thought](http://whitewolf.wikia.com/wiki/Cabal_of_Pure_Thought) founded 320 CE
+* The [Void Seekers](http://whitewolf.wikia.com/wiki/Void_Seekers)
+* [Solificati](http://whitewolf.wikia.com/wiki/Solificati) see also [House Solificati](http://whitewolf.wikia.com/wiki/House_Solificati)
 ![Mythic Europe Map](http://vignette2.wikia.nocookie.net/arsmagica/images/3/3d/Tribunalmap2.jpg/revision/latest?cb=20080627185800&path-prefix=en)
