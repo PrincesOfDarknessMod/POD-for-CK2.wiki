@@ -3,7 +3,7 @@
 ## Ars Magica
 
 
-![Ars Magica Wiki: Schism War](http://arsmagica.wikia.com/wiki/Schism_War)
+[Ars Magica Wiki: Schism War](http://arsmagica.wikia.com/wiki/Schism_War)
 
 ** Infernalists
 * House Tytalus
