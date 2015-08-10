@@ -20,16 +20,33 @@ AD 389: The destruction of the Great Library of Alexandria results in the loss o
 
 AD 410: The sack of Rome destroys the center of European Hermetic and Christian magic. Survivors disperse, spreading their particular philosophies throughout Europe. Many Hermetics flee to Byzantium. The Collegium Praecepti is destroyed, its members scatter carrying as much ancient knowledge as they can save. Gabrielites scatter along with the Messianic Voices, carrying Christianity through Europe. The Dark Ages begin.
 
-* Cult of Mercury
-* Mithraic Hermetics
-* Dream Speakers
-* Akashic Brotherhood
-* Euthantoi
-* Ahl-i-Batin
+* Cult of Mercury / Order of Hermes, Greek/Roman
+* Mithraic Hermetics, Roman
+* [Messianic Voices](http://whitewolf.wikia.com/wiki/Messianic_Voices) eventually merge with Mithraic Singers to form the Celestial Chorus, founded 25 CE, Roman
+* Mithraic Singers, Roman
+* The [Golden Chalice](http://whitewolf.wikia.com/wiki/Euthanatoi), Greek
+* The [Pollottino family](http://whitewolf.wikia.com/wiki/Fellowship/Euthanatos), Etruscan, Roman
+* The [Knights of St. Gregory of Nyssa](http://whitewolf.wikia.com/wiki/Fellowship/Euthanatos), founded 378 CE, Greek
+* The [Pomegranate Deme](http://whitewolf.wikia.com/wiki/Fellowship/Euthanatos), Greek, are protected by the Gregorian Knights
+* The [Seers of Chronos](http://www.thesubnet.com/portal/wod/mtsc/AffiliationSeOC.html)
+* [Spirit-Talkers](http://whitewolf.wikia.com/wiki/Spirit-Talkers): Sheikha, Baruti, Uzoma
+* [Akashic Brotherhood](http://www.thesubnet.com/portal/wod/mtsc/AffiliationAkB.html) (Jnani, Vajrapani)
+* [Ahl-i-Batin](http://whitewolf.wikia.com/wiki/Ahl-i-Batin): Darwushim, Khilwati, Ikhwan at-Tawid, founded 500 BCE
+* [Aeduna](http://whitewolf.wikia.com/wiki/Verbena), Celtic
+* the Aided, Celtic 
+* [Nif'ur en'Daah](http://whitewolf.wikia.com/wiki/Nephandi) (Nephandi)
+* [Taftani](http://whitewolf.wikia.com/wiki/Taft%C3%A2ni), Arab, Persian 
+* The [Valdaermen](http://whitewolf.wikia.com/wiki/Valdaermen), Rune Casters, Norse
+* The [Lions of Zion](http://www.thesubnet.com/portal/wod/mtsc/AffiliationLOZ.html)
 * Wu Lung
-* Messianic Voices 
 * Dalou’laoshi
-* Daedaleans 
-* Collegium Praecepti "Brotherhood of the Rule"
-* Hippocratic Circle
-* The Cabal of Pure Thought /  Gabrielites
+
+The **[Chakravanti](http://www.thesubnet.com/portal/wod/mtsc/AffiliationCha.html)** (Euthanatosi)comprise the:
+* Lahksmists (followers of the divine principle of fortune)
+* Sapindya Sadananda (the Fellowship's warriors and assassins -- also known as the Consanguinity of Eternal Joy. Cyrrently ruled by the necromancer Helekar).
+* Natatapas (your "average" Tantrist Chakravanti, somewhat matriarchal in outlook).
+
+**The Daedalans** (proto-Order of Reason):
+* The [Hippocratic Circle](http://whitewolf.wikia.com/wiki/Progenitors_(MTAs))
+* The [Collegium Praecepti](http://whitewolf.wikia.com/wiki/Artificers_(MTAs)), founded 44. BCE
+* The [Cabal of Pure Thought](http://whitewolf.wikia.com/wiki/Cabal_of_Pure_Thought) founded 320 CE
