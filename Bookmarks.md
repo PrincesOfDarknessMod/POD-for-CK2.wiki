@@ -53,7 +53,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * [1666 CE Paths of Enlightenment](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1666) (VTM/CWOD)
 
 **Ars Magica / Mage: the Ascencion**
-* [410 CE Dark Age of Magick](https://github.com/peregrine-collegia/POD/wiki/Bookmark-410) (MTA/CWOD)
+* [410 CE Dark Age of Magica](https://github.com/peregrine-collegia/POD/wiki/Bookmark-410) (MTA/CWOD)
 * [767 CE Pax Hermetica](https://github.com/peregrine-collegia/POD/wiki/Bookmark-767) Mage: the Awakening (MTA/CWOD)
 * [1003 CE Schism War](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1003) (Ars Magica/MTA/CWOD)
 * [1211 CE Massasa War](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1211) (Ars Magica/MTA/CWOD/VTM/DAV/WTA)
