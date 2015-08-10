@@ -52,6 +52,7 @@ The Order oversees **13 Tribunals**:
 * [House Diedne](http://whitewolf.wikia.com/wiki/House_Diedne), Druids, Suspected of Infernalism
 
 **Other Magical Orders**
+* [Natural Philosopher's Guild](http://whitewolf.wikia.com/wiki/Sons_of_Ether)
 * [House Fortunae](http://whitewolf.wikia.com/wiki/House_Fortunae)
 * [House Shaea](http://whitewolf.wikia.com/wiki/House_Shaea)
 * [Messianic Voices](http://whitewolf.wikia.com/wiki/Messianic_Voices) eventually merge with Mithraic Singers to form the Celestial Chorus, founded 25 CE
