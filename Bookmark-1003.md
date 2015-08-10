@@ -17,6 +17,7 @@
 * [House Mercere](http://whitewolf.wikia.com/wiki/House_Mercere), Messengers
 * [House Merinita](http://whitewolf.wikia.com/wiki/House_Merinita), Faeries
 * [House Tremere](http://whitewolf.wikia.com/wiki/House_Tremere), Hierarchy/Magical Duelling
+* [House Tytalus](http://whitewolf.wikia.com/wiki/House_Tytalus), Will
 * [House Verditius](http://whitewolf.wikia.com/wiki/House_Verditius), Enchantment
 
 The Order oversees **13 Tribunals**:
@@ -35,8 +36,6 @@ The Order oversees **13 Tribunals**:
 * Transylvania (Parts of Eastern Europe)
 
 **Expelled from the Order of Hermes**
-* [House Tytalus](http://whitewolf.wikia.com/wiki/House_Tytalus), Will, Infernalists
-
 * [House Diedne](http://whitewolf.wikia.com/wiki/House_Diedne), Druids, Suspected of Infernalism
 
 **Other Magical Orders**
