@@ -16,10 +16,8 @@
 * [House Jerbiton](http://whitewolf.wikia.com/wiki/House_Jerbiton), Mudane Affairs
 * [House Mercere](http://whitewolf.wikia.com/wiki/House_Mercere), Messengers
 * [House Merinita](http://whitewolf.wikia.com/wiki/House_Merinita), Faeries
-* Lord Tremere ([House Tremere](http://whitewolf.wikia.com/wiki/House_Tremere)), Hierarchy/Magical Duelling
-* Master Tytalus the Strong ([House Tytalus](http://whitewolf.wikia.com/wiki/House_Tytalus)), Will
-* Lord Verditius the Clever ([House Verditius](http://whitewolf.wikia.com/wiki/House_Verditius)), Enchantment
 * [House Tremere](http://whitewolf.wikia.com/wiki/House_Tremere), Hierarchy/Magical Duelling
+* [House Verditius](http://whitewolf.wikia.com/wiki/House_Verditius), Enchantment
 
 The Order oversees **13 Tribunals**:
 * Greater Alps (mountainous regions of Central Europe)
