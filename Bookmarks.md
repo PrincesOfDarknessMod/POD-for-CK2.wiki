@@ -47,7 +47,6 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * [767 CE Pax Hermetica](https://github.com/peregrine-collegia/POD/wiki/Bookmark-767) Mage: the Awakening (MTA/CWOD)
 * [990 CE War of the Fenrir](https://github.com/peregrine-collegia/POD/wiki/Bookmark-990) Werewolf: the Apocalypse, Dark Ages Werewolf (WTA/DAW/CWOD)
 * [1096 CE War of the Guilds](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1096) Wraith: the Oblivion (WTO/CWOD)
-* 1202 CE Massasa War: Vampire Tremere battle Order of Hermes (VTM/DAV/MTA/CWOD)
 * [1242 CE V20 Dark Ages](https://www.kickstarter.com/projects/200664283/deluxe-v20-dark-ages) (V20DA/DAV/CWOD)
 * [1325 CE The Ivory Tower](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1325) Order of Reason forms (MTA/CWOD)
 * [1354 CE Compact of the Guilds](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1096) (WTO/CWOD)
@@ -58,4 +57,4 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 
 **Ars Magica**
 * [1003 CE Schism War](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1003) (Ars Magica/MTA/CWOD)
-* [1220 CE Ars Magica](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1220) (Ars Magica/MTA/CWOD)
+* [1211 CE Massasa War](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1211) (Ars Magica/MTA/CWOD/VTM/DAV/WTA)
