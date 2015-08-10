@@ -1,4 +1,4 @@
-# The Dark Age of Magick
+# The Dark Age of Magica
 
 10 BCE-AD 400: The codification of the Hermetic Arts results in the Corpus Hermeticum, ascribed to Hermes Trismegistus. Over the centuries, the pagan influences decrease and the Hermetic practitioners lean toward Christianity. The Messianic Voices form a faction within the Hermetics that espouses the teachings of Christ. In Britain, a rebellion of Celtic sorcerers and druids attempts to drive the Romans from the land. Queen Boadicea dies in the attempt to repel the Roman invaders.
 
