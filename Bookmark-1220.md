@@ -2,8 +2,6 @@
 
 ![](http://i.imgur.com/Qor8Afi.jpg)
 
-![](http://i.imgur.com/Qor8Afi.jpg)
-
 1160 C.E.: The Kitab al Alacir resurfaces in Moorish Spain.
 
 1188 C.E.: Lorenzo Golo, bani Golo et Ex Miscellanea splits from the Order of Hermes and founds the Natural Philosopher's Guild with Gabrielite Simon de Laurent. In 1190, after Laurent's excommunication, the guild fragments. In 1193, it is absorbed by larger Artisan guilds. In 1195, Golo dies in an airship explosion.
