@@ -79,11 +79,11 @@ The [Chakravanti](http://www.thesubnet.com/portal/wod/mtsc/AffiliationCha.html) 
 * Sapindya Sadananda (the Fellowship's warriors and assassins -- also known as the Consanguinity of Eternal Joy. Cyrrently ruled by the necromancer Helekar).
 * Natatapas (your "average" Tantrist Chakravanti, somewhat matriarchal in outlook).
 
-The proto-Order of Reason/Daedalans Conventions:
+**The Daedalans** (proto-Order of Reason):
 * The [Brotherhood of the Rule](http://whitewolf.wikia.com/wiki/Syndicate)
 * The [Cosian Circle](http://whitewolf.wikia.com/wiki/Progenitors_(MTAs))
 * The [Collegium Praecepti](http://whitewolf.wikia.com/wiki/Artificers_(MTAs)), founded 44. BCE
 * The [Cabal of Pure Thought](http://whitewolf.wikia.com/wiki/Cabal_of_Pure_Thought) founded 320 CE
 * The [Void Seekers](http://whitewolf.wikia.com/wiki/Void_Seekers)
-* [Solificati](http://whitewolf.wikia.com/wiki/Solificati) see also [House Solificati](http://whitewolf.wikia.com/wiki/House_Solificati)
+
 ![Mythic Europe Map](http://vignette2.wikia.nocookie.net/arsmagica/images/3/3d/Tribunalmap2.jpg/revision/latest?cb=20080627185800&path-prefix=en)
