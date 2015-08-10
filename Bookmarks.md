@@ -58,4 +58,4 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 
 **Ars Magica**
 * [1003 CE Schism War](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1003) (Ars Magica/MTA/CWOD)
-* [1220 Ars Magica](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1220) (Ars Magica/MTA/CWOD)
+* [1220 CE Ars Magica](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1220) (Ars Magica/MTA/CWOD)
