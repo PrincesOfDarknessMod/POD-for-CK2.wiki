@@ -43,8 +43,8 @@
 * [Cabal of Pure Thought](http://whitewolf.wikia.com/wiki/Cabal_of_Pure_Thought) (Gabrielites)
 * [Celestial Masters](http://whitewolf.wikia.com/wiki/Celestial_Masters)
 * [Craftmasons](http://whitewolf.wikia.com/wiki/Craftmasons)
-* [High Guild](http://whitewolf.wikia.com/wiki/High_Guild)(Grand Financiers)
-* [Cosian Circle](http://whitewolf.wikia.com/wiki/Hippocratic_Circle)
+* [High Guild](http://whitewolf.wikia.com/wiki/High_Guild) (Grand Financiers)
+* [Hippocratic Circle](http://whitewolf.wikia.com/wiki/Hippocratic_Circle) (Cosians)
 * [Ksirafai](http://whitewolf.wikia.com/wiki/Ksirafai)
 * [Void Seekers](http://whitewolf.wikia.com/wiki/Void_Seekers)(Explorators)
 
