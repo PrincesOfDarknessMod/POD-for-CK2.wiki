@@ -1,11 +1,15 @@
 **World of Darkness**
 * [1142 CE Nacht Reich](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1142) (VTR/WTF/WOD) The Age of Vampiric Empires and Werewolf Legends.
 * [1250 CE Last Council of the Invictus Empire](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1250) (VTR/WTF/WOD) Shattered World. 
-
+* 1533 CE De Occulta Philosophia, Shattered World (MtAw/WOD)
 
 **Classic World of Darkness**
+* [767 CE Pax Hermetica](https://github.com/peregrine-collegia/POD/wiki/Bookmark-767), Shattered World, Mage: the Awakening (MTAs/CWOD)
 * [1230 CE War of Princes](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1230)(DAV/VTM/WTA/CWOD)
+* 1355 CE The Black Plague, Shattered World, (DAV20, CWOD)
+* [1466 CE Sorcerers Crusade](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1466), Shattered World (MTAs/CWOD)
 * [1505 CE Convention of Thorns](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1505) Treaty of Tyre, Camarilla and the Sabbat (VTM/CWOD)
+* 1506 CE Shattered World, Camrilla vs. Sabbat (VTM/CWOD)
 
 ***
 
@@ -54,7 +58,5 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 
 **Ars Magica / Mage: the Ascencion**
 * [410 CE Dark Age of Magica](https://github.com/peregrine-collegia/POD/wiki/Bookmark-410) (MTA/CWOD)
-* [767 CE Pax Hermetica](https://github.com/peregrine-collegia/POD/wiki/Bookmark-767) Mage: the Awakening (MTA/CWOD)
 * [1003 CE Schism War](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1003) (Ars Magica/MTA/CWOD)
 * [1211 CE Massasa War](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1211) (Ars Magica/MTA/CWOD/VTM/DAV/WTA)
-* [1466 CE Sorcerers Crusade](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1466) (MTA/CWOD)
