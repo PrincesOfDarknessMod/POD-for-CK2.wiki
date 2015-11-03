@@ -3,12 +3,17 @@ Version 0.2.1
 MAGES! 
 
 Adds material for Mage: the Awakening and Mage: the Ascension
+
 Spheres, Arcanum, Sphere Affinity, Diamond Orders, Seers of the Throne Pyramid, Order of Reason, Daedalans, Council of Nine Magical Traditions, Nephandi, Scelesti, Timori, Pharmakons and more.
+
 Add three new bookmarks: Pax Hermetica 767 CD Mage: the Ascension, Sorcerer's Crusade 1466 CE and De Occult Philosophia 1533 Mage: the Awakening. All bookmarks are currently shattered worlds.
+
 Mages will also start appearing in other bookmarks as commoners, just as other supernaturals will appear in Mage bookmarks as commoners.
+
 After initial setup, new mages are created by inheriting the mage trait. 
 
 Fixed issue with new World of Darkness bookmarks not spawning supernatural or mortal traits for commoners
+
 Returned troop sizes to vanilla for now and returned vanilla buildings. Took out the smaller size unit armies because AI was not sieging holdings or even moving during war.
 
 Version 0.2
