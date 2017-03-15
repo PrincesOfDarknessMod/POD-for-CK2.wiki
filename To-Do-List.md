@@ -30,20 +30,17 @@
 * <strike>Fix vampire/werewolf religion icon strips</strike>
 
 **Coding**
-* DAV Road/Path system for tracking morality, Road related event chains
-* Duel Engine customized for WOD/CWOD
+* <strike>Duel Engine customized for WOD/CWOD</strike> Use Way of Life Duelling, maybe with some changes.
 * Changes improvement values for VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)
 * Buildings/Influence for Masquerade Clans
 * Tribal holdings special boost for Werewolves (Caerns?) and Gangrel
 * Revenant discipline assignment and training.  Also fix disciplines for embraced revenants.
 * <strike>Limit Religious Conversion (Vampires should only convert to Vampire covenants. Werewolves should only convert to Werewolf tribes).</strike>
-* <strike>Disable Cultural Conversion (Humanity/Events control culture, not Vampires.)</strike>
-* <strike>Fix vampires contracting diseases (they shouldn't)</strike>
+* <strike>Disable Cultural Conversion (Humanity/Events control culture, not Vampires.)</strike>  Game rule allows to slow it down.  Still maybe eliminate?
+* <strike>Fix vampires contracting diseases (they shouldn't)</strike> DONE!
 
 **Religion**
 * Remove vanilla religions?
-
-
 
 **Events**
 * <strike>Revenant death around 250.</strike>
