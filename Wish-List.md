@@ -21,6 +21,6 @@
 * Redo province histories to use Ab urbe condita (AUC) rather than Anno Domini (AD). 
 * Redo province histories to use Supernatural rather than vanilla buildings and holdings.
 
-** Localization **
+**Localization**
 
 * We need a ton of this. 
