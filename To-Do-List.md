@@ -30,6 +30,7 @@
 * <strike>Fix vampire/werewolf religion icon strips</strike>
 
 **Coding**
+* Fix Ghouls
 * <strike>Duel Engine customized for WOD/CWOD</strike> Use Way of Life Duelling, maybe with some changes.
 * Changes improvement values for VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)
 * Buildings/Influence for Masquerade Clans
