@@ -1,23 +1,31 @@
 **Character History**
 * More [1230](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1230) characters (many of which would carry over to 1505)
 * More [1505](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1505) characters
-* Interesting NWOD characters
+* Update 1142 VTR characters.
+* Interesting characters
 
 **Title History**
-* Remove Pope, Khans, non-Supernatural holy orders, etc... (this will mean addressing issues with events tied to those titles)
+* Remove Pope, Khans, non-Supernatural holy orders, etc... (this will mean addressing issues with events tied to those titles).  This may be less needed with the ability to turn off Mongol invasion, Turk conquests and Charlemagne events.  Still, it would be nice to disable vanilla crusades.
+* Title history for Requiem bookmark
+* Title history for DAV bookmark
+* Title history for Camarilla vs. Sabbat bookmark
+
+**Province History**
+* Create 3000+ province entries that retain vanilla culture change but list different supernatural covenant (religion) per different bookmark year
+* Redo province histories to use Ab urbe condita (AUC) rather than Anno Domini (AD). 
+* Redo province histories to use Supernatural rather than vanilla buildings and holdings.
 
 **Graphics**
-* Nosferatu portraits
+* Nosferatu portraits (for now, they are disfigured and often wear masks)
 * Tzimisce Vicissitude form portraits: Zulo, Chiropteran, Dracul forms
 * Werewolf Gauru form portraits
 * Werewolf Coat of Arms
 * Vampire Coat of Arms
-* Mage: the Ascension (MtAs) sphere traits
-* MtAs factions religious icon strips
-* Mage: the Awakening (MtAw) path traits
-* MtAw arcana traits
-* MtAw orders religious icon strips
-* DAV Road/Path traits
+* <strike>Mage: the Ascension (MtAs) sphere traits</strike>
+* <strike>MtAs factions religious icon strips</strike>
+* <strike>Mage: the Awakening (MtAw) path traits</strike>
+* <strike>MtAw arcana traits</strike>
+* <strike>MtAw orders religious icon strips</strike>
 * Hunter Endowment traits
 * <strike>Fix vampire/werewolf religion icon strips</strike>
 
@@ -33,9 +41,9 @@
 * <strike>Fix vampires contracting diseases (they shouldn't)</strike>
 
 **Religion**
-* MtAs Conventions/Fellowships
-* MtAw Orders
 * Remove vanilla religions?
+
+
 
 **Events**
 * <strike>Revenant death around 250.</strike>
@@ -78,3 +86,21 @@
 * Objective: Golconda
 * Objective: Become Human
 * Objective: Rule for a century
+
+**Societies**
+
+* Secret Faction Memberships
+* Roads (Dark Ages Vampire)
+* Paths of Enlightenment (Vampire the Masquerade)
+* Justicar Archosn (V:tM)
+* Invictus Guilds (V:tR)
+* Lancea Sanctum Monastic Orders and Heresies (V:tR)
+* Circle of the Crone Cults (V:tR)
+* Werewolf Lodges (W:tF)
+* Werewolf Totems (W:tA)
+* Knightly Orders (DA:V)
+* Ordo Dracul Sworn (V:tR)
+
+** Localization **
+
+* We need a ton of this. 
