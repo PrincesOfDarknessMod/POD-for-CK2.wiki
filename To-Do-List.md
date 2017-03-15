@@ -98,6 +98,6 @@
 * Knightly Orders (DA:V)
 * Ordo Dracul Sworn (V:tR)
 
-** Localization **
+**Localization**
 
 * We need a ton of this. 
