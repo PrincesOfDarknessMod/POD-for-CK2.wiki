@@ -14,3 +14,13 @@
 * Tzimisce Vicissitude form portraits: Zulo, Chiropteran, Dracul forms
 * Werewolf Gauru form portraits
 * Werewolf Coat of Arms
+
+**Province History**
+
+* Create 3000+ province entries that retain vanilla culture change but list different supernatural covenant (religion) per different bookmark year
+* Redo province histories to use Ab urbe condita (AUC) rather than Anno Domini (AD). 
+* Redo province histories to use Supernatural rather than vanilla buildings and holdings.
+
+** Localization **
+
+* We need a ton of this. 
