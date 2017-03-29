@@ -20,11 +20,10 @@
 
 > Foderati: All werewolves who refuse allegiance to the Council of Jupiter but remain willing to fight with or for the Romulan Protectorate
 > - Paeon: Greek Izidakh (Fire-Touched) who claim descent from Apollo  
-> - Gallic foederati, The Lords of Stone
-
-
-
-
+> - Gallic foederati, Gaul, The Lords of Stone
+>> Celtae/Celts: Meninna (Hunters in Darkness) and Iminir (Storm Lords)
+>> + Belgae: Suthar Anzuth (Blood Talons) and Meninna (Hunters in Darkness)
+>> + Nervii: northern Belgae. Ninna Farakh (Predator Kings)?
 
 * Magna Germania 
 > Night Tribes: Suevi (Sweba) Suthar Anzuth (Blood Talons) of Hirfathra Hissu (Bone Shadows) 
@@ -38,13 +37,11 @@
 
 * Brekan Protectorate: Alliance of Suthar Anzuth (Blood Talons) that hunted Skadin (Scandinavia) in the second millennium BCE.
 
-* Gaul
-> Celtae/Celts: Meninna (Hunters in Darkness) and Iminir (Storm Lords)
-> Belgae: Suthar Anzuth (Blood Talons) and Meninna (Hunters in Darkness)
-> - Nervii: northern Belgae. Ninna Farakh (Predator Kings)?
-
 * Dacia (Carpathian Mountains): Ninna Farakh (Predator Kings)
+
 * Illyria (Balkans): Ninna Farakh (Predator Kings)
+
+
 
 
 Sweba Migration: Alliance of Suthar Anzuth (Blood Talons) of Hirfathra Hissu (Bone Shadows) moving south of Skadin. Three packs of Blood Talons and Bone Shadows and their families — led by Hludawiga One-Eye, Herudis Deer-Sword and Rikirun the Sly. Rikirun would fight the Scythians and Predator Kings, King Hludawiga warred with the western Celts eventually merging to form the Belgae tribes, Herudis forced Celts to migrate south of the Alps.
