@@ -31,6 +31,12 @@ Shattered world, New World of Darkness, Vampire: the Requiem, Werewolf: the Fors
 * David Schiavari, Count of Ancona, Revenant, Italian, Duolosi
 * Anastasia Avigsonne, Princess of Cagliarai, Revenant, Italian, Duolosi
 
+**Constantinople**
+* Anastasius Invictus, King of Constantinople, Invictus
+* Nicetas Severus, Patriarch of the Byzantine Lancea et Sanctum, Ambitious
+* Euthymia Mystikos, Claim on Constantinople, Mekhet
+* Acacius, Ancient of Constantinople, Daeva, Lunatic 
+
 **Elsewhere**
 * Æthelgifu, Queen of London and England, Weihan Cynn ("Woods-Witches"), Mekhet, Saxon, daughter of [Æthelstan](http://en.wikipedia.org/wiki/%C3%86thelstan), Embraced between 956-1002 CE.
 * Palladius, Duke of Ireland, Irish, Ventrue, Lancea Sanctum
