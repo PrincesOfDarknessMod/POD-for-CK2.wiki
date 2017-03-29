@@ -22,9 +22,9 @@
 > - Paeon: Greek Izidakh (Fire-Touched) who claim descent from Apollo  
 > - Gallic foederati, The Lords of Stone
 
-* Hercynian Protectorate: Alliance between Hirfathra Hissu (Bone Shadows) and Ninna Farakh (Predator Kings).  The Hercynian forest stretched eastward from the Rhine. The Black Forest, which extended east from the Rhine valley, formed the western side of the Hercynian.
 
-* Brekan Protectorate: Alliance of Suthar Anzuth (Blood Talons) that hunted Skadin (Scandinavia) in the second millennium BCE.
+
+
 
 * Magna Germania 
 > Night Tribes: Suevi (Sweba) Suthar Anzuth (Blood Talons) of Hirfathra Hissu (Bone Shadows) 
@@ -34,6 +34,9 @@
 > - Southern forest has domains of Ninna Farakh (Predator Kings)
 > - Fae demense between the Hirfathra Hissu (Bone Shadows) and Ninna Farakh (Predator Kings) tribal claims
 > Black Forest (Schwarzwald. Baden-Württemberg in southwestern Germany.)
+> Hercynian Protectorate: Alliance between Hirfathra Hissu (Bone Shadows) and Ninna Farakh (Predator Kings).  The Hercynian forest stretched eastward from the Rhine. The Black Forest, which extended east from the Rhine valley, formed the western side of the Hercynian.
+
+* Brekan Protectorate: Alliance of Suthar Anzuth (Blood Talons) that hunted Skadin (Scandinavia) in the second millennium BCE.
 
 * Gaul
 > Celtae/Celts: Meninna (Hunters in Darkness) and Iminir (Storm Lords)
