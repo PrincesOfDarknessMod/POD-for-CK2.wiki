@@ -10,6 +10,8 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 [World Map 1100 CE](http://worldhistorymaps.info/images/East-Hem_1100ad.jpg)
 
 **Vampires (Canon):**
+* Euthimia Mystikos, Matriarch of Lancea et Sanctum of Constantiople, Lancea et Sanctum, Ventrue
+* Nicetas Severus, Bishop of Constantinople, Lancea et Sanctum
 * Æthelgifu, Queen of London and England, Weihan Cynn ("Woods-Witches"), Mekhet, Saxon, daughter of [Æthelstan](http://en.wikipedia.org/wiki/%C3%86thelstan), Embraced between 956-1002 CE. Allied to the Invictus.
 * Palladius, Duke of Ireland, Irish, Ventrue, Lancea Sanctum
 * Afanso Corajoso, Duke of Portugal, Portugese, Ventrue, Corajoso, Invictus
