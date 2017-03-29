@@ -27,11 +27,11 @@
 
 * Magna Germania 
 > Night Tribes: Suevi (Sweba) Suthar Anzuth (Blood Talons) of Hirfathra Hissu (Bone Shadows) 
-> - The Hirfathra Hissu (Bone Shadows) of the Namla Umunamush, the Lodge of Final Breath.  Created The Rhine Curse.  
+>> - The Hirfathra Hissu (Bone Shadows) of the Namla Umunamush, the Lodge of Final Breath.  Created The Rhine Curse.  
 > Teutoburg Forest (Lower Saxony and North Rhine-Westphalia)
-> - Packs of Hirfathra Hissu (Bone Shadows) in the northern reaches of the forest
-> - Southern forest has domains of Ninna Farakh (Predator Kings)
-> - Fae demense between the Hirfathra Hissu (Bone Shadows) and Ninna Farakh (Predator Kings) tribal claims
+>> - Packs of Hirfathra Hissu (Bone Shadows) in the northern reaches of the forest
+>> - Southern forest has domains of Ninna Farakh (Predator Kings)
+>> - Fae demense between the Hirfathra Hissu (Bone Shadows) and Ninna Farakh (Predator Kings) tribal claims
 > Black Forest (Schwarzwald. Baden-Württemberg in southwestern Germany.)
 > Hercynian Protectorate: Alliance between Hirfathra Hissu (Bone Shadows) and Ninna Farakh (Predator Kings).  The Hercynian forest stretched eastward from the Rhine. The Black Forest, which extended east from the Rhine valley, formed the western side of the Hercynian.
 
