@@ -13,7 +13,7 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 * Euthimia Mystikos, Matriarch of Lancea et Sanctum of Constantiople, Lancea et Sanctum, Ventrue
 * Nicetas Severus, Bishop of Constantinople, Lancea et Sanctum
 * Anastasius Invictus, Claim on Constantinople, Invictus, Leading the Invictus attack on Constantinople
-* Euthymia Mystikos, Lover of Euthimia Mystikos, Mekhet
+* Maria Eurphrosyne, Lover of Euthimia Mystikos, Mekhet
 * Acacius, Ancient of Constantinople, Daeva, Torpor
 * Æthelgifu, Queen of London and England, Weihan Cynn ("Woods-Witches"), Mekhet, Saxon, daughter of [Æthelstan](http://en.wikipedia.org/wiki/%C3%86thelstan), Embraced between 956-1002 CE. Allied to the Invictus.
 * Palladius, Duke of Ireland, Irish, Ventrue, Lancea Sanctum
