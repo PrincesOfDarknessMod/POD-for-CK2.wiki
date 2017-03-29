@@ -10,7 +10,7 @@ Shattered world, New World of Darkness, Vampire: the Requiem, Werewolf: the Fors
 ![Italy at 1250](http://i.imgur.com/UuH7vpI.jpg)
 
 **Princes of Italy**
-* [Icarius](http://oldwiki.mindseyesociety.org/index.php/Icarian;), Prince-Archbishop of Napoli, Ventrue, Italian, Icarian, Lancea Sanctum
+* [Icarius](http://oldwiki.mindseyesociety.org/index.php/Icarian;), Prince-Archbishop of Napoli, Ventrue, Italian, Icarian, Lancea Sanctum, canon
 * Ottobuono Cassian, Prince of Firenze, Ventrue, Italian, Invictus
 * Beatrice Lasombra, Princess of Pisa, Ventrue, Italian, Invictus
 * Flora Septima, Archbishop of Siena, Deava, Italian, Lancea Sanctum
@@ -31,13 +31,13 @@ Shattered world, New World of Darkness, Vampire: the Requiem, Werewolf: the Fors
 * David Schiavari, Count of Ancona, Revenant, Italian, Duolosi
 * Anastasia Avigsonne, Princess of Cagliarai, Revenant, Italian, Duolosi
 
-**Constantinople**
+**Constantinople** (canon)
 * Anastasius Invictus, King of Constantinople, Invictus
 * Nicetas Severus, Patriarch of the Byzantine Lancea et Sanctum, Ambitious
 * Euthymia Mystikos, Claim on Constantinople, Mekhet
 * Acacius, Ancient of Constantinople, Daeva, Lunatic 
 
-**Elsewhere**
+**Elsewhere** (canon)
 * Æthelgifu, Queen of London and England, Weihan Cynn ("Woods-Witches"), Mekhet, Saxon, daughter of [Æthelstan](http://en.wikipedia.org/wiki/%C3%86thelstan), Embraced between 956-1002 CE.
 * Palladius, Duke of Ireland, Irish, Ventrue, Lancea Sanctum
 * Afanso Corajoso, Duke of Portugal, Portugese, Ventrue, Corajoso, Invictus
