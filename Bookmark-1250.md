@@ -34,7 +34,7 @@ Shattered world, New World of Darkness, Vampire: the Requiem, Werewolf: the Fors
 **Constantinople** (canon)
 * Anastasius Invictus, King of Constantinople, Invictus
 * Nicetas Severus, Patriarch of the Byzantine Lancea et Sanctum, Ambitious
-* Euthymia Mystikos, Claim on Constantinople, Mekhet
+* Maria Eurphrosyne, Claim on Constantinople, Mekhet
 * Acacius, Ancient of Constantinople, Daeva, Lunatic 
 
 **Elsewhere** (canon)
