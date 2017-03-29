@@ -5,6 +5,16 @@
 
 [European Map 900 CE](http://history-world.org/e900.jpg)
 
+**Vampires (Canon):**
+* Euthimia Mystikos, Matriarch of Lancea et Sanctum of Constantiople, Lancea et Sanctum, Ventrue
+* Maria Eurphrosyne, Lover of Euthimia Mystikos, Mekhet
+* Nicetas Severus, Bishop of Constantinople, Lancea et Sanctum
+* Anastasius Invictus, Claim on Constantinople, Invictus
+* Acacius, Ancient of Constantinople, Daeva, Torpor
+* Palladius, Duke of Ireland, Irish, Ventrue, Lancea Sanctum
+* [Icarius](http://whitewolf.wikia.com/wiki/Icarian) of Napoli, Ventrue, Italian, Icarian, Lancea Sanctum, Annointed by Monachus
+* [Cædmon](http://en.wikipedia.org/wiki/C%C3%A6dmon) the Lloegyrwys, Archbishop of the Lancea Sanctum, Saxon, originally from Lincolnshire. Embraced 680 CE?
+
 **Major Cities**
 
 * Baghdad 900K-2000K Levantine
