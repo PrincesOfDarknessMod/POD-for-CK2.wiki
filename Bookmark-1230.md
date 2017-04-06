@@ -11,9 +11,9 @@ Kingdoms, old World of Darkness, Dark Ages: Vampire, Vampire: the Masquerade, et
 
 * [Mithras](http://whitewolf.wikia.com/wiki/Mithras), Ventrue, 4th generation, Saxon (originally Persian), Baronies of Avalon
 * High Lord [Hardestadt the Elder](http://whitewolf.wikia.com/wiki/Hardestadt_the_Elder), Ventrue, 5th generation, German, Fiefs of the Black Cross
-* Queen Salianna, Toreador, 5th generation, Matriarch of the Courts of love
-* Montano, Lasombra, 4th generation, Emperor of the Sea of Shadows
-* Vladimir Rustovich, Tzimisce, 6th generation, Voivode of Voivodes
+* Queen [Salianna](http://whitewolf.wikia.com/wiki/Salianna), Toreador, 5th generation, Matriarch of the Courts of love
+* [Montano](http://whitewolf.wikia.com/wiki/Montano), Lasombra, 4th generation, Emperor of the Sea of Shadows
+* [Vladimir Rustovich](http://whitewolf.wikia.com/wiki/Vladimir_Rustovich), Tzimisce, 6th generation, Voivode of Voivodes
 * [Guillaume](http://whitewolf.wikia.com/wiki/Guillaume), Brujah, 5th generation, Inconnu, Prince of Switzerland
 
 **War of Princes Era Selected Characters**
@@ -22,14 +22,14 @@ Kingdoms, old World of Darkness, Dark Ages: Vampire, Vampire: the Masquerade, et
 * [Augustus Giovanni](http://whitewolf.wikia.com/wiki/Augustus_Giovanni), Cappadocian, 4th generation, Patriarch of the Giovanni
 * [Lotharius](http://whitewolf.wikia.com/wiki/Lotharius), Tremere, 5th generation, Prince of Vienna
 * Lord [Jürgen of Magdeburg](http://whitewolf.wikia.com/wiki/J%C3%BCrgen_of_Madgeburg) “the sword-bearer”, Ventrue, 6th generation, Prince of Magdburg
-* Nosferatu
+* [Josef Zvi](http://whitewolf.wikia.com/wiki/Josef_Zvi), Nosferatu, Prince of Prague
 * Malkavian
 * Cappadocian
 * Assamite
 * [Etienne de Faubergé](Etienne de Faubergé), Ravnos, 7th generation, Prince of Akre 
 * Follower of Set
 * Baali
-* Hélène la juste, Toreador, 6th generation, Queen of Troyes
+* [Hélène la juste](http://whitewolf.wikia.com/wiki/Helene_La_Juste), Toreador, 6th generation, Queen of Troyes
 
 **British islands (and its French dependencies): The Baronies of Avalon**
 * Mithras -  4th Generation Ventrue, Prince of London  and the Baronies of Avalon. Cynic, authoritative methuselah, with high diplomatical habilities. Head of his own growing cult.Road of kings.
