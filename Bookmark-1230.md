@@ -4,9 +4,34 @@
 Kingdoms, old World of Darkness, Dark Ages: Vampire, Vampire: the Masquerade, etc...
 Developed by ngppgn
 
-![Dark Ages Vampire Map](http://home.comcast.net/~vienna1230/maps/WW_DA2.jpg)
+![Dark Ages Vampire Map](http://reader05.docslide.net/store05/html5/152015/552a85634a79599f6d8b4650/bg1.png)
 
 [World Map 1200 CE](http://worldhistorymaps.info/images/East-Hem_1200ad.jpg)
+
+**War of Princes Era Character Chooser**
+
+* [Mithras](http://whitewolf.wikia.com/wiki/Mithras), Ventrue, 4th generation, Saxon (originally Persian), Baronies of Avalon
+* High Lord [Hardestadt the Elder](http://whitewolf.wikia.com/wiki/Hardestadt_the_Elder), Ventrue, 5th generation, German, Fiefs of the Black Cross
+* Queen Salianna, Toreador, 5th generation, Matriarch of the Courts of love
+* Montano, Lasombra, 4th generation, Emperor of the Sea of Shadows
+* Vladimir Rustovich, Tzimisce, 6th generation, Voivode of Voivodes
+* [Guillaume](http://whitewolf.wikia.com/wiki/Guillaume), Brujah, 5th generation, Inconnu, Prince of Switzerland
+
+**War of Princes Era Selected Characters**
+* [Bulscu Arpad](http://whitewolf.wikia.com/wiki/Bulscu), Ventrue, 6th generation, King of Hungary
+* [Augustus Giovanni](http://whitewolf.wikia.com/wiki/Augustus_Giovanni), Cappadocian, 4th generation, Patriarch of the Giovanni
+* [Lotharius](http://whitewolf.wikia.com/wiki/Lotharius), Tremere, 5th generation, Prince of Vienna
+* Lord [Jürgen of Magdeburg](http://whitewolf.wikia.com/wiki/J%C3%BCrgen_of_Madgeburg) “the sword-bearer”, Ventrue, 6th generation, Prince of Magdburg
+
+* Nosferatu
+* Malkavian
+* Cappadocian
+* Assamite
+* [Etienne de Faubergé](Etienne de Faubergé), Ravnos, 7th generation, Prince of Akre 
+* Follower of Set
+* Baali
+* Hélène la juste, Toreador, 6th generation, Queen of Troyes
+
 
 **British islands (and its French dependencies): The Baronies of Avalon**
 * Mithras -  4th Generation Ventrue, Prince of London  and the Baronies of Avalon. Cynic, authoritative methuselah, with high diplomatical habilities. Head of his own growing cult.Road of kings.
