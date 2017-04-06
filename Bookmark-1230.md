@@ -1,10 +1,9 @@
-##WAR OF PRINCES (VTM/CWOD)
-###1230.1.1
+# WAR OF PRINCES (VTM/CWOD)
+## 1230.1.1
 
 Kingdoms, old World of Darkness, Dark Ages: Vampire, Vampire: the Masquerade, etc...
-Developed by ngppgn
 
-![Dark Ages Vampire Map](http://reader05.docslide.net/store05/html5/152015/552a85634a79599f6d8b4650/bg1.png)
+![Dark Ages Vampire Map](http://i.imgur.com/PknbieJ.jpg)
 
 [World Map 1200 CE](http://worldhistorymaps.info/images/East-Hem_1200ad.jpg)
 
@@ -18,11 +17,11 @@ Developed by ngppgn
 * [Guillaume](http://whitewolf.wikia.com/wiki/Guillaume), Brujah, 5th generation, Inconnu, Prince of Switzerland
 
 **War of Princes Era Selected Characters**
+
 * [Bulscu Arpad](http://whitewolf.wikia.com/wiki/Bulscu), Ventrue, 6th generation, King of Hungary
 * [Augustus Giovanni](http://whitewolf.wikia.com/wiki/Augustus_Giovanni), Cappadocian, 4th generation, Patriarch of the Giovanni
 * [Lotharius](http://whitewolf.wikia.com/wiki/Lotharius), Tremere, 5th generation, Prince of Vienna
 * Lord [Jürgen of Magdeburg](http://whitewolf.wikia.com/wiki/J%C3%BCrgen_of_Madgeburg) “the sword-bearer”, Ventrue, 6th generation, Prince of Magdburg
-
 * Nosferatu
 * Malkavian
 * Cappadocian
@@ -31,7 +30,6 @@ Developed by ngppgn
 * Follower of Set
 * Baali
 * Hélène la juste, Toreador, 6th generation, Queen of Troyes
-
 
 **British islands (and its French dependencies): The Baronies of Avalon**
 * Mithras -  4th Generation Ventrue, Prince of London  and the Baronies of Avalon. Cynic, authoritative methuselah, with high diplomatical habilities. Head of his own growing cult.Road of kings.
