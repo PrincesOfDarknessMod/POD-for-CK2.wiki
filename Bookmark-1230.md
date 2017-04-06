@@ -20,16 +20,22 @@ Kingdoms, old World of Darkness, Dark Ages: Vampire, Vampire: the Masquerade, et
 
 * [Bulscu Arpad](http://whitewolf.wikia.com/wiki/Bulscu), Ventrue, 6th generation, King of Hungary
 * [Augustus Giovanni](http://whitewolf.wikia.com/wiki/Augustus_Giovanni), Cappadocian, 4th generation, Patriarch of the Giovanni
-* [Lotharius](http://whitewolf.wikia.com/wiki/Lotharius), Tremere, 5th generation, Prince of Vienna
-* Lord [Jürgen of Magdeburg](http://whitewolf.wikia.com/wiki/J%C3%BCrgen_of_Madgeburg) “the sword-bearer”, Ventrue, 6th generation, Prince of Magdburg
-* [Josef Zvi](http://whitewolf.wikia.com/wiki/Josef_Zvi), Nosferatu, Prince of Prague
-* Malkavian
-* Cappadocian
-* Assamite
-* [Etienne de Faubergé](Etienne de Faubergé), Ravnos, 7th generation, Prince of Akre 
-* Follower of Set
-* Baali
+* [Lotharius](http://whitewolf.wikia.com/wiki/Lotharius), Tremere, 5th generation, Prince of Vienna (independent of the Fiefs of the Black Cross)
+* Lord [Jürgen of Magdeburg](http://whitewolf.wikia.com/wiki/J%C3%BCrgen_of_Madgeburg) “the sword-bearer”, Ventrue, 6th generation, Prince of Magdburg/Bradenburg, Fiefs of the Black Cross
+* [Josef Zvi](http://whitewolf.wikia.com/wiki/Josef_Zvi), Nosferatu, Prince of Prague, (independent of the Fiefs of the Black Cross)
+* Midian, Malkavian, Prince of Hamburg, (independent of the Fiefs of the Black Cross)
+* Wirter, Gangrel, 7th Generation, Prince of Upssala, 
+* [Bela Rusenko](http://whitewolf.wikia.com/wiki/Bela_Rusenko), Cappadocian, 7th Generation, Road of Sin, Prince of Sofia, Bulgaria
+* [Etienne de Faubergé](http://whitewolf.wikia.com/wiki/Etienne_de_Fauberg%C3%A9), Ravnos, 7th generation, Prince of Akre 
+* [Sha'hiri](http://whitewolf.wikia.com/wiki/Sha%27hiri), Assamite, 4th Generation, Eldest of Alamut, Old Man of the Mountain
+* [Nakhthorheb](http://whitewolf.wikia.com/wiki/Nakhthorheb), Follower of Set, Pharaoh of Giza, Leader of the Followers of Set
+* [Tanit](http://whitewolf.wikia.com/wiki/Tanit), Baali, 5th Generation, Secret Prince of Tyre
 * [Hélène la juste](http://whitewolf.wikia.com/wiki/Helene_La_Juste), Toreador, 6th generation, Queen of Troyes
+* [Julia Antasia](http://whitewolf.wikia.com/wiki/Julia_Antasia), Ventrue, 5th Generation, Road of Humanity, Prince of Frankfurt, Leader o f the Antasians, (independent of the Fiefs of the Black Cross)
+
+---
+
+More in the future:
 
 **British islands (and its French dependencies): The Baronies of Avalon**
 * Mithras -  4th Generation Ventrue, Prince of London  and the Baronies of Avalon. Cynic, authoritative methuselah, with high diplomatical habilities. Head of his own growing cult.Road of kings.
