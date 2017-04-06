@@ -13,7 +13,7 @@ Kingdoms, old World of Darkness, Dark Ages: Vampire, Vampire: the Masquerade, et
 * High Lord [Hardestadt the Elder](http://whitewolf.wikia.com/wiki/Hardestadt_the_Elder), Ventrue, 5th generation, German, Fiefs of the Black Cross
 * Queen [Salianna](http://whitewolf.wikia.com/wiki/Salianna), Toreador, 5th generation, Matriarch of the Courts of love
 * [Montano](http://whitewolf.wikia.com/wiki/Montano), Lasombra, 4th generation, Emperor of the Sea of Shadows
-* [Vladimir Rustovich](http://whitewolf.wikia.com/wiki/Vladimir_Rustovich), Tzimisce, 6th generation, Voivode of Voivodes
+* [Vladimir Rustovich](http://whitewolf.wikia.com/wiki/Vladimir_Rustovich), Tzimisce, 6th generation, Koldun, Voivode of Voivodes
 * [Guillaume](http://whitewolf.wikia.com/wiki/Guillaume), Brujah, 5th generation, Inconnu, Prince of Switzerland
 
 **War of Princes Era Selected Characters**
@@ -24,7 +24,7 @@ Kingdoms, old World of Darkness, Dark Ages: Vampire, Vampire: the Masquerade, et
 * Lord [Jürgen of Magdeburg](http://whitewolf.wikia.com/wiki/J%C3%BCrgen_of_Madgeburg) “the sword-bearer”, Ventrue, 6th generation, Prince of Magdburg/Bradenburg, Fiefs of the Black Cross
 * [Josef Zvi](http://whitewolf.wikia.com/wiki/Josef_Zvi), Nosferatu, Prince of Prague, (independent of the Fiefs of the Black Cross)
 * Midian, Malkavian, Prince of Hamburg, (independent of the Fiefs of the Black Cross)
-* Wirter, Gangrel, 7th Generation, Prince of Upssala, 
+* Wirter, Gangrel, 7th Generation, Prince of Upssala, Einherjar 
 * [Bela Rusenko](http://whitewolf.wikia.com/wiki/Bela_Rusenko), Cappadocian, 7th Generation, Road of Sin, Prince of Sofia, Bulgaria
 * [Etienne de Faubergé](http://whitewolf.wikia.com/wiki/Etienne_de_Fauberg%C3%A9), Ravnos, 7th generation, Prince of Akre 
 * [Sha'hiri](http://whitewolf.wikia.com/wiki/Sha%27hiri), Assamite, 4th Generation, Eldest of Alamut, Old Man of the Mountain
