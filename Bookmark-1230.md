@@ -29,7 +29,7 @@ Kingdoms, old World of Darkness, Dark Ages: Vampire, Vampire: the Masquerade, et
 * [Etienne de Faubergé](http://whitewolf.wikia.com/wiki/Etienne_de_Fauberg%C3%A9), Ravnos, 7th generation, Prince of Akre 
 * [Sha'hiri](http://whitewolf.wikia.com/wiki/Sha%27hiri), Assamite, 4th Generation, Eldest of Alamut, Old Man of the Mountain
 * [Nakhthorheb](http://whitewolf.wikia.com/wiki/Nakhthorheb), Follower of Set, 4th generation, Pharaoh of Giza, Leader of the Followers of Set
-* [Tanit](http://whitewolf.wikia.com/wiki/Tanit), Baali, 5th Generation, Secret Prince of Tyre
+* [Tanith](http://whitewolf.wikia.com/wiki/Tanit), Baali, 5th Generation, Secret Prince of Tyre
 * [Hélène la juste](http://whitewolf.wikia.com/wiki/Helene_La_Juste), Toreador, 6th generation, Queen of Troyes
 * [Julia Antasia](http://whitewolf.wikia.com/wiki/Julia_Antasia), Ventrue, 5th Generation, Road of Humanity, Prince of Frankfurt, Leader o f the Antasians, (independent of the Fiefs of the Black Cross)
 
