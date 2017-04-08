@@ -1,3 +1,49 @@
+Version 0.3.0 
+
+After the release of Monks & Mystics, we decided to use new code options like scripted_effects and scripted_triggers. This meant a substantial rewrite of some code to make it more modular. Startup is faster.  Game play is faster thanks to on_action events and pre_triggers.
+Vampires, mummies, prometheans and geists no longer get illness or disease.  We may add in some supernatural diseases for them in the future.
+Added darker colormapp.dds from Darker Map mod.
+Added back Caine and the Antediluvians to Masquerade bookmarks.
+Added back Classic World of Darkness Dark Ages Vampire Characters.
+Added back War of Princes 1230 Bookmark.
+Title History work for War of Princes 1230 Bookmark.
+Various code shenanigans to have AIs have dynasties other than "generic".
+Changes Giovanni Empire shield to DAV20 design.
+Disabled vanilla holy orders.
+Disabled vanilla crusades.
+Covenant (Holy) Wars are now called Jyhads.
+Iconnu and Oradea League now pacifist.
+Cappadocian dynasties.
+
+Version 0.2.2.1
+
+Big break happened.  I broke my arm.  Had to let that heal up, got distracted by life for awhile.   I've brought this mod up to the latest vanilla baseline for Monks & Mystics.  
+Modified many traits to increase combat_skill instead of martial.   Vampires and werewolves are now beasts when it comes to duelling, but not as much Napolean.
+Added localization clean up from EvilCatInTheHat
+Added code cleanup by ngppgn.  I wanted to add the suggested changes of moving super initalization from on_actions, but what was built that way was too unstable for play.  Will revisit this possibility 
+in the near future. 
+Added decisions cleanup by ngppgn.
+Modified bookmarks for shattered world scenarios.  Added bookmark art.
+
+
+
+Version 0.2.1.2
+Added vampire embrace mortal minor title again. Also decision to generate random vampire childe.  The embrace mortal title may be causing crashes from succession conflicts; so might the random childe.
+So try either and see if one is better than the other.  For generating a random childe, I may set it so ages are always sequential. 
+At the moment, mage trait is hereditary trait with a 25% chance.  In the future, I'd like to allow you to selected apprentices to awaken, designating an heir--but I'm word about succession related crashes.
+Made Vampire: the Masquerade clans available in customizer.
+Added supe_hunter and POD_vampire_RD_immortal_fix as opposites to various supernatural traits.
+Removed cultures file to return to vanilla. 
+Changed the 24 opposite trait references to assasmite to assamite.
+Fixed religion_group and holy_order typo in POD_werewolf_merc_titles.
+Earlier bookmarks such as 767 and 1250 seem less table than later bookmarks like 1466 or 1506.  I suspect the problem is conflict with vanilla events.  I have added some blank event files for CM and HL.  
+The earlier bookmarks seem to be running more stably now.  If anyone knows particularly problematic events to be removed, let me know.
+
+Version 0.2.1.1
+hot fix for Mage.  Fixed POD_mage_commoner.2 and POD_CWOD_mage_commoner.2 so that game wouldn't get stuck with unclosable windows.
+Added holy_sites for all mage religions to landed_titles.
+Removed sphere_affinity_space from opposites in other spheres.  There is no space sphere in MtAs
+
 Version 0.2.1
 
 MAGES! 
