@@ -1,4 +1,4 @@
-**Version 0.3.0 **
+**Version 0.3.0**
 
 * After the release of Monks & Mystics, we decided to use new code options like scripted_effects and scripted_triggers. This meant a substantial rewrite of some code to make it more modular. Startup is faster.  Game play is faster thanks to on_action events and pre_triggers.
 * Vampires, mummies, prometheans and geists no longer get illness or disease.  We may add in some supernatural diseases for them in the future.
