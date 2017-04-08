@@ -23,8 +23,8 @@ Kingdoms, old World of Darkness, Dark Ages: Vampire, Vampire: the Masquerade, et
 * [Lotharius](http://whitewolf.wikia.com/wiki/Lotharius), Tremere, 5th generation, Prince of Vienna (independent of the Fiefs of the Black Cross)
 * Lord [Jürgen of Magdeburg](http://whitewolf.wikia.com/wiki/J%C3%BCrgen_of_Madgeburg) “the sword-bearer”, Ventrue, 6th generation, Prince of Magdburg/Bradenburg, Fiefs of the Black Cross
 * [Josef Zvi](http://whitewolf.wikia.com/wiki/Josef_Zvi), Nosferatu, Prince of Prague, (independent of the Fiefs of the Black Cross)
+* [Qarakh](http://whitewolf.wikia.com/wiki/Qarakh), Gangrel, 8th Generation, Ferals of Livonia
 * Midian, Malkavian, Prince of Hamburg, (independent of the Fiefs of the Black Cross)
-* Wirter, Gangrel, 7th Generation, Prince of Upssala, Einherjar 
 * [Bela Rusenko](http://whitewolf.wikia.com/wiki/Bela_Rusenko), Cappadocian, 7th Generation, Road of Sin, Prince of Sofia, Bulgaria
 * [Etienne de Faubergé](http://whitewolf.wikia.com/wiki/Etienne_de_Fauberg%C3%A9), Ravnos, 7th generation, Prince of Akre 
 * [Sha'hiri](http://whitewolf.wikia.com/wiki/Sha%27hiri), Assamite, 4th Generation, Eldest of Alamut, Old Man of the Mountain
