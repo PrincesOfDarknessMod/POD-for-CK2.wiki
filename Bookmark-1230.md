@@ -3,8 +3,6 @@
 
 Kingdoms, old World of Darkness, Dark Ages: Vampire, Vampire: the Masquerade, etc...
 
-![Dark Ages Vampire Map](http://i.imgur.com/PknbieJ.jpg)
-
 [World Map 1200 CE](http://worldhistorymaps.info/images/East-Hem_1200ad.jpg)
 
 ![](http://i.imgur.com/0MP63yr.jpg)
