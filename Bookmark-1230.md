@@ -30,7 +30,6 @@ Kingdoms, old World of Darkness, Dark Ages: Vampire, Vampire: the Masquerade, et
 * [Sha'hiri](http://whitewolf.wikia.com/wiki/Sha%27hiri), Assamite, 4th Generation, Eldest of Alamut, Old Man of the Mountain
 * [Nakhthorheb](http://whitewolf.wikia.com/wiki/Nakhthorheb), Follower of Set, 4th generation, Pharaoh of Giza, Leader of the Followers of Set
 * [Tanith](http://whitewolf.wikia.com/wiki/Tanit), Baali, 5th Generation, Secret Prince of Tyre
-* [Julia Antasia](http://whitewolf.wikia.com/wiki/Julia_Antasia), Ventrue, 5th Generation, Road of Humanity, Prince of Frankfurt, Leader o f the Antasians, (independent of the Fiefs of the Black Cross)
 
 ---
 
