@@ -7,6 +7,8 @@ Kingdoms, old World of Darkness, Dark Ages: Vampire, Vampire: the Masquerade, et
 
 [World Map 1200 CE](http://worldhistorymaps.info/images/East-Hem_1200ad.jpg)
 
+![](http://i.imgur.com/0MP63yr.jpg)
+
 **War of Princes Era Character Chooser**
 
 * [Mithras](http://whitewolf.wikia.com/wiki/Mithras), Ventrue, 4th generation, Saxon (originally Persian), Baronies of Avalon
@@ -31,6 +33,7 @@ Kingdoms, old World of Darkness, Dark Ages: Vampire, Vampire: the Masquerade, et
 * [Nakhthorheb](http://whitewolf.wikia.com/wiki/Nakhthorheb), Follower of Set, 4th generation, Pharaoh of Giza, Leader of the Followers of Set
 * [Tanith](http://whitewolf.wikia.com/wiki/Tanit), Baali, 5th Generation, Secret Prince of Tyre
 
+![](http://i.imgur.com/DlF0qZH.jpg)
 ---
 
 More in the future:
@@ -89,6 +92,8 @@ More in the future:
 * Reinaldo de Rubio – 8th Gen. Lasombra – knightly background. Prince of Compostela and warrior in the shadow reconquista, which drive many a neonat at his court
 * Roque – 6º Gen. Malkavian – longlasting Prince of Pamplona, well balanced for a Malkavian. The french want him down due to the flow of malkavians in France.
 * Afonso Luis Monçáda “keeper of the faith” -  6º gen. Lasombra, ancilla,Road of the Night. Scheming and ruthless, his only weakness are his strong feelings toward his childe Lucita.
+
+![](http://i.imgur.com/Ryf9eBO.jpg)
 
 **Italy: the City-States and the Sea of Shadows**
 
