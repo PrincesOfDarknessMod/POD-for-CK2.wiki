@@ -13,6 +13,8 @@ This mod is inspired by Vampire: the Requiem, Vampire: the Masquerade, Dark Ages
 
 Also on [Dropbox](https://www.dropbox.com/s/2y2j5dnaiq3yzjp/Princes_of_Darkness.zip?dl=0).
 
+Chat with us on [Discord](https://discord.gg/2E4CGEQ)
+
 [Change Log](https://github.com/peregrine-collegia/POD/wiki/Change-Log)
 
 ![Screenshot/Map of Princes of Darkness](http://i.imgur.com/DlF0qZH.jpg)
