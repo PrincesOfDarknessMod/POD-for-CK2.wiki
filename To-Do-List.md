@@ -11,12 +11,11 @@
 * Title history for Camarilla vs. Sabbat bookmark
 
 **Province History**
-* Create 3000+ province entries that retain vanilla culture change but list different supernatural covenant (religion) per different bookmark year
 * Redo province histories to use Ab urbe condita (AUC) rather than Anno Domini (AD). 
 * Redo province histories to use Supernatural rather than vanilla buildings and holdings.
 
 **Graphics**
-* Nosferatu portraits (for now, they are disfigured and often wear masks)
+* <strike>Nosferatu portraits</strike>
 * Tzimisce Vicissitude form portraits: Zulo, Chiropteran, Dracul forms
 * Werewolf Gauru form portraits
 * Werewolf Coat of Arms
@@ -64,7 +63,9 @@
 * Werewolf Moot Event Chain
 
 **Decisions**
-* Prisoner Decision: Drain Victim: (Temporary modifiers)
+* <strike>Prisoner Decision: Drain Victim: (Temporary modifiers)</strike>
+* <strike>Prisoner Decision: Diablerize Vampire</strike>
+* <strike>Prisoner Decision: Bloodbind Vampire</strike>
 * Prisoner Decision: Stake Vampire
 * Prisoner Decision: Unstake Vampire
 * Use Blood to Heal Wounded
@@ -73,7 +74,7 @@
 * Use Blood to Heal Castration
 * Use Blood to Temporarily Boost Martial (and/or other modifiers)
 * Werewolf Shape Shift Decision
-* Train VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)
+* <strike>Train VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)</strike>
 * Train MtA spheres
 * Train MtAw arcana 
 * Train Hunter Endowments
@@ -88,9 +89,9 @@
 **Societies**
 
 * Secret Faction Memberships
-* Roads (Dark Ages Vampire)
+* <strike>Roads (Dark Ages Vampire)</strike>
 * Paths of Enlightenment (Vampire the Masquerade)
-* Justicar Archosn (V:tM)
+* Justicar Archons (V:tM)
 * Invictus Guilds (V:tR)
 * Lancea Sanctum Monastic Orders and Heresies (V:tR)
 * Circle of the Crone Cults (V:tR)
