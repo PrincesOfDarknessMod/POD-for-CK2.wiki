@@ -118,6 +118,8 @@ More in the future:
 * Livia da Ravenna -7º Gen ventrue- Prince of Ravenna. Road of humanity,Ghibelline. Diablerised her sire, the Greek Ventrue Aristophokles
 * Tomasso Brexiano – 8th Gen Lasombra – Prince of Negroponte (under venice). Trying to remain out of other's attention. Has a feud against the islamic lasombra.
 
+![](http://i.imgur.com/7acPP2y.jpg)
+
 **The Slavic lands: Dominions of the Fiends**
 
 * Bela Rusenko – 7º Gen. Cappadocian. Road of sin – Prince of sofia. Mad. Want to unleash dark forces, in the form of the demon Kupala. Former disciple of the malkavian Octavio Formed blood bonded with Amalia, who is now in Bulgaria and is a penintent in the Road of heaven. He aims, like Octavio, to become the host of Kopala.
