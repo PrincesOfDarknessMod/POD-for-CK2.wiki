@@ -9,27 +9,41 @@ Kingdoms, old World of Darkness, Dark Ages: Vampire, Vampire: the Masquerade, et
 
 **War of Princes Era Character Chooser**
 
-* [Mithras](http://whitewolf.wikia.com/wiki/Mithras), Ventrue, 4th generation, Saxon (originally Persian), Baronies of Avalon
-* High Lord [Hardestadt the Elder](http://whitewolf.wikia.com/wiki/Hardestadt_the_Elder), Ventrue, 5th generation, German, Fiefs of the Black Cross
-* Queen [Salianna](http://whitewolf.wikia.com/wiki/Salianna), Toreador, 5th generation, Matriarch of the Courts of love
-* [Montano](http://whitewolf.wikia.com/wiki/Montano), Lasombra, 4th generation, Emperor of the Sea of Shadows
-* [Vladimir Rustovich](http://whitewolf.wikia.com/wiki/Vladimir_Rustovich), Tzimisce, 6th generation, Koldun, Voivode of Voivodes
-* [Guillaume](http://whitewolf.wikia.com/wiki/Guillaume), Brujah, 5th generation, Inconnu, Prince of Switzerland
+* [Mithras](http://whitewolf.wikia.com/wiki/Mithras), Ventrue, 4th generation, Saxon (originally Persian), Baronies of Avalon, Cult of Mithras
+* High Lord [Hardestadt the Elder](http://whitewolf.wikia.com/wiki/Hardestadt_the_Elder), Ventrue, 5th generation, German, Fiefs of the Black Cross, Paragon of Via Regalis
+* Queen [Salianna](http://whitewolf.wikia.com/wiki/Salianna), Toreador, 5th generation, Matriarch of the Courts of love, Via Regalis
+* [Montano](http://whitewolf.wikia.com/wiki/Montano), Lasombra, 4th generation, Emperor of the Sea of Shadows, Via Noctis
+* [Vladimir Rustovich](http://whitewolf.wikia.com/wiki/Vladimir_Rustovich), Tzimisce, 6th generation, Koldun, Voivode of Voivodes, Via Mutationis
+* [Guillaume](http://whitewolf.wikia.com/wiki/Guillaume), Brujah, 5th generation, Inconnu, Prince of Switzerland, Via Humanitatis
 
 **War of Princes Era Selected Characters**
 
-* [Bulscu Arpad](http://whitewolf.wikia.com/wiki/Bulscu), Ventrue, 6th generation, King of Hungary
-* [Augustus Giovanni](http://whitewolf.wikia.com/wiki/Augustus_Giovanni), Cappadocian, 4th generation, Patriarch of the Giovanni
-* [Lotharius](http://whitewolf.wikia.com/wiki/Lotharius), Tremere, 5th generation, Prince of Vienna (independent of the Fiefs of the Black Cross)
-* Lord [Jürgen of Magdeburg](http://whitewolf.wikia.com/wiki/J%C3%BCrgen_of_Madgeburg) “the sword-bearer”, Ventrue, 6th generation, Prince of Magdburg/Bradenburg, Fiefs of the Black Cross
-* [Josef Zvi](http://whitewolf.wikia.com/wiki/Josef_Zvi), Nosferatu, Prince of Prague, (independent of the Fiefs of the Black Cross)
-* Werter, Gangrel, 7th Generaiton, Prince of Uppsala, [Einherjar](http://whitewolf.wikia.com/wiki/Einherjar)
-* Midian, Malkavian, Prince of Hamburg, (independent of the Fiefs of the Black Cross)
-* [Bela Rusenko](http://whitewolf.wikia.com/wiki/Bela_Rusenko), Cappadocian, 7th Generation, Road of Sin, Prince of Sofia, Bulgaria
+* [Bulscu Arpad](http://whitewolf.wikia.com/wiki/Bulscu), Ventrue, 6th generation, King of Hungary, Via Peccati
+* [Augustus Giovanni](http://whitewolf.wikia.com/wiki/Augustus_Giovanni), Cappadocian, 4th generation, Patriarch of the Giovanni, Via Ossium
+* [Lotharius](http://whitewolf.wikia.com/wiki/Lotharius), Tremere, 5th generation, Prince of Vienna (independent of the Fiefs of the Black Cross), Code of Tremere, [Council of Seven](http://whitewolf.wikia.com/wiki/Council_of_Seven) 
+* Lord [Jürgen of Magdeburg](http://whitewolf.wikia.com/wiki/J%C3%BCrgen_of_Madgeburg) “the sword-bearer”, Ventrue, 6th generation, Prince of Magdburg/Bradenburg, Fiefs of the Black Cross, Grand Master of the Knights of the Black Cross
+* [Josef Zvi](http://whitewolf.wikia.com/wiki/Josef_Zvi), Nosferatu, Prince of Prague, Via Humanitatis, (independent of the Fiefs of the Black Cross)
+* Werter, Gangrel, 7th Generaiton, Prince of Uppsala, All High of Midgard, [Via Einherjar](http://whitewolf.wikia.com/wiki/Einherjar)
+* [Hélène la Juste ](http://whitewolf.wikia.com/wiki/H%C3%A9l%C3%A8ne_la_Juste), Queen of Champagne, Toreador, 6th Generation, Childe of Salianna, Via Regalis, Courts of Love
+* [Isouda de Blaise](http://whitewolf.wikia.com/wiki/Isouda_de_Blaise), Queen of Blois, Via Regalis, Toreador, 7th Generation, Via Regalis, Courts of Love
+* [Etienne de Poitiers](http://whitewolf.wikia.com/wiki/Etienne_de_Poitiers), Prince of Poitiers, Toreador, 5th Generation, Via Regalis, Courts of Love
+* [Esclarmonde la Noir](http://whitewolf.wikia.com/wiki/Esclarmonde_la_Noire), Queen of Toulouse, Toreador, 7th Generation, Via Regalis, Courts of Love
+* [Saint Regis](http://whitewolf.wikia.com/wiki/Saint_Regis), Prince of Marsielles, Toreador, 8th Generation, Order of Bitter Ashes
+* Midian, Malkavian, Mad Prince of Hamburg, Via Peccati, independent of the Fiefs of the Black Cross
+* [Bela Rusenko](http://whitewolf.wikia.com/wiki/Bela_Rusenko), Cappadocian, 7th Generation, Via Peccati, Prince of Sofia, Bulgaria
 * [Etienne de Faubergé](http://whitewolf.wikia.com/wiki/Etienne_de_Fauberg%C3%A9), Ravnos, 7th generation, Prince of Akre 
-* [Sha'hiri](http://whitewolf.wikia.com/wiki/Sha%27hiri), Assamite, 4th Generation, Eldest of Alamut, Old Man of the Mountain
-* [Nakhthorheb](http://whitewolf.wikia.com/wiki/Nakhthorheb), Follower of Set, 4th generation, Pharaoh of Giza, Leader of the Followers of Set
-* [Tanith](http://whitewolf.wikia.com/wiki/Tanit), Baali, 5th Generation, Secret Prince of Tyre
+* [Sha'hiri](http://whitewolf.wikia.com/wiki/Sha%27hiri), Assamite, 4th Generation, Eldest of Alamut, Old Man of the Mountain, Via Sanguinus (Tariq al-Haqim)
+* [Nakhthorheb](http://whitewolf.wikia.com/wiki/Nakhthorheb), Follower of Set, 4th generation, Pharaoh of Giza, Leader of the Followers of Set, Via Serpentis
+* [Tanith](http://whitewolf.wikia.com/wiki/Tanit), Baali, 5th Generation, Secret Prince of Tyre, Via Hyron 
+* [Dobrul the Brave](http://whitewolf.wikia.com/wiki/Dobrul_the_Brave), 4th Generation, Gangrel, Khan of the Anda
+* [Julia Antasia](http://whitewolf.wikia.com/wiki/Julia_Antasia), 5th Generation, Ventrue, Dictator of the Eternal Senate, Prince of Frankfurt
+* [Guilelmo Aliprando](http://whitewolf.wikia.com/wiki/Guilelmo_Aliprando), Lasombra, 6th Generation, Prince of Venice, Archbishop of Nod, Cainite Heresy 
+* [Alfonzo of Venice](http://whitewolf.wikia.com/wiki/Alfonzo_of_Venice), Lasombra, 7th Generation, Prince of Constantinople, Cainite Heresy
+* [Etrius](http://whitewolf.wikia.com/wiki/Etrius), Tremere, 4th Generation, Code of Tremere, [Council of Seven](http://whitewolf.wikia.com/wiki/Council_of_Seven)
+* [Goratrix](http://whitewolf.wikia.com/wiki/Goratrix), Tremere, 4th Generation, Code of Tremere, [Council of Seven](http://whitewolf.wikia.com/wiki/Council_of_Seven), Courts of Love
+* [Meerlinda of Wessex](http://whitewolf.wikia.com/wiki/Meerlinda), Tremere, 4th Generation, Code of Tremere, [Council of Seven](http://whitewolf.wikia.com/wiki/Council_of_Seven) , Baronies of Avalon
+* [Calderon](http://whitewolf.wikia.com/wiki/Calderon), Tremere, 4th Generation, Code of Tremere, [Council of Seven](http://whitewolf.wikia.com/wiki/Council_of_Seven) , Sea of Shadows
+* [LeDuc](http://whitewolf.wikia.com/wiki/LeDuc), Tremere, 5th Generation, Code of Tremere, [Council of Seven](http://whitewolf.wikia.com/wiki/Council_of_Seven) 
 
 ![](http://i.imgur.com/DlF0qZH.jpg)
 ---
