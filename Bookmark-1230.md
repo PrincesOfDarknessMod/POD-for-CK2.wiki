@@ -161,20 +161,26 @@ More in the future:
 
 **Outremer: Crusader Kindred**
 * [Sha'hiri](http://whitewolf.wikia.com/wiki/Sha%27hiri), [The Old Man of the Mountain](http://whitewolf.wikia.com/wiki/Old_Man_of_the_Mountain), Eldest of the Assamites
+* [Usama ibn Jabar](http://whitewolf.wikia.com/wiki/Usama_ibn_Jabar), Sultan of Fez (Morocco), Brujah, 7th Generation, Ashirra
+* [Suleiman ibn Abdullah](http://whitewolf.wikia.com/wiki/Suleiman_ibn_Abdullah), Mullah of the Ashirra, 7th Generation Lasombra, in Medina (e. 299)
+* [Antonius](http://whitewolf.wikia.com/wiki/Antonius_(Cairo)), 5th Generation Ventrue, Prince of Cairo (b. 110, e. 130)
+* [Marcellus](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), Prince of Alexandria, Toreador
+* [Aratz Labarde](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), Malkavian, 10th Generation, Sultan of Marrakesh (Morocco), Embraced 1134 (apparent age early 20s), Ancilla, 
+* [Sophoniba](http://whitewolf.wikia.com/wiki/Sophoniba), Sultan of Tunis, Toreador, 6th Generation, Allied with Ashirra
+* [Zamra Matoub](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), Sultan of Algiers, Lasombra, 6th generation, Ashirra 
+* [Étienne de Faubergé](http://whitewolf.wikia.com/wiki/Etienne_de_Fauberg%C3%A9) - 5th Bashirite Ravnos son of Varsik– Prince of acre, vassal of Jürgen until the Diet of Olives. Zealous christian
 * Qwiyya el-Ghaduba - 5th Salubri warrior – Artificer of the Diet of Olives and power behind the throne in jerusalem
 * Lucius Trebius Rufus - 6th Ventrue – Nominal prince of Jerusalem. Resents the Diet, is gathering support between christian and waiting his time to strike. Connections within the Hospitaliers. Rival of Rusticci.
-* [Étienne de Faubergé](http://whitewolf.wikia.com/wiki/Etienne_de_Fauberg%C3%A9) - 5th Bashirite Ravnos son of Varsik– Prince of acre, vassal of Jürgen until the Diet of Olives. Zealous christian
 * Ahmed ibn Zhayyat - 7th vizier assamite, Road of Haven– Crhistian primce of Tripoli and titular liege of Antioch. Founder of the Spear of Destiny. His child Zacariah is the right hand of Zarathustra. Hated by many assamites. Mystical trait, and friend of Zarathustra.
 * [Zarathustra](http://whitewolf.wikia.com/wiki/Zarathustra) - 5th Lasombra – Prince of Antioch since before Christ and actual overlord of Tripoli. Philosopher. Supports the Diet
-* Tanith - 5th Baali– Shadow ruler of Tyre, for two millenia. Powerfull player. Trying to woo Nehemiah of Cyprus to her cause. Leader of the keepers of mystery. Had a syrian childe named Shutatara, with high hability with languages and an innate curiosity and tendency to knowledge (who is mute),  that btrayed her flying for Cyprus. partner or allied of Mary the Black, who refuges in Tyre after murdering Michael the patriarch
-* Nehemiah - 6th Brujah-  Lord of the Domain of Cyprus. Dinisterested in politics and crusadings. Enforces the Old Ways in his dominions.
+* [Tanith](http://whitewolf.wikia.com/wiki/Tanit), Baali, 5th generation, Shadow ruler of Tyre, for two millennia. Powerfull player. Trying to woo Nehemiah of Cyprus to her cause. Leader of the keepers of mystery. Had a Syrian childe named Shutatara, with high ability with languages and an innate curiosity and tendency to knowledge (who is mute),  that betrayed her flying for Cyprus. partner or allied of Mary the Black, who refuges in Tyre after murdering Michael the patriarch
+* Nehemiah - 6th Brujah-  Lord of the Domain of Cyprus. Disinterested in politics and crusading. Enforces the Old Ways in his dominions.
 * Etheria – Brujah ruler of Bethlehem – In 1099 offered safe haven to refugees from Jerusalem. Diablerised by the Assamite Habeeba al-Sikkeen
 * Paliuro Rustucci – Catholic roman Lasombra, first crusader ruler of Jerusalem. Priest background. Currently maddened and disgraced. Conducts macabre experiments on himself, his ghouls and other prey. Al-Sikkeen is whatching him closely
 * Varsik –4th Bashirite Ravnos – Paragon of the road of paradox. Lives in Jerusalem. Rival of Rufus and el-Ghaduba
 * Rafqa -  brujah prince of Beirut
 * Shahnazaar – a Malkavian elder living in Jerusalem
-* [Suleiman ibn Abdullah](http://whitewolf.wikia.com/wiki/Suleiman_ibn_Abdullah), Mullah of the Ashirra, 7th Generation Lasombra, in Medina (e. 299)
-* [Antonius](http://whitewolf.wikia.com/wiki/Antonius_(Cairo)), 5th Generation Ventrue, Prince of Cairo (b. 110, e. 130)
+
 
 ![Dark Ages Map](http://i.imgur.com/wMUs87T.jpg)
 
