@@ -13,23 +13,23 @@ The 1505 bookmark is Classic World of Darkness (CWOD) regard as cannon in the fo
 
 **How do I embrace a vampire?**
 
-You may embrace up to five mortals.  Select a mortal of your court.  Go to the diplomacy screen. Award honorary title. Embrace mortal.  The mortal will transform into a fledgling and then quickly become a vampire of your clan with you as their parent.
+Select a mortal from your court.  Chose the "Embrace Mortal" decision.  They will gain a fledgling trait and your clan.  They will quickly transform into a neonate vampire.  They are likely to have your sect (religion).   Both you and your fledgling will take on blood thirst for the embrace.
 
 **How do I ghoul a mortal?**
 
-You may ghoul up to five mortals.  Select a mortal of your court.  Go to the diplomacy screen. Award honorary title. Ghoul.  The mortal will transform into a ghoul.  Warning: if you grant a landed title to a ghoul, it is likely that another supernatural creature will usurp that title.
+You may ghoul up to five mortals.  Select a mortal of your court.  Go to the diplomacy screen. Award honorary title. Ghoul.  The mortal will transform into a ghoul.  Beyond those five, you may ghoul additional mortals by selecting the character and choosing the "Ghoul Mortal" decision for a cost of blood thirst. Warning: if you grant a landed title to a ghoul, it is likely that another supernatural creature will usurp that title.
 
 **How do I increase vampire disciplines?**
 
-Increasing the power of vampire disciplines costs prestige.  The decisions to increase vampire discipline power is found at the intrigue screen.
+Increasing the power of vampire disciplines costs prestige and blood thirst.  The decisions to increase vampire discipline power is found at the intrigue screen.
 
 **How do I bloodbind another vampire**
 
-You may only bloodbind prisoners. The decision to bloodbind a vampire  is found under the intrigue screen and called "Bloodbind Vampire".  This will increase the bound vampire's opinion of you by 100 points.  This is not regarded as a tyrannical act.  A vampire may only be bound to one domitor.   Bloodbind is also called a "Blood Oath".   Be sure that you are blood binding the right vampire.  Every vampire prisoner has a different "Bloodbind Vampire" decision.
+You may only bloodbind prisoners. The decision to bloodbind a vampire  is found under the intrigue screen and called "Bloodbind Vampire".  This will increase the bound vampire's opinion of you by 100 points as an opinion modifier for a thousand years.  This is not regarded as a tyrannical act.  A vampire may only be bound to one domitor.   Bloodbind is also called a "Blood Oath".   Bloodbound characters receive a hidden "bloodbound" trait.  A vampire can only be bloodbound to one domitor.  Be sure that you are blood binding the right vampire.  Every vampire prisoner has a different "Bloodbind Vampire" decision. Bloodbinding a vampire increases your blood thirst.
 
 **How do I diablerize another vampire?**
 
-You may only diablerize vampire prisoners.  The decision to diablerize a vampire (or drain a mortal) is found under the intrigue screen and called "Diablerize Vampire".  This is always tyrannical act which will increase negative opinion of your vassals.  You will also gain the "diabolist" trait which will also generate a negative opinion.  So why diablerize?  It is a fast way to increase blood potency (rather than waiting on average 50 years to increase one rank  of potency).  Be sure that you are diablerizing the right vampire.  Every vampire prisoner has a different "Diablerize Vampire" decision.
+You may only diablerize vampire prisoners.  The decision to diablerize a vampire (or drain a mortal) is found under the intrigue screen and called "Diablerize Vampire".  This is always tyrannical act which will increase negative opinion of your vassals.  You will also gain the "diabolist" trait which will also generate a negative opinion.  So why diablerize?  It is a fast way to increase blood potency (rather than waiting on average 50 years to increase one rank  of potency) and in Classical World of Darkness, it may also allow you to decrease your generation.  Be sure that you are diablerizing the right vampire.  Every vampire prisoner has a different "Diablerize Vampire" decision.  Diablerizing will also decrease your blood thirst.
 
 **How do I increase werewolf gifts?**
 
@@ -140,9 +140,14 @@ There is also a [playlist](https://www.youtube.com/watch?v=n5Io-6q2_kY&list=PLiN
 
 **I want MORE Dark Ages!**
 
-Check out the kickstarter for the [V20 Dark Ages Vampire](https://www.kickstarter.com/projects/200664283/deluxe-v20-dark-ages).
+Check out [V20 Dark Ages Vampire](http://www.drivethrurpg.com/product/144495/Vampire-20th-Anniversary-Edition-The-Dark-Ages) and the [V20 Dark Ages Companion](http://www.drivethrurpg.com/product/211504/V20-Dark-Ages-Companion).
 
 **Who is making this mod?**
-* flintsparc: code, 1142 Empires (VTR/WTF/NWOD) bookmark, 1250 shattered world (VTR/WTF/WOD) bookmark, 1505 Convention of Thorns (VTM/WTA) bookmark, graphics (icons, flags, COAs) 
-* ngpgn: code cleanup, vitae code, 1230 War of Princes (DAV/VTM/CWOD) bookmark, character screen, testing
-* Dragonovith: graphics: werewolf gift icons 
+* flintsparc: code, 1142 Empires (VTR/WTF/NWOD) bookmark, 1230 War of Princes bookmark, 1355 Shattered World (DAV/VTM), 1250 shattered world (VTR/WTF/NWOD) bookmark, 232/412 Requiem for Rome bookmark, 1505 Camarilla/Sabbat bookmark, graphics (icons, flags, COAs)
+* ngpgn: code cleanup, vitae code, 1230 War of Princes (DAV/VTM/OWOD) bookmark, character screen, testing
+* Dragonovith: graphics: werewolf gift icons
+* NightAvail: code patches for 2.2.1
+* EvilCatInTheHat: localisation
+* Scarletic: localisation, portrait graphics
+* Australopitecus: bug fixing
+* Jakalor: characters
