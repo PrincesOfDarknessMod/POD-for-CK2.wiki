@@ -5,13 +5,12 @@
 * Interesting characters
 
 **Title History**
-<strike>* Remove Pope, Khans, non-Supernatural holy orders, etc... (this will mean addressing issues with events tied to those titles).  This may be less needed with the ability to turn off Mongol invasion, Turk conquests and Charlemagne events.  Still, it would be nice to disable vanilla crusades.</strike>
+* <strike>Remove Pope, Khans, non-Supernatural holy orders, etc... (this will mean addressing issues with events tied to those titles).  This may be less needed with the ability to turn off Mongol invasion, Turk conquests and Charlemagne events.  Still, it would be nice to disable vanilla crusades.</strike>
 * Title history for Requiem bookmark
 * Title history for DAV bookmark
 * Title history for Camarilla vs. Sabbat bookmark
 
 **Province History**
-* Redo province histories to use Ab urbe condita (AUC) rather than Anno Domini (AD). 
 * Redo province histories to use Supernatural rather than vanilla buildings and holdings.
 
 **Graphics**
@@ -28,14 +27,24 @@
 * <strike>MtAw orders religious icon strips</strike>
 * Hunter Endowment traits
 * <strike>Fix vampire/werewolf religion icon strips</strike>
+* Adapt counselors and cultural models to vampire clan retinues
+* Werewolf Crinos unit model
+* Gargoyle unit model
+* Shadow unit model
+* Vozhd unit model
+* Animated Skeleton model
+* Szlachta model
+* Formori model
 
 **Coding**
 * <strike>Fix Ghouls</strike> (once a ghoul, always a ghoul now)
 * <strike>Duel Engine customized for WOD/CWOD</strike> Use Way of Life Duelling, maybe with some changes.
 * Changes improvement values for VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)
-* Buildings/Influence for Masquerade Clans
-* Tribal holdings special boost for Werewolves (Caerns?) and Gangrel
 * Revenant discipline assignment and training.  Also fix disciplines for embraced revenants.
+* Embrace a werewolf and have a small chance of creating an abomination 
+* Embrace a changeling/fae and have a small chance of creating a Kiasyd
+* Embrace a mage and have a small chance of creating a vampire with thaumaturgy or necromancy. 
+* Event chance for a revenant to die after 200 years.
 * <strike>Limit Religious Conversion (Vampires should only convert to Vampire covenants. Werewolves should only convert to Werewolf tribes).</strike>
 * <strike>Disable Cultural Conversion (Humanity/Events control culture, not Vampires.)</strike>  Game rule allows to slow it down.  Still maybe eliminate?
 * <strike>Fix vampires contracting diseases (they shouldn't)</strike> DONE!
@@ -46,22 +55,28 @@
 **Events**
 * <strike>Revenant death around 250.</strike>
 * <strike>Reduce child revenant frequency.</strike>
-* Frenzy Event
-* Masquerade Breach Event
+* AI Vampire Frenzy Event
+* Player Character Vampire Frenzy Event
+* AI Masquerade Breach Event
+* Player Character Masquerade Breach Event
 * Elysium Violation Event
 * Witch Hunters Event/Province Modifier
+* Player Character Attacked By Witch Hunters Event
 * Bad Hunting Event/Province Modifier
 * Good Hunting Event/Province Modifier
 * Witch Hunter Threat Subsides/Province Modifier
+* Wight Appears in Your Domain Event
 * Grand Elysium Decision/Event Chain
 * Masquerade Restored Event
 * Masquerade Improved Event
 * Unlanded Vampire Courtier Requests to Embrace Childe Event
 * Unlanded Vampire Courtier Embraces Childe Without Permission Event
 * Ghoul/Revenant Courtier Requests Embrace from Liege Event
-* Unlanded Vampire Childe/Werewolf requests to join Holy Order/Mercenary Band Event
+* Unlanded Vampire Childe/Werewolf Requests to join Holy Order/Mercenary Band Event
+* Mass embrace Vampire Caitiff Demands Legitimization Event Chain
 * Vampire Blood Feast Event Chain
 * Werewolf Moot Event Chain
+* Unconquered Soul Diablerie Event Chain
 
 **Decisions**
 * <strike>Prisoner Decision: Drain Victim: (Temporary modifiers)</strike>
@@ -80,17 +95,20 @@
 * <strike>Train MtAw arcana</strike>
 * Train Hunter Endowments
 * Protean 5 mistform escape dungeon
+* Awaken Torpor Vampire of your dynasty in your court decision 
+* Awaken Torpor Vampire of higher generation in your court decision
 
 **Plots & Objectives**
 * Summon Plot (Kidnap for Majesty)
 * Bloodbind Plot
+* Find Torpored Antediluvian/Methuselah/Ancient/Elder Plot 
 * Objective: Golconda
 * Objective: Become Human
 * Objective: Rule for a century
 
 **Societies**
 
-* Secret Religions (Sects): Emphasis: Baali, Cainite Heresy, Inconnu, Wyrm  
+* Secret Religions (Sects): Emphasis: Baali, Cainite Heresy, Inconnu, Wyrm, Promethean  
 * <strike>Roads (Dark Ages Vampire)</strike>
 * <strike>Cainite Knightly Orders</strike>
 * Paths of Enlightenment (Vampire the Masquerade)
