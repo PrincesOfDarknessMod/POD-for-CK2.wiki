@@ -78,6 +78,8 @@ More in the future:
 * Isouda de Blaise - 7º Gen Toreador. Queen of the Court of Love in Blois (capital: Chartres) Proud of her finished cathedral of Chartres
 * Salianna - 5º Gen. Toreador. Matriarch of the Courts of love, based in Paris. Allied with both England and Germany. Supports Geoffrey.
 * “Saint” Regis -8º Gen. toreador. Prince of Marseille. Road of heaven. . Gerdener, cynical. Struggle between his supporters, the Furores, some Ravnos syberites and the mortals. Supports ashen cults, Templar and Hospitaliers. Has several children ghouls, has low road rating, has a feud against the Ravnos sybarites.
+* [Gaius Marcellus](http://whitewolf.wikia.com/wiki/Gaius_Marcellus), Ventrue, 5th generation, childe of Alexander, embraced 146 BC. Settled in Gaul (France).  Embraces [Doran](http://whitewolf.wikia.com/wiki/Doran) in 1471.
+* [Geoffrey du Temple](http://whitewolf.wikia.com/wiki/Geoffrey_du_Temple), Prince of Paris, Ventrue, 5th generation, childe of Alexander
 
 **Germany: The Fiefs of the Black Cross**
 
