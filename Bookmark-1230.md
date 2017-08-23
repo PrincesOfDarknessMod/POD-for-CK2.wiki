@@ -5,6 +5,8 @@ Kingdoms, old World of Darkness, Dark Ages: Vampire, Vampire: the Masquerade, et
 
 [World Map 1200 CE](http://worldhistorymaps.info/images/East-Hem_1200ad.jpg)
 
+[Google Map with Vampire Domain Icons for 1230 CE](https://drive.google.com/open?id=1T3bUOaBnUBLDry3WGeyxODPJ4gs&usp=sharing)
+
 ![](http://i.imgur.com/0MP63yr.jpg)
 
 **War of Princes Era Character Chooser**
