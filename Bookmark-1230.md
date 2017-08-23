@@ -113,6 +113,9 @@ More in the future:
 **Italy: the City-States and the Sea of Shadows**
 
 * Montano . 4º Gen. Lasombra. First childe of the clan founder of the magisters. Rules Castel d'Ombro in Sicily, seat of his clan in Siracusa. Head of the Amici noctis.
+* [Boukephos](http://whitewolf.wikia.com/wiki/Boukephos). 4th Gen Lasombra. Middle childe of Lasombra. Wanderer.  Sire of Marconius.
+* [Gratiano](http://whitewolf.wikia.com/wiki/Gratiano). 4th Gen Lasombra. Last childe of Lasombra. Ambitious.
+* [Marconius](http://whitewolf.wikia.com/wiki/Marconius). 5th Gen Lasombra. Kiasyd. Abyss Mystic. Oubliette Prisoner in Castel d'Ombro.
 * Anicius the golden – 8º Gen lasombra – Guelph prince of Florence and lombard leader
 * Augustus Giovanni -4º Gen. Cappadocian – Head of the Giovanni family, is expanding his influence from Venice to its colonies. Has a  childe, Ignazio
 * Fabrizio Ulfila – 5º Gen. Ventrue – In Bologna extendig itsinfluence on the university, and preventing others to do so. A good potential Guelph leader.
