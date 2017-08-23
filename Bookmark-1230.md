@@ -138,6 +138,8 @@ More in the future:
 * Yitzhak ben Avraham – 6º Gen.Brujah, Road of haven. 144 years. Jewish – ashen rabbi of Krakov. Wants to unify Poland and make it a haven for jewish people. Has used Razkoljna's absence to gain power. Kind. Has a good amount of followers as ashen priest.
 * Vasili Taltos – A Ravnos in the road of kings, spy for Yorak of the cathedral of flesh
 
+![Area Surround Ceoris](http://i.imgur.com/ZKYgy5q.jpg)
+
 ![Development screenshot](http://i.imgur.com/GigghWt.jpg)
 
 **Scandinavia: Frozen Crowns and Void Thrones**
