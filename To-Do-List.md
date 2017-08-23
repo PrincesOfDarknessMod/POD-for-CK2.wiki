@@ -5,7 +5,7 @@
 * Interesting characters
 
 **Title History**
-* Remove Pope, Khans, non-Supernatural holy orders, etc... (this will mean addressing issues with events tied to those titles).  This may be less needed with the ability to turn off Mongol invasion, Turk conquests and Charlemagne events.  Still, it would be nice to disable vanilla crusades.
+<strike>* Remove Pope, Khans, non-Supernatural holy orders, etc... (this will mean addressing issues with events tied to those titles).  This may be less needed with the ability to turn off Mongol invasion, Turk conquests and Charlemagne events.  Still, it would be nice to disable vanilla crusades.</strike>
 * Title history for Requiem bookmark
 * Title history for DAV bookmark
 * Title history for Camarilla vs. Sabbat bookmark
@@ -18,8 +18,9 @@
 * <strike>Nosferatu portraits</strike>
 * Tzimisce Vicissitude form portraits: Zulo, Chiropteran, Dracul forms
 * Werewolf Gauru form portraits
-* Werewolf Coat of Arms
-* Vampire Coat of Arms
+* Werewolf Coat of Arms. Complete for: Wyrm
+* Vampire Coat of Arms.  Complete for: Ventrue, Brujah, Lasombra, Toreador, Tzimisce
+* Uncanon Coat of Arms for Canon characters
 * <strike>Mage: the Ascension (MtAs) sphere traits</strike>
 * <strike>MtAs factions religious icon strips</strike>
 * <strike>Mage: the Awakening (MtAw) path traits</strike>
@@ -29,7 +30,7 @@
 * <strike>Fix vampire/werewolf religion icon strips</strike>
 
 **Coding**
-* Fix Ghouls
+* <strike>Fix Ghouls</strike> (once a ghoul, always a ghoul now)
 * <strike>Duel Engine customized for WOD/CWOD</strike> Use Way of Life Duelling, maybe with some changes.
 * Changes improvement values for VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)
 * Buildings/Influence for Masquerade Clans
@@ -68,16 +69,17 @@
 * <strike>Prisoner Decision: Bloodbind Vampire</strike>
 * Prisoner Decision: Stake Vampire
 * Prisoner Decision: Unstake Vampire
-* Use Blood to Heal Wounded
-* Use Blood to Heal Maimed
-* Use Blood to Heal Blinded
-* Use Blood to Heal Castration
+* <strike>Use Blood to Heal Wounded</strike>
+* <strike>Use Blood to Heal Maimed</strike>
+* <strike>Use Blood to Heal Blinded</strike>
+* <strike>Use Blood to Heal Castration</strike>
 * Use Blood to Temporarily Boost Martial (and/or other modifiers)
 * Werewolf Shape Shift Decision
 * <strike>Train VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)</strike>
-* Train MtA spheres
-* Train MtAw arcana 
+* <strike>Train MtA spheres</strike>
+* <strike>Train MtAw arcana</strike>
 * Train Hunter Endowments
+* Protean 5 mistform escape dungeon
 
 **Plots & Objectives**
 * Summon Plot (Kidnap for Majesty)
@@ -88,8 +90,9 @@
 
 **Societies**
 
-* Secret Faction Memberships
+* Secret Religions (Sects): Emphasis: Baali, Cainite Heresy, Inconnu, Wyrm  
 * <strike>Roads (Dark Ages Vampire)</strike>
+* <strike>Cainite Knightly Orders</strike>
 * Paths of Enlightenment (Vampire the Masquerade)
 * Justicar Archons (V:tM)
 * Invictus Guilds (V:tR)
