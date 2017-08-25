@@ -53,22 +53,22 @@ Kingdoms, old World of Darkness, Dark Ages: Vampire, Vampire: the Masquerade, et
 More in the future:
 
 **British islands (and its French dependencies): The Baronies of Avalon**
-* Mithras -  4th Generation Ventrue, Prince of London  and the Baronies of Avalon. Cynic, authoritative methuselah, with high diplomatical habilities. Head of his own growing cult.Road of kings.
-* Melusine d'Anjou - 7th Generation Toreador, "Queen" of winchester (Clams Anjou, Poitou and Gascony). Rival of Mithras, elder.
-* Meerlinda - 5th Generation Tremere, regent of the Lions Gate chantry in Durham, member of the Inner Circle. Calm, magnetic, skillful diplomatic elder.
+* [Mithras](http://whitewolf.wikia.com/wiki/Mithras), Ventrue, 4th generation, Saxon (originally Persian), Baronies of Avalon, Prince of London. Cult of Mithras. Cynic, authoritative methuselah, with high diplomatic abilities. 
+* [Marcus Verus](http://whitewolf.wikia.com/wiki/Marcus_Verus), 5th Generation Ventrue, Baron of Chester, Childe of Mithras
+* [Melusine d'Anjou](http://whitewolf.wikia.com/wiki/Melusine_d'Anjou) - 7th Generation Toreador, "Queen" of winchester (Clams Anjou, Poitou and Gascony). Rival of Mithras, elder.
+* [Meerlinda of Wessex](http://whitewolf.wikia.com/wiki/Meerlinda), Tremere, 4th Generation, Code of Tremere, [Council of Seven](http://whitewolf.wikia.com/wiki/Council_of_Seven), Baronies of Avalon, regent of the Lions Gate chantry in Durham. Calm, magnetic, skillful diplomatic elder.
 * Stephen - 5th Generation Ventrue, Baron of Lincoln. Currently facing some rebellious neonates.
-* John - 5th Generation Ventrue, Baron of York. Conspires against Mithras.
-* Adrian - 8th Generation Toreador, Archbishop of the Cainite Heressy in Canterbury
-* Alfred - 8th Generation Toreador, Deacon of the Cainite Heressy in Norwick
-* James Mannerly - 9th Ventrue. priest in Dover
-* Nathaniel - 6th Generation Brujah, conspires against Mithras
-* Seren - 7th Malkavian, Baroness of Gloucester.
-* Marcus Verus - 5th Generation Ventrue, Baron of Chester
-* Genevive "Raged Jenny" - 8th Generation Nosferatu. Criminal mastermind controling the undercity of London.
-* Rhodry ap Geraint ap Mithras –  6º Gen. Ventrue. The “weak” Baron of Gwynedd
-* Magda – 5º Gen Lhiannan. The witch of Connacht
-* Gerard le vieux – 8º Gen Toreador. Baron of Bourdeaux
-* Ranulph Longsword – 7º Gen. Toreador.  “Bishop” of Cahors and overseer of the Cainite Heressy.
+* [John](http://whitewolf.wikia.com/wiki/John_de_York), 5th Generation Ventrue, Baron of York. Conspires against Mithras.
+* [Rhodry ap Geraint ap Mithras](http://whitewolf.wikia.com/wiki/Rhodry), 6th Gen. Ventrue. The “weak” Baron of Gwynedd
+* [Seren](http://whitewolf.wikia.com/wiki/Seren), 7th Malkavian, Baroness of Gloucester.
+* [Adrian](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), 8th Generation Toreador, Archbishop of the Cainite Heressy in Canterbury
+* [Alfred](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), 8th Generation Toreador, Deacon of the Cainite Heressy in Norwick
+* [Gerard le vieux](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), 8th Generation Toreador. Baron of Bourdeaux
+* [Ranulph Longsword](http://whitewolf.wikia.com/wiki/Ranulph), 7th Generation. Toreador.  “Bishop” of Cahors and overseer of the Cainite Heressy.
+* [James Mannerly](http://whitewolf.wikia.com/wiki/James_Mannerly), 9th Ventrue. Cult of Mithras, Priest in Dover
+* [Nathaniel](http://whitewolf.wikia.com/wiki/Baronies_of_Avalon), Baron of Carlisle, 6th Generation Brujah, conspires against Mithras
+* [Magda](http://whitewolf.wikia.com/wiki/Magda), 5th generation Lhiannan. The witch of Connacht
+* Genevieve "Raged Jenny" - 8th Generation Nosferatu. Criminal mastermind controling the undercity of London.
 
 **France: The Courts of Love**
 
