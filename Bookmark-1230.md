@@ -41,11 +41,9 @@ Kingdoms, old World of Darkness, Dark Ages: Vampire, Vampire: the Masquerade, et
 * [Julia Antasia](http://whitewolf.wikia.com/wiki/Julia_Antasia), 5th Generation, Ventrue, Dictator of the Eternal Senate, Prince of Frankfurt
 * [Guilelmo Aliprando](http://whitewolf.wikia.com/wiki/Guilelmo_Aliprando), Lasombra, 6th Generation, Prince of Venice, Archbishop of Nod, Cainite Heresy 
 * [Alfonzo of Venice](http://whitewolf.wikia.com/wiki/Alfonzo_of_Venice), Lasombra, 7th Generation, Prince of Constantinople, Cainite Heresy
-* [Etrius](http://whitewolf.wikia.com/wiki/Etrius), Tremere, 4th Generation, Code of Tremere, [Council of Seven](http://whitewolf.wikia.com/wiki/Council_of_Seven)
 * [Goratrix](http://whitewolf.wikia.com/wiki/Goratrix), Tremere, 4th Generation, Code of Tremere, [Council of Seven](http://whitewolf.wikia.com/wiki/Council_of_Seven), Courts of Love
 * [Meerlinda of Wessex](http://whitewolf.wikia.com/wiki/Meerlinda), Tremere, 4th Generation, Code of Tremere, [Council of Seven](http://whitewolf.wikia.com/wiki/Council_of_Seven) , Baronies of Avalon
-* [Calderon](http://whitewolf.wikia.com/wiki/Calderon), Tremere, 4th Generation, Code of Tremere, [Council of Seven](http://whitewolf.wikia.com/wiki/Council_of_Seven) , Sea of Shadows
-* [LeDuc](http://whitewolf.wikia.com/wiki/LeDuc), Tremere, 5th Generation, Code of Tremere, [Council of Seven](http://whitewolf.wikia.com/wiki/Council_of_Seven) 
+
 
 ![](http://i.imgur.com/DlF0qZH.jpg)
 ---
@@ -57,7 +55,7 @@ More in the future:
 * [Marcus Verus](http://whitewolf.wikia.com/wiki/Marcus_Verus), 5th Generation Ventrue, Baron of Chester, Childe of Mithras
 * [Melusine d'Anjou](http://whitewolf.wikia.com/wiki/Melusine_d'Anjou) - 7th Generation Toreador, "Queen" of winchester (Clams Anjou, Poitou and Gascony). Rival of Mithras, elder.
 * [Meerlinda of Wessex](http://whitewolf.wikia.com/wiki/Meerlinda), Tremere, 4th Generation, Code of Tremere, [Council of Seven](http://whitewolf.wikia.com/wiki/Council_of_Seven), Baronies of Avalon, regent of the Lions Gate chantry in Durham. Calm, magnetic, skillful diplomatic elder.
-* Stephen - 5th Generation Ventrue, Baron of Lincoln. Currently facing some rebellious neonates.
+* [Stephen](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), 5th Generation Ventrue, Baron of Lincoln. Currently facing some rebellious neonates.
 * [John](http://whitewolf.wikia.com/wiki/John_de_York), 5th Generation Ventrue, Baron of York. Conspires against Mithras.
 * [Rhodry ap Geraint ap Mithras](http://whitewolf.wikia.com/wiki/Rhodry), 6th Gen. Ventrue. The “weak” Baron of Gwynedd
 * [Seren](http://whitewolf.wikia.com/wiki/Seren), 7th Malkavian, Baroness of Gloucester.
@@ -86,20 +84,24 @@ More in the future:
 
 **Germany: The Fiefs of the Black Cross**
 
-* High lord Hardestadt the Elder – 5º Gen. Ventrue – Bavarian  High lord of the Fiefs. Must have high intrigue, for he has escaped several plots.
-* Julia Antasia “the roman relic” -5º Gen. Ventrue Methuslah. Head of the Antasian faction in Frankfurt. Roman, Paragon in the Road of humanity, high larning, for she sees the ventrue as lorekeepers.Embraced Agrippa. Protects the Nosferatu in exchange for secrets and support.
+* High Lord [Hardestadt the Elder](http://whitewolf.wikia.com/wiki/Hardestadt_the_Elder), Ventrue, 5th generation, German, Fiefs of the Black Cross, Paragon of Via Regalis
+* [Julia Antasia](http://whitewolf.wikia.com/wiki/Julia_Antasia), 5th Generation, Ventrue, Dictator of the Eternal Senate, Prince of Frankfurt,  “the roman relic”  Head of the Antasian faction in Frankfurt. Roman, Paragon in the Road of humanity, high learning, for she sees the ventrue as lorekeepers. Embraced Agrippa. Protects the Nosferatu in exchange for secrets and support.
 * [Angiwar](http://whitewolf.wikia.com/wiki/Angiwar), 5th Generation Nosferatu, friend of Julia Antasia and her spymaster.
 * [Erik Eigermann](http://whitewolf.wikia.com/wiki/Erik_Eigermann), 4th generation Ventrue, prince of Berlin,  Duke of Brandenburg, sire of Ilse Reinegger
 * [Ilse_Reinegger](http://whitewolf.wikia.com/wiki/Ilse_Reinegger), 5th generation Ventrue, prince of Belitz, Salzwedel, Altmark; childe of Erik Eigermann, sire of Gustav Breidenstein.
 * [Gustav Breidenstein](http://whitewolf.wikia.com/wiki/Gustav_Breidenstein), 6th Generation Ventrue, childe of Ilse Reinegger
-* Lotharius “the mage prince” -5º Gen. Tremere – Road of kings. Toguerther with Etrius (his sire), is the custodian of Tremere's body (he is in torpor) -. He is the Prince of Vienna, pontifex of austria. Enemy of the Transylvanian tzimisce, knows about Shaagra.
-* Lord Jürgen of Magdeburg “the sword-bearer” – 6º Gen. Ventrue – childe of Hardstadt. Prince of magdburg, mastger of the Order of the Black Cross.
+* [Lotharius](http://whitewolf.wikia.com/wiki/Lotharius), Tremere, 5th generation, Prince of Vienna (independent of the Fiefs of the Black Cross), Code of Tremere, [Council of Seven](http://whitewolf.wikia.com/wiki/Council_of_Seven) “the mage prince” Road of kings. Together with Etrius (his sire), is the custodian of Tremere's torpored body. He is the Prince of Vienna, pontifex of Austria. Enemy of the Transylvanian Tzimisce, knows about Shaagra.
+* Lord [Jürgen of Magdeburg](http://whitewolf.wikia.com/wiki/J%C3%BCrgen_of_Madgeburg) “the sword-bearer”, Ventrue, 6th generation, Prince of Magdburg/Bradenburg, Fiefs of the Black Cross, Grand Master of the Knights of the Black Cross
 * Lucius Cornelius Scipio - 6th Generation Brujah – A roman Promethean. Leads a coterie of Brujahs and others mirroring the Hansa. Aims to create a new Carthage in the Baltic (potential for a merchant republic in som northern german cities, specially Hamburg). Road of Humanity
 * Penelope – 7º Gen. Cappadocian – follower of the Road of bones, ancient spartan, ally and former lover of Lucius. Promethean.
-* Giselher – 7º Gen.ventrue – childe of Agrippa, ruler of  Kohln. Antasian
-* Norbert von Xanten – Lasombra, ruler of Brunswick, has a claim on Magdeburg, rival of Jürgen
+* [Giselher](http://whitewolf.wikia.com/wiki/Giselher), 7th Generation, Ventrue – childe of Agrippa, grand childe of Julia Antasia, ruler of Kohln. Antasian
+* [Norbert von Xanten](http://whitewolf.wikia.com/wiki/Norbert_von_Xanten), Lasombra, ruler of Brunswick, has a claim on Magdeburg, rival of Jürgen
 * Jervais bani Tremere – Tremere primogen of Júrgen, there is a chantry in Magdeburg. Jurgen's opinion of him is low, but improving
 * Albin the Ghost – Caitiff, at court in Magdeburg, spying for Hardstadt
+* [Etrius](http://whitewolf.wikia.com/wiki/Etrius), Tremere, 4th Generation, Code of Tremere, [Council of Seven](http://whitewolf.wikia.com/wiki/Council_of_Seven)
+* [Calderon](http://whitewolf.wikia.com/wiki/Calderon), Tremere, 4th Generation, Code of Tremere, [Council of Seven](http://whitewolf.wikia.com/wiki/Council_of_Seven) , Sea of Shadows
+* [LeDuc](http://whitewolf.wikia.com/wiki/LeDuc), Tremere, 5th Generation, Code of Tremere, [Council of Seven](http://whitewolf.wikia.com/wiki/Council_of_Seven) 
+
 
 **Iberia: The Shadow Reconquista**
 
@@ -121,29 +123,40 @@ More in the future:
 * [Gratiano](http://whitewolf.wikia.com/wiki/Gratiano). 4th Gen Lasombra. Last childe of Lasombra. Ambitious.
 * [Marconius](http://whitewolf.wikia.com/wiki/Marconius). 5th Gen Lasombra. Kiasyd. Abyss Mystic. Oubliette Prisoner in Castel d'Ombro.
 * Anicius the golden – 8º Gen lasombra – Guelph prince of Florence and lombard leader
-* Augustus Giovanni -4º Gen. Cappadocian – Head of the Giovanni family, is expanding his influence from Venice to its colonies. Has a  childe, Ignazio
-* Fabrizio Ulfila – 5º Gen. Ventrue – In Bologna extendig itsinfluence on the university, and preventing others to do so. A good potential Guelph leader.
+* [Augustus Giovanni](http://whitewolf.wikia.com/wiki/Augustus_Giovanni), Cappadocian, 4th generation, Patriarch of the Giovanni, Via Ossium.  Has a childe, Ignazio
+* Fabrizio Ulfila – 5º Gen. Ventrue – In Bologna extending its influence on the university, and preventing others to do so. A good potential Guelph leader.
 * Panilo the Cruel -8º Gen Lasombra -Guibelline prince of florence 
 * Bandecca Manilli -7º Gen Brujah – Champion of the popolo in Florence, allied with Anicius
-* Cato – Nosferatu Ghoul – Inormation brokerer in rome.
-* Guilelmo Aliprando – 7º Gen lasombra Road of heaven, survivor loner. Prince of Venice. At war with bishop Alfonzo of  Vnice, prince of constantinople, over the venetian colonies. Both ar worried by the independentist feelings in greek cainites. Protect the Cainite heressy.  High diplomacy. Diablerised his sire, Allied with Nikita of Sredtz.
+* Cato – Nosferatu Ghoul – Information brokerer in rome.
+* Guilelmo Aliprando – 7º Gen lasombra Road of heaven, survivor loner. Prince of Venice. At war with bishop Alfonzo of  Venice, prince of constantinople, over the venetian colonies. Both ar worried by the independentist feelings in greek cainites. Protect the Cainite heresy.  High diplomacy. Diablerised his sire, Allied with Nikita of Sredtz.
 * Livia da Ravenna -7º Gen ventrue- Prince of Ravenna. Road of humanity,Ghibelline. Diablerised her sire, the Greek Ventrue Aristophokles
-* Tomasso Brexiano – 8th Gen Lasombra – Prince of Negroponte (under venice). Trying to remain out of other's attention. Has a feud against the islamic lasombra.
+* Tomasso Brexiano – 8th Gen Lasombra – Prince of Negroponte (under Venice). Trying to remain out of other's attention. Has a feud against the Islamic Lasombra.
 
 ![](http://i.imgur.com/7acPP2y.jpg)
 
 **The Slavic lands: Dominions of the Fiends**
-
+* [Vladimir Rustovich](http://whitewolf.wikia.com/wiki/Vladimir_Rustovich), Tzimisce, 6th generation, Koldun, Voivode of Voivodes, Via Mutationis. Rules from Bistritz, recovering from his territorial lost to Myca Vykos and the Obertus order. Want tu regain the favour of his vassals. Is rival of Noritz.
 * Bela Rusenko – 7º Gen. Cappadocian. Road of sin – Prince of sofia. Mad. Want to unleash dark forces, in the form of the demon Kupala. Former disciple of the malkavian Octavio Formed blood bonded with Amalia, who is now in Bulgaria and is a penintent in the Road of heaven. He aims, like Octavio, to become the host of Kopala.
-* Darvag Grozny – 6º Gen. Tzimisce – Diabolised a Nosferatu (he vas previously 7º Gen). Claims Kiev as his land, for the right to dstroy it.
-* Geza Arpad – 7º gen. Ventrue – Prince and “archbishop” of Estzergom. Has a feud against Prince Rikard. Engaged in occult activities. A dark power is around him
-* Nova Arpad -7º Gen vntrue – Prince of Mdiash and hungarian “overlord”.Aims to conquer Tzimisce's trainsylvania and recover her power, undermined by Jürgen's presence.
-* Radu -7º Gen. Tzimisce -  Voivode of Bistritz – The presence of his liege Vladimir Rustovitch, which is currently in Blistritz, limits his freedom  of action,  but he seeks to get rid of him. Kind.
-* Razkoljna – 6º Gen.Tzimisce –  Former Prince of Krakov, recently sent into torpor
-* Vencel Rikard – 7º Gen. Ventrue Prince of Buda-pest. Powerful, but unaligned. Carries a grudge against Geza Arpad, extensible to Nova.
-* Vladimir rostovitch – 6º Gen. Tzimisce -  Voivode of voivodes, Tzimisce overlord. Rules from Bistritz, recovering from his territorial lost to Myca Vykos and the Obertus order. Want tu regain the favour of his vassals. Is rival of Noritz.
-* Yitzhak ben Avraham – 6º Gen.Brujah, Road of haven. 144 years. Jewish – ashen rabbi of Krakov. Wants to unify Poland and make it a haven for jewish people. Has used Razkoljna's absence to gain power. Kind. Has a good amount of followers as ashen priest.
+* [Darvag Grozny](http://whitewolf.wikia.com/wiki/Darvag_Grozny), 6th generation Tzimisce – Diabolised a Nosferatu. Claims Kiev as his land.  Ally of Baba Yaga.
+* [Baba Yaga](http://whitewolf.wikia.com/wiki/Baba_Yaga), 4th generation Nosferatu Methuselah, Hag Queen of Russia, Prince of Moscow
+* [Yitzhak ben Avraham](Yitzhak ben Avraham ), 6th generation Brujah, Via Caeli. 144 years. Jewish/Ashkenazi – Ashen Rabbi of Krakow. Wants to unify Poland and make it a haven for Jewish people. Has used Razkoljna's absence to gain power. Kind. Has a good amount of followers as ashen priest. 
+* [Razkoljna](http://whitewolf.wikia.com/wiki/Razkoljna), 6th generation Tzimisce,  Recently Torpored. former Prince Krakow.
+* [Gutka](http://whitewolf.wikia.com/wiki/Gutka), the Salt Queen, 5th generation Nosferatu, Childe of Baba Yaga, lair in a mine Krakow, Poland
 * Vasili Taltos – A Ravnos in the road of kings, spy for Yorak of the cathedral of flesh
+
+**Council of Ashes**
+
+* Geza Arpad, 7th generation Ventrue – Prince and “archbishop” of Estzergom. Has a feud against Prince Vencel Rikard. Engaged in occult activities. A dark power is around him
+* [Nova Arpad](http://whitewolf.wikia.com/wiki/Nova_Arpad) 7th generation Ventrue, Prince of Mediasch and Hungarian “overlord” of the Council of Ashes. Aims to conquer Tzimisce's Transylvania and recover her power, undermined by Jürgen's presence. Childe of Gregor.
+* [Radu Szantovich](http://whitewolf.wikia.com/wiki/Radu_Bistri), 7th generation Tzimisce -  Voivode of Bistritz – The presence of his liege Vladimir Rustovitch, which is currently in Bistritz, limits his freedom  of action,  but he seeks to get rid of him. Kind.
+* [Dragomir Basarab](http://whitewolf.wikia.com/wiki/Council_of_Ashes), Prince of Balgrad. 7th generation Tzimisce. (Alba Iulia known as Balgrad during the 12th century).
+* [Mitru](http://whitewolf.wikia.com/wiki/Mitru), 7th generation Gangrel, Prince of Klausenburg (Napoca known as Klausenburg during the 12th century)  
+* Eyulf Shieldbreaker, Gangrel, Einherjar and Prince of Schaasburg (Sighisoara known as Schaasburg during the 12th century).
+* [Bulscu Arpad](http://whitewolf.wikia.com/wiki/Bulscu), Ventrue, 6th generation, King of Hungary, Via Peccati
+* [Vencel Rikard](http://whitewolf.wikia.com/wiki/Vencel_Rikard), 7th Generation, Ventrue Prince of Buda-pest. Powerful, but unaligned. Carries a grudge against Geza Arpad, extensible to Nova. Watches over his sire, Bulscu.
+* [Tara Fagarasukui, Tara Bisei, Tara Tomanilor and Tirgoviste](http://whitewolf.wikia.com/wiki/Council_of_Ashes) who ruled over Kronstadt in the west, east, north and south of the city respectively. Brasov (known as Kronstadt during the 12th century). 
+
+
 
 ![Area Surround Ceoris](http://i.imgur.com/ZKYgy5q.jpg)
 
