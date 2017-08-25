@@ -128,14 +128,21 @@ More in the future:
 * Panilo the Cruel -8º Gen Lasombra -Guibelline prince of florence 
 * Bandecca Manilli -7º Gen Brujah – Champion of the popolo in Florence, allied with Anicius
 * Cato – Nosferatu Ghoul – Information brokerer in rome.
-* Guilelmo Aliprando – 7º Gen lasombra Road of heaven, survivor loner. Prince of Venice. At war with bishop Alfonzo of  Venice, prince of constantinople, over the venetian colonies. Both ar worried by the independentist feelings in greek cainites. Protect the Cainite heresy.  High diplomacy. Diablerised his sire, Allied with Nikita of Sredtz.
+* [Guilelmo Aliprando](http://whitewolf.wikia.com/wiki/Guilelmo_Aliprando), Lasombra, 6th Generation, Prince of Venice, Archbishop of Nod, Cainite Heresy. survivor loner. At war with Bishop Alfonzo of Venice, Prince of constantinople, over the Venetian colonies. Both are worried by the independentist feelings in Greek cainites. Protect the Cainite heresy.  High diplomacy. Diablerised his sire, Allied with Nikita of Sredtz.
 * Livia da Ravenna -7º Gen ventrue- Prince of Ravenna. Road of humanity,Ghibelline. Diablerised her sire, the Greek Ventrue Aristophokles
 * Tomasso Brexiano – 8th Gen Lasombra – Prince of Negroponte (under Venice). Trying to remain out of other's attention. Has a feud against the Islamic Lasombra.
+* [Landulf II](http://whitewolf.wikia.com/wiki/Landulf_II), 6th Generation Tzimsce Koldun Autarkis, Castle Calot Enbolot, Messina.  
 
 ![](http://i.imgur.com/7acPP2y.jpg)
 
 **The Slavic lands: Dominions of the Fiends**
-* [Vladimir Rustovich](http://whitewolf.wikia.com/wiki/Vladimir_Rustovich), Tzimisce, 6th generation, Koldun, Voivode of Voivodes, Via Mutationis. Rules from Bistritz, recovering from his territorial lost to Myca Vykos and the Obertus order. Want tu regain the favour of his vassals. Is rival of Noritz.
+* [Vladimir Rustovich](http://whitewolf.wikia.com/wiki/Vladimir_Rustovich), Tzimisce, 6th generation, Koldun, Voivode of Voivodes, Via Mutationis. Rules from Bistritz, recovering from his territorial lost to Myca Vykos and the Obertus order. Want to regain the favour of his vassals. Is rival of Noritz.
+* Lord [Ruthven](http://whitewolf.wikia.com/wiki/Ruthven), 4th generation Tzimisce, founder of the Ruthven dynasty and the [Ruthvenski](http://whitewolf.wikia.com/wiki/Ruthvenski) revenant family.  Sire of Damek Ruthven. 
+* [Damek Ruthven](http://whitewolf.wikia.com/wiki/Damek), 5th generation Tzimisce, Voivode
+* [Danika Ruthven](http://whitewolf.wikia.com/wiki/Danika_Ruthven), 6th generation Tzimisce childe of Damek Ruthven, Voivode of Hunedoara.  Koldun sorcerer. Eventually a founder of the Inconnu and host at Hunedoara castle.
+* [Noriz](http://whitewolf.wikia.com/wiki/Noriz), 5th generation Tzimisce.  "The Corruptor of Legions"--uses mass embrace.  Childe of Djavakhi.
+* [Lukasz Brancoveanu](http://whitewolf.wikia.com/wiki/Lukasz) 6th generation Tzimisce and a childe of Noriz. Rival of Rachlav. 
+* [Rachlav](http://whitewolf.wikia.com/wiki/Rachlav) the Unquenchable, 6th generation Tzimisce and a childe of Noriz. Rival of Lukasz Brancoveanu. Employer of [Ilas cel Frumos](http://whitewolf.wikia.com/wiki/Ilias_cel_Frumos), Koldun.
 * Bela Rusenko – 7º Gen. Cappadocian. Road of sin – Prince of sofia. Mad. Want to unleash dark forces, in the form of the demon Kupala. Former disciple of the malkavian Octavio Formed blood bonded with Amalia, who is now in Bulgaria and is a penintent in the Road of heaven. He aims, like Octavio, to become the host of Kopala.
 * [Darvag Grozny](http://whitewolf.wikia.com/wiki/Darvag_Grozny), 6th generation Tzimisce – Diabolised a Nosferatu. Claims Kiev as his land.  Ally of Baba Yaga.
 * [Baba Yaga](http://whitewolf.wikia.com/wiki/Baba_Yaga), 4th generation Nosferatu Methuselah, Hag Queen of Russia, Prince of Moscow
