@@ -88,6 +88,7 @@ More in the future:
 
 * High lord Hardestadt the Elder – 5º Gen. Ventrue – Bavarian  High lord of the Fiefs. Must have high intrigue, for he has escaped several plots.
 * Julia Antasia “the roman relic” -5º Gen. Ventrue Methuslah. Head of the Antasian faction in Frankfurt. Roman, Paragon in the Road of humanity, high larning, for she sees the ventrue as lorekeepers.Embraced Agrippa. Protects the Nosferatu in exchange for secrets and support.
+* [Angiwar](http://whitewolf.wikia.com/wiki/Angiwar), 5th Generation Nosferatu, friend of Julia Antasia and her spymaster.
 * [Erik Eigermann](http://whitewolf.wikia.com/wiki/Erik_Eigermann), 4th generation Ventrue, prince of Berlin,  Duke of Brandenburg, sire of Ilse Reinegger
 * [Ilse_Reinegger](http://whitewolf.wikia.com/wiki/Ilse_Reinegger), 5th generation Ventrue, prince of Belitz, Salzwedel, Altmark; childe of Erik Eigermann, sire of Gustav Breidenstein.
 * [Gustav Breidenstein](http://whitewolf.wikia.com/wiki/Gustav_Breidenstein), 6th Generation Ventrue, childe of Ilse Reinegger
