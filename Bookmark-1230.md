@@ -88,6 +88,9 @@ More in the future:
 
 * High lord Hardestadt the Elder – 5º Gen. Ventrue – Bavarian  High lord of the Fiefs. Must have high intrigue, for he has escaped several plots.
 * Julia Antasia “the roman relic” -5º Gen. Ventrue Methuslah. Head of the Antasian faction in Frankfurt. Roman, Paragon in the Road of humanity, high larning, for she sees the ventrue as lorekeepers.Embraced Agrippa. Protects the Nosferatu in exchange for secrets and support.
+* [Erik Eigermann](http://whitewolf.wikia.com/wiki/Erik_Eigermann), 4th generation Ventrue, prince of Berlin,  Duke of Brandenburg, sire of Ilse Reinegger
+* [Ilse_Reinegger](http://whitewolf.wikia.com/wiki/Ilse_Reinegger), 5th generation Ventrue, prince of Belitz, Salzwedel, Altmark; childe of Erik Eigermann, sire of Gustav Breidenstein.
+* [Gustav Breidenstein](http://whitewolf.wikia.com/wiki/Gustav_Breidenstein), 6th Generation Ventrue, childe of Ilse Reinegger
 * Lotharius “the mage prince” -5º Gen. Tremere – Road of kings. Toguerther with Etrius (his sire), is the custodian of Tremere's body (he is in torpor) -. He is the Prince of Vienna, pontifex of austria. Enemy of the Transylvanian tzimisce, knows about Shaagra.
 * Lord Jürgen of Magdeburg “the sword-bearer” – 6º Gen. Ventrue – childe of Hardstadt. Prince of magdburg, mastger of the Order of the Black Cross.
 * Lucius Cornelius Scipio - 6th Generation Brujah – A roman Promethean. Leads a coterie of Brujahs and others mirroring the Hansa. Aims to create a new Carthage in the Baltic (potential for a merchant republic in som northern german cities, specially Hamburg). Road of Humanity
