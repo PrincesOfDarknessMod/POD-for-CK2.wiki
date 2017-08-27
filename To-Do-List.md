@@ -89,7 +89,7 @@
 * <strike>Use Blood to Heal Blinded</strike>
 * <strike>Use Blood to Heal Castration</strike>
 * Use Blood to Temporarily Boost Martial (and/or other modifiers)
-* Werewolf Shape Shift Decision
+* <strike>Werewolf Shape Shift Decision</strike>
 * <strike>Train VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)</strike>
 * <strike>Train MtA spheres</strike>
 * <strike>Train MtAw arcana</strike>
