@@ -14,9 +14,8 @@
 * Redo province histories to use Supernatural rather than vanilla buildings and holdings.
 
 **Graphics**
-* <strike>Nosferatu portraits</strike>
 * Tzimisce Vicissitude form portraits: Zulo, Chiropteran, Dracul forms
-* Werewolf Gauru form portraits
+* Werewolf Garou form portraits
 * Werewolf Coat of Arms. Complete for: Wyrm
 * Vampire Coat of Arms.  Complete for: Ventrue, Brujah, Lasombra, Toreador, Tzimisce
 * Uncanon Coat of Arms for Canon characters
@@ -35,10 +34,9 @@
 * Animated Skeleton model
 * Szlachta model
 * Formori model
+* <strike>Nosferatu portraits</strike>
 
 **Coding**
-* <strike>Fix Ghouls</strike> (once a ghoul, always a ghoul now)
-* <strike>Duel Engine customized for WOD/CWOD</strike> Use Way of Life Duelling, maybe with some changes.
 * Changes improvement values for VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)
 * Revenant discipline assignment and training.  Also fix disciplines for embraced revenants.
 * Embrace a werewolf and have a small chance of creating an abomination 
@@ -48,13 +46,13 @@
 * <strike>Limit Religious Conversion (Vampires should only convert to Vampire covenants. Werewolves should only convert to Werewolf tribes).</strike>
 * <strike>Disable Cultural Conversion (Humanity/Events control culture, not Vampires.)</strike>  Game rule allows to slow it down.  Still maybe eliminate?
 * <strike>Fix vampires contracting diseases (they shouldn't)</strike> DONE!
+* <strike>Fix Ghouls</strike> (once a ghoul, always a ghoul now)
+* <strike>Duel Engine customized for WOD/CWOD</strike> Use Way of Life Duelling, maybe with some changes.
 
 **Religion**
 * Remove vanilla religions?
 
 **Events**
-* <strike>Revenant death around 250.</strike>
-* <strike>Reduce child revenant frequency.</strike>
 * AI Vampire Frenzy Event
 * Player Character Vampire Frenzy Event
 * AI Masquerade Breach Event
@@ -77,6 +75,8 @@
 * Vampire Blood Feast Event Chain
 * Werewolf Moot Event Chain
 * Unconquered Soul Diablerie Event Chain
+* <strike>Revenant death around 250.</strike>
+* <strike>Reduce child revenant frequency.</strike>
 
 **Decisions**
 * Vicissitude 1: Malleable Visage: Set Graphical Culture/Intrigue Bonus/Diplomacy Bonus/Blood Thirst
@@ -94,32 +94,31 @@
 * Protean 4: Shape of the Beast: transform into wolf/In hiding/intrigue boost/Blood Thirst
 * Serpentis 4: Typhonic Avatar; Combat Rating/Portrait/Blood Thirst
 * Vicissitude 4: Horrid Form: Combat Rating/Portrait/Blood Thirst
-* Obtenebration 4: Black Metamorphisis: Combat Rating/Portrait/Blood Thirst
+* Obtenebration 4: Black Metamorphosis: Combat Rating/Portrait/Blood Thirst
 * Serpentis 4: The Form of the Cobra: Escape Prison/Portrait/In Hiding/Intrigue bonus/Dire Blood Thirst
 * Obtenebration 5: Tenebrous Form: Escape Prison/Portrait/In Hiding/Intrigue bonus/Dire Blood Thirst
 * Protean 5: Mist Form: Escape Prison/Portrait/In Hiding/Intrigue bonus/Dire Blood Thirst
 * Vicissitude 5: Blood Form: Escape Prison/Portrait/In Hiding/Intrigue bonus/Dire Blood Thirst
 * Serpentis 5: Heart of Darkness: Immune to Staking
-* <strike>Prisoner Decision: Drain Victim: (Temporary modifiers)</strike>
-* <strike>Prisoner Decision: Diablerize Vampire</strike>
-* <strike>Prisoner Decision: Bloodbind Vampire</strike>
 * Prisoner Decision: Stake Vampire
 * Prisoner Decision: Unstake Vampire
-* <strike>Use Blood to Heal Wounded</strike>
-* <strike>Use Blood to Heal Maimed</strike>
-* <strike>Use Blood to Heal Blinded</strike>
-* <strike>Use Blood to Heal Castration</strike>
 * Use Blood to Temporarily Boost Martial (and/or other modifiers)
+* Train Hunter Endowments
+* Awaken Torpor Vampire of your dynasty in your court decision 
+* Awaken Torpor Vampire of higher generation in your court decision
 * <strike>Werewolf Shape Shift Decision</strike>
 * <strike>Train VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)</strike>
 * <strike>Train MtA spheres</strike>
 * <strike>Train MtAw arcana</strike>
-* Train Hunter Endowments
-* Awaken Torpor Vampire of your dynasty in your court decision 
-* Awaken Torpor Vampire of higher generation in your court decision
+* <strike>Use Blood to Heal Wounded</strike>
+* <strike>Use Blood to Heal Maimed</strike>
+* <strike>Use Blood to Heal Blinded</strike>
+* <strike>Use Blood to Heal Castration</strike>
+* <strike>Prisoner Decision: Drain Victim: (Temporary modifiers)</strike>
+* <strike>Prisoner Decision: Diablerize Vampire</strike>
+* <strike>Prisoner Decision: Bloodbind Vampire</strike>
 
 **Plots & Objectives**
-* Summon Plot (Kidnap for Majesty)
 * Bloodbind Plot
 * Find Torpored Antediluvian/Methuselah/Ancient/Elder Plot 
 * Objective: Golconda
