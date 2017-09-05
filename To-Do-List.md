@@ -15,17 +15,11 @@
 
 **Graphics**
 * Tzimisce Vicissitude form portraits: Zulo, Chiropteran, Dracul forms
-* Werewolf Garou form portraits
-* Werewolf Coat of Arms. Complete for: Wyrm
-* Vampire Coat of Arms.  Complete for: Ventrue, Brujah, Lasombra, Toreador, Tzimisce
+* Werewolf Crinos(Hispo/Lupus)/Glabro form portraits
+* Werewolf Coat of Arms. Silver Fang Houses/Empires.
+* Vampire Coat of Arms.  To do: Nosferatu, Gangrel, Malkavian, Assamite, Follower of Set, Tremere, Cappadocian, Salubri, 
 * Uncanon Coat of Arms for Canon characters
-* <strike>Mage: the Ascension (MtAs) sphere traits</strike>
-* <strike>MtAs factions religious icon strips</strike>
-* <strike>Mage: the Awakening (MtAw) path traits</strike>
-* <strike>MtAw arcana traits</strike>
-* <strike>MtAw orders religious icon strips</strike>
 * Hunter Endowment traits
-* <strike>Fix vampire/werewolf religion icon strips</strike>
 * Adapt counselors and cultural models to vampire clan retinues
 * Werewolf Crinos unit model
 * Gargoyle unit model
@@ -35,6 +29,14 @@
 * Szlachta model
 * Formori model
 * <strike>Nosferatu portraits</strike>
+* <strike>* Vampire Coat of Arms.  Complete for: Ventrue, Brujah, Lasombra, Toreador, Tzimisce</strike>
+* <strike>* Werewolf Coat of Arms. Complete for: Black Spiral Dancers, Silver Fangs, Fianna,  Bone Gnawers, Glass Walkers, Stargazers, Silent Striders, Get of Fenris, Shadow Lords, Red Talons and Black Furies. </strike>
+* <strike>Mage: the Ascension (MtAs) sphere traits</strike>
+* <strike>MtAs factions religious icon strips</strike>
+* <strike>Mage: the Awakening (MtAw) path traits</strike>
+* <strike>MtAw arcana traits</strike>
+* <strike>MtAw orders religious icon strips</strike>
+* <strike>Fix vampire/werewolf religion icon strips</strike>
 
 **Coding**
 * Changes improvement values for VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)
@@ -128,8 +130,6 @@
 **Societies**
 
 * Secret Religions (Sects): Emphasis: Baali, Cainite Heresy, Inconnu, Wyrm, Promethean  
-* <strike>Roads (Dark Ages Vampire)</strike>
-* <strike>Cainite Knightly Orders</strike>
 * Paths of Enlightenment (Vampire the Masquerade)
 * Justicar Archons (V:tM)
 * Invictus Guilds (V:tR)
@@ -139,6 +139,8 @@
 * Werewolf Totems (W:tA)
 * Knightly Orders (DA:V)
 * Ordo Dracul Sworn (V:tR)
+* <strike>Roads (Dark Ages Vampire)</strike>
+* <strike>Cainite Knightly Orders</strike>
 
 **Localization**
 
