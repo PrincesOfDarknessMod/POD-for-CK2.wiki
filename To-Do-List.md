@@ -13,37 +13,6 @@
 **Province History**
 * Redo province histories to use Supernatural rather than vanilla buildings and holdings.
 
-**Graphics**
-* Tzimisce Vicissitude form portraits: Zulo, Chiropteran, Dracul forms 
-* Serpentis 4: Typhonic Avatar portrait
-* Obtenebration 4: Black Metamorphosis portrait
-* Serpentis 4: The Form of the Cobra portrait
-* Obtenebration 5: Tenebrous Form Portrait
-* Protean 5: Mist Form Portrait
-* Vicissitude 5: Blood Portrait
-* Werewolf Crinos(Hispo/Lupus)/Glabro form portraits
-* Werewolf Coat of Arms. Silver Fang Houses/Empires.
-* Vampire Coat of Arms.  To do: Nosferatu, Gangrel, Malkavian, Assamite, Follower of Set, Tremere, Cappadocian, Salubri, 
-* Uncanon Coat of Arms for Canon characters
-* Hunter Endowment traits
-* Adapt counselors and cultural models to vampire clan retinues
-* Werewolf Crinos unit model
-* Gargoyle unit model
-* Shadow unit model
-* Vozhd unit model
-* Animated Skeleton model
-* Szlachta model
-* Formori model
-* <strike>Nosferatu portraits</strike>
-* <strike>* Vampire Coat of Arms.  Complete for: Ventrue, Brujah, Lasombra, Toreador, Tzimisce</strike>
-* <strike>* Werewolf Coat of Arms. Complete for: Black Spiral Dancers, Silver Fangs, Fianna,  Bone Gnawers, Glass Walkers, Stargazers, Silent Striders, Get of Fenris, Shadow Lords, Red Talons and Black Furies. </strike>
-* <strike>Mage: the Ascension (MtAs) sphere traits</strike>
-* <strike>MtAs factions religious icon strips</strike>
-* <strike>Mage: the Awakening (MtAw) path traits</strike>
-* <strike>MtAw arcana traits</strike>
-* <strike>MtAw orders religious icon strips</strike>
-* <strike>Fix vampire/werewolf religion icon strips</strike>
-
 **Coding**
 * Changes improvement values for VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)
 * Revenant discipline assignment and training.  Also fix disciplines for embraced revenants.
@@ -52,8 +21,7 @@
 * Embrace a mage and have a small chance of creating a vampire with thaumaturgy or necromancy. 
 * Event chance for a revenant to die after 200 years.
 * Bloodlines (Dynasties/Societies):  Danava, Daitya, Nagaraja,  Wu Zao, Al-Amin, Salubri Warriors, Salubri Healers, Ravnos Jati, Gargoyles (created through thaumaturgy)
-*Sadhana (sect of Hindu Vampires:  Daitya, Danava, Nagaraja, Ravnos and Salubri) replacing Mayaparisatya
-* Wan Kuei (Kuei-Jin) as a clan. Infinite Thunder Courts (East India, Sri Lanka, Bangladesh), Black Tortoise Court (with the Mongols), White-Tiger Courts (Tibet)
+* Wan Kuei (Kuei-Jin) as a clan. 
 * <strike>Limit Religious Conversion (Vampires should only convert to Vampire covenants. Werewolves should only convert to Werewolf tribes).</strike>
 * <strike>Disable Cultural Conversion (Humanity/Events control culture, not Vampires.)</strike>  Game rule allows to slow it down.  Still maybe eliminate?
 * <strike>Fix vampires contracting diseases (they shouldn't)</strike> DONE!
@@ -61,6 +29,8 @@
 * <strike>Duel Engine customized for WOD/CWOD</strike> Use Way of Life Duelling, maybe with some changes.
 
 **Religion**
+* Raktasadhus (sect of Hindu Vampires:  Daitya, Danava, Nagaraja, Ravnos and Salubri) replacing Mayaparisatya
+Infinite Thunder Courts (East India, Sri Lanka, Bangladesh), Black Tortoise Court (with the Mongols), White-Tiger Courts (Tibet)
 * Remove vanilla religions?
 
 **Events**
@@ -128,6 +98,37 @@
 * <strike>Prisoner Decision: Drain Victim: (Temporary modifiers)</strike>
 * <strike>Prisoner Decision: Diablerize Vampire</strike>
 * <strike>Prisoner Decision: Bloodbind Vampire</strike>
+
+**Graphics**
+* Tzimisce Vicissitude form portraits: Zulo, Chiropteran, Dracul forms 
+* Serpentis 4: Typhonic Avatar portrait
+* Obtenebration 4: Black Metamorphosis portrait
+* Serpentis 4: The Form of the Cobra portrait
+* Obtenebration 5: Tenebrous Form Portrait
+* Protean 5: Mist Form Portrait
+* Vicissitude 5: Blood Portrait
+* Werewolf Crinos(Hispo/Lupus)/Glabro form portraits
+* Werewolf Coat of Arms. Silver Fang Houses/Empires.
+* Vampire Coat of Arms.  To do: Nosferatu, Gangrel, Malkavian, Assamite, Follower of Set, Tremere, Cappadocian, Salubri, 
+* Uncanon Coat of Arms for Canon characters
+* Hunter Endowment traits
+* Adapt counselors and cultural models to vampire clan retinues
+* Werewolf Crinos unit model
+* Gargoyle unit model
+* Shadow unit model
+* Vozhd unit model
+* Animated Skeleton model
+* Szlachta model
+* Formori model
+* <strike>Nosferatu portraits</strike>
+* <strike>* Vampire Coat of Arms.  Complete for: Ventrue, Brujah, Lasombra, Toreador, Tzimisce</strike>
+* <strike>* Werewolf Coat of Arms. Complete for: Black Spiral Dancers, Silver Fangs, Fianna,  Bone Gnawers, Glass Walkers, Stargazers, Silent Striders, Get of Fenris, Shadow Lords, Red Talons and Black Furies. </strike>
+* <strike>Mage: the Ascension (MtAs) sphere traits</strike>
+* <strike>MtAs factions religious icon strips</strike>
+* <strike>Mage: the Awakening (MtAw) path traits</strike>
+* <strike>MtAw arcana traits</strike>
+* <strike>MtAw orders religious icon strips</strike>
+* <strike>Fix vampire/werewolf religion icon strips</strike>
 
 **Plots & Objectives**
 * Bloodbind Plot
