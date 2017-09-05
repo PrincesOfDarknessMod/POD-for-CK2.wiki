@@ -14,7 +14,13 @@
 * Redo province histories to use Supernatural rather than vanilla buildings and holdings.
 
 **Graphics**
-* Tzimisce Vicissitude form portraits: Zulo, Chiropteran, Dracul forms
+* Tzimisce Vicissitude form portraits: Zulo, Chiropteran, Dracul forms 
+* Serpentis 4: Typhonic Avatar portrait
+* Obtenebration 4: Black Metamorphosis portrait
+* Serpentis 4: The Form of the Cobra portrait
+* Obtenebration 5: Tenebrous Form Portrait
+* Protean 5: Mist Form Portrait
+* Vicissitude 5: Blood Portrait
 * Werewolf Crinos(Hispo/Lupus)/Glabro form portraits
 * Werewolf Coat of Arms. Silver Fang Houses/Empires.
 * Vampire Coat of Arms.  To do: Nosferatu, Gangrel, Malkavian, Assamite, Follower of Set, Tremere, Cappadocian, Salubri, 
