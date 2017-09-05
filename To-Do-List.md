@@ -30,7 +30,9 @@
 
 **Religion**
 * Raktasadhus (sect of Hindu Vampires:  Daitya, Danava, Nagaraja, Ravnos and Salubri) replacing Mayaparisatya
-Infinite Thunder Courts (East India, Sri Lanka, Bangladesh), Black Tortoise Court (with the Mongols), White-Tiger Courts (Tibet)
+* Infinite Thunder Courts (East India, Sri Lanka, Bangladesh)
+* Black Tortoise Court (with the Mongols) 
+* White-Tiger Courts (Tibet)
 * Remove vanilla religions?
 
 **Events**
