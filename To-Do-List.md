@@ -1,5 +1,5 @@
 **Character History**
-* More [1230](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1230) characters (many of which would carry over to 1505): Yuri and Sophia Tvarivich, Shadow Reconquista characters, Ashirra characters, Aztec characters
+* More [1230](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1230) characters (many of which would carry over to 1505): [Yuri & Sophia Tvarivich and werewolf allies](http://whitewolf.wikia.com/wiki/Sophia_and_Yuri_Tvarivich), Shadow Reconquista characters, Ashirra characters: [Suleiman ibn Abdullah](http://whitewolf.wikia.com/wiki/Suleiman_ibn_Abdullah), [Usama ibn Jabar](http://whitewolf.wikia.com/wiki/Usama_ibn_Jabar) etc..., Aztec characters: [Huitzilopochtli](http://whitewolf.wikia.com/wiki/Huitzilopochtli_(VTM)), [Tezcatlipoca](http://whitewolf.wikia.com/wiki/Tlacique); [Kartarirya](http://whitewolf.wikia.com/wiki/Kartarirya)
 * More [1505](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1505) characters
 * Update 1142 VTR characters.
 * Interesting characters
@@ -20,7 +20,7 @@
 * Embrace a changeling/fae and have a small chance of creating a Kiasyd
 * Embrace a mage and have a small chance of creating a vampire with thaumaturgy or necromancy. 
 * Event chance for a revenant to die after 200 years.
-* Bloodlines (Dynasties/Societies):  Danava, Daitya, Nagaraja,  Wu Zao, Al-Amin, Salubri Warriors, Salubri Healers, Ravnos Jati, Gargoyles (created through thaumaturgy)
+* Bloodlines (Dynasties/Societies):  Danava, Daitya, Nagaraja,  Wu Zao, Al-Amin, Salubri Warriors, Salubri Healers, Ravnos Jati, Gargoyles (created through thaumaturgy), Impundulu, Bonsam, Ramanga
 * Wan Kuei (Kuei-Jin) as a clan. 
 * <strike>Limit Religious Conversion (Vampires should only convert to Vampire covenants. Werewolves should only convert to Werewolf tribes).</strike>
 * <strike>Disable Cultural Conversion (Humanity/Events control culture, not Vampires.)</strike>  Game rule allows to slow it down.  Still maybe eliminate?
