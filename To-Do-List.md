@@ -79,6 +79,27 @@
 * Unconquered Soul Diablerie Event Chain
 
 **Decisions**
+* Vicissitude 1: Malleable Visage: Set Graphical Culture/Intrigue Bonus/Diplomacy Bonus/Blood Thirst
+* Serpentis 2: Tongue of Asp: Create non-transferable Artifact/Combat Rating/Blood Thirst
+* Serpentis 2: Typhonic Maw: Create non-transferable Artifact/Combat Rating/Blood Thirst
+* Protean 2: Feral Claws: Create non-transferable Artifact/Combat Rating/Blood Thirst
+* Dominate 2:Mesmerize: get favor/Blood Thirst
+* Entrancement 3: Opinion modifier/Blood Thirst
+* Obfuscate 3: Mask of a Thousand Faces: Set Graphical Culture/Intrigue Bonus/Diplomacy Bonus/Blood Thirst
+* Serpentis 3: Mummify: Better Torpor
+* Serpentis 3: Serpent's Flesh: Create non-transferable Artifact/Combat Rating/Blood Thirst
+* Vicissitude 3: Bone Craft: Create non-transferable Artifact/Combat Rating/Blood Thirst 
+* Obtenebration 3: Arms of the Abyss: Create non-transferable Artifact/Combat Rating/Blood Thirst 
+* Majesty 4: Summon: Relocate character to your court /Blood Thirst
+* Protean 4: Shape of the Beast: transform into wolf/In hiding/intrigue boost/Blood Thirst
+* Serpentis 4: Typhonic Avatar; Combat Rating/Portrait/Blood Thirst
+* Vicissitude 4: Horrid Form: Combat Rating/Portrait/Blood Thirst
+* Obtenebration 4: Black Metamorphisis: Combat Rating/Portrait/Blood Thirst
+* Serpentis 4: The Form of the Cobra: Escape Prison/Portrait/In Hiding/Intrigue bonus/Dire Blood Thirst
+* Obtenebration 5: Tenebrous Form: Escape Prison/Portrait/In Hiding/Intrigue bonus/Dire Blood Thirst
+* Protean 5: Mist Form: Escape Prison/Portrait/In Hiding/Intrigue bonus/Dire Blood Thirst
+* Vicissitude 5: Blood Form: Escape Prison/Portrait/In Hiding/Intrigue bonus/Dire Blood Thirst
+* Serpentis 5: Heart of Darkness: Immune to Staking
 * <strike>Prisoner Decision: Drain Victim: (Temporary modifiers)</strike>
 * <strike>Prisoner Decision: Diablerize Vampire</strike>
 * <strike>Prisoner Decision: Bloodbind Vampire</strike>
@@ -94,7 +115,6 @@
 * <strike>Train MtA spheres</strike>
 * <strike>Train MtAw arcana</strike>
 * Train Hunter Endowments
-* Protean 5 mistform escape dungeon
 * Awaken Torpor Vampire of your dynasty in your court decision 
 * Awaken Torpor Vampire of higher generation in your court decision
 
