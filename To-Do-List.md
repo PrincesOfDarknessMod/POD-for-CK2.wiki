@@ -1,14 +1,14 @@
 **Character History**
-* More [1230](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1230) characters (many of which would carry over to 1505)
+* More [1230](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1230) characters (many of which would carry over to 1505): Yuri and Sophia Tvarivich, Shadow Reconquista characters, Ashirra characters, Aztec characters
 * More [1505](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1505) characters
 * Update 1142 VTR characters.
 * Interesting characters
 
 **Title History**
-* <strike>Remove Pope, Khans, non-Supernatural holy orders, etc... (this will mean addressing issues with events tied to those titles).  This may be less needed with the ability to turn off Mongol invasion, Turk conquests and Charlemagne events.  Still, it would be nice to disable vanilla crusades.</strike>
-* Title history for Requiem bookmark
-* Title history for DAV bookmark
+* Title history for DAV bookmark: Ashirra, Diet of Olives, Silver Fang Houses: Crescent Moon Sept/Tvarivich
 * Title history for Camarilla vs. Sabbat bookmark
+* Title history for Requiem bookmark
+* <strike>Remove Pope, Khans, non-Supernatural holy orders, etc... (this will mean addressing issues with events tied to those titles).  This may be less needed with the ability to turn off Mongol invasion, Turk conquests and Charlemagne events.  Still, it would be nice to disable vanilla crusades.</strike>
 
 **Province History**
 * Redo province histories to use Supernatural rather than vanilla buildings and holdings.
@@ -45,6 +45,9 @@
 * Embrace a changeling/fae and have a small chance of creating a Kiasyd
 * Embrace a mage and have a small chance of creating a vampire with thaumaturgy or necromancy. 
 * Event chance for a revenant to die after 200 years.
+* Bloodlines (Dynasties/Societies):  Danava, Daitya, Nagaraja,  Wu Zao, Al-Amin, Salubri Warriors, Salubri Healers, Ravnos Jati, Gargoyles (created through thaumaturgy)
+*Sadhana (sect of Hindu Vampires:  Daitya, Danava, Nagaraja, Ravnos and Salubri) replacing Mayaparisatya
+* Wan Kuei (Kuei-Jin) as a clan. Infinite Thunder Courts (East India, Sri Lanka, Bangladesh), Black Tortoise Court (with the Mongols), White-Tiger Courts (Tibet)
 * <strike>Limit Religious Conversion (Vampires should only convert to Vampire covenants. Werewolves should only convert to Werewolf tribes).</strike>
 * <strike>Disable Cultural Conversion (Humanity/Events control culture, not Vampires.)</strike>  Game rule allows to slow it down.  Still maybe eliminate?
 * <strike>Fix vampires contracting diseases (they shouldn't)</strike> DONE!
