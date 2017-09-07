@@ -144,12 +144,23 @@ More in the future:
 * [Lukasz Brancoveanu](http://whitewolf.wikia.com/wiki/Lukasz) 6th generation Tzimisce and a childe of Noriz. Rival of Rachlav. 
 * [Rachlav](http://whitewolf.wikia.com/wiki/Rachlav) the Unquenchable, 6th generation Tzimisce and a childe of Noriz. Rival of Lukasz Brancoveanu. Employer of [Ilas cel Frumos](http://whitewolf.wikia.com/wiki/Ilias_cel_Frumos), Koldun.
 * Bela Rusenko – 7º Gen. Cappadocian. Road of sin – Prince of sofia. Mad. Want to unleash dark forces, in the form of the demon Kupala. Former disciple of the malkavian Octavio Formed blood bonded with Amalia, who is now in Bulgaria and is a penintent in the Road of heaven. He aims, like Octavio, to become the host of Kopala.
-* [Darvag Grozny](http://whitewolf.wikia.com/wiki/Darvag_Grozny), 6th generation Tzimisce – Diabolised a Nosferatu. Claims Kiev as his land.  Ally of Baba Yaga.
-* [Baba Yaga](http://whitewolf.wikia.com/wiki/Baba_Yaga), 4th generation Nosferatu Methuselah, Hag Queen of Russia, Prince of Moscow
-* [Yitzhak ben Avraham](Yitzhak ben Avraham ), 6th generation Brujah, Via Caeli. 144 years. Jewish/Ashkenazi – Ashen Rabbi of Krakow. Wants to unify Poland and make it a haven for Jewish people. Has used Razkoljna's absence to gain power. Kind. Has a good amount of followers as ashen priest. 
+* [Yitzhak ben Avraham](http://whitewolf.wikia.com/wiki/Yitzhak_ben_Avraham), 6th generation Brujah, Via Caeli. 144 years. Jewish/Ashkenazi – Ashen Rabbi of Krakow. Wants to unify Poland and make it a haven for Jewish people. Has used Razkoljna's absence to gain power. Kind. Has a good amount of followers as ashen priest. 
 * [Razkoljna](http://whitewolf.wikia.com/wiki/Razkoljna), 6th generation Tzimisce,  Recently Torpored. former Prince Krakow.
-* [Gutka](http://whitewolf.wikia.com/wiki/Gutka), the Salt Queen, 5th generation Nosferatu, Childe of Baba Yaga, lair in a mine Krakow, Poland
 * Vasili Taltos – A Ravnos in the road of kings, spy for Yorak of the cathedral of flesh
+
+**Rage Over Russia**
+* [Baba Yaga](http://whitewolf.wikia.com/wiki/Baba_Yaga), Little Grandmother of the Shadow Curtain, 4th generation Nosferatu Methuselah, Hag Queen of Russia, Prince of Moscow
+* [Viktor](http://whitewolf.wikia.com/wiki/Viktor), 6th generation Gangrel, blood bound to Baba Yaga, General of Baba Yaga's Army of the Night
+* [Sharkala the Cruel](http://whitewolf.wikia.com/wiki/Sharkala), Zmei (Wyrm Dragon), Vassal of Baba Yaga
+* [Darvag Grozny](http://whitewolf.wikia.com/wiki/Darvag_Grozny), 6th generation Tzimisce – Diabolised a Nosferatu. Claims Kiev as his land.  Ally of Baba Yaga.
+* [Gutka](http://whitewolf.wikia.com/wiki/Gutka), the Salt Queen, 5th generation Nosferatu, Childe of Baba Yaga, lair in a mine Krakow, Poland
+* [Yuri Tvarivich](http://whitewolf.wikia.com/wiki/Sophia_and_Yuri_Tvarivich), Tsar of Sept of the Crescent Moon, Werewolf, Silver Fangs, Ahroun, Duchy of Perm, Twin of Sophia Tvarivich, Homid
+* [Sophia Tvarivich](http://whitewolf.wikia.com/wiki/Sophia_and_Yuri_Tvarivich), Tsaritsa of Sept of the Crescent Moon, Werewolf, Silver Fangs, Ragabash, Duchy of Yugra, Homid
+* [Georges of Armenai](http://whitewolf.wikia.com/wiki/Georges_of_Armenai), Duke of Armenia, Werewolf, Silver Fangs,  Tributary to Crescent Moon, Homid
+* [Igor Valkof](http://whitewolf.wikia.com/wiki/Igor_Valkof),  Duke of Pereyaslavl, Werewolf, Bonegnawers, Ragabash, Vassal to Crescent Moon, Homid
+* [Pyotor](http://whitewolf.wikia.com/wiki/Pyotor) the Boyar of Kiev, Werewolf, Warders of Men, Homid
+* [Boris](http://whitewolf.wikia.com/wiki/Boris_(Silver_Fang)), Silver Fags
+
 
 **Council of Ashes**
 
@@ -162,8 +173,6 @@ More in the future:
 * [Bulscu Arpad](http://whitewolf.wikia.com/wiki/Bulscu), Ventrue, 6th generation, King of Hungary, Via Peccati
 * [Vencel Rikard](http://whitewolf.wikia.com/wiki/Vencel_Rikard), 7th Generation, Ventrue Prince of Buda-pest. Powerful, but unaligned. Carries a grudge against Geza Arpad, extensible to Nova. Watches over his sire, Bulscu.
 * [Tara Fagarasukui, Tara Bisei, Tara Tomanilor and Tirgoviste](http://whitewolf.wikia.com/wiki/Council_of_Ashes) who ruled over Kronstadt in the west, east, north and south of the city respectively. Brasov (known as Kronstadt during the 12th century). 
-
-
 
 ![Area Surround Ceoris](http://i.imgur.com/ZKYgy5q.jpg)
 
