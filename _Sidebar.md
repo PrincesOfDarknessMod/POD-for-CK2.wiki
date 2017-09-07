@@ -12,7 +12,5 @@
 
 [TO DO](https://github.com/peregrine-collegia/POD/wiki/To-Do-List)
 
-[WISH](https://github.com/peregrine-collegia/POD/wiki/Wish-List)
-
 
 ![5 Dark Age Covenants](http://i.imgur.com/8yxwus0.png)
