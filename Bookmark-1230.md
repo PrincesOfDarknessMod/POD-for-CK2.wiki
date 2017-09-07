@@ -148,20 +148,6 @@ More in the future:
 * [Razkoljna](http://whitewolf.wikia.com/wiki/Razkoljna), 6th generation Tzimisce,  Recently Torpored. former Prince Krakow.
 * Vasili Taltos – A Ravnos in the road of kings, spy for Yorak of the cathedral of flesh
 
-**Rage Over Russia**
-* [Baba Yaga](http://whitewolf.wikia.com/wiki/Baba_Yaga), Little Grandmother of the Shadow Curtain, 4th generation Nosferatu Methuselah, Hag Queen of Russia, Prince of Moscow
-* [Viktor](http://whitewolf.wikia.com/wiki/Viktor), 6th generation Gangrel, blood bound to Baba Yaga, General of Baba Yaga's Army of the Night
-* [Sharkala the Cruel](http://whitewolf.wikia.com/wiki/Sharkala), Zmei (Wyrm Dragon), Vassal of Baba Yaga
-* [Darvag Grozny](http://whitewolf.wikia.com/wiki/Darvag_Grozny), 6th generation Tzimisce – Diabolised a Nosferatu. Claims Kiev as his land.  Ally of Baba Yaga.
-* [Gutka](http://whitewolf.wikia.com/wiki/Gutka), the Salt Queen, 5th generation Nosferatu, Childe of Baba Yaga, lair in a mine Krakow, Poland
-* [Yuri Tvarivich](http://whitewolf.wikia.com/wiki/Sophia_and_Yuri_Tvarivich), Tsar of Sept of the Crescent Moon, Werewolf, Silver Fangs, Ahroun, Duchy of Perm, Twin of Sophia Tvarivich, Homid
-* [Sophia Tvarivich](http://whitewolf.wikia.com/wiki/Sophia_and_Yuri_Tvarivich), Tsaritsa of Sept of the Crescent Moon, Werewolf, Silver Fangs, Ragabash, Duchy of Yugra, Homid
-* [Georges of Armenai](http://whitewolf.wikia.com/wiki/Georges_of_Armenai), Duke of Armenia, Werewolf, Silver Fangs,  Tributary to Crescent Moon, Homid
-* [Igor Valkof](http://whitewolf.wikia.com/wiki/Igor_Valkof),  Duke of Pereyaslavl, Werewolf, Bonegnawers, Ragabash, Vassal to Crescent Moon, Homid
-* [Pyotor](http://whitewolf.wikia.com/wiki/Pyotor) the Boyar of Kiev, Werewolf, Warders of Men, Homid
-* [Boris](http://whitewolf.wikia.com/wiki/Boris_(Silver_Fang)), Silver Fags
-
-
 **Council of Ashes**
 
 * Geza Arpad, 7th generation Ventrue – Prince and “archbishop” of Estzergom. Has a feud against Prince Vencel Rikard. Engaged in occult activities. A dark power is around him
@@ -177,6 +163,28 @@ More in the future:
 ![Area Surround Ceoris](http://i.imgur.com/ZKYgy5q.jpg)
 
 ![Development screenshot](http://i.imgur.com/GigghWt.jpg)
+
+
+**Rage Over Russia**
+* [Baba Yaga](http://whitewolf.wikia.com/wiki/Baba_Yaga), Little Grandmother of the Shadow Curtain, 4th generation Nosferatu Methuselah, Hag Queen of Russia, Prince of Moscow
+* [Viktor](http://whitewolf.wikia.com/wiki/Viktor), 6th generation Gangrel, blood bound to Baba Yaga, General of Baba Yaga's Army of the Night
+* [Sharkala the Cruel](http://whitewolf.wikia.com/wiki/Sharkala), Zmei (Wyrm Dragon), Vassal of Baba Yaga
+* [Darvag Grozny](http://whitewolf.wikia.com/wiki/Darvag_Grozny), 6th generation Tzimisce – Diabolised a Nosferatu. Claims Kiev as his land.  Ally of Baba Yaga.
+* [Gutka](http://whitewolf.wikia.com/wiki/Gutka), the Salt Queen, 5th generation Nosferatu, Childe of Baba Yaga, lair in a mine Krakow, Poland
+* [Yuri Tvarivich](http://whitewolf.wikia.com/wiki/Sophia_and_Yuri_Tvarivich), Tsar of Sept of the Crescent Moon, Werewolf, Russian, Silver Fangs, Ahroun, Duchy of Perm, Twin of Sophia Tvarivich, Homid
+* [Sophia Tvarivich](http://whitewolf.wikia.com/wiki/Sophia_and_Yuri_Tvarivich), Tsaritsa of Sept of the Crescent Moon, Werewolf, Russian, Silver Fangs, Ragabash, Duchy of Yugra, Homid
+* [Georges of Armenai](http://whitewolf.wikia.com/wiki/Georges_of_Armenai), Duke of Armenia, Werewolf, Armenian, Silver Fangs,  Tributary to Crescent Moon, Homid
+* [Igor Valkof](http://whitewolf.wikia.com/wiki/Igor_Valkof),  Duke of Pereyaslavl, Werewolf, Bonegnawers, Ragabash, Tributary to Crescent Moon, Homid
+* [Pyotor](http://whitewolf.wikia.com/wiki/Pyotor) the Boyar of Kiev, Werewolf, Russian, Warders of Men, Homid
+* [Foma](http://whitewolf.wikia.com/wiki/Foma), Werewolf, Russian, Duke of Tver, Silver Fangs, Homid, Vassal of Crescent Moon
+* [Utra](http://whitewolf.wikia.com/wiki/Utra), Werewolf, ?, Silver Fangs, Homid, Vassal of Crescent Moon
+* [Vassili(http://whitewolf.wikia.com/wiki/Vassili), Werewolf, Russian, Silver Fangs, Homid, Vassal of Crescent Moon
+* [Boris](http://whitewolf.wikia.com/wiki/Boris_(Silver_Fang)), Werewolf, Duke of Bolghar, Bolghar, Silver Fangs, Homid, Vassal of Crescent Moon
+* [Mehmet](http://whitewolf.wikia.com/wiki/Mehmet), Werewolf, [Chernye Klobuki](https://en.wikipedia.org/wiki/Chorni_Klobuky)--Pecheneg, Duke of Crimea and Count of Korsun, Silent Striders, Homid, Tributary to Crescent Moon
+* [Ragnor](http://whitewolf.wikia.com/wiki/Ragnor), Werewolf, Norse, Get of Fenris, Homid, Duchy of Novgorod, Tributary to Crescent Moon
+* [Katja](http://whitewolf.wikia.com/wiki/Katja), Werewolf, Greek, Black Furies, Homid, Duchy of Cherson, Tributary to Crescent Moon
+* [Ulu](http://whitewolf.wikia.com/wiki/Ulu), Werewolf, Karluk, Stargazers, Homid, Tributary to Crescent Moon
+
 
 **Scandinavia: Frozen Crowns and Void Thrones**
 
