@@ -173,18 +173,17 @@ More in the future:
 * [Gutka](http://whitewolf.wikia.com/wiki/Gutka), the Salt Queen, 5th generation Nosferatu, Childe of Baba Yaga, lair in a mine Krakow, Poland
 * [Yuri Tvarivich](http://whitewolf.wikia.com/wiki/Sophia_and_Yuri_Tvarivich), Tsar of Sept of the Crescent Moon, Werewolf, Russian, Silver Fangs, Ahroun, Duchy of Perm, Twin of Sophia Tvarivich, Homid
 * [Sophia Tvarivich](http://whitewolf.wikia.com/wiki/Sophia_and_Yuri_Tvarivich), Tsaritsa of Sept of the Crescent Moon, Werewolf, Russian, Silver Fangs, Ragabash, Duchy of Yugra, Homid
-* [Georges of Armenai](http://whitewolf.wikia.com/wiki/Georges_of_Armenai), Duke of Armenia, Werewolf, Armenian, Silver Fangs,  Tributary to Crescent Moon, Homid
-* [Igor Valkof](http://whitewolf.wikia.com/wiki/Igor_Valkof),  Duke of Pereyaslavl, Werewolf, Bonegnawers, Ragabash, Tributary to Crescent Moon, Homid
-* [Pyotor](http://whitewolf.wikia.com/wiki/Pyotor) the Boyar of Kiev, Werewolf, Russian, Warders of Men, Homid
 * [Foma](http://whitewolf.wikia.com/wiki/Foma), Werewolf, Russian, Duke of Tver, Silver Fangs, Homid, Vassal of Crescent Moon
-* [Utra](http://whitewolf.wikia.com/wiki/Utra), Werewolf, ?, Silver Fangs, Homid, Vassal of Crescent Moon
-* [Vassili(http://whitewolf.wikia.com/wiki/Vassili), Werewolf, Russian, Silver Fangs, Homid, Vassal of Crescent Moon
+* [Utra](http://whitewolf.wikia.com/wiki/Utra), Werewolf, Duchy of Cheremisa, Russian, Silver Fangs, Homid, Vassal of Crescent Moon
+* [Vassili](http://whitewolf.wikia.com/wiki/Vassili), Werewolf, Duchy of Mordva, Russian, Silver Fangs, Homid, Vassal of Crescent Moon
+* [Igor Valkof](http://whitewolf.wikia.com/wiki/Igor_Valkof), Duke of Pereyaslavl, Werewolf, Russian, Bonegnawers, Ragabash, Tributary to Crescent Moon, Homid
 * [Boris](http://whitewolf.wikia.com/wiki/Boris_(Silver_Fang)), Werewolf, Duke of Bolghar, Bolghar, Silver Fangs, Homid, Vassal of Crescent Moon
+* [Georges of Armenai](http://whitewolf.wikia.com/wiki/Georges_of_Armenai), Duke of Armenia, Werewolf, Armenian, Silver Fangs,  Tributary to Crescent Moon, Homid
 * [Mehmet](http://whitewolf.wikia.com/wiki/Mehmet), Werewolf, [Chernye Klobuki](https://en.wikipedia.org/wiki/Chorni_Klobuky)--Pecheneg, Duke of Crimea and Count of Korsun, Silent Striders, Homid, Tributary to Crescent Moon
 * [Ragnor](http://whitewolf.wikia.com/wiki/Ragnor), Werewolf, Norse, Get of Fenris, Homid, Duchy of Novgorod, Tributary to Crescent Moon
 * [Katja](http://whitewolf.wikia.com/wiki/Katja), Werewolf, Greek, Black Furies, Homid, Duchy of Cherson, Tributary to Crescent Moon
 * [Ulu](http://whitewolf.wikia.com/wiki/Ulu), Werewolf, Karluk, Stargazers, Homid, Tributary to Crescent Moon
-
+* [Pyotor](http://whitewolf.wikia.com/wiki/Pyotor) the Boyar of Kiev, Werewolf, Russian, Warders of Men, Homid
 
 **Scandinavia: Frozen Crowns and Void Thrones**
 
