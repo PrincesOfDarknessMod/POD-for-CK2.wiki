@@ -117,6 +117,7 @@ Check out the Gentleman Gamer's videos:
 * Frankish/Occitan: [Bisclavret](http://en.wikipedia.org/wiki/Bisclavret)
 * Roman/Italian: [Capitolium/Campidoglio](http://en.wikipedia.org/wiki/Capitoline_Wolf), [Cerberus](http://en.wikipedia.org/wiki/Cerberus), [Orthrus](http://en.wikipedia.org/wiki/Orthus)
 * Greek: [Lykaios](http://en.wikipedia.org/wiki/Lycaon_(Arcadia)), [Kerberos](http://en.wikipedia.org/wiki/Cerberus), [Orthros](http://en.wikipedia.org/wiki/Orthus), [Leukippes](http://whitewolf.wikia.com/wiki/Leukippes), [Isthemene](http://whitewolf.wikia.com/wiki/Isthmene)
+* Armenian: [Mardagayl](http://www.peopleofar.com/2013/01/31/armenian-werewolves-mardagayl/)
 * Mongolian: [Chonos](http://en.wikipedia.org/wiki/Chonos)
 * Altaic/Turkish: [Ashina](http://en.wikipedia.org/wiki/Ashina_(clan))
 * Indian: (Descendants of [Bhima](http://en.wikipedia.org/wiki/Bhima) the Wolf-Stomached/Vrikodara) [Sutasoma](http://en.wikipedia.org/wiki/Upapandavas), [Malavas](http://en.wikipedia.org/wiki/Upapandavas), [Ghatotkacha](http://en.wikipedia.org/wiki/Ghatotkacha), [Barbarika](http://en.wikipedia.org/wiki/Barbarika), [Sarvaga](http://en.wikipedia.org/wiki/Upapandavas)
