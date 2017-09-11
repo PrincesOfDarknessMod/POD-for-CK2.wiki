@@ -1,5 +1,5 @@
 **Character History**
-* More [1230](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1230) characters (many of which would carry over to 1505): [Yuri & Sophia Tvarivich and werewolf allies](http://whitewolf.wikia.com/wiki/Sophia_and_Yuri_Tvarivich); Shadow Reconquista characters; Ashirra characters: [Suleiman ibn Abdullah](http://whitewolf.wikia.com/wiki/Suleiman_ibn_Abdullah), [Usama ibn Jabar](http://whitewolf.wikia.com/wiki/Usama_ibn_Jabar) etc...; Aztec characters: [Huitzilopochtli](http://whitewolf.wikia.com/wiki/Huitzilopochtli_(VTM)), [Tezcatlipoca](http://whitewolf.wikia.com/wiki/Tlacique); Indian characters: [Kartarirya](http://whitewolf.wikia.com/wiki/Kartarirya)
+* More [1230](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1230) characters (many of which would carry over to 1505): [strike][Yuri & Sophia Tvarivich and werewolf allies](http://whitewolf.wikia.com/wiki/Sophia_and_Yuri_Tvarivich)[/strike]; Shadow Reconquista characters; Ashirra characters: [Suleiman ibn Abdullah](http://whitewolf.wikia.com/wiki/Suleiman_ibn_Abdullah), [Usama ibn Jabar](http://whitewolf.wikia.com/wiki/Usama_ibn_Jabar) etc...; Aztec characters: [Huitzilopochtli](http://whitewolf.wikia.com/wiki/Huitzilopochtli_(VTM)), [Tezcatlipoca](http://whitewolf.wikia.com/wiki/Tlacique); Indian characters: [Kartarirya](http://whitewolf.wikia.com/wiki/Kartarirya)
 * More [1505](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1505) characters
 * Update 1142 VTR characters.
 * Interesting characters
@@ -74,14 +74,14 @@
 * Vicissitude 3: Bone Craft: Create non-transferable Artifact/Combat Rating/Blood Thirst 
 * Obtenebration 3: Arms of the Abyss: Create non-transferable Artifact/Combat Rating/Blood Thirst 
 * Majesty 4: Summon: Relocate character to your court /Blood Thirst
-* Protean 4: Shape of the Beast: transform into wolf/In hiding/intrigue boost/Blood Thirst
+* <strike>Protean 4: Shape of the Beast: transform into wolf/In hiding/intrigue boost/Blood Thirst</strike>
 * Serpentis 4: Typhonic Avatar; Combat Rating/Portrait/Blood Thirst
-* Vicissitude 4: Horrid Form: Combat Rating/Portrait/Blood Thirst
+* <strike>Vicissitude 4: Horrid Form: Combat Rating/Portrait/Blood Thirst</strike>
 * Obtenebration 4: Black Metamorphosis: Combat Rating/Portrait/Blood Thirst
 * Serpentis 4: The Form of the Cobra: Escape Prison/Portrait/In Hiding/Intrigue bonus/Dire Blood Thirst
-* Obtenebration 5: Tenebrous Form: Escape Prison/Portrait/In Hiding/Intrigue bonus/Dire Blood Thirst
-* Protean 5: Mist Form: Escape Prison/Portrait/In Hiding/Intrigue bonus/Dire Blood Thirst
-* Vicissitude 5: Blood Form: Escape Prison/Portrait/In Hiding/Intrigue bonus/Dire Blood Thirst
+* <strike>Obtenebration 5: Tenebrous Form: Escape Prison/Portrait/In Hiding/Intrigue bonus/Dire Blood Thirst</strike>
+* <strike>Protean 5: Mist Form: Escape Prison/Portrait/In Hiding/Intrigue bonus/Dire Blood Thirst</strike>
+* <strike>Vicissitude 5: Blood Form: Escape Prison/Portrait/In Hiding/Intrigue bonus/Dire Blood Thirst</strike>
 * Serpentis 5: Heart of Darkness: Immune to Staking
 * Prisoner Decision: Stake Vampire
 * Prisoner Decision: Unstake Vampire
@@ -107,8 +107,8 @@
 * Obtenebration 4: Black Metamorphosis portrait
 * Serpentis 4: The Form of the Cobra portrait
 * Obtenebration 5: Tenebrous Form Portrait
-* Protean 5: Mist Form Portrait
-* Vicissitude 5: Blood Portrait
+* <strike>Protean 5: Mist Form Portrait</strike>
+* <strike>Vicissitude 5: Blood Portrait</strike>
 * Werewolf Crinos(Hispo/Lupus)/Glabro form portraits
 * Werewolf Coat of Arms. Silver Fang Houses/Empires.
 * Vampire Coat of Arms.  To do: Nosferatu, Gangrel, Malkavian, Assamite, Follower of Set, Tremere, Cappadocian, Salubri, 
@@ -141,7 +141,7 @@
 
 **Societies**
 
-* Secret Religions (Sects): Emphasis: Baali, Cainite Heresy, Inconnu, Wyrm, Promethean  
+* <strike>Secret Religions (Sects): Emphasis: Baali, Cainite Heresy, Inconnu, Wyrm, Promethean</strike>  
 * Paths of Enlightenment (Vampire the Masquerade)
 * Justicar Archons (V:tM)
 * Invictus Guilds (V:tR)
