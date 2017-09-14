@@ -22,11 +22,7 @@
 * Event chance for a revenant to die after 200 years.
 * Bloodlines (Dynasties/Societies):  Danava, Daitya, Nagaraja,  Wu Zao, Al-Amin, Salubri Warriors, Salubri Healers, Ravnos Jati, Gargoyles (created through thaumaturgy), Impundulu, Bonsam, Ramanga
 * Wan Kuei (Kuei-Jin) as a clan. 
-* <strike>Limit Religious Conversion (Vampires should only convert to Vampire covenants. Werewolves should only convert to Werewolf tribes).</strike>
-* <strike>Disable Cultural Conversion (Humanity/Events control culture, not Vampires.)</strike>  Game rule allows to slow it down.  Still maybe eliminate?
-* <strike>Fix vampires contracting diseases (they shouldn't)</strike> DONE!
-* <strike>Fix Ghouls</strike> (once a ghoul, always a ghoul now)
-* <strike>Duel Engine customized for WOD/CWOD</strike> Use Way of Life Duelling, maybe with some changes.
+
 
 **Religion**
 * Raktasadhus (sect of Hindu Vampires:  Daitya, Danava, Nagaraja, Ravnos and Salubri) replacing Mayaparisatya
@@ -62,6 +58,7 @@
 * <strike>Reduce child revenant frequency.</strike>
 
 **Decisions**
+* Awaken torpor dynast
 * Vicissitude 1: Malleable Visage: Set Graphical Culture/Intrigue Bonus/Diplomacy Bonus/Blood Thirst
 * Serpentis 2: Tongue of Asp: Create non-transferable Artifact/Combat Rating/Blood Thirst
 * Serpentis 2: Typhonic Maw: Create non-transferable Artifact/Combat Rating/Blood Thirst
