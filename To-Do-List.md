@@ -58,7 +58,6 @@
 * <strike>Reduce child revenant frequency.</strike>
 
 **Decisions**
-* Awaken torpor dynast
 * Vicissitude 1: Malleable Visage: Set Graphical Culture/Intrigue Bonus/Diplomacy Bonus/Blood Thirst
 * Serpentis 2: Tongue of Asp: Create non-transferable Artifact/Combat Rating/Blood Thirst
 * Serpentis 2: Typhonic Maw: Create non-transferable Artifact/Combat Rating/Blood Thirst
@@ -85,7 +84,6 @@
 * Use Blood to Temporarily Boost Martial (and/or other modifiers)
 * Train Hunter Endowments
 * Awaken Torpor Vampire of your dynasty in your court decision 
-* Awaken Torpor Vampire of higher generation in your court decision
 * <strike>Werewolf Shape Shift Decision</strike>
 * <strike>Train VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)</strike>
 * <strike>Train MtA spheres</strike>
