@@ -17,7 +17,7 @@ Select a mortal from your court.  Chose the "Embrace Mortal" decision.  They wil
 
 **How do I ghoul a mortal?**
 
-You may ghoul up to five mortals.  Select a mortal of your court.  Go to the diplomacy screen. Award honorary title. Ghoul.  The mortal will transform into a ghoul.  Beyond those five, you may ghoul additional mortals by selecting the character and choosing the "Ghoul Mortal" decision for a cost of blood thirst. Warning: if you grant a landed title to a ghoul, it is likely that another supernatural creature will usurp that title.
+Select a mortal of your court.  Chose the "Ghoul Moral" decision. The mortal will transform into a ghoul. Ghouling mortals cost blood thirst. Warning: if you grant a landed title to a ghoul, it is likely that another supernatural creature will usurp that title.
 
 **How do I increase vampire disciplines?**
 
