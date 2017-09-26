@@ -148,6 +148,8 @@ More in the future:
 * [Razkoljna](http://whitewolf.wikia.com/wiki/Razkoljna), 6th generation Tzimisce,  Recently Torpored. former Prince Krakow.
 * Vasili Taltos – A Ravnos in the road of kings, spy for Yorak of the cathedral of flesh
 
+![](http://vignette4.wikia.nocookie.net/whitewolf/images/d/d3/Transylvania_Dark_Ages.jpg)
+
 **Council of Ashes**
 
 * Geza Arpad, 7th generation Ventrue – Prince and “archbishop” of Estzergom. Has a feud against Prince Vencel Rikard. Engaged in occult activities. A dark power is around him
