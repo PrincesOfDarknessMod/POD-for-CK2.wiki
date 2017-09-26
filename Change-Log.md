@@ -1,3 +1,159 @@
+**Version 0.3.5**
+
+* Demanding Sect (religious) conversions will now be possible. Prestige and piety requirements reduced to same as vamilla CK2.
+* This will make vassal/courtier management much easier as you can force conversions to your sect. Or will it?
+* Secret Religions for all religions and initial Secret Religious Cult setup for Baali, Inconnu, Promethean and Furores.
+* Many characters will now be secretly part of a sect and working in that sect's interest rather than the one they publicly profess.
+* More than 5% of all vampires will be practicing a secret sect.
+* Operating as a secret sect may well now be the fastest way to convert provinces to your sect.
+* Known issue: Evoke Sympathy and Induction might not be working correctly. Prepare ground and Openly Adopt Faith does work.
+* Split Vampire Low Clans sect into Gangrel, Malkavian and Nosferatu.
+* Cainite Heresy is now a separate sect and largely secret. Order of the Sable Rose and Order of St. Panteleimon have secret Cainite Heresy members. Crimson Curia is now the society for revealed members of the Cainite Heresy.
+* Hermetic society quests and apprentices are now available to Code of Tremere, Via Ossium, Via Mutationis and Derech Lilit society members.
+* New decision to awaken torpor dynast: if a member of your dynasty is in torpor, you make awaken them at the risk of dire blood thirst and a cost of 500 prestige.
+* Fixed torpor decision, added additional modifiers. Created awoken_from_torpor character modifier to use instead of character flag.
+* Modified vampire aging events to improve code efficiency: less trait checks, now on 5 year or decade long pulse instead of MTTH.
+* Created a vampire aging event to make unimportant torpored vampires to vanish (death) annually.
+* Added a gold cost to mass ghoul and mass embrace for outfitting of troops.
+* Diabolist trait now only visible to characters with Auspex 2 or higher.
+* Baali trait now only visible to Baali.
+* Daimoinon discipline only visible to others with Daimoinon discipline.
+* Created canon trait. Canon characters are less likely to enter torpor and get a intrigue bonus. If in torpor, they are more likely to awaken from it. They are less likely to be drained or diablerized by AI.
+* Canon characters are more likely to embrace.
+* Added Werewolf breeding origin: lupus, metis and homid
+* Added Werewolf shape shift decisions and forms: lupus, hispo, crinos, glabro, homid
+* Added Werewolf Rage mechanics similar to Vampire Blood Thirst. Shapeshifting increases rage. Werewolf wounds can be healed with rage.
+* Added proof of concept Garou Crinos/Hispo/Lupus portraits
+* Added proof of concept Glabro portraits
+* Added random Coats of Arms: Wyrm/Black Spiral Dancers, Silver Fangs, Fianna, Children of Gaia, Bone Gnawers, Glass Walkers, Stargazers, Silent Striders, Get of Fenris, Shadow Lords, Red Talons and Black Furies* 
+* Added Protean 4: Beast Form, Protean 5: Mist Form, Obtenebration 5: Shadow Form, Vicissitude 4: Zulo Form and Vicissitude 5: Blood Form
+* Added physical discipline decisions to invoke Celerity, Resilence and Vigor for a cost of blood thirst.
+* Added mental discipline decions for a cost of blood thirst to invoke Dominate: Mesmerize (to gain a favor), Majesty: Summom (bring a character to your court)
+* Lengthened time of blood thirst.
+* Added random Coats of Arms: Malkavian Low, Nosferatu Low and Gangrel Low.
+* Added canon vampire characters: Cretheus, Danika, Grimgroth, Abetorius, Marconius, Ilse Reinegger, Gustav Breidenstein, Marbuena, Andrew of Normandy, Nicholas the Younger, Balthazar, Fulgencio d'Idalia, Hilel al-Masaari, Silvester de Ruiz, Badr, Ismael, Mireia Subira, Rufus, Nabonidus, Antara, Abu Sardir, Antonius the Gual, Antonius the boy-king, Palamon, Sharif, Fatimah, Asimah, Mirri, Agonistes, Al-Muntaqim, Al-Muntathir, Lazarus, Angelique
+* Added canon werewolf characters: Yuri Tvarivich, Sophia Tvarivich, Utra, Foma, Vassili, Ragnor, Boris
+* Title work in Iberia, North Africa, Russia, Germany
+* Added titular empires: Crescent Moon, Shadow Curtain, Ashina Khanagate
+* Added Cairo Kingdom and new duchies for Egypt.
+* Modified empire coat of arm frame model object designation to change frames so Koldun, Setites, etc... get dragon/wyrm frames. Fiefs of the Black Cross gets the HRE frame.
+* Added a pulse and MTTH events that will make sure spawned courtiers get their world of darkness traits sooner rather than later.
+* Empowering the primogen: by default council voting power law is enabled
+* Expanded priscus and whip titles to more clans; localisation. Localisation for landed titles and jobs according to clan, sect and empire. Quality of life improvement on displaying minor titles.
+* Removed embrace_mortal minor title. All player embraces of childer can be done through targetted decision or intrigue decision.
+* Restored ghoul minor title, but made it ai only.
+* "Of Enoch" dynasty created for Caine and the Antediluvians.
+
+**Version 0.3.4**
+* Blood Thirst mechanic added. When making certain decisions or certain events happen, blood thirst increases.
+* Blood Thirst is represented by a group of red vials on a character record.
+* There are four stages of blood thirst: blood thirst, severe blood thirst, dreadful blood thirst and dire blood thirst.
+* Each stage of blood thirst decreases diplomacy, increases combat rating and increases negative opinion.
+* When at dire blood thirst, there is a great risk of going into torpor or becoming an (unplayable) wight.
+* Diabolists are more likely to enter torpor or become a wight from dire blood thirst.
+* Decision to heal wounding, maiming, severe injury, one eyed, one leg, disfigured, eunuch and mangled with increase to blood thirst.
+* Embracing a mortal into your vampire childe increases blood thirst.
+* Your first five ghouls through title assignment are free. Other ghouls created increase blood thirst.
+* Bloodbinding vampire prisoners increases blood thirst.
+* Blood thirst decreases over time; taking longer for worse stages of blood thirst.
+* Blood thirst can also be decreased by draining or diabolirizing prisoners.
+* Maiming, Blinding and Wounding no longer encourage Vampire AI to enter torpor.
+* Max Crown Law Changes now 5 rather than 1.
+* Vampiric Disciplines, Werewolf Gifts and Mage Spheres & Arcanum are no longer leadership traits.
+* NPC vampires now have a chance of increasing their disciplines.
+* Mage spheres and arcanum now add combat rating
+* Negative opinion for different vampiric ages reduced to -10.
+* Default succession laws changed depending upon sect and clan.
+* Default gender succesion is true cognatic.
+* Characters in Torpor can no longer have councillor jobs.
+* Andrelvis fix to societies without Grand Masters implemented.
+* Coat of Arms for random Toreador, Ventrue, Tzimisce, Lasombra and Brujah.
+* Dark Ages Vampire V20 colorized Coat of Arms for the clans.
+* Tzimisce antediluvian is now of clan Tzimisce.
+* Mithras sire is now Ventrue antediluvian.
+* Vampiric disciplines localisation was improved.
+* Opinion_count_wrong_gov_vs_liege now 0.
+* Goratrix, everyone's favor diabolist eunuch usurper hedge mage with delusions of grandeur is now in bookmarks. Also other Tremere Inner Councillors: LeDuc, Calderon and Meerlinda.
+* Voivodate will now not so quickly collapse.
+* Wiki entry button now bright red.
+
+**Version 0.3.3.3**
+
+* Added generation lowering through diablerie
+* Lower generation now gives more combat rating
+* Negative opinion for different vampire generations added
+* Negative opinion for vampire ages increased
+* Positive opinion for same society reduced
+* Fixed player character joining societies
+* Removed obedient from societies to reduce spamming vassalization
+* Created bloodbound hidden trait, and added restriction to one bloodbind per thrall
+* Torpor set to never_marry and never_inherit
+* Removed Kingdom of Middle Francia from Fiefs of the Black Cross
+* Added Anda Empire
+* Added canon character: Joachim, Grand Marshall of the Twilight Order; Dobrul the Brave, Khan of the Anda and founder of Via Yasaq
+* Josef Zvi became leader of Order of St. Ladre
+* Lilith got her mage spheres and became founder of Derech Lilit
+* Ennoia became founder of Via Bestiae
+* Added more wikilinks
+* Added bookmark character descriptions to 1230 War of Princes
+* Australopitecus fixed a bug with gangrel discipline assignment in common\scripted_effects\POD_CWOD_vampire_disciplines_init_effect.txt
+
+* Known issues: some societies do not start with Grand Masters. The player character will not be able to join except via console command until such a time as one of the AI characters advances enough to become Grand Master. This primarily impacts the Tariqs.
+
+**Version 0.3.3.2**
+
+* Nosferatu made in the rule designer/customizer now get graphical culture nosferatu a few days after start
+* Fixed issue with neonate childer of female vampires not getting their disciplines and other supernatural traits
+* Fixed issue where rule designer/customizer vampire in a werewolf religion province were being changed into werewolves but keep vampire traits
+* Known issues: vampires do not lower generation through diablerizing a lower generation vampire. Player characters can not join societies.
+
+**Version 0.3.3.1**
+
+* Fixed customizer/rule designer
+* Modified vampire rule designer immortality fix to add caitiff clan, blood potency 1, 12th generation and low clans sect to player character if no such choices made in rule designer.
+* Fixed graphic for caitiff trait
+* really fixed drain_prisoner localisation--honest!
+* Fixed society background for via paradoxi and via bestiae
+* Fixed Tariq el-Shaitan black garb
+
+**Version 0.3.3**
+
+* Increased limits for joining societies.
+* Added artifacts: Sword of Nul, Ankaran Sarcophagus ("Don't Open It!"), Tablet of Destiny, Eye of Hazimel, and the Sargon Fragment.
+* Giovanni get Merchant clothing. Tariq el-Shaitan get black garb.
+* DLC check added to Society Clothing
+* Fixed localisation for Diablerize Vampire Prisoner and Drain Prisoner
+* Changed a bunch of society portraits to DAV color coat of arms
+* Greatly reduced the gold value of the Prague Necropolis (1 county trade route). Exploring using trade routes to represent a section of the city.
+
+**Version 0.3.2** 
+
+* Added Scarletic's Nosferatu portraits!
+* Added canon characers: Nasres, Guilelmo Aliprando and Alfonzo of Venice.
+* Granted holdings to Hélène la Juste, Etienne de Poitiers, Isouda de Blaise, Regis of Marseille, Midian of Hamburg, Bela Rusenko of Sofia, changed holdings for Salianna
+* Added society Cult of Mithras
+* Solved issue with Canon characters not being in proper society by setting all startup_limit = 0. Initalize society membership through history/characters and custom scripted effect.
+* Setup society inheritance
+* Blooded Assamite/Via Sanguinis society clothing. Removed masks from society clothes for Via Peccati, Via Noctis and Via Hyron. Removed tonsure hair for vamire male religious societies.
+* Added bookmark requirements to society activation
+* Adjusted same and opposite opinions between supernatural types
+
+**Version 0.3.1**
+
+* Compatible with CK2 2.7.1
+* 1230 War of Princes it the best bookmark. The most work has been done on this bookmark as per the majority opinion from polling. 1355 is a shattered world based on 1230; it should mostly work.
+* Other bookmarks have been disabled for now.
+* Added Roads: Via Humanitatis, Via Regalis, Via Peccati, Via Bestiae, Via Sanguinus, Via Ossium, Via Mutationis, Via Noctis, Via Paradoxi, Via Einherjar, Via Yasaq, Tariq el-Umma, Tariq el-Sama, Tariq el-Harb, Tariq el-Shaitan, Tariq el-Bedouin, Via Hyron, Via Serpentis, Derech Lilit
+* Added Cainite Knightly Orders: Order of the Black Cross, Twilight Order, Order of the Sable Rose, Order of Bitter Ashes, Order of Saint Ladre
+* Added Societes: Code of Tremere, Eternal Senate, Cainite Heresy, Order of St. Panteleimon
+* Added capacity for Secret Sects (Religion)
+* Characters get appropriate society clothes.
+* Leaders of various societies/roads/orders should be assinged at startup. Not all societies/roads/orders start with a leader right now.
+* Added canon characters: Jurgen von Verden, Julia Antasia
+* Added Khazar culture to province sect (religion) initalization.
+* Scarletic did a ton of localisation!
+* Known issues: despite my efforts to the contrary, sometimes, Jurgen von Verden will not be in the Order of the Black Cross.
+
 **Version 0.3.0**
 
 * After the release of Monks & Mystics, we decided to use new code options like scripted_effects and scripted_triggers. This meant a substantial rewrite of some code to make it more modular. Startup is faster.  Game play is faster thanks to on_action events and pre_triggers.
