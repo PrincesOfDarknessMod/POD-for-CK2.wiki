@@ -49,6 +49,14 @@
 * Unlanded Vampire Courtier Requests to Embrace Childe Event
 * Unlanded Vampire Courtier Embraces Childe Without Permission Event
 * Ghoul/Revenant Courtier Requests Embrace from Liege Event
+* Ghoul is injured; option to heal via vampire blood if domitor.
+* Ghoul provides gift of gold to domitor.
+* Ghoul provides gift of an item to domitor.
+* Ghoul requests gold from domitor.
+* Ghoul is killed defending domitor from assassination attempt/hunter attack.
+* Ghouls are jealous of each other.
+* Ghoul requests they ghoul their spouse.
+* Ghoul asks to become your concubine/spouse.
 * Unlanded Vampire Childe/Werewolf Requests to join Holy Order/Mercenary Band Event
 * Mass embrace Vampire Caitiff Demands Legitimization Event Chain
 * Vampire Blood Feast Event Chain
@@ -62,32 +70,30 @@
 * Serpentis 2: Tongue of Asp: Create non-transferable Artifact/Combat Rating/Blood Thirst
 * Serpentis 2: Typhonic Maw: Create non-transferable Artifact/Combat Rating/Blood Thirst
 * Protean 2: Feral Claws: Create non-transferable Artifact/Combat Rating/Blood Thirst
-* Dominate 2:Mesmerize: get favor/Blood Thirst
-* Entrancement 3: Opinion modifier/Blood Thirst
 * Obfuscate 3: Mask of a Thousand Faces: Set Graphical Culture/Intrigue Bonus/Diplomacy Bonus/Blood Thirst
 * Serpentis 3: Mummify: Better Torpor
 * Serpentis 3: Serpent's Flesh: Create non-transferable Artifact/Combat Rating/Blood Thirst
 * Vicissitude 3: Bone Craft: Create non-transferable Artifact/Combat Rating/Blood Thirst 
 * Obtenebration 3: Arms of the Abyss: Create non-transferable Artifact/Combat Rating/Blood Thirst 
-* Majesty 4: Summon: Relocate character to your court /Blood Thirst
-* <strike>Protean 4: Shape of the Beast: transform into wolf/In hiding/intrigue boost/Blood Thirst</strike>
 * Serpentis 4: Typhonic Avatar; Combat Rating/Portrait/Blood Thirst
-* <strike>Vicissitude 4: Horrid Form: Combat Rating/Portrait/Blood Thirst</strike>
 * Obtenebration 4: Black Metamorphosis: Combat Rating/Portrait/Blood Thirst
 * Serpentis 4: The Form of the Cobra: Escape Prison/Portrait/In Hiding/Intrigue bonus/Dire Blood Thirst
-* <strike>Obtenebration 5: Tenebrous Form: Escape Prison/Portrait/In Hiding/Intrigue bonus/Dire Blood Thirst</strike>
-* <strike>Protean 5: Mist Form: Escape Prison/Portrait/In Hiding/Intrigue bonus/Dire Blood Thirst</strike>
-* <strike>Vicissitude 5: Blood Form: Escape Prison/Portrait/In Hiding/Intrigue bonus/Dire Blood Thirst</strike>
 * Serpentis 5: Heart of Darkness: Immune to Staking
 * Prisoner Decision: Stake Vampire
 * Prisoner Decision: Unstake Vampire
-* Use Blood to invoke Celerity, Resilience and Vigor temporary character modifiers.
 * Train Hunter Endowments
 * Awaken Torpor Vampire of your dynasty in your court decision 
-* <strike>Werewolf Shape Shift Decision</strike>
-* <strike>Train VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)</strike>
-* <strike>Train MtA spheres</strike>
-* <strike>Train MtAw arcana</strike>
+* <strike>Majesty 4: Summon: Relocate character to your court /Blood Thirst</strike>
+* <strike>Protean 4: Shape of the Beast: transform into wolf/In hiding/intrigue boost/Blood Thirst</strike>
+* <strike>Vicissitude 4: Horrid Form: Combat Rating/Portrait/Blood Thirst</strike>
+* <strike>Obtenebration 5: Tenebrous Form: Escape Prison/Portrait/In Hiding/Intrigue bonus/Dire Blood Thirst</strike>
+* <strike>Protean 5: Mist Form: Escape Prison/Portrait/In Hiding/Intrigue bonus/Dire Blood Thirst</strike>
+* <strike>Vicissitude 5: Blood Form: Escape Prison/Portrait/In Hiding/Intrigue bonus/Dire Blood Thirst</strike>
+* <strike>Celerity combat boost/Blood Thirst</strike>
+* <strike>Vigor combat boost/Blood Thirst</strike>
+* <strike>Resilience combat boost/Blood Thirst</strike>
+* <strike>Dominate 2:Mesmerize: get favor/Blood Thirst</strike>
+* <strike>Entrancement 3: Opinion modifier/Blood Thirst</strike>
 * <strike>Use Blood to Heal Wounded</strike>
 * <strike>Use Blood to Heal Maimed</strike>
 * <strike>Use Blood to Heal Blinded</strike>
@@ -95,6 +101,11 @@
 * <strike>Prisoner Decision: Drain Victim: (Temporary modifiers)</strike>
 * <strike>Prisoner Decision: Diablerize Vampire</strike>
 * <strike>Prisoner Decision: Bloodbind Vampire</strike>
+* <strike>Werewolf Shape Shift Decision</strike>
+* <strike>Train VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)</strike>
+* <strike>Train MtA spheres</strike>
+* <strike>Train MtAw arcana</strike>
+
 
 **Graphics**
 * Tzimisce Vicissitude form portraits: Zulo, Chiropteran, Dracul forms 
