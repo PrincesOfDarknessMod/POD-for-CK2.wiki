@@ -87,7 +87,7 @@
 * Prisoner Decision: Stake Vampire
 * Prisoner Decision: Unstake Vampire
 * Train Hunter Endowments
-* Awaken Torpor Vampire of your dynasty in your court decision 
+* <strike>Awaken Torpor Vampire of your dynasty in your court decision</strike>
 * <strike>Majesty 4: Summon: Relocate character to your court /Blood Thirst</strike>
 * <strike>Protean 4: Shape of the Beast: transform into wolf/In hiding/intrigue boost/Blood Thirst</strike>
 * <strike>Vicissitude 4: Horrid Form: Combat Rating/Portrait/Blood Thirst</strike>
@@ -118,8 +118,8 @@
 * Obtenebration 4: Black Metamorphosis portrait
 * Serpentis 4: The Form of the Cobra portrait
 * Werewolf Crinos(Hispo/Lupus)/Glabro form portraits
-* Werewolf Coat of Arms. Silver Fang Houses/Empires.
-* Vampire Coat of Arms.  To do: Nosferatu, Gangrel, Malkavian, Assamite, Follower of Set, Tremere, Cappadocian, Salubri, 
+* Werewolf Coat of Arms. <strike>Silver Fang Houses/Empires</strike>.
+* Vampire Coat of Arms.  To do: <strike>Nosferatu, Gangrel, Malkavian<strike>, Assamite, Follower of Set, Tremere, Cappadocian, Salubri, 
 * Uncanon Coat of Arms for Canon characters
 * Hunter Endowment traits
 * Adapt counselors and cultural models to vampire clan retinues
@@ -134,8 +134,8 @@
 * <strike>Protean 5: Mist Form Portrait</strike>
 * <strike>Vicissitude 5: Blood Portrait</strike>
 * <strike>Nosferatu portraits</strike>
-* <strike>* Vampire Coat of Arms.  Complete for: Ventrue, Brujah, Lasombra, Toreador, Tzimisce</strike>
-* <strike>* Werewolf Coat of Arms. Complete for: Black Spiral Dancers, Silver Fangs, Fianna,  Bone Gnawers, Glass Walkers, Stargazers, Silent Striders, Get of Fenris, Shadow Lords, Red Talons and Black Furies. </strike>
+* <strike>Vampire Coat of Arms.  Complete for: Ventrue, Brujah, Lasombra, Toreador, Tzimisce</strike>
+* <strike>Werewolf Coat of Arms. Complete for: Black Spiral Dancers, Silver Fangs, Fianna,  Bone Gnawers, Glass Walkers, Stargazers, Silent Striders, Get of Fenris, Shadow Lords, Red Talons and Black Furies. </strike>
 * <strike>Mage: the Ascension (MtAs) sphere traits</strike>
 * <strike>MtAs factions religious icon strips</strike>
 * <strike>Mage: the Awakening (MtAw) path traits</strike>
