@@ -5,7 +5,7 @@
 * Interesting characters
 
 **Title History**
-* Title history for DAV bookmark: Ashirra, Diet of Olives, Silver Fang Houses: Crescent Moon Sept/Tvarivich
+* Title history for DAV bookmark: Ashirra, Diet of Olives, Council of Ashes
 * Title history for Camarilla vs. Sabbat bookmark
 * Title history for Requiem bookmark
 * <strike>Remove Pope, Khans, non-Supernatural holy orders, etc... (this will mean addressing issues with events tied to those titles).  This may be less needed with the ability to turn off Mongol invasion, Turk conquests and Charlemagne events.  Still, it would be nice to disable vanilla crusades.</strike>
@@ -52,11 +52,16 @@
 * Ghoul is injured; option to heal via vampire blood if domitor.
 * Ghoul provides gift of gold to domitor.
 * Ghoul provides gift of an item to domitor.
-* Ghoul requests gold from domitor.
+* Ghoul requests gold from domitor for a chance to increase influence (technology).
 * Ghoul is killed defending domitor from assassination attempt/hunter attack.
 * Ghouls are jealous of each other.
 * Ghoul requests they ghoul their spouse.
 * Ghoul asks to become your concubine/spouse.
+* Ghoul kidnapped.
+* Ghoul seeks another domitor.
+* Old Ghoul feels weak and requests vampire blood.
+* Young Ghoul attempts rebellion.
+* Ghoul commits suicide. 
 * Unlanded Vampire Childe/Werewolf Requests to join Holy Order/Mercenary Band Event
 * Mass embrace Vampire Caitiff Demands Legitimization Event Chain
 * Vampire Blood Feast Event Chain
@@ -112,9 +117,6 @@
 * Serpentis 4: Typhonic Avatar portrait
 * Obtenebration 4: Black Metamorphosis portrait
 * Serpentis 4: The Form of the Cobra portrait
-* Obtenebration 5: Tenebrous Form Portrait
-* <strike>Protean 5: Mist Form Portrait</strike>
-* <strike>Vicissitude 5: Blood Portrait</strike>
 * Werewolf Crinos(Hispo/Lupus)/Glabro form portraits
 * Werewolf Coat of Arms. Silver Fang Houses/Empires.
 * Vampire Coat of Arms.  To do: Nosferatu, Gangrel, Malkavian, Assamite, Follower of Set, Tremere, Cappadocian, Salubri, 
@@ -128,6 +130,9 @@
 * Animated Skeleton model
 * Szlachta model
 * Formori model
+* <strike>Obtenebration 5: Tenebrous Form Portrait</strike>
+* <strike>Protean 5: Mist Form Portrait</strike>
+* <strike>Vicissitude 5: Blood Portrait</strike>
 * <strike>Nosferatu portraits</strike>
 * <strike>* Vampire Coat of Arms.  Complete for: Ventrue, Brujah, Lasombra, Toreador, Tzimisce</strike>
 * <strike>* Werewolf Coat of Arms. Complete for: Black Spiral Dancers, Silver Fangs, Fianna,  Bone Gnawers, Glass Walkers, Stargazers, Silent Striders, Get of Fenris, Shadow Lords, Red Talons and Black Furies. </strike>
@@ -147,7 +152,6 @@
 
 **Societies**
 
-* <strike>Secret Religions (Sects): Emphasis: Baali, Cainite Heresy, Inconnu, Wyrm, Promethean</strike>  
 * Paths of Enlightenment (Vampire the Masquerade)
 * Justicar Archons (V:tM)
 * Invictus Guilds (V:tR)
@@ -159,6 +163,7 @@
 * Ordo Dracul Sworn (V:tR)
 * <strike>Roads (Dark Ages Vampire)</strike>
 * <strike>Cainite Knightly Orders</strike>
+* <strike>Secret Religions (Sects): Emphasis: Baali, Cainite Heresy, Inconnu, Wyrm, Promethean</strike>  
 
 **Localization**
 
