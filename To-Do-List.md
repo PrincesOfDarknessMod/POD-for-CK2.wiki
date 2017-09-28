@@ -119,7 +119,7 @@
 * Serpentis 4: The Form of the Cobra portrait
 * Werewolf Crinos(Hispo/Lupus)/Glabro form portraits
 * Werewolf Coat of Arms. <strike>Silver Fang Houses/Empires</strike>.
-* Vampire Coat of Arms.  To do: <strike>Nosferatu, Gangrel, Malkavian<strike>, Assamite, Follower of Set, Tremere, Cappadocian, Salubri, 
+* Vampire Coat of Arms.  To do: <strike>Nosferatu, Gangrel, Malkavian</strike>, Assamite, Follower of Set, Tremere, Cappadocian, Salubri, 
 * Uncanon Coat of Arms for Canon characters
 * Hunter Endowment traits
 * Adapt counselors and cultural models to vampire clan retinues
