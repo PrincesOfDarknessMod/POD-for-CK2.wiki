@@ -84,10 +84,23 @@
 * Obtenebration 4: Black Metamorphosis: Combat Rating/Portrait/Blood Thirst
 * Serpentis 4: The Form of the Cobra: Escape Prison/Portrait/In Hiding/Intrigue bonus/Dire Blood Thirst
 * Serpentis 5: Heart of Darkness: Immune to Staking
+* Auspex 2: Allow Court Seer Minor Title/Court Position? 
+* Auspex 3: Spirit's Touch: Scrying/Blood Thirst
+* Dementation 1: Incubus Passion: Targeted Character gets an "Inflamed Passion" temporary modifier that decreases AI Rationality/Blood Thirst
+* Dementation 3: Eyes of Chaos: Scrying/Blood Thirst
+* Dementation 4: Confusion: Targeted character becomes stressed/Blood Thirst.
+* Dementation 4: Silence the Sane Mind: Targeted character gets depressed/Blood Thirst. 
+* Dementation 4: Voice of Madness: Targeted character gets wroth or craven/Blood Thirst.
+* Dementation 4: Fire Voice: Trigger Rötschreck event for targeted character/Blood Thirst.
+* Dementation 5: Total Insanity: Targeted character becomes Lunatic/Blood Thirst.
+* Chimerstry 3: Change apperance temporarily/Blood Thirst.
+* Chimerstry 4: Change appearance permanently/Blood Thirst. 
+* Chimerstry 5: Horrid Reality: Targeted character becomes Lunatic/Blood Thirst.
 * Prisoner Decision: Stake Vampire
 * Prisoner Decision: Unstake Vampire
 * Train Hunter Endowments
-* <strike>Awaken Torpor Vampire of your dynasty in your court decision</strike>
+* <strike>Awaken Torpor Vampire of your dynasty in your court decision/Blood Thirst</strike>
+* <strike>Majest 3: Entrancement: Temporary opinion bonus from targeted character in court/Blood Thirst</strike>
 * <strike>Majesty 4: Summon: Relocate character to your court /Blood Thirst</strike>
 * <strike>Protean 4: Shape of the Beast: transform into wolf/In hiding/intrigue boost/Blood Thirst</strike>
 * <strike>Vicissitude 4: Horrid Form: Combat Rating/Portrait/Blood Thirst</strike>
