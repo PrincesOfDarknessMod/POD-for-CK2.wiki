@@ -74,10 +74,11 @@
 * <strike>Reduce child revenant frequency.</strike>
 
 **Decisions**
+* Obfuscate: Stalk Mortal. Targeted decision filtered to court, % chance to kill a non-supernatural mortal and drain them completely to lower your blood thirst without getting noticed for tyranny or negative opinion of their kin.   % chance of success more likely the higher obfuscate discipline (plus maybe some other trait bonuses).  Failure causes a masquerade breach, potential due or negative opinion hit. Murder still causes cruel trait. Maybe also let protean 4: beast form do stalking.
 * Vicissitude 1: Malleable Visage: Set Graphical Culture/Intrigue Bonus/Diplomacy Bonus/Blood Thirst
-* Serpentis 2: Tongue of Asp: Create non-transferable Artifact/Combat Rating/Blood Thirst
-* Serpentis 2: Typhonic Maw: Create non-transferable Artifact/Combat Rating/Blood Thirst
-* Protean 2: Feral Claws: Create non-transferable Artifact/Combat Rating/Blood Thirst
+* Serpentis 2: Tongue of Asp: Create temporary character modifier/Combat Rating/Blood Thirst
+* Serpentis 2: Typhonic Maw: Create temporary character modifier/Combat Rating/Blood Thirst
+* Protean 2: Feral Claws: Create temporary character modifier/Combat Rating/Blood Thirst
 * Obfuscate 3: Mask of a Thousand Faces: Set Graphical Culture/Intrigue Bonus/Diplomacy Bonus/Blood Thirst
 * Serpentis 3: Mummify: Better Torpor
 * Serpentis 3: Serpent's Flesh: Create non-transferable Artifact/Combat Rating/Blood Thirst
