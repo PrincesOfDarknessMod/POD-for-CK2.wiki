@@ -44,8 +44,8 @@
 * Witch Hunter Threat Subsides/Province Modifier
 * Wight Appears in Your Domain Event
 * Grand Elysium Decision/Event Chain
-* Masquerade Restored Event
-* Masquerade Improved Event
+* Masquerade Breached Event/Province Modifier
+* Masquerade Improved Event/Province Modifier
 * Unlanded Vampire Courtier Requests to Embrace Childe Event
 * Unlanded Vampire Courtier Embraces Childe Without Permission Event
 * Ghoul/Revenant Courtier Requests Embrace from Liege Event
@@ -53,15 +53,18 @@
 * Ghoul provides gift of gold to domitor.
 * Ghoul provides gift of an item to domitor.
 * Ghoul requests gold from domitor for a chance to increase influence (technology).
-* Ghoul is killed defending domitor from assassination attempt/hunter attack.
+* Ghoul is killed defending domitor from assassination attempt/hunter attack/lupine attack.
 * Ghouls are jealous of each other.
-* Ghoul requests they ghoul their spouse.
-* Ghoul asks to become your concubine/spouse.
+* Ghoul requests domitor ghoul their spouse.
+* Ghoul asks to become your concubine/spouse/lover.
 * Ghoul kidnapped.
 * Ghoul seeks another domitor.
 * Old Ghoul feels weak and requests vampire blood.
 * Young Ghoul attempts rebellion.
 * Ghoul commits suicide. 
+* Ghoul breaches masquerade. 
+* Mortal lover(or spouse) requests embrace.
+* Mortal non-ghoul lover(or spouse) requests ghouling.
 * Unlanded Vampire Childe/Werewolf Requests to join Holy Order/Mercenary Band Event
 * Mass embrace Vampire Caitiff Demands Legitimization Event Chain
 * Vampire Blood Feast Event Chain
@@ -98,6 +101,7 @@
 * Chimerstry 5: Horrid Reality: Targeted character becomes Lunatic/Blood Thirst.
 * Prisoner Decision: Stake Vampire
 * Prisoner Decision: Unstake Vampire
+* Werewolf create klaive decision
 * Train Hunter Endowments
 * <strike>Awaken Torpor Vampire of your dynasty in your court decision/Blood Thirst</strike>
 * <strike>Majest 3: Entrancement: Temporary opinion bonus from targeted character in court/Blood Thirst</strike>
