@@ -44,7 +44,8 @@
 * Witch Hunter Threat Subsides/Province Modifier
 * Wight Appears in Your Domain Event
 * Grand Elysium Decision/Event Chain
-* Masquerade Breached Event/Province Modifier
+* <strike>Player Masquerade Breached Event/Province Modifier</strike>
+* AI Masquerade Breached Event/Province Modifier
 * Masquerade Improved Event/Province Modifier
 * Unlanded Vampire Courtier Requests to Embrace Childe Event
 * Unlanded Vampire Courtier Embraces Childe Without Permission Event
@@ -75,7 +76,6 @@
 
 **Decisions**
 * Auspex power idea:  Auspex 3+: Reveal Hidden:  Targeted decision gives a % chance to find the hideout of a character in_hiding but not in torpor.  Then assigns a temporary flag  to targeted character that prevents their returning to hiding for a period of time. Level of obfuscate directly counters levels of auspex.
-* Obfuscate: Stalk Mortal. Targeted decision filtered to court, % chance to kill a non-supernatural mortal and drain them completely to lower your blood thirst without getting noticed for tyranny or negative opinion of their kin.   % chance of success more likely the higher obfuscate discipline (plus maybe some other trait bonuses).  Failure causes a masquerade breach, potential due or negative opinion hit. Murder still causes cruel trait. Maybe also let protean 4: beast form do stalking.
 * Vicissitude 1: Malleable Visage: Set Graphical Culture/Intrigue Bonus/Diplomacy Bonus/Blood Thirst
 * Serpentis 2: Tongue of Asp: Create temporary character modifier/Combat Rating/Blood Thirst
 * Serpentis 2: Typhonic Maw: Create temporary character modifier/Combat Rating/Blood Thirst
@@ -105,6 +105,7 @@
 * Prisoner Decision: Unstake Vampire
 * Werewolf create klaive decision
 * Train Hunter Endowments
+* <strike>Obfuscate: Hunt Mortal. Targeted decision filtered to court, % chance to kill a non-supernatural mortal and drain them completely to lower your blood thirst without getting noticed for tyranny or negative opinion of their kin.   % chance of success more likely the higher obfuscate discipline (plus maybe some other trait bonuses).  Failure causes a masquerade breach, potential due or negative opinion hit. Murder still causes cruel trait. Maybe also let protean 4: beast form do stalking.</strike>
 * <strike>Awaken Torpor Vampire of your dynasty in your court decision/Blood Thirst</strike>
 * <strike>Majest 3: Entrancement: Temporary opinion bonus from targeted character in court/Blood Thirst</strike>
 * <strike>Majesty 4: Summon: Relocate character to your court /Blood Thirst</strike>
