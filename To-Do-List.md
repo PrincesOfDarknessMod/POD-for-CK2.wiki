@@ -34,7 +34,6 @@
 **Events**
 * AI Vampire Frenzy Event
 * Player Character Vampire Frenzy Event
-* AI Masquerade Breach Event
 * Player Character Masquerade Breach Event
 * Elysium Violation Event
 * Witch Hunters Event/Province Modifier
@@ -48,7 +47,7 @@
 * Unlanded Vampire Courtier Requests to Embrace Childe Event
 * Unlanded Vampire Courtier Embraces Childe Without Permission Event
 * Ghoul/Revenant Courtier Requests Embrace from Liege Event
-* Ghoul is injured; option to heal via vampire blood if domitor.
+* Ghoul is injured; option to heal via vampire blood from domitor.
 * Ghoul provides gift of gold to domitor.
 * Ghoul provides gift of an item to domitor.
 * Ghoul requests gold from domitor for a chance to increase influence (technology).
