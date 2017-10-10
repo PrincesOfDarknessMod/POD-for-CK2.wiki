@@ -19,10 +19,10 @@
 * Embrace a werewolf and have a small chance of creating an abomination 
 * Embrace a changeling/fae and have a small chance of creating a Kiasyd
 * Embrace a mage and have a small chance of creating a vampire with thaumaturgy or necromancy. 
-* Event chance for a revenant to die after 200 years.
 * Bloodlines (Dynasties/Societies):  Danava, Daitya, Nagaraja,  Wu Zao, Al-Amin, Salubri Warriors, Salubri Healers, Ravnos Jati, Gargoyles (created through thaumaturgy), Impundulu, Bonsam, Ramanga
 * Wan Kuei (Kuei-Jin) as a clan. 
-
+* Fix revenant child aging
+* Fix revenant dynasty disciplines
 
 **Religion**
 * Raktasadhus (sect of Hindu Vampires:  Daitya, Danava, Nagaraja, Ravnos and Salubri) replacing Mayaparisatya
@@ -44,8 +44,6 @@
 * Witch Hunter Threat Subsides/Province Modifier
 * Wight Appears in Your Domain Event
 * Grand Elysium Decision/Event Chain
-* <strike>Player Masquerade Breached Event/Province Modifier</strike>
-* AI Masquerade Breached Event/Province Modifier
 * Masquerade Improved Event/Province Modifier
 * Unlanded Vampire Courtier Requests to Embrace Childe Event
 * Unlanded Vampire Courtier Embraces Childe Without Permission Event
@@ -71,6 +69,13 @@
 * Vampire Blood Feast Event Chain
 * Werewolf Moot Event Chain
 * Unconquered Soul Diablerie Event Chain
+* Knows Too Much Mortal becomes Supe Hunter
+* Knows Too Much Mortal exposes Vampire to Masquerade Breach
+* Knows Too Much Mortal requests Ghouldom
+* Knows Too Much Mortal requests Vampiric Embrace
+* Knows Too Much Mortal attempts to black mail Prince
+* <strike>Player Masquerade Breached Event/Province Modifier</strike>
+* <strike>AI Masquerade Breached Event/Province Modifier</strike>
 * <strike>Revenant death around 250.</strike>
 * <strike>Reduce child revenant frequency.</strike>
 
