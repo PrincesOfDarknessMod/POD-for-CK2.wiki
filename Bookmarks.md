@@ -51,8 +51,8 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * [1096 CE War of the Guilds](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1096) Wraith: the Oblivion (WTO/CWOD)
 * [1242 CE V20 Dark Ages](https://www.kickstarter.com/projects/200664283/deluxe-v20-dark-ages) (V20DA/DAV/CWOD)
 * [1325 CE The Ivory Tower](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1325) Order of Reason forms (MTA/CWOD)
+* [1350 CE The Interregnum](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1350)  The Sidhe have closed the gates of Arcadia. (CTD/CWOD): Silver's Gate, the last open Trod to Arcadia, falls in 1349.  Most Sidhe houses have fled Earth. 
 * [1354 CE Compact of the Guilds](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1096) (WTO/CWOD)
-* 1530 CE The Interregnum The Sidhe have closed the gates of Arcadia. (CTD/CWOD)
 * [1598 CE Breaking of the Guilds](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1598) Guilds rebel against Charon (WTO/CWOD)
 * [1666 CE Paths of Enlightenment](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1666) (VTM/CWOD)
 
