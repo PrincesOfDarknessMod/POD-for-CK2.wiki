@@ -42,21 +42,6 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 
 ![1142 Werewolf Legends and Northern Europe ](http://i.imgur.com/EEIZYJI.jpg)
 
-**Dark Ages Vampire characters to be replaced:**
-* [Hardestadt](http://whitewolf.wikia.com/wiki/Hardestadt_the_Elder), Invictus Emperor, German, Geheim, Ventrue. Invictus
-* [Michael](http://whitewolf.wikia.com/wiki/Michael_(Toreador)), Adamantes Athanatoi Emperor, Greek, Daeva, Adamantes Athanatoi
-* [Bulscu Arpad](http://whitewolf.wikia.com/wiki/Prince_(VTM)), Hungarian King, Hungarian, Ventrue, Invictus
-* [Vladimir Rustovich](http://whitewolf.wikia.com/wiki/Vladimir_Rustovich), Voivode of Voivodes, Vlach, Ventrue, Circle of the Crone	
-* Lord [Montano](http://whitewolf.wikia.com/wiki/Montano), Emperor of the Sea of Shadows, Italian, Lasombra, Nameless
-* Queen [Salianna](http://whitewolf.wikia.com/wiki/Prince_(VTM)), Courts of Love, Frankish, Daeva, Lancea Sanctum
-* [Esclarmonde the Black](http://whitewolf.wikia.com/wiki/Esclarmonde_la_Noire), Duchy of Tolouse, Occitan, Daeva, Mercy Seat
-* [Baba Yaga](http://whitewolf.wikia.com/wiki/Baba_Yaga), Crone of Volga Bulgaria, Russian Circle of the Crone, Nosferatu, Yagnatia	
-* [Odin](http://whitewolf.wikia.com/wiki/Odin,_The_All-High), All-High of Midgard, Norse, Gangrel, Circle of the Crone
-* [Etienne](http://whitewolf.wikia.com/wiki/Prince_(VTM)), Queen of Poitiers, Aquitaine, Courts of Love, Occitan, Daeva, Lancea Sanctum
-* [Helene](http://whitewolf.wikia.com/wiki/Prince_(VTM)), Queen of Troyes, Champagne, Burgundy, Courts of Love, Frankish, Daeva, Invictus
-* [Isouda](http://whitewolf.wikia.com/wiki/Prince_(VTM)), Queen of Blois, Orleans, Berry, France, Courts of Love, Frankish, Daeva, Lancea Sanctum
-* [Regis](http://whitewolf.wikia.com/wiki/Saint_Regis), Prince of Marsielle, Provence, Burgundy, Courst of Love, Occitan, Daeva, Lancea Sanctum	
-
 **Major Cities**
 * Cordoba 200-450K Andalusian
 * Constantinople 200K-250K Greek
