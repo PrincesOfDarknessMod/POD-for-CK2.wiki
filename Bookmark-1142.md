@@ -40,8 +40,6 @@ Empires, New World of Darkness, Vampire: the Requiem, Werewolf: the Forsaken, et
 * Ella, Legend of the Bale Hounds, Scottish
 * Ceylan Ashina, Sultana of Turkestan, Ivory Claws, Ashina
 
-![1142 Werewolf Legends and Northern Europe ](http://i.imgur.com/EEIZYJI.jpg)
-
 **Major Cities**
 * Cordoba 200-450K Andalusian
 * Constantinople 200K-250K Greek
