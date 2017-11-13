@@ -34,7 +34,6 @@
 **Events**
 * AI Vampire Frenzy Event
 * Player Character Vampire Frenzy Event
-* Player Character Masquerade Breach Event
 * Elysium Violation Event
 * Witch Hunters Event/Province Modifier
 * Player Character Attacked By Witch Hunters Event
@@ -79,6 +78,7 @@
 * <strike>Reduce child revenant frequency.</strike>
 
 **Decisions**
+* Societies/Roads/Paths need to have powers.
 * Auspex power idea:  Auspex 3+: Reveal Hidden:  Targeted decision gives a % chance to find the hideout of a character in_hiding but not in torpor.  Then assigns a temporary flag  to targeted character that prevents their returning to hiding for a period of time. Level of obfuscate directly counters levels of auspex.
 * Vicissitude 1: Malleable Visage: Set Graphical Culture/Intrigue Bonus/Diplomacy Bonus/Blood Thirst
 * Serpentis 2: Tongue of Asp: Create temporary character modifier/Combat Rating/Blood Thirst
@@ -176,7 +176,6 @@
 
 **Societies**
 
-* Paths of Enlightenment (Vampire the Masquerade)
 * Justicar Archons (V:tM)
 * Invictus Guilds (V:tR)
 * Lancea Sanctum Monastic Orders and Heresies (V:tR)
@@ -185,9 +184,14 @@
 * Werewolf Totems (W:tA)
 * Knightly Orders (DA:V)
 * Ordo Dracul Sworn (V:tR)
+* <strike>Paths of Enlightenment (Vampire the Masquerade)</strike>
 * <strike>Roads (Dark Ages Vampire)</strike>
 * <strike>Cainite Knightly Orders</strike>
 * <strike>Secret Religions (Sects): Emphasis: Baali, Cainite Heresy, Inconnu, Wyrm, Promethean</strike>  
+
+**Off-Map Domains**
+* [Umbra realms](http://whitewolf.wikia.com/wiki/Umbra) such as [Malfeas](http://whitewolf.wikia.com/wiki/Malfeas_(cWOD)) , [Arcadia](http://whitewolf.wikia.com/wiki/Arcadia_(cWOD)), [Stygia](http://whitewolf.wikia.com/wiki/Stygia_(cWOD))
+* Wan Kuei Courts such as the [Yellow Emperor Court](http://whitewolf.wikia.com/wiki/Yellow_Emperor_Court)
 
 **Localization**
 
