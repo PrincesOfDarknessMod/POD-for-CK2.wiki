@@ -6,7 +6,7 @@
 
 **Title History**
 * Title history for DAV bookmark: Ashirra, Diet of Olives, Council of Ashes
-* Title history for Camarilla vs. Sabbat bookmark
+* <strike>Title history for Camarilla vs. Sabbat bookmark</strike>
 * Title history for Requiem bookmark
 * <strike>Remove Pope, Khans, non-Supernatural holy orders, etc... (this will mean addressing issues with events tied to those titles).  This may be less needed with the ability to turn off Mongol invasion, Turk conquests and Charlemagne events.  Still, it would be nice to disable vanilla crusades.</strike>
 
@@ -16,7 +16,7 @@
 **Coding**
 * Changes improvement values for VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)
 * Revenant discipline assignment and training.  Also fix disciplines for embraced revenants.
-* Embrace a werewolf and have a small chance of creating an abomination 
+* <strike>Embrace a werewolf and have a small chance of creating an abomination</strike> 
 * Embrace a changeling/fae and have a small chance of creating a Kiasyd
 * Embrace a mage and have a small chance of creating a vampire with thaumaturgy or necromancy. 
 * Bloodlines (Dynasties/Societies):  Danava, Daitya, Nagaraja,  Wu Zao, Al-Amin, Salubri Warriors, Salubri Healers, Ravnos Jati, Gargoyles (created through thaumaturgy), Impundulu, Bonsam, Ramanga
@@ -143,7 +143,7 @@
 * Serpentis 4: The Form of the Cobra portrait
 * Werewolf Crinos(Hispo/Lupus)/Glabro form portraits
 * Werewolf Coat of Arms. <strike>Silver Fang Houses/Empires</strike>.
-* Vampire Coat of Arms.  To do: <strike>Nosferatu, Gangrel, Malkavian</strike>, Assamite, Follower of Set, Tremere, Cappadocian, Salubri, 
+* Vampire Coat of Arms.  To do: <strike>Nosferatu, Gangrel, Malkavian</strike>, Assamite, Follower of Set, <strike>Tremere, Cappadocian</strike>, Salubri, 
 * Uncanon Coat of Arms for Canon characters
 * Hunter Endowment traits
 * Adapt counselors and cultural models to vampire clan retinues
