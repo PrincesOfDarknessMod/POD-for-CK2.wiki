@@ -143,7 +143,7 @@
 * Serpentis 4: The Form of the Cobra portrait
 * Werewolf Crinos(Hispo/Lupus)/Glabro form portraits
 * Werewolf Coat of Arms. <strike>Silver Fang Houses/Empires</strike>.
-* Vampire Coat of Arms.  To do: <strike>Nosferatu, Gangrel, Malkavian</strike>, Assamite, Follower of Set, <strike>Tremere, Cappadocian</strike>, Salubri, 
+* Vampire Coat of Arms.  To do: Assamite, Follower of Set, Cappadocian, Ravnos, Giovanni, Inconnu, Salubri, Promethean
 * Uncanon Coat of Arms for Canon characters
 * Hunter Endowment traits
 * Adapt counselors and cultural models to vampire clan retinues
@@ -158,7 +158,7 @@
 * <strike>Protean 5: Mist Form Portrait</strike>
 * <strike>Vicissitude 5: Blood Portrait</strike>
 * <strike>Nosferatu portraits</strike>
-* <strike>Vampire Coat of Arms.  Complete for: Ventrue, Brujah, Lasombra, Toreador, Tzimisce</strike>
+* <strike>Vampire Coat of Arms.  Complete for: Ventrue, Brujah, Lasombra, Toreador, Tzimisce, Nosferatu, Gangrel, Malkavian, Tremere, Sabbat, Cainite, Ashirra</strike>
 * <strike>Werewolf Coat of Arms. Complete for: Black Spiral Dancers, Silver Fangs, Fianna,  Bone Gnawers, Glass Walkers, Stargazers, Silent Striders, Get of Fenris, Shadow Lords, Red Talons and Black Furies. </strike>
 * <strike>Mage: the Ascension (MtAs) sphere traits</strike>
 * <strike>MtAs factions religious icon strips</strike>
