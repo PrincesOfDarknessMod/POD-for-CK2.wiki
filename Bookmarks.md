@@ -1,13 +1,13 @@
 
 **Classic World of Darkness**
 * [767 CE Pax Hermetica](https://github.com/peregrine-collegia/POD/wiki/Bookmark-767), Shattered World, Mage: the Awakening (MTAs/CWOD)
-* [1215 CE The War of Seasons](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1214) Dark Ages Fae (CTD/DAF/CWOD)
+* [1215 CE War of Seasons](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1214) Dark Ages Fae (CTD/DAF/CWOD)
 * [1230 CE War of Princes](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1230)(DAV/VTM/WTA/CWOD)
-* [1350 CE The Shattering & The Interregnum](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1350)  The Sidhe have closed the gates of Arcadia. (CTD/CWOD): Silver's Gate, the last open Trod to Arcadia, falls in 1349.  Most Sidhe houses have fled Earth. 
-* 1355 CE The Black Plague, Shattered World, (DAV20, CWOD)
+* [1350 CE The Shattering](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1350)  The Sidhe have closed the gates of Arcadia. (CTD/CWOD): Silver's Gate, the last open Trod to Arcadia, falls in 1349.  Most Sidhe houses have fled Earth. 
+* 1355 CE Black Death, Shattered World, (DAV20, CWOD)
 * [1466 CE Sorcerers Crusade](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1466), Shattered World (MTAs/CWOD)
-* [1505 CE Convention of Thorns](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1505) Treaty of Tyre, Camarilla and the Sabbat (VTM/CWOD)
-* 1506 CE Shattered World, Camarilla vs. Sabbat (VTM/CWOD)
+* [1505 CE After Thorns](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1505) Treaty of Tyre, Camarilla and the Sabbat (VTM/CWOD)
+* [1506 CE Blood Sects](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1505), Shattered World, Camarilla vs. Sabbat (VTM/CWOD)
 
 **Chronicles of Darkness**
 * [1142 CE Nacht Reich](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1142) (VTR/WTF/WOD) The Age of Vampiric Empires and Werewolf Legends.
