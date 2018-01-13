@@ -1,15 +1,18 @@
-**World of Darkness**
-* [1142 CE Nacht Reich](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1142) (VTR/WTF/WOD) The Age of Vampiric Empires and Werewolf Legends.
-* [1250 CE Last Council of the Invictus Empire](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1250) (VTR/WTF/WOD) Shattered World. 
-* 1533 CE De Occulta Philosophia, Shattered World (MtAw/WOD)
 
 **Classic World of Darkness**
 * [767 CE Pax Hermetica](https://github.com/peregrine-collegia/POD/wiki/Bookmark-767), Shattered World, Mage: the Awakening (MTAs/CWOD)
+* [1215 CE The War of Seasons](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1214) Dark Ages Fae (CTD/DAF/CWOD)
 * [1230 CE War of Princes](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1230)(DAV/VTM/WTA/CWOD)
+* [1350 CE The Shattering & The Interregnum](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1350)  The Sidhe have closed the gates of Arcadia. (CTD/CWOD): Silver's Gate, the last open Trod to Arcadia, falls in 1349.  Most Sidhe houses have fled Earth. 
 * 1355 CE The Black Plague, Shattered World, (DAV20, CWOD)
 * [1466 CE Sorcerers Crusade](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1466), Shattered World (MTAs/CWOD)
 * [1505 CE Convention of Thorns](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1505) Treaty of Tyre, Camarilla and the Sabbat (VTM/CWOD)
-* 1506 CE Shattered World, Camrilla vs. Sabbat (VTM/CWOD)
+* 1506 CE Shattered World, Camarilla vs. Sabbat (VTM/CWOD)
+
+**Chronicles of Darkness**
+* [1142 CE Nacht Reich](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1142) (VTR/WTF/WOD) The Age of Vampiric Empires and Werewolf Legends.
+* [1250 CE Last Council of the Invictus Empire](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1250) (VTR/WTF/WOD) Shattered World. 
+* 1533 CE De Occulta Philosophia, Shattered World (MtAw/WOD)
 
 ***
 
@@ -30,7 +33,7 @@
 
 See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10-major-roman-kindred-timeline).
 
-**World of Darkness**
+**Chronicles of Darkness**
 * [323 BCE To the Strongest](https://github.com/peregrine-collegia/POD/wiki/Bookmark-323BC) (MtAw/DE/WOD)
 * [947 CE Night of One Hundred Martyrs](https://github.com/peregrine-collegia/POD/wiki/Bookmark-947) (VTR/WOD)
 * 1303 CE Strix Attack Alexanderia (VTR/WOD)
@@ -46,12 +49,10 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 
 **Classic World of Darkness**
 * 200 CE Dance of the Black Spiral: White Howlers Descend into Malfeas (WTA/CWOD)
-* [500 CE The Mists/The War of Seasons](https://github.com/peregrine-collegia/POD/wiki/Bookmark-500) Changeling: The Dreaming. Dark Ages Fae (CTD/DAF/CWOD)
 * [990 CE War of the Fenrir](https://github.com/peregrine-collegia/POD/wiki/Bookmark-990) Werewolf: the Apocalypse, Dark Ages Werewolf (WTA/DAW/CWOD)
 * [1096 CE War of the Guilds](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1096) Wraith: the Oblivion (WTO/CWOD)
 * [1242 CE V20 Dark Ages](https://www.kickstarter.com/projects/200664283/deluxe-v20-dark-ages) (V20DA/DAV/CWOD)
 * [1325 CE The Ivory Tower](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1325) Order of Reason forms (MTA/CWOD)
-* [1350 CE The Shattering & The Interregnum](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1350)  The Sidhe have closed the gates of Arcadia. (CTD/CWOD): Silver's Gate, the last open Trod to Arcadia, falls in 1349.  Most Sidhe houses have fled Earth. 
 * [1354 CE Compact of the Guilds](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1096) (WTO/CWOD)
 * [1598 CE Breaking of the Guilds](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1598) Guilds rebel against Charon (WTO/CWOD)
 * [1666 CE Paths of Enlightenment](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1666) (VTM/CWOD)
