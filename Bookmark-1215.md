@@ -2,7 +2,7 @@
 
 **Sidhe Houses**
 
-** Summer Houses **
+**Summer Houses**
 * House Beaumayn
 * House Dougal
 * House Eiluned
@@ -10,7 +10,7 @@
 * House Gwydion
 * House Liam
 
-** Winter Houses **
+**Winter Houses**
 * House Aesin
 * House Ailil
 * House Balor
@@ -25,7 +25,7 @@
 All houses are in the Spring and Autumn Courts.
 
 
-** Eshu **
+**Eshu**
 
 * Oba Council
 
