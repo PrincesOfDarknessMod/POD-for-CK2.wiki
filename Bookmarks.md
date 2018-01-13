@@ -1,7 +1,7 @@
 
 **Classic World of Darkness**
 * [767 CE Pax Hermetica](https://github.com/peregrine-collegia/POD/wiki/Bookmark-767), Shattered World, Mage: the Awakening (MTAs/CWOD)
-* [1215 CE War of Seasons](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1214) Dark Ages Fae (CTD/DAF/CWOD)
+* [1215 CE War of Seasons](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1215) Dark Ages Fae (CTD/DAF/CWOD)
 * [1230 CE War of Princes](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1230)(DAV/VTM/WTA/CWOD)
 * [1350 CE The Shattering](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1350)  The Sidhe have closed the gates of Arcadia. (CTD/CWOD): Silver's Gate, the last open Trod to Arcadia, falls in 1349.  Most Sidhe houses have fled Earth. 
 * 1355 CE Black Death, Shattered World, (DAV20, CWOD)
