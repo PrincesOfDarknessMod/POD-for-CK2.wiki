@@ -18,7 +18,7 @@
 * House Leanhaun
 * House Varich
 
-** Independent Houses **
+**Independent Houses**
 
 * House Scathach 
 
