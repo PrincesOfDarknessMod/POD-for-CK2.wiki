@@ -1,5 +1,5 @@
 ## PAX HERMETICA (MTA/CWOD)
-### 767.12.21
+### 787.12.21
 
 ![Ars Magica Mythic Europe](http://vignette2.wikia.nocookie.net/arsmagica/images/3/3d/Tribunalmap2.jpg/revision/latest?cb=20080627185800&path-prefix=en)
 
