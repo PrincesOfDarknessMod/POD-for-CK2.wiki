@@ -6,6 +6,7 @@
 * [World Map 700 CE](http://worldhistorymaps.info/images/East-Hem_700ad.jpg)
 * [European Map 700 CE](http://history-world.org/e700.jpg)
 * [World Map 800 CE](http://worldhistorymaps.info/images/East-Hem_800ad.jpg) 
+* [European Map 800 CE](http://www.argentoratum.com/pict/800b.jpg)
 
 The [Order of Hermes](http://whitewolf.wikia.com/wiki/Order_of_Hermes) was formally founded in 767 in the german city of Durenmar, thanks to the efforts of the wizard Bonisagus, developer of the Parma Magica, which allowed mages to meet each other without fearing an attack, and lady Trianoma, who united the disparate remnants of the old Cult of Mercury. In the Pax Hermetica, the joined Houses united their magical knowledge to form the Ars Hermetica, which would later have significant influence on the Sphere model of the Traditions.
 
