@@ -1,5 +1,5 @@
 **Character History**
-* More [Canon Classical World of Darkness Characters](https://docs.google.com/spreadsheets/d/1CJrkUUvVphJLH6dDJmDDLsjglf99uMkjlAevQakk_4M/edit?usp=sharing)
+* More Canon Classical World of Darkness Characters
 * Update 1142 VTR characters.
 * Interesting characters
 
@@ -11,7 +11,7 @@
 * Redo province histories to use Supernatural rather than vanilla buildings and holdings.
 
 **Coding**
-* Increase and specialize [society powers](https://docs.google.com/spreadsheets/d/1BvQGsNWe2_n0IEA9AHVNKy_Cik2CJPX9X136GqE6R1E/edit?usp=sharing)
+* Increase and specialize society powers
 * Changes improvement values for VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)
 * Revenant discipline assignment and training.  Also fix disciplines for embraced revenants.
 * Embrace a changeling/fae and have a small chance of creating a Kiasyd
