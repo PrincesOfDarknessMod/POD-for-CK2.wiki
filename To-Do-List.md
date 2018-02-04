@@ -1,14 +1,11 @@
 **Character History**
-* More [1230](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1230) characters (many of which would carry over to 1505): <strike>[Yuri & Sophia Tvarivich and werewolf allies](http://whitewolf.wikia.com/wiki/Sophia_and_Yuri_Tvarivich)</strike>; Shadow Reconquista characters; Ashirra characters: [Suleiman ibn Abdullah](http://whitewolf.wikia.com/wiki/Suleiman_ibn_Abdullah), [Usama ibn Jabar](http://whitewolf.wikia.com/wiki/Usama_ibn_Jabar) etc...; Aztec characters: [Huitzilopochtli](http://whitewolf.wikia.com/wiki/Huitzilopochtli_(VTM)), [Tezcatlipoca](http://whitewolf.wikia.com/wiki/Tlacique); Indian characters: [Kartarirya](http://whitewolf.wikia.com/wiki/Kartarirya)
-* More [1505](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1505) characters
+* More [Canon Classical World of Darkness Characters](https://docs.google.com/spreadsheets/d/1CJrkUUvVphJLH6dDJmDDLsjglf99uMkjlAevQakk_4M/edit?usp=sharing)
 * Update 1142 VTR characters.
 * Interesting characters
 
 **Title History**
 * Title history for DAV bookmark: Ashirra, Diet of Olives, Council of Ashes
-* <strike>Title history for Camarilla vs. Sabbat bookmark</strike>
 * Title history for Requiem bookmark
-* <strike>Remove Pope, Khans, non-Supernatural holy orders, etc... (this will mean addressing issues with events tied to those titles).  This may be less needed with the ability to turn off Mongol invasion, Turk conquests and Charlemagne events.  Still, it would be nice to disable vanilla crusades.</strike>
 
 **Province History**
 * Redo province histories to use Supernatural rather than vanilla buildings and holdings.
@@ -16,7 +13,6 @@
 **Coding**
 * Changes improvement values for VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)
 * Revenant discipline assignment and training.  Also fix disciplines for embraced revenants.
-* <strike>Embrace a werewolf and have a small chance of creating an abomination</strike> 
 * Embrace a changeling/fae and have a small chance of creating a Kiasyd
 * Embrace a mage and have a small chance of creating a vampire with thaumaturgy or necromancy. 
 * Bloodlines (Dynasties/Societies):  Danava, Daitya, Nagaraja,  Wu Zao, Al-Amin, Salubri Warriors, Salubri Healers, Ravnos Jati, Gargoyles (created through thaumaturgy), Impundulu, Bonsam, Ramanga
@@ -72,10 +68,6 @@
 * Knows Too Much Mortal requests Ghouldom
 * Knows Too Much Mortal requests Vampiric Embrace
 * Knows Too Much Mortal attempts to black mail Prince
-* <strike>Player Masquerade Breached Event/Province Modifier</strike>
-* <strike>AI Masquerade Breached Event/Province Modifier</strike>
-* <strike>Revenant death around 250.</strike>
-* <strike>Reduce child revenant frequency.</strike>
 
 **Decisions**
 * Societies/Roads/Paths need to have powers.
@@ -109,32 +101,6 @@
 * Prisoner Decision: Unstake Vampire
 * Werewolf create klaive decision
 * Train Hunter Endowments
-* <strike>Obfuscate: Hunt Mortal. Targeted decision filtered to court, % chance to kill a non-supernatural mortal and drain them completely to lower your blood thirst without getting noticed for tyranny or negative opinion of their kin.   % chance of success more likely the higher obfuscate discipline (plus maybe some other trait bonuses).  Failure causes a masquerade breach, potential due or negative opinion hit. Murder still causes cruel trait. Maybe also let protean 4: beast form do stalking.</strike>
-* <strike>Awaken Torpor Vampire of your dynasty in your court decision/Blood Thirst</strike>
-* <strike>Majest 3: Entrancement: Temporary opinion bonus from targeted character in court/Blood Thirst</strike>
-* <strike>Majesty 4: Summon: Relocate character to your court /Blood Thirst</strike>
-* <strike>Protean 4: Shape of the Beast: transform into wolf/In hiding/intrigue boost/Blood Thirst</strike>
-* <strike>Vicissitude 4: Horrid Form: Combat Rating/Portrait/Blood Thirst</strike>
-* <strike>Obtenebration 5: Tenebrous Form: Escape Prison/Portrait/In Hiding/Intrigue bonus/Dire Blood Thirst</strike>
-* <strike>Protean 5: Mist Form: Escape Prison/Portrait/In Hiding/Intrigue bonus/Dire Blood Thirst</strike>
-* <strike>Vicissitude 5: Blood Form: Escape Prison/Portrait/In Hiding/Intrigue bonus/Dire Blood Thirst</strike>
-* <strike>Celerity combat boost/Blood Thirst</strike>
-* <strike>Vigor combat boost/Blood Thirst</strike>
-* <strike>Resilience combat boost/Blood Thirst</strike>
-* <strike>Dominate 2:Mesmerize: get favor/Blood Thirst</strike>
-* <strike>Entrancement 3: Opinion modifier/Blood Thirst</strike>
-* <strike>Use Blood to Heal Wounded</strike>
-* <strike>Use Blood to Heal Maimed</strike>
-* <strike>Use Blood to Heal Blinded</strike>
-* <strike>Use Blood to Heal Castration</strike>
-* <strike>Prisoner Decision: Drain Victim: (Temporary modifiers)</strike>
-* <strike>Prisoner Decision: Diablerize Vampire</strike>
-* <strike>Prisoner Decision: Bloodbind Vampire</strike>
-* <strike>Werewolf Shape Shift Decision</strike>
-* <strike>Train VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)</strike>
-* <strike>Train MtA spheres</strike>
-* <strike>Train MtAw arcana</strike>
-
 
 **Graphics**
 * Tzimisce Vicissitude form portraits: Zulo, Chiropteran, Dracul forms 
@@ -154,18 +120,6 @@
 * Animated Skeleton model
 * Szlachta model
 * Formori model
-* <strike>Obtenebration 5: Tenebrous Form Portrait</strike>
-* <strike>Protean 5: Mist Form Portrait</strike>
-* <strike>Vicissitude 5: Blood Portrait</strike>
-* <strike>Nosferatu portraits</strike>
-* <strike>Vampire Coat of Arms.  Complete for: Ventrue, Brujah, Lasombra, Toreador, Tzimisce, Nosferatu, Gangrel, Malkavian, Tremere, Sabbat, Cainite, Ashirra</strike>
-* <strike>Werewolf Coat of Arms. Complete for: Black Spiral Dancers, Silver Fangs, Fianna,  Bone Gnawers, Glass Walkers, Stargazers, Silent Striders, Get of Fenris, Shadow Lords, Red Talons and Black Furies. </strike>
-* <strike>Mage: the Ascension (MtAs) sphere traits</strike>
-* <strike>MtAs factions religious icon strips</strike>
-* <strike>Mage: the Awakening (MtAw) path traits</strike>
-* <strike>MtAw arcana traits</strike>
-* <strike>MtAw orders religious icon strips</strike>
-* <strike>Fix vampire/werewolf religion icon strips</strike>
 
 **Plots & Objectives**
 * Bloodbind Plot
@@ -184,10 +138,6 @@
 * Werewolf Totems (W:tA)
 * Knightly Orders (DA:V)
 * Ordo Dracul Sworn (V:tR)
-* <strike>Paths of Enlightenment (Vampire the Masquerade)</strike>
-* <strike>Roads (Dark Ages Vampire)</strike>
-* <strike>Cainite Knightly Orders</strike>
-* <strike>Secret Religions (Sects): Emphasis: Baali, Cainite Heresy, Inconnu, Wyrm, Promethean</strike>  
 
 **Off-Map Domains**
 * [Umbra realms](http://whitewolf.wikia.com/wiki/Umbra) such as [Malfeas](http://whitewolf.wikia.com/wiki/Malfeas_(cWOD)) , [Arcadia](http://whitewolf.wikia.com/wiki/Arcadia_(cWOD)), [Stygia](http://whitewolf.wikia.com/wiki/Stygia_(cWOD))
