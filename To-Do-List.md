@@ -141,17 +141,18 @@
 * Objective: Rule for a century
 
 **Societies**
+* Justicar Archons (V:tM)
 * Societies/Roads/Paths need to have powers.
+* Give Celestial Chorus access to mortal monastic orders.
+* Create societies for Hermetic Houses.
 * Secret Religions for Mage Traditions.
 * Werewolf Lodges (W:tF)
-
 * Werewolf Totems (W:tA)
-* Justicar Archons (V:tM)
 * Invictus Guilds (V:tR)
 * Lancea Sanctum Monastic Orders and Heresies (V:tR)
 * Circle of the Crone Cults (V:tR)
-* Knightly Orders (DA:V)
 * Ordo Dracul Sworn (V:tR)
+* Werewolf Lodges (W:tF)
 
 **Off-Map Domains**
 * [Umbra realms](http://whitewolf.wikia.com/wiki/Umbra) such as [Malfeas](http://whitewolf.wikia.com/wiki/Malfeas_(cWOD)) , [Arcadia](http://whitewolf.wikia.com/wiki/Arcadia_(cWOD)), [Stygia](http://whitewolf.wikia.com/wiki/Stygia_(cWOD))
