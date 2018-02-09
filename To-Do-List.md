@@ -21,7 +21,7 @@
 * Bloodlines (Dynasties/Societies):  Danava, Daitya, Nagaraja,  Wu Zao, Al-Amin, Salubri Warriors, Salubri Healers, Ravnos Jati, Impundulu, Bonsam, Ramanga
 * Wan Kuei (Kuei-Jin) as a clan. 
 * Hunter endowments
-
+* Bring back the [supernatural buildings](https://github.com/peregrine-collegia/Legacy-POD/blob/master/POD_v_0.2/Princes_of_Darkness_v_0.2/common/buildings/POD_castle_haven.txt).  There [localisation](https://github.com/peregrine-collegia/Legacy-POD/blob/master/POD_v_0.2/Princes_of_Darkness_v_0.2/localisation/POD_influence_buildings.csv) is already done.  They just need to be balanced for small armies so the AI conducts warfare and sieges properly.
 
 **Religion**
 * Raktasadhus (sect of Hindu Vampires:  Daitya, Danava, Nagaraja, Ravnos and Salubri) replacing Mayaparisatya
@@ -31,11 +31,12 @@
 * Remove vanilla religions?
 
 **Events**
+
+**Vampire Events**
+
 * AI Vampire Frenzy Event
 * Player Character Vampire Frenzy Event
 * Elysium Violation Event
-* Witch Hunters Event/Province Modifier
-* Player Character Attacked By Witch Hunters Event
 * Bad Hunting Event/Province Modifier
 * Good Hunting Event/Province Modifier
 * Witch Hunter Threat Subsides/Province Modifier
@@ -44,6 +45,13 @@
 * Masquerade Improved Event/Province Modifier
 * Unlanded Vampire Courtier Requests to Embrace Childe Event
 * Unlanded Vampire Courtier Embraces Childe Without Permission Event
+* Unconquered Soul Diablerie Event Chain
+* Unlanded Vampire Childe/Werewolf Requests to join Holy Order/Mercenary Band Event
+* Mass embrace Vampire Caitiff Demands Legitimization Event Chain
+* Vampire Blood Feast Event Chain
+
+**Ghoul Events**
+
 * Ghoul/Revenant Courtier Requests Embrace from Liege Event
 * Ghoul is injured; option to heal via vampire blood from domitor.
 * Ghoul provides gift of gold to domitor.
@@ -61,19 +69,20 @@
 * Ghoul breaches masquerade. 
 * Mortal lover(or spouse) requests embrace.
 * Mortal non-ghoul lover(or spouse) requests ghouling.
-* Unlanded Vampire Childe/Werewolf Requests to join Holy Order/Mercenary Band Event
-* Mass embrace Vampire Caitiff Demands Legitimization Event Chain
-* Vampire Blood Feast Event Chain
-* Werewolf Moot Event Chain
-* Unconquered Soul Diablerie Event Chain
+
+**Supernatural Hunter Events**
+* Witch Hunters Event/Province Modifier
+* Player Character Attacked By Witch Hunters Event
 * Knows Too Much Mortal becomes Supe Hunter
 * Knows Too Much Mortal exposes Vampire to Masquerade Breach
 * Knows Too Much Mortal requests Ghouldom
 * Knows Too Much Mortal requests Vampiric Embrace
 * Knows Too Much Mortal attempts to black mail Prince
 
+**Werewolf Events**
+* Werewolf Moot Event Chain
+
 **Decisions**
-* Societies/Roads/Paths need to have powers.
 * Auspex power idea:  Auspex 3+: Reveal Hidden:  Targeted decision gives a % chance to find the hideout of a character in_hiding but not in torpor.  Then assigns a temporary flag  to targeted character that prevents their returning to hiding for a period of time. Level of obfuscate directly counters levels of auspex.
 * Vicissitude 1: Malleable Visage: Set Graphical Culture/Intrigue Bonus/Diplomacy Bonus/Blood Thirst
 * Serpentis 2: Tongue of Asp: Create temporary character modifier/Combat Rating/Blood Thirst
@@ -110,8 +119,8 @@
 * Serpentis 4: Typhonic Avatar portrait
 * Obtenebration 4: Black Metamorphosis portrait
 * Serpentis 4: The Form of the Cobra portrait
-* Werewolf Crinos(Hispo/Lupus)/Glabro form portraits
-* Werewolf Coat of Arms. <strike>Silver Fang Houses/Empires</strike>.
+* Fix Changeling/Fae portraits for all cultures
+* Werewolf Coat of Arms: Bone Gnawers, Black Furies, Children of Gaia
 * Vampire Coat of Arms.  To do: Assamite, Follower of Set, Cappadocian, Ravnos, Giovanni, Inconnu, Salubri, Promethean
 * Uncanon Coat of Arms for Canon characters
 * Hunter Endowment traits
@@ -132,13 +141,15 @@
 * Objective: Rule for a century
 
 **Societies**
+* Societies/Roads/Paths need to have powers.
+* Secret Religions for Mage Traditions.
+* Werewolf Lodges (W:tF)
 
+* Werewolf Totems (W:tA)
 * Justicar Archons (V:tM)
 * Invictus Guilds (V:tR)
 * Lancea Sanctum Monastic Orders and Heresies (V:tR)
 * Circle of the Crone Cults (V:tR)
-* Werewolf Lodges (W:tF)
-* Werewolf Totems (W:tA)
 * Knightly Orders (DA:V)
 * Ordo Dracul Sworn (V:tR)
 
