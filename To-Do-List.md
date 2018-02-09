@@ -14,12 +14,14 @@
 * Increase and specialize society powers
 * Changes improvement values for VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)
 * Revenant discipline assignment and training.  Also fix disciplines for embraced revenants.
-* Embrace a changeling/fae and have a small chance of creating a Kiasyd
-* Embrace a mage and have a small chance of creating a vampire with thaumaturgy or necromancy. 
-* Bloodlines (Dynasties/Societies):  Danava, Daitya, Nagaraja,  Wu Zao, Al-Amin, Salubri Warriors, Salubri Healers, Ravnos Jati, Gargoyles (created through thaumaturgy), Impundulu, Bonsam, Ramanga
+* Fix revenant child aging.
+* Fix revenant dynasty disciplines.
+* Add revenant special troops.
+* Set revenant mercenaries to use revenant special troops. 
+* Bloodlines (Dynasties/Societies):  Danava, Daitya, Nagaraja,  Wu Zao, Al-Amin, Salubri Warriors, Salubri Healers, Ravnos Jati, Impundulu, Bonsam, Ramanga
 * Wan Kuei (Kuei-Jin) as a clan. 
-* Fix revenant child aging
-* Fix revenant dynasty disciplines
+* Hunter endowments
+
 
 **Religion**
 * Raktasadhus (sect of Hindu Vampires:  Daitya, Danava, Nagaraja, Ravnos and Salubri) replacing Mayaparisatya
