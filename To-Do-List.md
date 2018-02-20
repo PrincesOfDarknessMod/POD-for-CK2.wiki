@@ -120,7 +120,10 @@
 * Train Hunter Endowments
 
 **Graphics**
-* Tzimisce Vicissitude form portraits: Zulo, Chiropteran, Dracul forms 
+* Animate Werewolf Crinos unit model
+* Animate Gargoyle unit model
+* Spooky holding icons for non-European holdings. 
+* Tzimisce Vicissitude form portraits: Chiropteran, Dracul forms 
 * Serpentis 4: Typhonic Avatar portrait
 * Obtenebration 4: Black Metamorphosis portrait
 * Serpentis 4: The Form of the Cobra portrait
@@ -130,8 +133,6 @@
 * Uncanon Coat of Arms for Canon characters
 * Hunter Endowment traits
 * Adapt counselors and cultural models to vampire clan retinues
-* Werewolf Crinos unit model
-* Gargoyle unit model
 * Shadow unit model
 * Vozhd unit model
 * Animated Skeleton model
