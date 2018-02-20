@@ -8,9 +8,13 @@
 * Title history for Requiem bookmark
 
 **Province History**
-* Redo province histories to use Supernatural rather than vanilla buildings and holdings.
+* Add Ceoris Chantry building
+* Add Tremere Chantry building
+* Add large population buildings to particular cities
+* Add buildings for splat specific troops bonuses based on the landed title holder. 
 
 **Coding**
+* Setup a default World of Darkness shattered world for any year (not just the bookmarks)
 * Increase and specialize society powers
 * Changes improvement values for VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)
 * Revenant discipline assignment and training.  Also fix disciplines for embraced revenants.
@@ -21,11 +25,11 @@
 * Bloodlines (Dynasties/Societies):  Danava, Daitya, Nagaraja,  Wu Zao, Al-Amin, Salubri Warriors, Salubri Healers, Ravnos Jati, Impundulu, Bonsam, Ramanga
 * Wan Kuei (Kuei-Jin) as a clan. 
 * Hunter endowments
-* Bring back the [supernatural buildings](https://github.com/peregrine-collegia/Legacy-POD/blob/master/POD_v_0.2/Princes_of_Darkness_v_0.2/common/buildings/POD_castle_haven.txt).  There [localisation](https://github.com/peregrine-collegia/Legacy-POD/blob/master/POD_v_0.2/Princes_of_Darkness_v_0.2/localisation/POD_influence_buildings.csv) is already done.  They just need to be balanced for small armies so the AI conducts warfare and sieges properly.
 
 **Religion**
 * Raktasadhus (sect of Hindu Vampires:  Daitya, Danava, Nagaraja, Ravnos and Salubri) replacing Mayaparisatya
 * Infinite Thunder Courts (East India, Sri Lanka, Bangladesh)
+* Tibet make Aksashic Brotherhood dominant for Mages, reducing Cult of Ecstasy and Euthanatoi. 
 * Black Tortoise Court (with the Mongols) 
 * White-Tiger Courts (Tibet)
 * Remove vanilla religions?
@@ -34,6 +38,7 @@
 
 **Vampire Events**
 
+* Renfield style tutorial for new players. 
 * AI Vampire Frenzy Event
 * Player Character Vampire Frenzy Event
 * Elysium Violation Event
