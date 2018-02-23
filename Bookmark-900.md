@@ -14,7 +14,9 @@ Sha'hiri is still the Eldest of Banu Haqim. Nakhthorheb still leads the Follower
 
 
 Sea of Shadows does not control Constantinople or Greece; Montano rules from Sicily
-Silvester de Ruiz is the Lasombra Lord of Iberia
+Silvester de Ruiz is the Lasombra Lord of Iberia.
+
+Hardestadt is not yet embraced and there is no Fiefs of the Black Cross.
 
 Clan Salubri and the Al-Amin still exist.
  
