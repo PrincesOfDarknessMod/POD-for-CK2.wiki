@@ -5,7 +5,7 @@ The Dream includes most of Greece and Anatolia
 
 In game mechanics, Constantinople will be a merchant republic.
 
-The Courts of Love exist under Alexander Ventrue Prince of Paris, Salianna Toreador Queen, Escalarmonde la Noire Toreador Queen.
+Alexander is the Ventrue Prince of Paris.  Salianna has not yet arrived in the French Court.
 
 Narses, Archbishop of Nod, rules Lasombra Italy from Venice with the Cainite Heresy. 
 Dominic is Brujah Warlord of Hungary and is waging war against the Ventrue of the HRE. Dominic is allied with Michael and the Dream.  Promethean.  Once a Carthage general. 
