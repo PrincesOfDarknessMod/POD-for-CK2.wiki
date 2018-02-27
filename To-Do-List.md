@@ -4,14 +4,40 @@
 * Interesting characters
 
 **Title History**
+
 * Title history for DAV bookmark: Ashirra, Diet of Olives, Council of Ashes
 * Title history for Requiem bookmark
 
 **Province History**
+
 * Add Ceoris Chantry building
 * Add Tremere Chantry building
-* Add large population buildings to particular cities
+
+**City Buildings **
+
 * Add buildings for splat specific troops bonuses based on the landed title holder. 
+* Civic Ward (Bribed Bureaucrat, Influenced Politician, Ghouled Mayor, Controlled City Hall, Conditioned Civilian Administration )
+* University (Bribed Student, Influenced Professor, Ghouled Dean, Controlled University, Conditioned Student Body )
+* Hospital (Bribed Orderly, Influenced Nurse, Ghouled Doctor, Controlled Hospital, Conditioned Hospital Staff )
+* Orphanage (Bribed Orphan, Influenced Bully, Ghouled Matron, Controlled Orphanage, Conditioned Orphans )
+* Prison (Requires Controlled Night Watch, Bribed Prisoner, Influenced Guard, Ghouled Warden, Conditioned Prison Gang )
+* Guild Ward (Bribed Apprentice, Influenced Journeyman, Ghouled Guild Master, Controlled Guilds )
+* Papillion Ward (The Rack. Requires Controlled Tavern + Brothel)
+* Slums (Bribed Beggar, Influenced Landlord, Ghouled Slumlord, Controlled Slum )
+* Abattoir Ward (Slaughter house. Requires Animalism. Bribed Drover, Influenced Meat Cutter, Ghouled Butcher, Conditioned Butcher's Guild )
+* Asylum (Requires Malkavian. Bribed Inmate, Influenced Orderly, Ghouled Superintendent, Controlled Asylum, Conditioned Inmates )
+
+**Temple Buildings**
+
+* Necropolis / Cemetery (Requires Mortis or Necromancy. Bribed Gravedigger, Influenced Undertaker, Ghouled Sexton, Controlled Necropolis, Zombies 
+* Leper Colony (Requires Nosferatu: Bribed Leper )
+
+**Castle Buildings**
+
+* Farms (Requires Plains. Bribed Serf, Influenced Kulak, Ghouled Publican, Conditioned Farmers )
+* Forests (Requires Forests. Bribed Woodsman, Influenced Lumberjack, Ghouled Sawboss, Conditioned Lumberjacks )
+* Mines (Requires Mountains. Bribed Miner, Influenced Mine Foreman, Ghouled Mine Boss, Conditioned Miners )
+* Caravan (Requires Dessert. Bribed Caravaner, Influenced Caravan Guard, Ghouled Merchant, Conditioned Cravan )
 
 **Coding**
 * Setup a default World of Darkness shattered world for any year (not just the bookmarks)
@@ -76,6 +102,7 @@
 * Mortal non-ghoul lover(or spouse) requests ghouling.
 
 **Supernatural Hunter Events**
+
 * Witch Hunters Event/Province Modifier
 * Player Character Attacked By Witch Hunters Event
 * Knows Too Much Mortal becomes Supe Hunter
@@ -85,9 +112,11 @@
 * Knows Too Much Mortal attempts to black mail Prince
 
 **Werewolf Events**
+
 * Werewolf Moot Event Chain
 
 **Decisions**
+
 * Auspex power idea:  Auspex 3+: Reveal Hidden:  Targeted decision gives a % chance to find the hideout of a character in_hiding but not in torpor.  Then assigns a temporary flag  to targeted character that prevents their returning to hiding for a period of time. Level of obfuscate directly counters levels of auspex.
 * Vicissitude 1: Malleable Visage: Set Graphical Culture/Intrigue Bonus/Diplomacy Bonus/Blood Thirst
 * Serpentis 2: Tongue of Asp: Create temporary character modifier/Combat Rating/Blood Thirst
@@ -120,6 +149,7 @@
 * Train Hunter Endowments
 
 **Graphics**
+
 * Animate Werewolf Crinos unit model
 * Animate Gargoyle unit model
 * Spooky holding icons for non-European holdings. 
@@ -138,8 +168,10 @@
 * Animated Skeleton model
 * Szlachta model
 * Formori model
+* Non-European World of Darkness Holding Images
 
 **Plots & Objectives**
+
 * Bloodbind Plot
 * Find Torpored Antediluvian/Methuselah/Ancient/Elder Plot 
 * Objective: Golconda
@@ -147,6 +179,7 @@
 * Objective: Rule for a century
 
 **Societies**
+
 * Justicar Archons (V:tM)
 * Societies/Roads/Paths need to have powers.
 * Give Celestial Chorus access to mortal monastic orders.
@@ -161,6 +194,7 @@
 * Werewolf Lodges (W:tF)
 
 **Off-Map Domains**
+
 * [Umbra realms](http://whitewolf.wikia.com/wiki/Umbra) such as [Malfeas](http://whitewolf.wikia.com/wiki/Malfeas_(cWOD)) , [Arcadia](http://whitewolf.wikia.com/wiki/Arcadia_(cWOD)), [Stygia](http://whitewolf.wikia.com/wiki/Stygia_(cWOD))
 * Wan Kuei Courts such as the [Yellow Emperor Court](http://whitewolf.wikia.com/wiki/Yellow_Emperor_Court)
 
