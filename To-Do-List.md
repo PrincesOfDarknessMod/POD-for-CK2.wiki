@@ -13,7 +13,7 @@
 * Add Ceoris Chantry building
 * Add Tremere Chantry building
 
-**City Buildings **
+**City Buildings**
 
 * Add buildings for splat specific troops bonuses based on the landed title holder. 
 * Civic Ward (Bribed Bureaucrat, Influenced Politician, Ghouled Mayor, Controlled City Hall, Conditioned Civilian Administration )
