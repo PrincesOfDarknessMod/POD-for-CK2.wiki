@@ -16,7 +16,7 @@
 **City Buildings**
 
 * Add buildings for splat specific troops bonuses based on the landed title holder. 
-{{* Civic Ward (Bribed Bureaucrat, Influenced Politician, Ghouled Mayor, Controlled City Hall, Conditioned Civilian Administration )
+* Civic Ward (Bribed Bureaucrat, Influenced Politician, Ghouled Mayor, Controlled City Hall, Conditioned Civilian Administration )
 * University (Bribed Student, Influenced Professor, Ghouled Dean, Controlled University, Conditioned Student Body )
 * Hospital (Bribed Orderly, Influenced Nurse, Ghouled Doctor, Controlled Hospital, Conditioned Hospital Staff )
 * Orphanage (Bribed Orphan, Influenced Bully, Ghouled Matron, Controlled Orphanage, Conditioned Orphans )
@@ -25,21 +25,22 @@
 * Papillion Ward (The Rack. Requires Controlled Tavern + Brothel)
 * Slums (Bribed Beggar, Influenced Landlord, Ghouled Slumlord, Controlled Slum )
 * Abattoir Ward (Slaughter house. Requires Animalism. Bribed Drover, Influenced Meat Cutter, Ghouled Butcher, Conditioned Butcher's Guild )
-* Asylum (Requires Malkavian. Bribed Inmate, Influenced Orderly, Ghouled Superintendent, Controlled Asylum, Conditioned Inmates )}}
+* Asylum (Requires Malkavian. Bribed Inmate, Influenced Orderly, Ghouled Superintendent, Controlled Asylum, Conditioned Inmates )
 
 **Temple Buildings**
 
-{{* Necropolis / Cemetery (Requires Mortis or Necromancy. Bribed Gravedigger, Influenced Undertaker, Ghouled Sexton, Controlled Necropolis, Zombies 
-* Leper Colony (Requires Nosferatu: Bribed Leper )}}
+* Necropolis / Cemetery (Requires Mortis or Necromancy. Bribed Gravedigger, Influenced Undertaker, Ghouled Sexton, Controlled Necropolis, Zombies 
+* Leper Colony (Requires Nosferatu: Bribed Leper )
 
 **Castle Buildings**
 
-{{* Farms (Requires Plains. Bribed Serf, Influenced Kulak, Ghouled Publican, Conditioned Farmers )
+* Farms (Requires Plains. Bribed Serf, Influenced Kulak, Ghouled Publican, Conditioned Farmers )
 * Forests (Requires Forests. Bribed Woodsman, Influenced Lumberjack, Ghouled Sawboss, Conditioned Lumberjacks )
 * Mines (Requires Mountains. Bribed Miner, Influenced Mine Foreman, Ghouled Mine Boss, Conditioned Miners )
-* Caravan (Requires Dessert. Bribed Caravaner, Influenced Caravan Guard, Ghouled Merchant, Conditioned Cravan )}}
+* Caravan (Requires Dessert. Bribed Caravaner, Influenced Caravan Guard, Ghouled Merchant, Conditioned Cravan )
 
 **Coding**
+
 * Setup a default World of Darkness shattered world for any year (not just the bookmarks)
 * Increase and specialize society powers
 * Changes improvement values for VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)
@@ -76,28 +77,8 @@
 * Unlanded Vampire Courtier Embraces Childe Without Permission Event
 * Unconquered Soul Diablerie Event Chain
 * Unlanded Vampire Childe/Werewolf Requests to join Holy Order/Mercenary Band Event
-{{* Mass embrace Vampire Caitiff Demands Legitimization Event Chain}}
+* Mass embrace Vampire Caitiff Demands Legitimization Event Chain
 * Vampire Blood Feast Event Chain
-
-**Ghoul Events**
-
-{{* Ghoul/Revenant Courtier Requests Embrace from Liege Event
-* Ghoul is injured; option to heal via vampire blood from domitor.
-* Ghoul provides gift of gold to domitor.
-* Ghoul provides gift of an item to domitor.
-* Ghoul requests gold from domitor for a chance to increase influence (technology).
-* Ghoul is killed defending domitor from assassination attempt/hunter attack/lupine attack.
-* Ghouls are jealous of each other.
-* Ghoul requests domitor ghoul their spouse.
-* Ghoul asks to become your concubine/spouse/lover.
-* Ghoul kidnapped.
-* Ghoul seeks another domitor.
-* Old Ghoul feels weak and requests vampire blood.
-* Young Ghoul attempts rebellion.
-* Ghoul commits suicide. 
-* Ghoul breaches masquerade. 
-* Mortal lover(or spouse) requests embrace.
-* Mortal non-ghoul lover(or spouse) requests ghouling.}}
 
 **Supernatural Hunter Events**
 
@@ -131,13 +112,6 @@
 * Serpentis 5: Heart of Darkness: Immune to Staking
 * Auspex 2: Allow Court Seer Minor Title/Court Position? 
 * Auspex 3: Spirit's Touch: Scrying/Blood Thirst
-* Dementation 1: Incubus Passion: Targeted Character gets an "Inflamed Passion" temporary modifier that decreases AI Rationality/Blood Thirst
-{{* Dementation 3: Eyes of Chaos: Scrying/Blood Thirst
-* Dementation 4: Confusion: Targeted character becomes stressed/Blood Thirst.
-* Dementation 4: Silence the Sane Mind: Targeted character gets depressed/Blood Thirst. 
-* Dementation 4: Voice of Madness: Targeted character gets wroth or craven/Blood Thirst.
-* Dementation 4: Fire Voice: Trigger Rötschreck event for targeted character/Blood Thirst.
-* Dementation 5: Total Insanity: Targeted character becomes Lunatic/Blood Thirst.}}
 * Chimerstry 3: Change apperance temporarily/Blood Thirst.
 * Chimerstry 4: Change appearance permanently/Blood Thirst. 
 * Chimerstry 5: Horrid Reality: Targeted character becomes Lunatic/Blood Thirst.
