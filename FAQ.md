@@ -3,13 +3,15 @@
 
 **Is this based on a book?**
 
-This mod is inspired by the World of Darkness roleplaying games.  
-
-The 1142 and 1250 bookmarks are World of Darkness (WOD) regard as canon in the following order or precedence: Vampire: the Requiem, Werewolf: the Forsaken, Ancient Mysteries, Ancient Bloodlines, Bloodlines: The Legendary, Bloodlines: The Hidden, Bloodlines: The Chosen, Lancea Sanctum, Invictus, Circle of the Crone, VII, Belial's Brood, Ventrue: Lords Over the Damned, Requiem for Rome, Fall of The Camarilla, Night Horrors: Immortal Sinners, Ordo Dracul, Ghouls, Blood & Smoke: The Strix Chronicles, Onyx Path articles, and other new World of Darkness resources.  Then canon proceeds to Dark Ages: Vampire, Vampire: the Masquerade, Werewolf: the Apocalypse, etc...
+This mod is inspired by the World of Darkness role-playing games.  
 
 The 1230 bookmark is Classic World of Darkness (CWOD) regard as canon in the following order of precedence: Dark Ages: Vampire (2002), Dark Ages: Europe,  DAV: Players Guide to High Clans, DAV: Players Guide to Low Clans, Veils of Night, Transylvania by Night, Constantinople by Night, Jerusalem by Night, Iberia by Night, Dark Ages: Inquisitor, Ashen Cults, The Ashen Knight, The Ashen Thief, Under the Black Cross, Bitter Crusade, Dark Ages: Werewolf,  Libellus Sanguinis series, Transylvania Chronicles series, Giovanni Chronicles series, Dark Ages Clan Novels series and other old World of Darkness resources. The 1230 bookmark may also take on minor elements from new World of Darkness such as vampire dynasty names. 
   
 The 1505 bookmark is Classic World of Darkness (CWOD) regard as cannon in the following order of precedence: Vampire: the Masquerade, the Giovanni Chronicles series, Dark Ages: Vampire (2002), Dark Ages: Europe,  DAV: Players Guide to High Clans, DAV: Players Guide to Low Clans, Veils of Night, Transylvania by Night, Constantinople by Night, Jerusalem by Night, Iberia by Night, Dark Ages: Inquisitor, Ashen Cults, The Ashen Knight, The Ashen Thief, Under the Black Cross, Bitter Crusade, Dark Ages: Werewolf,  Libellus Sanguinis series, Transylvania Chronicles series, Dark Ages Clan Novels series and other old World of Darkness resources.
+
+<s>The 1142 and 1250 bookmarks are World of Darkness (WOD) regard as canon in the following order or precedence: Vampire: the Requiem, Werewolf: the Forsaken, Ancient Mysteries, Ancient Bloodlines, Bloodlines: The Legendary, Bloodlines: The Hidden, Bloodlines: The Chosen, Lancea Sanctum, Invictus, Circle of the Crone, VII, Belial's Brood, Ventrue: Lords Over the Damned, Requiem for Rome, Fall of The Camarilla, Night Horrors: Immortal Sinners, Ordo Dracul, Ghouls, Blood & Smoke: The Strix Chronicles, Onyx Path articles, and other new World of Darkness resources.  Then canon proceeds to Dark Ages: Vampire, Vampire: the Masquerade, Werewolf: the Apocalypse, etc...</s>
+
+Chronicle of Darkness/Vampire: the Requiem bookmarks are currently not available.  Elements of them can still sometimes be found in the Classical World of Darkness bookmarks.
 
 **How do I embrace a vampire?**
 
@@ -23,6 +25,10 @@ Select a mortal of your court.  Chose the "Ghoul Mortal" decision. The mortal wi
 
 Increasing the power of vampire disciplines costs prestige and blood thirst.  The decisions to increase vampire discipline power is found at the intrigue screen.
 
+**How do I use vampire disciplines?**
+
+It depends on the discipline.  Some are available as personal decisions.  Others are targeted decisions. Not all disciplines have active decisions to make currently, but most have at least one decision that can be made.
+
 **How do I bloodbind another vampire**
 
 You may only bloodbind prisoners. The decision to bloodbind a vampire  is found under the intrigue screen and called "Bloodbind Vampire".  This will increase the bound vampire's opinion of you by 100 points as an opinion modifier for a thousand years.  This is not regarded as a tyrannical act.  A vampire may only be bound to one domitor.   Bloodbind is also called a "Blood Oath".   Bloodbound characters receive a hidden "bloodbound" trait.  A vampire can only be bloodbound to one domitor.  Be sure that you are blood binding the right vampire.  Every vampire prisoner has a different "Bloodbind Vampire" decision. Bloodbinding a vampire increases your blood thirst.
@@ -35,15 +41,19 @@ You may only diablerize vampire prisoners.  The decision to diablerize a vampire
 
 Increasing the power of werewolf gifts costs piety.  The decisions to increase werewolf gift power is found at the intrigue screen.
 
-**All the randomly generated characters are wrong.  They don't have any supernatural traits.  Why does the game slow down on January 21st?**
+**Why are these gifts from Werewolf: the Forsaken not Werewolf: the Apocalypse?   Why are the moon signs from Forsaken?**
 
-It takes some time for new characters to get assigned their mortal/supernatural traits by event.  At start up, the majority of these traits are assigned on or around January 21st of the start year.  When a new character is created (such as through the employment steward/present debutante decision) it will take a few days for an event to trigger to assign them mortal/supernatural traits.
+This started as a Chronicles of Darkness/Requiem/Foraken mod.  We haven't redone the Werewolf gifts yet.
 
-The game will seem to almost slow to a halt on January 21st, but it will resume regular speed within about thirty seconds.  Just wait for it to process--don't pause the game.
+**All the randomly generated characters are wrong.  They don't have any supernatural traits.  Why is the game slow  during the first month and then speeds up?**
+
+It takes some time for new randomly spawned characters to get assigned their mortal/supernatural traits by event.  When a new character is created (such as through the employment steward/present debutante decision) it will take a few days for an event to trigger to assign them mortal/supernatural traits.
+
+The game will seem to almost slow to early on, but it will resume regular speed within about thirty seconds.  Just wait for it to process--don't pause the game.
 
 **The empire/king tier vassal holdings seem smaller than they should be and wrong.  Why is that?**
 
-This usually occurs because the player has clicked on two ore more bookmark dates before hitting play.  The game doesn't gracefully handle jumping between bookmarks on the loading screen.  To avoid this, restart the game and select only the bookmark you want to play and hit "play" button.
+This usually occurs because the player has clicked on two or more bookmark dates before hitting play.  The game doesn't gracefully handle jumping between bookmarks on the loading screen.  To avoid this, restart the game and select only the bookmark you want to play and hit "play" button.
 
 We will try to compensate for this limitation by providing indepth information and maps about each bookmark here in the [wiki](https://github.com/peregrine-collegia/POD/wiki/Bookmarks).
 
@@ -55,21 +65,21 @@ In WOD, the Daeva are the equivalent of the Toreador (and Toreador is a Spanish 
 
 **What are the covenant/sect differences between World of Darkness vs. Classic World of Darkness?**
 
-The World of Darkness/Vampire: the Requiem makes a large use of covenants.  In the 1142/1250 bookmarks we are using Lancea Sanctum, Invictus, Circle of the Crone, Unaligned, Adamantes Athanatoi, al-Amin, Banu Shaitan, and the Forsworn (various Belial's Brood cults: The Nameless, The Mercy Seat, The Roaring Serpent, Pandaemonium, Throne of Smokeless Fire).  We make active use of the CK2 religious mechanic to represent the various covenants. VII/The Betrayed clans are represented by clan/dynasty bloodlines--but not the CK2 religious mechanics.  
-
-For werewolves, we also use the The Forsaken, The Pure and Balehounds as three large religion groups--with the various tribes as religions such as: Blood Talons, Bone Shadows, Ghost Wolves, Hunters in Darkness, Iron Masters, Storm Lords, Fire-Touched, Predator Kings, Ivory Claws and Balehounds again. We have associated some tribes with certain cultures--but not exclusively so.  Blood Talons (North Germanic), Bone Shadows (Berber, Egyptian), Hunters in Darkness (Bedouin), Iron Masters (Pommeranian, Dutch, German), Storm Lords (Russian), Fire-Touched (Altaic), Predator Kings (Finno-Ugric), Ivory Claws (Indo-Aryan, Persian, Anatolian Turk, Mordvin) and Balehounds (Scottish, Irish).  This isn't exclusively so because the tribes have existed stretching back since time immemorial.  Storm Lords and Ivory Claws will pop up trying to lead tribes of Forsaken or Pure respectively, Iron Masters will try to embrace new ways, Ghost Wolves will reject any tribe, and the Balehounds can corrupt any lupine.
-
 In CWOD 1230 bookmark, the Camarilla and Sabbat are yet to form.  The covenants that exist are more informal.  The [Cainite Sects](http://darkagesvampire.wikidot.com/cainite-sects-in-the-dark-ages) are: the [Autarkis](http://whitewolf.wikia.com/wiki/Autarkis), the [Prometheans](http://whitewolf.wikia.com/wiki/Promethean_(VTM)), the [Magnus Nigrum](http://whitewolf.wikia.com/wiki/Manus_Nigrum), the Furores and the [Inconnu](http://whitewolf.wikia.com/wiki/Inconnu).  The largest division, however, is between the [High Clans](http://whitewolf.wikia.com/wiki/High_Clan) (Brujah, Cappadocian, Lasombra, Toreador, Tzimisce and Ventrue) and the [Low Clans](http://whitewolf.wikia.com/wiki/Low_Clan) (Assamites, Followers of Set, Gangrel, Malkavian, Nosferatu, Ravnos and Tremere).  Covenants will make use of CK2 religious mechanics.
 
 Islamic kindred share the [Ashirra](http://whitewolf.wikia.com/wiki/Ashirra) sect. Some clans have their own covenants, namely: Assamites, Settites and Tremere. We have also expanded some bloodlines into covenants.  The Norse Gangrel [Einherjar](http://whitewolf.wikia.com/wiki/Einherjar), the steppe nomadic Gangrel [Anda](http://whitewolf.wikia.com/wiki/Anda), the Finno-Ugric Gangrel [Noiad](http://whitewolf.wikia.com/wiki/Noiad), the Slavic Tzimisce [Koldun](http://whitewolf.wikia.com/wiki/Koldunic_Sorcery) and the various Indian castes are grouped together by the Ravnos into castes as the [Mayaparisatya](http://whitewolf.wikia.com/wiki/Path_of_Paradox_(Eastern))
 
 Some [prominent Courts & Fiefdoms](http://darkagesvampire.wikidot.com/prominent-fiefdoms) are the primary political affiliations of characters; and will use the realm political mechanics of CK2.  They are: the Fiefs of the Black Cross, Baronies of Avalon, the Courts of Love, the Sea of Shadows, and the Voivodate. These political groupings will be used by both the 1230 bookmark, and also where appropriate in the 1142 bookmark (which swaps the Fiefs of the Black Cross for Invictus.)
 
+<s>The Chronicles of Darkness/Vampire: the Requiem makes a large use of covenants.  In the 1142/1250 bookmarks we are using Lancea Sanctum, Invictus, Circle of the Crone, Unaligned, Adamantes Athanatoi, al-Amin, Banu Shaitan, and the Forsworn (various Belial's Brood cults: The Nameless, The Mercy Seat, The Roaring Serpent, Pandaemonium, Throne of Smokeless Fire).  We make active use of the CK2 religious mechanic to represent the various covenants. VII/The Betrayed clans are represented by clan/dynasty bloodlines--but not the CK2 religious mechanics.  
+
+For werewolves, we also use the The Forsaken, The Pure and Balehounds as three large religion groups--with the various tribes as religions such as: Blood Talons, Bone Shadows, Ghost Wolves, Hunters in Darkness, Iron Masters, Storm Lords, Fire-Touched, Predator Kings, Ivory Claws and Balehounds again. We have associated some tribes with certain cultures--but not exclusively so.  Blood Talons (North Germanic), Bone Shadows (Berber, Egyptian), Hunters in Darkness (Bedouin), Iron Masters (Pommeranian, Dutch, German), Storm Lords (Russian), Fire-Touched (Altaic), Predator Kings (Finno-Ugric), Ivory Claws (Indo-Aryan, Persian, Anatolian Turk, Mordvin) and Balehounds (Scottish, Irish).  This isn't exclusively so because the tribes have existed stretching back since time immemorial.  Storm Lords and Ivory Claws will pop up trying to lead tribes of Forsaken or Pure respectively, Iron Masters will try to embrace new ways, Ghost Wolves will reject any tribe, and the Balehounds can corrupt any lupine.</s>
+
 **What about the Camarilla?**
 
-In the new World of Darkness/Vampire: the Requiem; the Camarilla refers to the ancient Roman empire Kindred Society which is well detailed in Requiem for Rome and Fall of the Camarilla books.  They do not appear in the 1142/1250 bookmarks--however some bloodlines are present. In the future, there may be a Requiem for Rome/Fall of the Camarilla Bookmark; as well as a Byzantium bookmark.
+In the Classical World of Darkness/Vampire: the Masquerade; the Camarilla isn't formed until after the Inquisition and thus after the 1230 bookmark date.  The 1505 bookmark is after the Convention of Thorns, Code of Milan and the Treaty of Tyre when the Camarilla, Sabbat and Anarch covenants exist in something similar to their modern form. The Giovanni also have their own independent sect.
 
-In the old World of Darkness/Vampire: the Masquerade; the Camarilla isn't formed until after the Inquisition and thus after the 1230 bookmark date.  The 1505 bookmark is after the Convention of Thorns, Code of Milan and the Treaty of Tyre when the Camarilla, Sabbat and Anarch covenants exist in something similar to their modern form. The Giovanni also have their own independent sect.  
+In the new World of Darkness/Vampire: the Requiem; the Camarilla refers to the ancient Roman empire Kindred Society which is well detailed in Requiem for Rome and Fall of the Camarilla books.  They do not appear in the 1142/1250 bookmarks--however some bloodlines are present. In the future, there may be a Requiem for Rome/Fall of the Camarilla Bookmark; as well as a Byzantium bookmark.  
 
 Sometimes, mod developers may make use of character histories from various Live Action Role-Playing (LARP) game chronicles from the Mind's Eye Theater society--previous known as "The Camarilla".  The [Old Camarilla Wiki](http://oldwiki.mindseyesociety.org/index.php/Main_Page) and the [Mind's Eye Society Wiki](http://wiki.mindseyesociety.org/index.php?title=Main_Page) are great resources.
 
