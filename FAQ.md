@@ -29,7 +29,7 @@ Increasing the power of vampire disciplines costs prestige and blood thirst.  Th
 
 It depends on the discipline.  Some are available as personal decisions.  Others are targeted decisions. Not all disciplines have active decisions to make currently, but most have at least one decision that can be made.
 
-**How do I bloodbind another vampire**
+**How do I bloodbind another vampire?**
 
 You may only bloodbind prisoners. The decision to bloodbind a vampire  is found under the intrigue screen and called "Bloodbind Vampire".  This will increase the bound vampire's opinion of you by 100 points as an opinion modifier for a thousand years.  This is not regarded as a tyrannical act.  A vampire may only be bound to one domitor.   Bloodbind is also called a "Blood Oath".   Bloodbound characters receive a hidden "bloodbound" trait.  A vampire can only be bloodbound to one domitor.  Be sure that you are blood binding the right vampire.  Every vampire prisoner has a different "Bloodbind Vampire" decision. Bloodbinding a vampire increases your blood thirst.
 
