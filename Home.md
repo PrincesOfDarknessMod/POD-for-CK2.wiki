@@ -9,7 +9,7 @@ The Dark Ages just got a whole lot darker.  Play Crusader Kings 2 as an immortal
 
 This mod is inspired by Vampire: the Requiem, Vampire: the Masquerade, Dark Ages: Vampire, etc...  
 
-## [Download Version 0.3.5 from steam](http://steamcommunity.com/sharedfiles/filedetails/?id=1094445780)
+## [Download Version 0.4.1.1 from steam](http://steamcommunity.com/sharedfiles/filedetails/?id=1333219891)
 
 Also on [Dropbox](https://www.dropbox.com/s/2y2j5dnaiq3yzjp/Princes_of_Darkness.zip?dl=0).
 
