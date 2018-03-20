@@ -155,34 +155,19 @@ Check out [V20 Dark Ages Vampire](http://www.drivethrurpg.com/product/144495/Vam
 
 **Who is making this mod?**
 
-flintsparc: code, graphics, design
-
-AJ_987: code, events, decisions, tremere rituals, gargoyles, solving the small army flickering bug
-
-ngpgn: code cleanup and optimization, 1230 War of Princes (DAV/VTM/OWOD) bookmark, character screen, testing
-
-Foguat: characters, particularly Constantinople, Lasombra, 1230 War of Princes bookmark, scripting: Way of Life vampire improvements
-
-Scarletic: localisation, portrait graphics: Nosferatu
-
-Dragonovith: graphics: werewolf gift icons 
-
-TranscieverFreq: graphics, loading screens, coats of arms
-
-Hastur Nyoghtha: graphics, loading screens, coats of arms
-
-emeryville: event graphics
-
-Xonar Arkyr/Jakalor: characters, particularly Iberia,1230 War of Princes bookmark 
-
-Demantiae: characters, titles; particularly Egypt, 1230 War of Princes bookmark
-
-karde: characters, titles, 1230 War of Princes bookmark
-
-Australopitecus: bug fixing
-
-NightAvail: code patches for 2.2.1
-
-EvilCatInTheHat: localisation
-
-Oddness: scripting abominations
+* flintsparc: code, graphics, design
+* AJ_987: code, events, decisions, tremere rituals, gargoyles, solving the small army flickering bug
+* ngpgn: code cleanup and optimization, 1230 War of Princes (DAV/VTM/OWOD) bookmark, character screen, testing
+* Foguat: characters, particularly Constantinople, Lasombra, 1230 War of Princes bookmark, scripting: Way of Life vampire improvements
+* Scarletic: localisation, portrait graphics: Nosferatu
+* Dragonovith: graphics: werewolf gift icons 
+* TranscieverFreq: graphics, loading screens, coats of arms
+* Hastur Nyoghtha: graphics, loading screens, coats of arms
+* emeryville: event graphics
+* Xonar Arkyr/Jakalor: characters, particularly Iberia,1230 War of Princes bookmark 
+* Demantiae: characters, titles; particularly Egypt, 1230 War of Princes bookmark
+* karde: characters, titles, 1230 War of Princes bookmark
+* Australopitecus: bug fixing
+* NightAvail: code patches for 2.2.1
+* EvilCatInTheHat: localisation
+* Oddness: scripting abominations
