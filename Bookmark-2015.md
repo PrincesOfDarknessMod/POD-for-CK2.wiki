@@ -30,10 +30,11 @@ A world map that includes Europe and North America and Central America.
 
 **Off-Map Powers**
 
-* Asia: Kuei-jin
+* Asia: Kuei-jin: Quincunx and Gaki
+* India: Raktasadhus 
 * South America: Drowned Legacies
-* Africa: Laibon
-* Australia
+* Sub-Saharan Africa: Laibon
+* Australia: tug of war between Kuei-Jin, Camarilla, Sabbat and Anarchs
 * Malfeas
 * Stygia 
 
