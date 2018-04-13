@@ -7,7 +7,7 @@ A world map that includes Europe and North America and Central America.
 
 ![PoD 2015 map](https://i.imgur.com/sKNQ8Lw.jpg)
 
-Notes:
+**Notes:**
 
 * the Middle East: Ur Shulgi
 * Maghreb: True Black Hand
@@ -16,3 +16,9 @@ Notes:
 * Germany: Gustav is destroyed.
 * Hispania: Moncada is destroyed.
 * Los Angeles: Sebastian LaCroix is destroyed.  
+
+**New Art:**
+
+* New City Icons: Modern Skypscrapers
+* New Unit Avatars: Modern Clothing
+* New Character Portraits: Modern Clothing
