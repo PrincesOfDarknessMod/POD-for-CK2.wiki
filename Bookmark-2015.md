@@ -43,3 +43,4 @@ A world map that includes Europe and North America and Central America.
 * New City Icons: Modern Skypscrapers
 * New Unit Avatars: Modern Clothing
 * New Character Portraits: Modern Clothing
+* New Inventory Items: Modern Weapons
