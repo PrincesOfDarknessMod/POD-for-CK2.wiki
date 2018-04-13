@@ -9,13 +9,17 @@ A world map that includes Europe and North America and Central America.
 
 **Notes:**
 
+* Los Angeles: Sebastian LaCroix is destroyed.
+* East Coast U.S.: Vittel's independent Kingdom
+* Great Britain : Bowesley almost gone, Montgomery Coven making his move. 
+* Hispania: Moncada is destroyed. Up for grab, Sabbat on disarray, True Black Hand sieging Portugal.
+* France : Villon with a strong position, but Marseille sacked and some new rivals. 
+* Germany: Gustav is destroyed.
+* Italia : Camilla awakens (again) and is opposed by Milan (again) with Giangaleazzo this time. 
+* Greece: the new Michael's Nightmare 
 * the Middle East: Ur Shulgi
 * Maghreb: True Black Hand
-* Greece: the new Michael's Nightmare 
-* East Coast U.S.: Vittel's independent Kingdom
-* Germany: Gustav is destroyed.
-* Hispania: Moncada is destroyed.
-* Los Angeles: Sebastian LaCroix is destroyed.
+* Arabia : Jerusalem has fallen, Ashirra holding barely in Saudi Arabia.
 
 **Game Changes**
 
