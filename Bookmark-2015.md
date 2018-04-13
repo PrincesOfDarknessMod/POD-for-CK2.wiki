@@ -17,6 +17,15 @@ A world map that includes Europe and North America and Central America.
 * Hispania: Moncada is destroyed.
 * Los Angeles: Sebastian LaCroix is destroyed.  
 
+** Off Map Powers **
+
+* Asia: Kue-Jinn
+* South America: Drowned Legacies
+* Africa: Laibon
+* Australia
+* Malfeas
+* Stygia 
+
 **New Art:**
 
 * New City Icons: Modern Skypscrapers
