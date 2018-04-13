@@ -14,3 +14,5 @@ Notes:
 * Germany: Gustav is destroyed.
 * Hispania: Moncada is destroyed.
 * Los Angeles: Sebastian LaCroix is destroyed.  
+
+![PoD 2015 map](https://i.imgur.com/sKNQ8Lw.jpg)
