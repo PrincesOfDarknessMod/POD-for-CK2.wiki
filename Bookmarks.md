@@ -8,6 +8,7 @@
 * [1466 CE Sorcerers Crusade](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1466), Shattered World (MTAs/CWOD)
 * [1505 CE After Thorns](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1505) Treaty of Tyre, Camarilla and the Sabbat (VTM/CWOD)
 * [1506 CE Blood Sects](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1505), Shattered World, Camarilla vs. Sabbat (VTM/CWOD)
+* [2015 CE Jyhad Diaries](https://github.com/peregrine-collegia/POD/wiki/Bookmark-2015), Modern World, post-Beckett's Jyhad Diaries, Vampire: the Masquerade 5th edition. (V:TM V)
 
 **Chronicles of Darkness**
 * [1142 CE Nacht Reich](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1142) (VTR/WTF/WOD) The Age of Vampiric Empires and Werewolf Legends.
