@@ -1,0 +1,16 @@
+# Jyhad Diaries
+## January 1st, 2015
+
+Primary source reference is [Beckett's Jyhad Diary](http://whitewolf.wikia.com/wiki/Beckett%27s_Jyhad_Diary).   Canon then follows latest source material for Vampire: the Masquerade 5th edition, then earlier Vampire: the Masquerade books.
+
+A world map that includes Europe and North America and Central America.
+
+Notes:
+
+* the Middle East: Ur Shulgi
+* Maghreb: True Black Hand
+* Greece: the new Michael's Nightmare 
+* East Coast U.S.: Vittel's independent Kingdom
+* Germany: Gustav is destroyed.
+* Hispania: Moncada is destroyed.
+* Los Angeles: Sebastian LaCroix is destroyed.  
