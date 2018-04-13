@@ -1,7 +1,7 @@
 # Jyhad Diaries
 ## January 1st, 2015
 
-Primary source reference is [Beckett's Jyhad Diary](http://whitewolf.wikia.com/wiki/Beckett%27s_Jyhad_Diary).   Canon then follows latest source material for Vampire: the Masquerade 5th edition, then earlier Vampire: the Masquerade books.
+Primary source reference is [Beckett's Jyhad Diary](http://whitewolf.wikia.com/wiki/Beckett%27s_Jyhad_Diary).   Canon then follows latest source material for Vampire: the Masquerade 5th edition, then earlier Vampire: the Masquerade books.  This bookmark is assumed to have happened after the events in Beckett's Jyhad Diary.
 
 A world map that includes Europe and North America and Central America.
 
@@ -15,7 +15,7 @@ A world map that includes Europe and North America and Central America.
 * East Coast U.S.: Vittel's independent Kingdom
 * Germany: Gustav is destroyed.
 * Hispania: Moncada is destroyed.
-* Los Angeles: Sebastian LaCroix is destroyed.  
+* Los Angeles: Sebastian LaCroix is destroyed.
 
 **Game Changes**
 
