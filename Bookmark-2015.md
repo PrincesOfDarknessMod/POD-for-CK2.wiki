@@ -5,6 +5,8 @@ Primary source reference is [Beckett's Jyhad Diary](http://whitewolf.wikia.com/w
 
 A world map that includes Europe and North America and Central America.
 
+![PoD 2015 map](https://i.imgur.com/sKNQ8Lw.jpg)
+
 Notes:
 
 * the Middle East: Ur Shulgi
@@ -14,5 +16,3 @@ Notes:
 * Germany: Gustav is destroyed.
 * Hispania: Moncada is destroyed.
 * Los Angeles: Sebastian LaCroix is destroyed.  
-
-![PoD 2015 map](https://i.imgur.com/sKNQ8Lw.jpg)
