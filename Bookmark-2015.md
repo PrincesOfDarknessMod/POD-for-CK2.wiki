@@ -26,6 +26,7 @@ A world map that includes Europe and North America and Central America.
 * Reduced number of counties and baronies to speed up game
 * Quarter demense game rule by default and recommended 
 * Modern cultures
+* Cities emphasized, castles deemphasized.
 
 **Off-Map Powers**
 
