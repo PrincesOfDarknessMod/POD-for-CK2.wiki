@@ -17,6 +17,11 @@ A world map that includes Europe and North America and Central America.
 * Hispania: Moncada is destroyed.
 * Los Angeles: Sebastian LaCroix is destroyed.  
 
+**Game Changes**
+
+* Reduced number of counties and baronies to speed up game
+* Quarter demense game rule by default and recommened
+
 **Off-Map Powers**
 
 * Asia: Kue-Jinn
