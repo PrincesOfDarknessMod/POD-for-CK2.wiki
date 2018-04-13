@@ -9,7 +9,7 @@ A world map that includes Europe and North America and Central America.
 
 **Notes:**
 
-* Los Angeles: Sebastian LaCroix is destroyed.
+* Los Angeles: Sebastian LaCroix is destroyed. Voerman is Baron of Santa Monica.
 * East Coast U.S.: Vittel's independent Kingdom
 * Great Britain : Bowesley almost gone, Montgomery Coven making his move. 
 * Hispania: Moncada is destroyed. Up for grab, Sabbat on disarray, True Black Hand sieging Portugal.
