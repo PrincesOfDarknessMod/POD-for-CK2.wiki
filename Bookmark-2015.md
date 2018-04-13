@@ -30,7 +30,7 @@ A world map that includes Europe and North America and Central America.
 
 **Off-Map Powers**
 
-* Asia: Kue-Jinn
+* Asia: Kuei-jin
 * South America: Drowned Legacies
 * Africa: Laibon
 * Australia
