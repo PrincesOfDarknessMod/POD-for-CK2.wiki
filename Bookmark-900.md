@@ -12,6 +12,7 @@ Dominic is Brujah Warlord of Hungary and is waging war against the Ventrue of th
 
 Sha'hiri is still the Eldest of Banu Haqim. Nakhthorheb still leads the Followers of Set.  Tanit is still the Baali shadow ruler of Tyre. 
 
+Odin the All-High and the Einherjar rule over a still pagan Scanadinavia; warring with the Get of Fenris yet raiding all over Europe.  [Christianity has only started to encroach.](https://decolonialatlas.files.wordpress.com/2018/03/the-christianization-of-europe.png).  West Germany is recently converted to Christianity (and Ventrue domination), East Germany is still Pagan (and Einherjar). 
 
 Sea of Shadows does not control Constantinople or Greece; Montano rules from Sicily
 Silvester de Ruiz is the Lasombra Lord of Iberia.
