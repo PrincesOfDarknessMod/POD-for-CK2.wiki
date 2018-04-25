@@ -1,12 +1,12 @@
 **Map**
 
-* Final Nights map
-* Final Nights buildings
+* Final Nights/Jyhad Diaries map
+* Final Nights/Jyhad Diaries buildings
 
 **Character History**
 
 * More Canon Classical World of Darkness Characters
-* Final Nights Character History
+* Final Nights/Jyhad Diaries Character History
 * Update 1142 VTR characters.
 * Interesting characters
 
@@ -18,8 +18,8 @@
 
 **Province History**
 
-* Final Nights City Population Growth
-* Final Nights Flavor Buildings
+* Final Nights/Jyhad Diaries City Population Growth
+* Final Nights/Jyhad Diaries Flavor Buildings
 * Add Ceoris Chantry building
 * Add Tremere Chantry building
 
@@ -114,7 +114,7 @@
 
 * Animate Werewolf Crinos unit model
 * Animate Gargoyle unit model
-* Final Nights unit models 
+* Final Nights/Jyhad Diaries unit models 
 * Tzimisce Vicissitude form portraits: Chiropteran, Dracul forms 
 * Serpentis 4: Typhonic Avatar portrait
 * Obtenebration 4: Black Metamorphosis portrait
