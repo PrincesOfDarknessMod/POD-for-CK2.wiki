@@ -1,4 +1,4 @@
-# Jyhad Diaries
+# Jyhad Diaries, The Final Nights
 ## January 1st, 2015
 
 Primary source reference is [Beckett's Jyhad Diary](http://whitewolf.wikia.com/wiki/Beckett%27s_Jyhad_Diary).   Canon then follows latest source material for Vampire: the Masquerade 5th edition, then earlier Vampire: the Masquerade books.  This bookmark is assumed to have happened after the events in Beckett's Jyhad Diary.
