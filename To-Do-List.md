@@ -1,46 +1,31 @@
+**Map**
+
+* Final Nights map
+* Final Nights buildings
+
 **Character History**
+
 * More Canon Classical World of Darkness Characters
+* Final Nights Character History
 * Update 1142 VTR characters.
 * Interesting characters
 
 **Title History**
 
-* Title history for DAV bookmark: Ashirra, Diet of Olives, Council of Ashes
+* Title history for DAV bookmark: Council of Ashes
+* Final Nights Title History
 * Title history for Requiem bookmark
 
 **Province History**
 
+* Final Nights City Population Growth
+* Final Nights Flavor Buildings
 * Add Ceoris Chantry building
 * Add Tremere Chantry building
 
-**City Buildings**
-
-* Add buildings for splat specific troops bonuses based on the landed title holder. 
-* Civic Ward (Bribed Bureaucrat, Influenced Politician, Ghouled Mayor, Controlled City Hall, Conditioned Civilian Administration )
-* University (Bribed Student, Influenced Professor, Ghouled Dean, Controlled University, Conditioned Student Body )
-* Hospital (Bribed Orderly, Influenced Nurse, Ghouled Doctor, Controlled Hospital, Conditioned Hospital Staff )
-* Orphanage (Bribed Orphan, Influenced Bully, Ghouled Matron, Controlled Orphanage, Conditioned Orphans )
-* Prison (Requires Controlled Night Watch, Bribed Prisoner, Influenced Guard, Ghouled Warden, Conditioned Prison Gang )
-* Guild Ward (Bribed Apprentice, Influenced Journeyman, Ghouled Guild Master, Controlled Guilds )
-* Papillion Ward (The Rack. Requires Controlled Tavern + Brothel)
-* Slums (Bribed Beggar, Influenced Landlord, Ghouled Slumlord, Controlled Slum )
-* Abattoir Ward (Slaughter house. Requires Animalism. Bribed Drover, Influenced Meat Cutter, Ghouled Butcher, Conditioned Butcher's Guild )
-* Asylum (Requires Malkavian. Bribed Inmate, Influenced Orderly, Ghouled Superintendent, Controlled Asylum, Conditioned Inmates )
-
-**Temple Buildings**
-
-* Necropolis / Cemetery (Requires Mortis or Necromancy. Bribed Gravedigger, Influenced Undertaker, Ghouled Sexton, Controlled Necropolis, Zombies 
-* Leper Colony (Requires Nosferatu: Bribed Leper )
-
-**Castle Buildings**
-
-* Farms (Requires Plains. Bribed Serf, Influenced Kulak, Ghouled Publican, Conditioned Farmers )
-* Forests (Requires Forests. Bribed Woodsman, Influenced Lumberjack, Ghouled Sawboss, Conditioned Lumberjacks )
-* Mines (Requires Mountains. Bribed Miner, Influenced Mine Foreman, Ghouled Mine Boss, Conditioned Miners )
-* Caravan (Requires Dessert. Bribed Caravaner, Influenced Caravan Guard, Ghouled Merchant, Conditioned Cravan )
-
 **Coding**
 
+* Mid-Game Clan Objectives.  To do: Tzimisce, Malkavian, Nosferatu, Ravnos, Gangrel (Einherjar, Anda), Cappadocian, Giovanni, Assamite.  Done: Toreador Dream, Brujah Carthage, Ventrue Eternal Rome, Cainite Heresy, Ashirra, Followers of Set
 * Setup a default World of Darkness shattered world for any year (not just the bookmarks)
 * Increase and specialize society powers
 * Changes improvement values for VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)
@@ -50,6 +35,7 @@
 * Bloodlines (Dynasties/Societies):  Danava, Daitya, Nagaraja,  Wu Zao, Al-Amin, Salubri Warriors, Salubri Healers, Ravnos Jati, Impundulu, Bonsam, Ramanga
 * Wan Kuei (Kuei-Jin) as a clan. 
 * Hunter endowments
+* Final Nights Equipment
 
 **Religion**
 * Raktasadhus (sect of Hindu Vampires:  Daitya, Danava, Nagaraja, Ravnos and Salubri) replacing Mayaparisatya
@@ -63,6 +49,10 @@
 
 **Vampire Events**
 
+* Anarch Revolt
+* Vaulderie
+* Inquisition Events
+* Founding of Camarilla and Sabbat
 * Renfield style tutorial for new players. 
 * AI Vampire Frenzy Event
 * Player Character Vampire Frenzy Event
@@ -124,27 +114,24 @@
 
 * Animate Werewolf Crinos unit model
 * Animate Gargoyle unit model
-* Spooky holding icons for non-European holdings. 
+* Final Nights unit models 
 * Tzimisce Vicissitude form portraits: Chiropteran, Dracul forms 
 * Serpentis 4: Typhonic Avatar portrait
 * Obtenebration 4: Black Metamorphosis portrait
 * Serpentis 4: The Form of the Cobra portrait
 * Fix Changeling/Fae portraits for all cultures
 * Werewolf Coat of Arms: Bone Gnawers, Black Furies, Children of Gaia
-* Vampire Coat of Arms.  To do: Assamite, Follower of Set, Cappadocian, Ravnos, Giovanni, Inconnu, Salubri, Promethean
+* Vampire Coat of Arms.  To do: Follower of Set, Cappadocian, Ravnos, Giovanni, Inconnu, Promethean
 * Uncanon Coat of Arms for Canon characters
 * Hunter Endowment traits
-* Adapt counselors and cultural models to vampire clan retinues
 * Shadow unit model
 * Vozhd unit model
 * Animated Skeleton model
 * Szlachta model
 * Formori model
-* Non-European World of Darkness Holding Images
 
 **Plots & Objectives**
 
-* Bloodbind Plot
 * Find Torpored Antediluvian/Methuselah/Ancient/Elder Plot 
 * Objective: Golconda
 * Objective: Become Human
