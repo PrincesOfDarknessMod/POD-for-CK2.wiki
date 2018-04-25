@@ -25,7 +25,7 @@
 
 **Coding**
 
-* Mid-Game Clan Objectives.  To do: Tzimisce, Malkavian, Nosferatu, Ravnos, Gangrel (Einherjar, Anda, Noiad), Cappadocian, Giovanni, Assamites, Baali, Salubri, Caitiff and Lilim.  Done: Toreador Dream, Brujah/Promethean Carthage, Ventrue Eternal Rome, Tremere Prime Councillor, Cainite Heresy, Ashirra, Followers of Set
+* Mid-Game Clan Objectives.  To do: Tzimisce, Lasombra, Malkavian, Nosferatu, Ravnos, Gangrel (Einherjar, Anda, Noiad), Cappadocian, Giovanni, Assamites, Baali, Salubri, Caitiff and Lilim.  Done: Toreador Dream, Brujah/Promethean Carthage, Ventrue Eternal Rome, Tremere Prime Councillor, Cainite Heresy, Ashirra, Followers of Set
 * Setup a default World of Darkness shattered world for any year (not just the bookmarks)
 * Increase and specialize society powers
 * Changes improvement values for VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)
