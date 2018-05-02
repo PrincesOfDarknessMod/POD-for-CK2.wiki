@@ -16,14 +16,14 @@ One technical limitation to how these great people are spawned into the game is 
 * [Baba Ishak](https://en.wikipedia.org/wiki/Baba_Ishak)
 * [Cesare Borgia](https://en.wikipedia.org/wiki/Cesare_Borgia)
 * [Christine de Pizan](https://en.wikipedia.org/wiki/Christine_de_Pizan)
-* cola di rienzo
-* dante alighieri
-* edward longshanks
-* elizabeth bathory
-* elizabeth of hungary
-* ernst von mansfeld
-* eustace folville
-* fibonacci
+* [Cola di Rienzo](https://en.wikipedia.org/wiki/Cola_di_Rienzo)
+* [Dante Alighieri](https://en.wikipedia.org/wiki/Dante_Alighieri)
+* [Edward Longshanks](https://en.wikipedia.org/wiki/Edward_I_of_England)
+* [Erzsébet Báthory](https://en.wikipedia.org/wiki/Elizabeth_B%C3%A1thory)![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Coa_Hungary_Family_B%C3%A1thory_Erzs%C3%A9bet_%281560-1614%29.svg/220px-Coa_Hungary_Family_B%C3%A1thory_Erzs%C3%A9bet_%281560-1614%29.svg.png)
+* [Elizabeth of Hungary](https://en.wikipedia.org/wiki/Elizabeth_of_Hungary)
+* [Ernst von Mansfeld](https://en.wikipedia.org/wiki/Ernst_von_Mansfeld)
+* [Eustace Folville](https://en.wikipedia.org/wiki/Eustace_Folville)
+* [Fibonacci](https://en.wikipedia.org/wiki/Fibonacci)
 * [Florian Geyer](https://en.wikipedia.org/wiki/Florian_Geyer) of the [Black Company](https://en.wikipedia.org/wiki/Black_Company)
 * galaezzo maria sforza
 * geoffrey chaucer
@@ -38,7 +38,7 @@ One technical limitation to how these great people are spawned into the game is 
 * [Jan Žižka](https://en.wikipedia.org/wiki/Jan_%C5%BDi%C5%BEka)
 * [Jeanne de Clisson](https://en.wikipedia.org/wiki/Jeanne_de_Clisson)
 * [Joan of Arc](https://en.wikipedia.org/wiki/Joan_of_Arc)
-* [John Cabot]
+* [John Cabot](https://en.wikipedia.org/wiki/John_Cabot)
 * john hawkwood
 * leonardo da vinci
 * lucrezia borgia
