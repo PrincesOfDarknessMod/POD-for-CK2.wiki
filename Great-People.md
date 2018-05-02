@@ -52,20 +52,20 @@ One technical limitation to how these great people are spawned into the game is 
 * [Nicolaas Zannekin](https://en.wikipedia.org/wiki/Nicolaas_Zannekin)
 * [Pons de Capduelh](https://en.wikipedia.org/wiki/Pons_de_Capduelh)
 * [Rodrigo Borgia](https://en.wikipedia.org/wiki/Pope_Alexander_VI)
-* roi xordo
-* skanderbeg
-* snorri sturluson
-* subutai
-* thibaud IV
-* thomas aquinas
+* [Roi Xordo](https://en.wikipedia.org/wiki/Irmandi%C3%B1o_revolts)
+* [Skanderbeg](https://en.wikipedia.org/wiki/Skanderbeg)
+* [Snorri Sturluson](https://en.wikipedia.org/wiki/Snorri_Sturluson)
+* [Subutai](https://en.wikipedia.org/wiki/Subutai)
+* [Thibaud IV](https://en.wikipedia.org/wiki/Theobald_I_of_Navarre)
+* [Thomas Aquinas](https://en.wikipedia.org/wiki/Thomas_Aquinas)
 * [Thomas Müntzer](https://en.wikipedia.org/wiki/Thomas_M%C3%BCntzer), the Eternal 
-* timur
-* tomas de torquemada
-* ulrich von liechtenstein
-* vasco da gama
-* vesse lepitamatu
-* wat tyler
-* william wallace
+* [Timur](https://en.wikipedia.org/wiki/Timur)
+* [Tomas de Torquemada](https://en.wikipedia.org/wiki/Tom%C3%A1s_de_Torquemada)
+* [Ulrich von Liechtenstein](https://en.wikipedia.org/wiki/Ulrich_von_Liechtenstein)
+* [Vasco da Gama](https://en.wikipedia.org/wiki/Vasco_da_Gama)
+* [Vesse Lepitamatu](http://althistory.wikia.com/wiki/Vesse_of_Oeselia_(St._George%27s_Night))
+* [Wat Tyler](https://en.wikipedia.org/wiki/Wat_Tyler)
+* [William Wallace](https://en.wikipedia.org/wiki/William_Wallace)
 
 ![Hermann von Salza](https://i.imgur.com/wzHD6mL.jpg)
 
