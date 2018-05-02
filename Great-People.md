@@ -1,0 +1,68 @@
+Crusader Kings 2 has a lot of historical characters, but most of them are landed title holders and not so appropriate for our adaptation of the World of Darkness.  While Princes of Darkness has more than 400 White Wolf canon characters and some of them are also fictionalized version of people in history, we have added "Great Person" event that spawns some of the great warriors, artists, theologians as well as some of the most infamous rebels and criminals as characters to the mod.  They spawn into the game at a historically appropriate time.  Most of these characters were unlanded in life.  When one spawns, if you are in there diplomatic range, you will have chance to interact with the character.  Will you turn them into a vampire? a ghoul? Will you devour them?  Will you ignore them?   If you decide to ignore them, there is a great chance that other vampires will not.   Some of these great people also become great vampires as well.
+
+Their appearance in the game also helps give players a sense of historical progression in the game, while historical geo-political events seem somewhat distant to the long unlives of the undead.
+
+One technical limitation to how these great people are spawned into the game is that we can not have wikipedia links directly accessible from the character record in game.  So, instead, we will provide a list of great people in the mod here with their wiki links.  Good hunting!
+
+* [Abd al-Latif al-Baghdadi](https://en.wikipedia.org/wiki/Abd_al-Latif_al-Baghdadi)
+* [Jalāl ad-Dīn Muhammad Rūmī ](https://en.wikipedia.org/wiki/Rumi)
+* [Black Agnes of Dunbar](https://en.wikipedia.org/wiki/Agnes,_Countess_of_Dunbar)
+* [Agnes Sorel](https://en.wikipedia.org/wiki/Agn%C3%A8s_Sorel)
+* [Alexander Nevsky](https://en.wikipedia.org/wiki/Alexander_Nevsky)
+* [Anthony of Padua](https://en.wikipedia.org/wiki/Anthony_of_Padua)
+* [Antonio Martinez de Cala](https://en.wikipedia.org/wiki/Antonio_de_Nebrija)
+* [Baba Ishak](https://en.wikipedia.org/wiki/Baba_Ishak)
+* [Cesare Borgia](https://en.wikipedia.org/wiki/Cesare_Borgia)
+* [Christine de Pizan](https://en.wikipedia.org/wiki/Christine_de_Pizan)
+* cola di rienzo
+* dante alighieri
+* edward longshanks
+* elizabeth bathory
+* elizabeth of hungary
+* ernst von mansfeld
+* eustace folville
+* fibonacci
+* galaezzo maria sforza
+* geoffrey chaucer
+* gilles de rais
+* girolamo savonarola
+* hermann von salza
+* ibn arabi
+* ibn khaldun
+* imperia cognati
+* jan hus
+* jan zizka
+* jeanne de clisson
+* joan of arc
+* john cabot
+* john hawkwood
+* leonardo da vinci
+* lucrezia borgia
+* marco polo
+* margaret I
+* matthias corvinus
+* michael scot
+* mindaugas
+* neboitsya babayaga
+* niccolo machiavelli
+* nicolaas zannekin
+* pons de capduelh
+* rodrigo borgia
+* roi xordo
+* selene
+* skanderbeg
+* snorri sturluson
+* subutai
+* thibaud IV
+* thomas aquinas
+* timur
+* tomas de torquemada
+* ulrich von liechtenstein
+* vasco da gama
+* vesse lepitamatu
+* wat tyler
+* william wallace
+
+
+In addition, sometimes randomly generated interesting mortal characters will also appear.  Why they are not historical characters, they may still be worth your attention as a player.  There may also be some easter egg characters to find!
+  
