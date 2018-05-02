@@ -19,16 +19,17 @@ One technical limitation to how these great people are spawned into the game is 
 * [Cola di Rienzo](https://en.wikipedia.org/wiki/Cola_di_Rienzo)
 * [Dante Alighieri](https://en.wikipedia.org/wiki/Dante_Alighieri)
 * [Edward Longshanks](https://en.wikipedia.org/wiki/Edward_I_of_England)
-* [Erzsébet Báthory](https://en.wikipedia.org/wiki/Elizabeth_B%C3%A1thory)![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Coa_Hungary_Family_B%C3%A1thory_Erzs%C3%A9bet_%281560-1614%29.svg/220px-Coa_Hungary_Family_B%C3%A1thory_Erzs%C3%A9bet_%281560-1614%29.svg.png)
+* [Erzsébet Báthory](https://en.wikipedia.org/wiki/Elizabeth_B%C3%A1thory)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Coa_Hungary_Family_B%C3%A1thory_Erzs%C3%A9bet_%281560-1614%29.svg/220px-Coa_Hungary_Family_B%C3%A1thory_Erzs%C3%A9bet_%281560-1614%29.svg.png)
 * [Elizabeth of Hungary](https://en.wikipedia.org/wiki/Elizabeth_of_Hungary)
 * [Ernst von Mansfeld](https://en.wikipedia.org/wiki/Ernst_von_Mansfeld)
 * [Eustace Folville](https://en.wikipedia.org/wiki/Eustace_Folville)
 * [Fibonacci](https://en.wikipedia.org/wiki/Fibonacci)
 * [Florian Geyer](https://en.wikipedia.org/wiki/Florian_Geyer) of the [Black Company](https://en.wikipedia.org/wiki/Black_Company)
-* galaezzo maria sforza
-* geoffrey chaucer
-* gilles de rais
-* girolamo savonarola
+* [Galaezzo Maria Sforza](https://en.wikipedia.org/wiki/Galeazzo_Maria_Sforza)
+* [Geoffrey Chaucer]https://en.wikipedia.org/wiki/Geoffrey_Chaucer()
+* [Gilles de Rais](https://en.wikipedia.org/wiki/Gilles_de_Rais)
+* [Girolamo Savonarola](https://en.wikipedia.org/wiki/Girolamo_Savonarola)
 * [Götz von Berlichingen](https://en.wikipedia.org/wiki/G%C3%B6tz_von_Berlichingen)
 * [Hermann von Salza](https://en.wikipedia.org/wiki/Hermann_von_Salza)
 * [Ibn Arabi](https://en.wikipedia.org/wiki/Ibn_Arabi)
