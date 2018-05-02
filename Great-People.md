@@ -41,17 +41,17 @@ One technical limitation to how these great people are spawned into the game is 
 * [Jeanne de Clisson](https://en.wikipedia.org/wiki/Jeanne_de_Clisson)
 * [Joan of Arc](https://en.wikipedia.org/wiki/Joan_of_Arc)
 * [John Cabot](https://en.wikipedia.org/wiki/John_Cabot)
-* john hawkwood
-* leonardo da vinci
-* lucrezia borgia
-* marco polo
-* margaret I
-* michael scot
-* mindaugas
-* niccolo machiavelli
-* nicolaas zannekin
-* pons de capduelh
-* rodrigo borgia
+* [John Hawkwood](https://en.wikipedia.org/wiki/John_Hawkwood)
+* [Leonardo da Vinci](https://en.wikipedia.org/wiki/Leonardo_da_Vinci)
+* [Lucrezia Borgia](https://en.wikipedia.org/wiki/Lucrezia_Borgia)
+* [Marco Polo](https://en.wikipedia.org/wiki/Marco_Polo)
+* [Margaret I](https://en.wikipedia.org/wiki/Margaret_I,_Countess_of_Burgundy)
+* [Michael Scot](https://en.wikipedia.org/wiki/Michael_Scot)
+* [Mindaugas](https://en.wikipedia.org/wiki/Mindaugas)
+* [Niccolo Machiavelli](https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli)
+* [Nicolaas Zannekin](https://en.wikipedia.org/wiki/Nicolaas_Zannekin)
+* [Pons de Capduelh](https://en.wikipedia.org/wiki/Pons_de_Capduelh)
+* [Rodrigo Borgia](https://en.wikipedia.org/wiki/Pope_Alexander_VI)
 * roi xordo
 * skanderbeg
 * snorri sturluson
