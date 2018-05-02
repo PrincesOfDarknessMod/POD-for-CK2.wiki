@@ -28,7 +28,7 @@ One technical limitation to how these great people are spawned into the game is 
 * [Fibonacci](https://en.wikipedia.org/wiki/Fibonacci)
 * [Florian Geyer](https://en.wikipedia.org/wiki/Florian_Geyer) of the [Black Company](https://en.wikipedia.org/wiki/Black_Company)
 * [Galaezzo Maria Sforza](https://en.wikipedia.org/wiki/Galeazzo_Maria_Sforza)
-* [Geoffrey Chaucer]https://en.wikipedia.org/wiki/Geoffrey_Chaucer()
+* [Geoffrey Chaucer](https://en.wikipedia.org/wiki/Geoffrey_Chaucer)
 * [Gilles de Rais](https://en.wikipedia.org/wiki/Gilles_de_Rais)
 * [Girolamo Savonarola](https://en.wikipedia.org/wiki/Girolamo_Savonarola)
 * [Götz von Berlichingen](https://en.wikipedia.org/wiki/G%C3%B6tz_von_Berlichingen)
