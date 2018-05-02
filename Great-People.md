@@ -24,39 +24,39 @@ One technical limitation to how these great people are spawned into the game is 
 * ernst von mansfeld
 * eustace folville
 * fibonacci
+* [Florian Geyer](https://en.wikipedia.org/wiki/Florian_Geyer) of the [Black Company](https://en.wikipedia.org/wiki/Black_Company)
 * galaezzo maria sforza
 * geoffrey chaucer
 * gilles de rais
 * girolamo savonarola
-* hermann von salza
-* ibn arabi
-* ibn khaldun
-* imperia cognati
-* jan hus
-* jan zizka
-* jeanne de clisson
-* joan of arc
-* john cabot
+* [Götz von Berlichingen](https://en.wikipedia.org/wiki/G%C3%B6tz_von_Berlichingen)
+* [Hermann von Salza](https://en.wikipedia.org/wiki/Hermann_von_Salza)
+* [Ibn Arabi](https://en.wikipedia.org/wiki/Ibn_Arabi)
+* [Ibn Khaldun](https://en.wikipedia.org/wiki/Ibn_Khaldun)
+* [Imperia Cognati](https://en.wikipedia.org/wiki/Imperia_Cognati)
+* [Jan Hus](https://en.wikipedia.org/wiki/Jan_Hus)
+* [Jan Žižka](https://en.wikipedia.org/wiki/Jan_%C5%BDi%C5%BEka)
+* [Jeanne de Clisson](https://en.wikipedia.org/wiki/Jeanne_de_Clisson)
+* [Joan of Arc](https://en.wikipedia.org/wiki/Joan_of_Arc)
+* [John Cabot]
 * john hawkwood
 * leonardo da vinci
 * lucrezia borgia
 * marco polo
 * margaret I
-* matthias corvinus
 * michael scot
 * mindaugas
-* neboitsya babayaga
 * niccolo machiavelli
 * nicolaas zannekin
 * pons de capduelh
 * rodrigo borgia
 * roi xordo
-* selene
 * skanderbeg
 * snorri sturluson
 * subutai
 * thibaud IV
 * thomas aquinas
+* [Thomas Müntzer](https://en.wikipedia.org/wiki/Thomas_M%C3%BCntzer), the Eternal 
 * timur
 * tomas de torquemada
 * ulrich von liechtenstein
