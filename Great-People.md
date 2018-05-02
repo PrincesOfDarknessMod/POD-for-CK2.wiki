@@ -65,6 +65,7 @@ One technical limitation to how these great people are spawned into the game is 
 * wat tyler
 * william wallace
 
+![Hermann von Salza](https://i.imgur.com/wzHD6mL.jpg)
 
 In addition, sometimes randomly generated interesting mortal characters will also appear.  Why they are not historical characters, they may still be worth your attention as a player.  There may also be some easter egg characters to find!
   
