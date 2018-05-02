@@ -20,6 +20,7 @@ One technical limitation to how these great people are spawned into the game is 
 * [Dante Alighieri](https://en.wikipedia.org/wiki/Dante_Alighieri)
 * [Edward Longshanks](https://en.wikipedia.org/wiki/Edward_I_of_England)
 * [Erzsébet Báthory](https://en.wikipedia.org/wiki/Elizabeth_B%C3%A1thory)
+
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Coa_Hungary_Family_B%C3%A1thory_Erzs%C3%A9bet_%281560-1614%29.svg/220px-Coa_Hungary_Family_B%C3%A1thory_Erzs%C3%A9bet_%281560-1614%29.svg.png)
 * [Elizabeth of Hungary](https://en.wikipedia.org/wiki/Elizabeth_of_Hungary)
 * [Ernst von Mansfeld](https://en.wikipedia.org/wiki/Ernst_von_Mansfeld)
