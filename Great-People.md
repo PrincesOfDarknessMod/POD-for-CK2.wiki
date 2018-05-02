@@ -31,7 +31,7 @@ One technical limitation to how these great people are spawned into the game is 
 * [Geoffrey Chaucer](https://en.wikipedia.org/wiki/Geoffrey_Chaucer)
 * [Gilles de Rais](https://en.wikipedia.org/wiki/Gilles_de_Rais)
 * [Girolamo Savonarola](https://en.wikipedia.org/wiki/Girolamo_Savonarola)
-* [Götz von Berlichingen](https://en.wikipedia.org/wiki/G%C3%B6tz_von_Berlichingen)
+* [Götz von Berlichingen](https://en.wikipedia.org/wiki/G%C3%B6tz_von_Berlichingen), the Iron Hand
 * [Hermann von Salza](https://en.wikipedia.org/wiki/Hermann_von_Salza)
 * [Ibn Arabi](https://en.wikipedia.org/wiki/Ibn_Arabi)
 * [Ibn Khaldun](https://en.wikipedia.org/wiki/Ibn_Khaldun)
