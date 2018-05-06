@@ -164,7 +164,7 @@ Check out [V20 Dark Ages Vampire](http://www.drivethrurpg.com/product/144495/Vam
 **Who is making this mod?**
 
 * flintsparc, **Founder**: code, graphics, design
-* AJ_987, **Lead Developer**: code, events, decisions, tremere rituals, gargoyles, solving the small army flickering bug
+* AJ_987, **Lead Developer**: code, events, decisions, Gehenna, Anarch Revolt, Camarilla and Sabbat formation, Great People, Vampire plots, expanded discipline decisions, Tremere rituals, gargoyles, solving the small army flickering bug
 * karde, **Lead Character Developer**: characters, titles, clan/sect objectives, 1230 War of Princes bookmark
 * emeryville, **Lead Artist**: event graphics, holding graphics
 * Hastur Nyoghtha, **Artist**: graphics, loading screens, **Coat of Arms Leader**
