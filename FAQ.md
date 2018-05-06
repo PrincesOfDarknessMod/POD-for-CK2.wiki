@@ -170,7 +170,7 @@ Check out [V20 Dark Ages Vampire](http://www.drivethrurpg.com/product/144495/Vam
 * Hastur Nyoghtha, **Artist**: graphics, loading screens, **Coat of Arms Leader**
 * ngpgn, **Script Developer**: code cleanup and optimization, 1230 War of Princes (DAV/VTM/OWOD) bookmark, character screen, testing
 * Foguat, **Character Developer**: characters, particularly Constantinople, Lasombra, 1230 War of Princes bookmark, scripting: Way of Life vampire improvements
-* Xonar Arkyr/Jakalor, **Character Developer*: characters, particularly Iberia,1230 War of Princes bookmark 
+* Xonar Arkyr/Jakalor, **Character Developer**: characters, particularly Iberia,1230 War of Princes bookmark 
 * Demantiae, **Character Developer**: characters, titles; particularly Egypt, 1230 War of Princes bookmark
 * Scarletic, **Artist**: localisation, portrait graphics: Nosferatu
 * Dragonovith, **Artist**: graphics: werewolf gift icons 
