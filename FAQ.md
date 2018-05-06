@@ -31,11 +31,15 @@ It depends on the discipline.  Some are available as personal decisions.  Others
 
 **How do I bloodbind another vampire?**
 
-You may only bloodbind prisoners. The decision to bloodbind a vampire  is found under the intrigue screen and called "Bloodbind Vampire".  This will increase the bound vampire's opinion of you by 100 points as an opinion modifier for a thousand years.  This is not regarded as a tyrannical act.  A vampire may only be bound to one domitor.   Bloodbind is also called a "Blood Oath".   Bloodbound characters receive a hidden "bloodbound" trait.  A vampire can only be bloodbound to one domitor.  Be sure that you are blood binding the right vampire.  Every vampire prisoner has a different "Bloodbind Vampire" decision. Bloodbinding a vampire increases your blood thirst.
+You may bloodbind prisoners. The decision to bloodbind a vampire  is found under the intrigue screen and called "Bloodbind Vampire".  This will increase the bound vampire's opinion of you by 100 points as an opinion modifier for a thousand years.  This is not regarded as a tyrannical act.  A vampire may only be bound to one domitor.   Bloodbind is also called a "Blood Oath".   Bloodbound characters receive a hidden "bloodbound" trait.  A vampire can only be bloodbound to one domitor.  Be sure that you are blood binding the right vampire.  Every vampire prisoner has a different "Bloodbind Vampire" decision. Bloodbinding a vampire increases your blood thirst.
+
+You may also attempt to bloodbind another vampire via intrigue plot as a targeted decision.
 
 **How do I diablerize another vampire?**
 
-You may only diablerize vampire prisoners.  The decision to diablerize a vampire (or drain a mortal) is found under the intrigue screen and called "Diablerize Vampire".  This is always tyrannical act which will increase negative opinion of your vassals.  You will also gain the "diabolist" trait which will also generate a negative opinion.  So why diablerize?  It is a fast way to increase blood potency (rather than waiting on average 50 years to increase one rank  of potency) and in Classical World of Darkness, it may also allow you to decrease your generation.  Be sure that you are diablerizing the right vampire.  Every vampire prisoner has a different "Diablerize Vampire" decision.  Diablerizing will also decrease your blood thirst.
+You may diablerize vampire prisoners.  The decision to diablerize a vampire (or drain a mortal) is found under the intrigue screen and called "Diablerize Vampire".  This is always tyrannical act which will increase negative opinion of your vassals.  You will also gain the "diabolist" trait which will also generate a negative opinion.  So why diablerize?  It is a fast way to increase blood potency (rather than waiting on average 50 years to increase one rank  of potency) and in Classical World of Darkness, it may also allow you to decrease your generation.  Be sure that you are diablerizing the right vampire.  Every vampire prisoner has a different "Diablerize Vampire" decision.  Diablerizing will also decrease your blood thirst.
+
+You may also attempt to diablerize another vampire via intrigue plot as a targeted decision.
 
 **How do I increase werewolf gifts?**
 
@@ -85,7 +89,11 @@ Sometimes, mod developers may make use of character histories from various Live 
 
 **Are there any other Wikis?**
 
-Yes!  Try these:
+First, have you explored this wiki completely yet?
+
+Check out: all the [bookmarks](https://github.com/peregrine-collegia/POD/wiki/Bookmarks) and the [great people](https://github.com/peregrine-collegia/POD/wiki/Great-People).  We also have a [list of things were are working on](https://github.com/peregrine-collegia/POD/wiki/To-Do-List).
+
+Yes, there are other wikis you might find helpful!  Try these:
 * [The Unofficial White Wolf Wiki](http://whitewolf.wikia.com/wiki/Main_Page)
 * [WOD Canon Index](http://wodindex.wikispaces.com/) (new World of Darkness)
 * [The Edge of Darkness Wiki](http://nwod.org/wiki/index.php/Main_Page) (new World of Darkness)
@@ -155,19 +163,19 @@ Check out [V20 Dark Ages Vampire](http://www.drivethrurpg.com/product/144495/Vam
 
 **Who is making this mod?**
 
-* flintsparc: code, graphics, design
-* AJ_987: code, events, decisions, tremere rituals, gargoyles, solving the small army flickering bug
-* ngpgn: code cleanup and optimization, 1230 War of Princes (DAV/VTM/OWOD) bookmark, character screen, testing
-* Foguat: characters, particularly Constantinople, Lasombra, 1230 War of Princes bookmark, scripting: Way of Life vampire improvements
-* Scarletic: localisation, portrait graphics: Nosferatu
-* Dragonovith: graphics: werewolf gift icons 
-* TranscieverFreq: graphics, loading screens, coats of arms
-* Hastur Nyoghtha: graphics, loading screens, coats of arms
-* emeryville: event graphics
-* Xonar Arkyr/Jakalor: characters, particularly Iberia,1230 War of Princes bookmark 
-* Demantiae: characters, titles; particularly Egypt, 1230 War of Princes bookmark
-* karde: characters, titles, 1230 War of Princes bookmark
-* Australopitecus: bug fixing
-* NightAvail: code patches for 2.2.1
-* EvilCatInTheHat: localisation
-* Oddness: scripting abominations
+* flintsparc, **Founder**: code, graphics, design
+* AJ_987, **Lead Developer**: code, events, decisions, tremere rituals, gargoyles, solving the small army flickering bug
+* karde, **Lead Character Developer**: characters, titles, clan/sect objectives, 1230 War of Princes bookmark
+* emeryville, **Lead Artist**: event graphics, holding graphics
+* Hastur Nyoghtha, **Artist**: graphics, loading screens, **Coat of Arms Leader**
+* ngpgn, **Script Developer**: code cleanup and optimization, 1230 War of Princes (DAV/VTM/OWOD) bookmark, character screen, testing
+* Foguat, **Character Developer**: characters, particularly Constantinople, Lasombra, 1230 War of Princes bookmark, scripting: Way of Life vampire improvements
+* Xonar Arkyr/Jakalor, **Character Developer*: characters, particularly Iberia,1230 War of Princes bookmark 
+* Demantiae, **Character Developer**: characters, titles; particularly Egypt, 1230 War of Princes bookmark
+* Scarletic, **Artist**: localisation, portrait graphics: Nosferatu
+* Dragonovith, **Artist**: graphics: werewolf gift icons 
+* TranscieverFreq, **Artist**: graphics, loading screens, coats of arms
+* Australopitecus, **Script Developer**: bug fixing
+* NightAvail, **Script Developer**: code patches for 2.2.1
+* EvilCatInTheHat, **Script Developer**: localisation
+* Oddness, **Script Developer**: scripting abominations
