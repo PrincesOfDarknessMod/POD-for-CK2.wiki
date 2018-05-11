@@ -58,6 +58,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * [1354 CE Compact of the Guilds](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1096) (WTO/CWOD)
 * [1598 CE Breaking of the Guilds](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1598) Guilds rebel against Charon (WTO/CWOD)
 * [1666 CE Paths of Enlightenment](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1666) (VTM/CWOD)
+* [1946 CE Second Anarch Revolt](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1946) (VTM/CWOD)
 
 **Ars Magica / Mage: the Ascencion**
 * [410 CE Dark Age of Magica](https://github.com/peregrine-collegia/POD/wiki/Bookmark-410) (MTA/CWOD)
