@@ -7,13 +7,17 @@ Their appearance in the game also helps give players a sense of historical progr
 One technical limitation to how these great people are spawned into the game is that we can not have wikipedia links directly accessible from the character record in game.  So, instead, we will provide a list of great people in the mod here with their wiki links.  Good hunting!
 
 * [Abd al-Latif al-Baghdadi](https://en.wikipedia.org/wiki/Abd_al-Latif_al-Baghdadi)
+* [Alice Kyteler](https://en.wikipedia.org/wiki/Alice_Kyteler)
 * [Jalāl ad-Dīn Muhammad Rūmī ](https://en.wikipedia.org/wiki/Rumi)
 * [Black Agnes of Dunbar](https://en.wikipedia.org/wiki/Agnes,_Countess_of_Dunbar)
+* [Birgitta Birgersdotter](https://en.wikipedia.org/wiki/Bridget_of_Sweden)
 * [Agnes Sorel](https://en.wikipedia.org/wiki/Agn%C3%A8s_Sorel)
 * [Alexander Nevsky](https://en.wikipedia.org/wiki/Alexander_Nevsky)
 * [Anthony of Padua](https://en.wikipedia.org/wiki/Anthony_of_Padua)
 * [Antonio Martinez de Cala](https://en.wikipedia.org/wiki/Antonio_de_Nebrija)
 * [Baba Ishak](https://en.wikipedia.org/wiki/Baba_Ishak)
+* [Catherine of Siena](https://en.wikipedia.org/wiki/Catherine_of_Siena)
+* [Clare of Assisi](https://en.wikipedia.org/wiki/Clare_of_Assisi)
 * [Cesare Borgia](https://en.wikipedia.org/wiki/Cesare_Borgia)
 * [Christine de Pizan](https://en.wikipedia.org/wiki/Christine_de_Pizan)
 * [Cola di Rienzo](https://en.wikipedia.org/wiki/Cola_di_Rienzo)
