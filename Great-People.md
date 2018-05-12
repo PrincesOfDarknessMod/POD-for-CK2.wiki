@@ -45,7 +45,7 @@ One technical limitation to how these great people are spawned into the game is 
 * [Imperia Cognati](https://en.wikipedia.org/wiki/Imperia_Cognati)
 * [Jan Hus](https://en.wikipedia.org/wiki/Jan_Hus)
 * [Jan Žižka](https://en.wikipedia.org/wiki/Jan_%C5%BDi%C5%BEka)
-* [Jeanne Antoinette Poisson])(https://en.wikipedia.org/wiki/Madame_de_Pompadour)
+* [Jeanne Antoinette Poisson](https://en.wikipedia.org/wiki/Madame_de_Pompadour)
 * [Jeanne de Clisson](https://en.wikipedia.org/wiki/Jeanne_de_Clisson)
 * [Joan of Arc](https://en.wikipedia.org/wiki/Joan_of_Arc)
 * [John Cabot](https://en.wikipedia.org/wiki/John_Cabot)
