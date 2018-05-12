@@ -162,7 +162,7 @@ There is also a [playlist](https://www.youtube.com/watch?v=n5Io-6q2_kY&list=PLiN
 Check out [V20 Dark Ages Vampire](http://www.drivethrurpg.com/product/144495/Vampire-20th-Anniversary-Edition-The-Dark-Ages) and the [V20 Dark Ages Companion](http://www.drivethrurpg.com/product/211504/V20-Dark-Ages-Companion).
 
 **Who is making this mod?**
-{anchor: makers}
+
 
 * flintsparc, **Founder**: code, graphics, design
 * AJ_987, **Lead Developer**: code, events, decisions, Gehenna, Anarch Revolt, Camarilla and Sabbat formation, Great People, Vampire plots, expanded discipline decisions, Tremere rituals, gargoyles, solving the small army flickering bug
