@@ -1,4 +1,5 @@
 The Vampire disciplines in PoD listed with the current mechanics for them in game.
+
 [**Animalism**](http://whitewolf.wikia.com/wiki/Animalism_(VTM)) 
 - Stat Boosts per rank
 
