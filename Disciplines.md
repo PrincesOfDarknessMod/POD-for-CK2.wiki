@@ -1,4 +1,5 @@
 The Vampire disciplines in PoD listed with the current mechanics for them in game.
+All power that use a job or decision are also linked with your generation and age.  The older and lower generation you are the more effective and powerful they are.
 
 [**Animalism**](http://whitewolf.wikia.com/wiki/Animalism_(VTM)) 
 - Stat Boosts per rank
@@ -16,8 +17,8 @@ The Vampire disciplines in PoD listed with the current mechanics for them in gam
 
 [**Chimerstry**](http://whitewolf.wikia.com/wiki/Chimerstry)
 - Stat Boosts per Rank
-- Spymaster enables Sow Chaos job action (more powerful with ranks, generation and age)
-- Spymaster enables Plot: Give Insanity (more powerful with ranks, generation and age)
+- Spymaster enables Sow Chaos job action
+- Spymaster enables Plot: Give Insanity
 
 [**Daimonion**](http://whitewolf.wikia.com/wiki/Daimonion)
 - Stat Boosts per Rank
@@ -25,13 +26,18 @@ The Vampire disciplines in PoD listed with the current mechanics for them in gam
 [**Dementation**](http://whitewolf.wikia.com/wiki/Dementation_(VTM))
 - Stat Boosts per Rank
 - Plot: Give Insanity (more powerful with ranks, generation and age)
-- Spymaster enables Sow Chaos job action (more powerful with ranks, generation and age)
+- Spymaster enables Sow Chaos job action
+- Confusion Decision - Rank 4
+- Silence the Sane Mind Decision - Rank 4
+- Voice of Madness Decision - Rank 4
+- Total Insanity - Rank 5
 
 [**Dominate**](http://whitewolf.wikia.com/wiki/Dominate_(VTM))
 - Intrigue Boost per Rank
 - Command Morale Offense and Defenses boost per Rank
 - Vassal Opinion Bonus (25) - Rank 4
 - Used in plots and events
+- Mesmerize Decision - Rank 2
 
 [**Flight**](http://whitewolf.wikia.com/wiki/Discipline_(VTM))
 - Martial boost per rank
@@ -59,6 +65,12 @@ The Vampire disciplines in PoD listed with the current mechanics for them in gam
 - Shadow Form - Rank 5
 - Plot and combat defenses - Rank 5
 
+[**Nightmare**](http://whitewolf.wikia.com/wiki/Nightmare_(VTR))
+- Martial bonus per Rank
+- Commander Siege bonus per Rank
+- Commander Morale Damage bonus per Rank
+- Spymaster enables Sow Chaos job action
+
 [**Vigor**](http://whitewolf.wikia.com/wiki/Potence)
 - Commander Damage Bonus per Rank
 - Martial boost per rank
@@ -70,6 +82,8 @@ The Vampire disciplines in PoD listed with the current mechanics for them in gam
 - General Opinion boost (5 per) per Rank
 - Intrigue boost
 - Used in plots and events
+- Entrance Decision - Rank 3
+- Summon Decision - Rank 4
 
 [**Protean**](http://whitewolf.wikia.com/wiki/Protean_(VTM))
 - Mist Form - Rank 5
