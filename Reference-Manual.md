@@ -1,0 +1,13 @@
+
+
+[**Disciplines**](https://github.com/peregrine-collegia/POD/wiki/Disciplines)
+Breakdown of disciplines and what they currently do in-game.
+
+[**1230 Objectives**](https://github.com/peregrine-collegia/POD/wiki/1230-Clan-and-Sect-Objectives)
+Player objectives for each major clan and sect for the War of Princes.
+
+[**New Plots**](https://github.com/peregrine-collegia/POD/wiki/New-Political-and-Kill-Plots)
+New Political and Kill plots.  World of Darkness themed.
+
+[**Great People**](https://github.com/peregrine-collegia/POD/wiki/Great-People)
+Historical figures and personalities will spawn in their locations and time periods.  The player may choose to pursue them to embrace them - or the AI will!
