@@ -33,12 +33,12 @@ All powers that use a job or decision are also linked with your generation and a
 - Total Insanity - Rank 5
 
 [**Dominate**](http://whitewolf.wikia.com/wiki/Dominate_(VTM))
-* - Intrigue Boost per Rank
-* - Command Morale Offense and Defenses boost per Rank
-* - Vassal Opinion Bonus (25) - Rank 4
-* - Used in plots and events
-* - Mesmerize Decision - Rank 2
-
+- Intrigue Boost per Rank
+- Command Morale Offense and Defenses boost per Rank
+- Vassal Opinion Bonus (25) - Rank 4
+- Used in plots and events
+- Mesmerize Decision - Rank 2
+- Conditioned building upgrades (more troops) - Rank 4
 
 [**Flight**](http://whitewolf.wikia.com/wiki/Discipline_(VTM))
 - Martial boost per rank
@@ -93,12 +93,26 @@ All powers that use a job or decision are also linked with your generation and a
 - Decision to boost combat rating
 - Stat boosts per Rank
 
+[**Necromancy**](http://whitewolf.wikia.com/wiki/Necromancy_(VTM))
+- Learning boost per rank
+- Crypt buildings for Temple Holding (Zombies, more per rank) - Rank 2+
+
+[**Mortis**](http://whitewolf.wikia.com/wiki/Mortis)
+- Learning boost per rank
+- Crypt buildings for Temple Holding (Zombies, more per rank) - Rank 2+
+
+[**Thaumaturgy**](http://whitewolf.wikia.com/wiki/Thaumaturgy_(VTM))
+- Learning boost per rank
+- Embrace Mage Ritual
+- Gargoyle buildings (More per rank) - Rank 3+
+
 [**Quietus**](http://whitewolf.wikia.com/wiki/Quietus)
 - Combat Rating boost per Rank
 
 [**Serpentis**](http://whitewolf.wikia.com/wiki/Serpentis)
 - Stat boost per Rank
 - Divine Form - Rank 5
+- Blood Cult buildings for Temple Holding (Acolyte fodder troops, more per rank) - Rank 3+
 
 [**Vicissitude**](http://whitewolf.wikia.com/wiki/Vicissitude)
 - Cool Portraits
