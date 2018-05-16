@@ -3,6 +3,9 @@
 [**Disciplines**](https://github.com/peregrine-collegia/POD/wiki/Disciplines)
 Breakdown of disciplines and what they currently do in-game.
 
+[**Clans**](https://github.com/peregrine-collegia/POD/wiki/Clans)
+Clans for the 1230 bookmark.
+
 [**1230 Objectives**](https://github.com/peregrine-collegia/POD/wiki/1230-Clan-and-Sect-Objectives)
 Player objectives for each major clan and sect for the War of Princes.
 
