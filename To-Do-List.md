@@ -49,10 +49,7 @@
 
 **Vampire Events**
 
-* Anarch Revolt
 * Vaulderie
-* Inquisition Events
-* Founding of Camarilla and Sabbat
 * Renfield style tutorial for new players. 
 * AI Vampire Frenzy Event
 * Player Character Vampire Frenzy Event
@@ -67,7 +64,6 @@
 * Unlanded Vampire Courtier Embraces Childe Without Permission Event
 * Unconquered Soul Diablerie Event Chain
 * Unlanded Vampire Childe/Werewolf Requests to join Holy Order/Mercenary Band Event
-* Mass embrace Vampire Caitiff Demands Legitimization Event Chain
 * Vampire Blood Feast Event Chain
 
 **Supernatural Hunter Events**
@@ -116,7 +112,6 @@
 * Animate Gargoyle unit model
 * Final Nights/Jyhad Diaries unit models 
 * Tzimisce Vicissitude form portraits: Chiropteran, Dracul forms 
-* Serpentis 4: Typhonic Avatar portrait
 * Obtenebration 4: Black Metamorphosis portrait
 * Serpentis 4: The Form of the Cobra portrait
 * Fix Changeling/Fae portraits for all cultures
@@ -132,7 +127,8 @@
 
 **Plots & Objectives**
 
-* Find Torpored Antediluvian/Methuselah/Ancient/Elder Plot 
+* Find Torpored Antediluvian Plot
+* Diablerize Torpored Methuselah Plot
 * Objective: Golconda
 * Objective: Become Human
 * Objective: Rule for a century
@@ -153,7 +149,7 @@
 * Werewolf Lodges (W:tF)
 
 **Off-Map Domains**
-
+* Storyteller off-map court
 * [Umbra realms](http://whitewolf.wikia.com/wiki/Umbra) such as [Malfeas](http://whitewolf.wikia.com/wiki/Malfeas_(cWOD)) , [Arcadia](http://whitewolf.wikia.com/wiki/Arcadia_(cWOD)), [Stygia](http://whitewolf.wikia.com/wiki/Stygia_(cWOD))
 * Wan Kuei Courts such as the [Yellow Emperor Court](http://whitewolf.wikia.com/wiki/Yellow_Emperor_Court)
 
