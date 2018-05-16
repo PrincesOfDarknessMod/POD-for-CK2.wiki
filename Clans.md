@@ -1,9 +1,7 @@
 Brief breakdown of clans and their clan disciplines in the 1230 setting.
 
 Assamite: Celeriy, Obfuscate, Quietus
-
 Brujah: Celerity, Vigor, Majesty
-
 Cappadocian: Resilience, Mortis, Auspex
 
 Follower of Set: Obfuscate, Presence, Serpentis
