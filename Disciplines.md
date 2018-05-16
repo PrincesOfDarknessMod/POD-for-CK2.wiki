@@ -1,5 +1,5 @@
 The Vampire disciplines in PoD listed with the current mechanics for them in game.
-All power that use a job or decision are also linked with your generation and age.  The older and lower generation you are the more effective and powerful they are.
+All powers that use a job or decision are also linked with your generation and age.  The older and lower generation you are the more effective and powerful they are.
 
 [**Animalism**](http://whitewolf.wikia.com/wiki/Animalism_(VTM)) 
 - Stat Boosts per rank
