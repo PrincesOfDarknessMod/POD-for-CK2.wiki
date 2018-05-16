@@ -16,3 +16,6 @@ Historical figures and personalities will spawn in their locations and time peri
 **New Player Guide**
 * [Download](https://github.com/peregrine-collegia/POD/raw/master/Current/PoD%20-%20New%20Player%20Guide.pdf)
 * [Online Viewer](https://docs.google.com/viewer?url=https://github.com/peregrine-collegia/POD/raw/master/Current/PoD%20-%20New%20Player%20Guide.pdf)
+
+[**Discord Link**](https://discord.gg/SapP9xY)
+If you have any questions you will find help here!
