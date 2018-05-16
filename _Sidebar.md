@@ -4,6 +4,8 @@
 
 [Reference Manual](https://github.com/peregrine-collegia/POD/wiki/Reference-Manual)
 
+[New Player Guide](https://docs.google.com/viewer?url=https://github.com/peregrine-collegia/POD/raw/master/Current/PoD%20-%20New%20Player%20Guide.pdf)
+
 [FAQ](https://github.com/peregrine-collegia/POD/wiki/FAQ)
 
 [WHAT](https://github.com/peregrine-collegia/POD/wiki)
