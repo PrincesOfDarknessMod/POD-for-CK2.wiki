@@ -13,7 +13,7 @@ Princes of Darkness has major narrative events that reshape the world.  The book
 * Powerful kindred form the Camarilla to ensure stability and address the problems of the past centuries.  The Sabbat refuse to bend knee - who shall triumph in the Old World?
 
 **Gehenna: Black Death**
-* Available in: 1230, 1355
+* Available in: 1230
 * Mortals don't matter until half of them disappear in a short span of time, leaving the world changed.
 
 
