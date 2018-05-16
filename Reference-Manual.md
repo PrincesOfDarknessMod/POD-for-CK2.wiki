@@ -13,6 +13,9 @@ New Political and Kill plots.  World of Darkness themed.
 [**Great People**](https://github.com/peregrine-collegia/POD/wiki/Great-People)
 Historical figures and personalities will spawn in their locations and time periods.  The player may choose to pursue them to embrace them - or the AI will!
 
+[**Narrative Events**](https://github.com/peregrine-collegia/POD/wiki/Narrative-Events)
+Princes of Darkness has major narrative events that reshape the world.
+
 **New Player Guide**
 * [Download](https://github.com/peregrine-collegia/POD/raw/master/Current/PoD%20-%20New%20Player%20Guide.pdf)
 * [Online Viewer](https://docs.google.com/viewer?url=https://github.com/peregrine-collegia/POD/raw/master/Current/PoD%20-%20New%20Player%20Guide.pdf)
