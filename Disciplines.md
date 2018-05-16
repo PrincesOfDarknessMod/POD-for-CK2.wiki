@@ -33,11 +33,12 @@ All powers that use a job or decision are also linked with your generation and a
 - Total Insanity - Rank 5
 
 [**Dominate**](http://whitewolf.wikia.com/wiki/Dominate_(VTM))
-- Intrigue Boost per Rank
-- Command Morale Offense and Defenses boost per Rank
-- Vassal Opinion Bonus (25) - Rank 4
-- Used in plots and events
-- Mesmerize Decision - Rank 2
+* - Intrigue Boost per Rank
+* - Command Morale Offense and Defenses boost per Rank
+* - Vassal Opinion Bonus (25) - Rank 4
+* - Used in plots and events
+* - Mesmerize Decision - Rank 2
+
 
 [**Flight**](http://whitewolf.wikia.com/wiki/Discipline_(VTM))
 - Martial boost per rank
