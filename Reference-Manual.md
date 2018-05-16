@@ -19,6 +19,4 @@ Historical figures and personalities will spawn in their locations and time peri
 
 
 
-[**Discord Link**](https://discord.gg/SapP9xY)
-
-If you have any questions you will find help here!
+[**Discord Link**](https://discord.gg/SapP9xY) - If you have any questions you will find help here!
