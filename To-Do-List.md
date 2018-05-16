@@ -1,3 +1,10 @@
+**Next Dev Cycle**
+* Modern Bookmark
+* New Map including North America
+* Gehenna Events
+* Artifacts
+* Discipline updates and powers
+
 **Map**
 
 * Final Nights/Jyhad Diaries map
