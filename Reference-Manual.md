@@ -1,7 +1,3 @@
-**New Player Guide**
-* [Download](https://github.com/peregrine-collegia/POD/raw/master/Current/PoD%20-%20New%20Player%20Guide.pdf)
-* [Online Viewer](https://docs.google.com/viewer?url=https://github.com/peregrine-collegia/POD/raw/master/Current/PoD%20-%20New%20Player%20Guide.pdf)
-
 [**Disciplines**](https://github.com/peregrine-collegia/POD/wiki/Disciplines)
 Breakdown of disciplines and what they currently do in-game.
 
@@ -16,3 +12,7 @@ New Political and Kill plots.  World of Darkness themed.
 
 [**Great People**](https://github.com/peregrine-collegia/POD/wiki/Great-People)
 Historical figures and personalities will spawn in their locations and time periods.  The player may choose to pursue them to embrace them - or the AI will!
+
+**New Player Guide**
+* [Download](https://github.com/peregrine-collegia/POD/raw/master/Current/PoD%20-%20New%20Player%20Guide.pdf)
+* [Online Viewer](https://docs.google.com/viewer?url=https://github.com/peregrine-collegia/POD/raw/master/Current/PoD%20-%20New%20Player%20Guide.pdf)
