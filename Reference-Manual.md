@@ -1,4 +1,6 @@
-
+**New Player Guide**
+[Download](https://github.com/peregrine-collegia/POD/raw/master/Current/PoD%20-%20New%20Player%20Guide.pdf)
+[Online Viewer](https://docs.google.com/viewer?url=https://github.com/peregrine-collegia/POD/raw/master/Current/PoD%20-%20New%20Player%20Guide.pdf)
 
 [**Disciplines**](https://github.com/peregrine-collegia/POD/wiki/Disciplines)
 Breakdown of disciplines and what they currently do in-game.
