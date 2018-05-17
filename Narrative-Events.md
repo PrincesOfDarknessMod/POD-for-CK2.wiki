@@ -1,5 +1,7 @@
 Princes of Darkness has major narrative events that reshape the world.  The bookmarks the events are available in are listed.
 
+![Rise of the Shadow Inquisition](https://i.imgur.com/HiCj2NV.png)
+
 **Shadow Inquisition**
 * Available in: 1230, 1355
 * The kine begin to discover the supernaturals of the world and organize around true faith to destroy them.
