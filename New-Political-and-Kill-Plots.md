@@ -2,8 +2,8 @@
 The player has access to a plethora of new plots to scheme their way into power and hold it ruthlessly. The AI has access to these plots but uses them in an event form to help optimization.  All of the plots are cheaper if the player has higher ranked disciplines that can be used to help setup the plots (rank 3 or higher in various disciplines, Dominate and Majesty are prominent).  Using a plot on older, powerful vampires is harder.
 
 **Seed of Rebellion**
-High cost
-Convince a vassal that their liege is a tyrant who must be toppled.
+* High cost
+* Convince a vassal that their liege is a tyrant who must be toppled.
 
 **Frame Crime**
 * Low cost
