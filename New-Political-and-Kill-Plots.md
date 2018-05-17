@@ -31,6 +31,8 @@ The player has access to a plethora of new plots to scheme their way into power 
 * Low cost
 * Compile information and place a target in a bad situation where they will turn to you for help and owe you a favor.
 
+![Kill Plots](https://i.imgur.com/yCeJ5j7.png)
+
 ### Kill Plots
 * Vanilla kill plots have been removed and replaced with WoD style plots. Assaults can be led by the main plotter, a loyal ally or an enemy of the target. Vampire kill plots now include Diablerie Attacks, Haven Attacks and Delegated Attacks. They are also broken into plots against young vampires and plots against elder vampires to simulate how tough it is to get rid of very old vampires. There is a new decision that lets you see a census of all the new plots and their success or failure in your world.
 
