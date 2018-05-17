@@ -20,6 +20,6 @@ Princes of Darkness has major narrative events that reshape the world.
 * [Download](https://github.com/peregrine-collegia/POD/raw/master/Current/PoD%20-%20New%20Player%20Guide.pdf)
 * [Online Viewer](https://docs.google.com/viewer?url=https://github.com/peregrine-collegia/POD/raw/master/Current/PoD%20-%20New%20Player%20Guide.pdf)
 
-
+![New Player Guide](https://i.imgur.com/A8Qdmjw.png)
 
 [**Discord Link**](https://discord.gg/SapP9xY) - If you have any questions you will find help here!
