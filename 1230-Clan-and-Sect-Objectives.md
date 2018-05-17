@@ -22,6 +22,8 @@ Rewards: Trait "the Scourge", Gangrel Empire, a massive revolt risk for 20 years
 **Malkavian Objective:** Good realm size. Control Bohemia OR Jerusalem. 
 Rewards: Nickname "the Little Pranker", Malkavian Empire then 1/ +10 learning/diplomacy for you (and half for all malkavians), OR 2/ Possesed for all clan Malkavian OR 3/ Genius for you, depressed for all clan Malkavian OR 4/ Everyone goes lunatic and possesed
 
+![Malkavian Objective](https://i.imgur.com/1mv3Bsh.jpg)
+
 **Lasombra Objective:** Be emperor of shadows, crush the ashirra (control or destroy Andalusia + Ashirra Caliphate). Rewards: Nickname "the shadow", Artefact "Chronicles of Clan Lasombra", prestige and piety.
 
 **Inconnu Objective:** Control Rome, Constantinople and a secure realm. 
