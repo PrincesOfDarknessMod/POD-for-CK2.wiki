@@ -16,8 +16,6 @@ Historical figures and personalities will spawn in their locations and time peri
 [**Narrative Events**](https://github.com/peregrine-collegia/POD/wiki/Narrative-Events)
 Princes of Darkness has major narrative events that reshape the world.
 
-![New Player Guide](https://i.imgur.com/A8Qdmjw.png)
-
 **New Player Guide**
 * [Download](https://github.com/peregrine-collegia/POD/raw/master/Current/PoD%20-%20New%20Player%20Guide.pdf)
 * [Online Viewer](https://docs.google.com/viewer?url=https://github.com/peregrine-collegia/POD/raw/master/Current/PoD%20-%20New%20Player%20Guide.pdf)
