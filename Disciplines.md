@@ -1,3 +1,5 @@
+![Majesty 3: Summoning](https://i.imgur.com/x9f0eWV.png)
+
 The Vampire disciplines in PoD listed with the current mechanics for them in game.
 All powers that use a job or decision are also linked with your generation and age.  The older and lower generation you are the more effective and powerful they are.
 
