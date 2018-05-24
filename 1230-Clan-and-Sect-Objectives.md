@@ -64,5 +64,3 @@ Rewards: Nickname, a set of (vanilla) muslim artefact, and all surviving lasombr
 
 **Ventrue Objective:** Holding 5 key regions (constantinople, antioch, rome, jerusalem, carthage/tunis), 3000 prestige, realm size 220.
 Rewards: Eternal Rome title empire, Eternal Consul trait (+5 diplomacy, +relations with ventrue_high, -relations with others). The narratives events are localized for different clans/characters.(edited)
-
-![Gangrel Objective](https://i.imgur.com/1mv3Bsh.jpg)
