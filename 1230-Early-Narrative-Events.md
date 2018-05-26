@@ -1,0 +1,11 @@
+- Jurgen's Crusade: Alexander, Jervais, Tremere
+- Izhim's Escape, Rising Tal'mahe'ra, Reinforced Baali, possible Autarkis
+- Valbjorg/Brunhilde's gambit to save Einherjar
+- Lithuania Crusade against Qarakh
+- France last push against Heresy
+- Inquisition 1252, first Ventrue destroyed
+- Shadow Lords come to russia in 1240 with mongols
+- Iberia deception of Badr, trying ot save the Ashirra as a man
+- Cathar struggle in southern France, 1230-1245
+- 1277, Baybars I assassination, Setite boon
+- 1291, May 6th, Last Salubri Crusade: A conclave of Salubri Healers and Warriors meet at Acre to discuss the clan and results in a split
