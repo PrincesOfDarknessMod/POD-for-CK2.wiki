@@ -11,10 +11,6 @@ This mod is inspired by Vampire: the Requiem, Vampire: the Masquerade, Dark Ages
 
 ## [Download Version 0.4.1.1 from steam](http://steamcommunity.com/sharedfiles/filedetails/?id=1333219891)
 
-Also on [ModDB](http://www.moddb.com/mods/princes-of-darkness).
-
-Also on [Dropbox](https://www.dropbox.com/s/d2nvdrxx2hju3r9/Princes_of_Darkness.zip?dl=0).
-
 Chat with us on [Discord](https://discord.gg/2E4CGEQ).
 
 [Change Log](https://github.com/peregrine-collegia/POD/wiki/Change-Log)
