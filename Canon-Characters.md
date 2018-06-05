@@ -39,8 +39,7 @@ There are more than 701 canon characters in the mod.
 [Alexius](http://whitewolf.wikia.com/wiki/Alexius)                      
 [Alferic](http://whitewolf.wikia.com/wiki/Deverra)                      
 [Alfonzo of Venice](http://whitewolf.wikia.com/wiki/Alfonzo_of_Venice), Constantinople, 496 - Byzantion                   
-[Ali-beh-shar](http://whitewolf.wikia.com/wiki/Ali-beh-shaar)                      
-[Allan Percy Dev Person)                      
+[Ali-beh-shar](http://whitewolf.wikia.com/wiki/Ali-beh-shaar)                                  
 [Altamira](http://whitewolf.wikia.com/wiki/Altamira)                      
 [Althea of Phillipus](http://whitewolf.wikia.com/wiki/Althea_of_Phillipus)                      
 [Amalia of Thrace](http://whitewolf.wikia.com/wiki/Transylvania_by_Night)                      
