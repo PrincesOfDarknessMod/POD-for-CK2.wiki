@@ -1,6 +1,6 @@
 There are more than 701 canon characters in the mod.
 
-Aajav](http://whitewolf.wikia.com/wiki/Aajav)                      
+[Aajav](http://whitewolf.wikia.com/wiki/Aajav)                      
 [Abd al-Hadi](http://whitewolf.wikia.com/wiki/Veil_of_Night) the Eternal Caliph, Bagdad, 693 - Baghdad                   
 [Abd al-Haqq](http://whitewolf.wikia.com/wiki/Veil_of_Night)                      
 [Abd ar-Rahman](http://whitewolf.wikia.com/wiki/Jacob_(Malkavian))                      
