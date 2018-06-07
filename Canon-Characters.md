@@ -611,7 +611,7 @@ There are more than 701 canon characters in the mod.
 [Democritus](http://whitewolf.wikia.com/wiki/Democritus), of clan Ventrue, dynasty of Ventrue                               
 [Elaheh](http://whitewolf.wikia.com/wiki/The_Cainite_Conspiracies_Anthology), of clan Ventrue  
 
-## Of the first City
+## Of Enoch, the First City
                                
 [Caine](http://whitewolf.wikia.com/wiki/Caine) of Enoch                               
 [Enoch](http://whitewolf.wikia.com/wiki/Enoch) of Enoch                               
