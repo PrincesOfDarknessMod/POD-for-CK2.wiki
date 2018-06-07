@@ -1,6 +1,6 @@
 There are more than 600 canon characters in the mod.
 
-## Assamites, Banu Haqim 
+## Assamites, Banu Haqim, Clan of the Hunt 
 
 ![](https://i.imgur.com/rgew1aL.png)
 
@@ -40,7 +40,7 @@ There are more than 600 canon characters in the mod.
 * [Jasmin](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), of clan Assamite, dynasty of Banu Haqim , following the Sorceress, of Palma, Mallorca, Balearic Isles, in 827 - Mallorca                       
 * [Tabitha al-Masri](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), of clan Assamite, dynasty of Banu Haqim , following the Warrior, of Badajoz, in 184 - Badajoz                       
 
-## Brujah                       
+## Brujah, the Learned Clan                       
 
 ![](https://i.imgur.com/dHxZsCu.png)
 
@@ -102,7 +102,7 @@ There are more than 600 canon characters in the mod.
 
 ![](https://i.imgur.com/YOd3QfC.png)
 
-### Cappadocian                     
+### Cappadocian, Clan of Death                  
 * [Cappadocius](http://whitewolf.wikia.com/wiki/Cappadocius), of clan Cappadocian, dynasty of Cappadocian                               
 * [Augustus Giovanni](http://whitewolf.wikia.com/wiki/Augustus_Giovanni), of clan Cappadocian, dynasty of Giovanni, childe of Cappadocius , in 355 - Padua                       
 * [Byzar](http://whitewolf.wikia.com/wiki/Mahatma), of clan Cappadocian                                 
@@ -130,7 +130,7 @@ There are more than 600 canon characters in the mod.
 * [Constancia](http://whitewolf.wikia.com/wiki/Constancia) Oracle of Bones, of clan Cappadocian, dynasty of Cappadocian , in 752 - Galatia                       
 * [Nicomedes](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), of clan Cappadocian, dynasty of Cappadocian , of Smyrna, in 745 - Smyrna   
 
-### Giovanni                  
+### Giovanni, Clan of Death                  
 * [Lorenzo Putanesca](http://whitewolf.wikia.com/wiki/Lorenzo_Putanesca), of clan Giovanni, dynasty of putanesca                               
 * [Julietta Putanesca](http://whitewolf.wikia.com/wiki/Shlomo_Rothstein), of clan Giovanni, dynasty of putanesca                               
 * [Shlomo Rothstein](http://whitewolf.wikia.com/wiki/Shlomo_Rothstein), of clan Giovanni, dynasty of putanesca, childe of julietta                        
@@ -138,7 +138,7 @@ There are more than 600 canon characters in the mod.
 ### Harbingers of Skulls     
 * [Unre](http://whitewolf.wikia.com/wiki/Unre) keeper of the Golgotha, Harbingers of Skulls, dynasty of Harbingers of Skulls, childe of Japheth , of Egypt  
 
-## Followers of Set   
+## Followers of Set, Clan of the Serpent   
 
 ![](https://i.imgur.com/R1TTmrj.png)
                  
@@ -171,7 +171,7 @@ There are more than 600 canon characters in the mod.
 * [Sabine](http://whitewolf.wikia.com/wiki/Andreas_Aegyptus), of clan Follower of Set                                 
 * [Andreas](http://whitewolf.wikia.com/wiki/Andreas_Aegyptus), of clan Follower of Set, dynasty of Mekhet , in 502 - Rashka                       
 
-## Gangrel
+## Gangrel, Clan of the Beast
 
 ![](https://i.imgur.com/xViXYsD.png)
 
@@ -211,7 +211,7 @@ There are more than 600 canon characters in the mod.
 * [Scendrak](http://whitewolf.wikia.com/wiki/Milov_Petrenkov), of clan Gangrel , dynasty of Gangrel                               
 * [Magda](http://whitewolf.wikia.com/wiki/Magda) the witch, of clan Gangrel (should be lhiannan), dynasty of Lhiannan, childe of The Crone , of Connaught, in 9 - Connacht         
 
-## Lasombra                  
+## Lasombra, Clan of Night                  
 
 ![](https://i.imgur.com/1wlAZDc.png)
  
@@ -277,7 +277,7 @@ There are more than 600 canon characters in the mod.
 * [Aconia Messalina](http://whitewolf.wikia.com/wiki/Aconia_Messalina), of clan Lasombra, dynasty of Sybil , following the Road of Sin, of Ancona, in 350 - Ancona                       
 * [Haroun el-La'il](http://whitewolf.wikia.com/wiki/Haroun_el-La%27il), of clan Lasombra, dynasty of Qabilat al-Khayal , following the Tariq el-Sama , in 860 - Sanaa    
 
-## Malkavain                   
+## Malkavain, Clan of the Moon                   
 
 ![](https://i.imgur.com/X8o6z0C.png)
 
@@ -322,7 +322,7 @@ There are more than 600 canon characters in the mod.
 * [Midian](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)) the Mad Prince, of clan Malkavian, dynasty of Malkavian , following the Via Peccati, of Hamburg, in 261 - Hamburg                       
 * [Tolik](http://whitewolf.wikia.com/wiki/The_Cainite_Conspiracies_Anthology), of clan Malkavian
 
-## Nosferatu                
+## Nosferatu, Clan of the Hidden                
 
 ![](https://i.imgur.com/eoiAivj.png)
                  
@@ -359,7 +359,7 @@ There are more than 600 canon characters in the mod.
 * [Josef Zvi](http://whitewolf.wikia.com/wiki/Josef_Zvi), of clan Nosferatu, dynasty of Nosferatu , of Prague, in 437 - Praha                       
 * [Milesius](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), of clan Nosferatu, dynasty of Nosferatu , of Belfast  5 - Ulster
 
-## Ravnos              
+## Ravnos, Clan of Paradox              
 
 ![](https://i.imgur.com/ERAF3Xi.png)
          
@@ -381,7 +381,7 @@ There are more than 600 canon characters in the mod.
 * [Etienne ](http://whitewolf.wikia.com/wiki/Etienne_de_Fauberg%C3%A9) de Fauberge, of clan Ravnos , following the Via Caeli, of Jerusalem, in 772 - Acre                       
 * [Mritunjay](http://whitewolf.wikia.com/wiki/The_Cainite_Conspiracies_Anthology), of clan Ravnos          
 
-## Toreador                         
+## Toreador, Clan of the Rose                         
 
 ![](https://i.imgur.com/xHBBb4p.png)
       
@@ -433,7 +433,7 @@ There are more than 600 canon characters in the mod.
 * [Smilla Grimsson](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), of clan Toreador, dynasty of Toreador , in 1 - Vestisland                       
 * [Callisti y Castillo](http://whitewolf.wikia.com/wiki/Callisti_y_Castillo), of clan Toreador, dynasty of Toreador
 
-## Tremere               
+## Tremere, Clan of the Warlocks               
 
 ![](https://i.imgur.com/KxHoCCI.png)
                 
@@ -472,7 +472,7 @@ There are more than 600 canon characters in the mod.
 * [Deverra](http://whitewolf.wikia.com/wiki/Deverra), of clan Tremere, dynasty of Telyavel, childe of Alferic , of Riga, Latvia, in 419 - Polotsk                       
 * [Shavrael](http://whitewolf.wikia.com/wiki/Mistress_Fanchon), of clan Tremere, dynasty of Tremere , following the Code of Tremere                           
 
-## Tzimisce
+## Tzimisce, Clan of Shapers
 
 ![](https://i.imgur.com/bTMxS6g.png)
 
@@ -513,7 +513,7 @@ There are more than 600 canon characters in the mod.
 * [Triglav](http://whitewolf.wikia.com/wiki/Triglav) the Three-Headed, of clan Tzimisce, dynasty of Tzimisce, childe of Tzimisce                             
 * [Geidas](http://whitewolf.wikia.com/wiki/Dark_Ages_Clan_Novel_12:_Ventrue), of clan Tzimisce, dynasty of Tabak , of Kybartai, in 374 - Zemigalians    
 
-## Ventrue    
+## Ventrue, Clan of Kings    
 
 ![](https://i.imgur.com/oUm8dXb.png)
                
@@ -609,7 +609,7 @@ There are more than 600 canon characters in the mod.
 
 ## Salubri and Baali
 
-### Salubri
+### Salubri, Clan of Mystics
 
 * [Saulot](http://whitewolf.wikia.com/wiki/Saulot), of clan Salubri                                 
 * [Nahum ben Enosh](http://whitewolf.wikia.com/wiki/Qawiyya_el-Ghaduba), of clan Salubri, dynasty of Enosh, childe of Saulot , of Diet of Olives, in 780 - Ascalon                       
@@ -627,7 +627,7 @@ There are more than 600 canon characters in the mod.
 * [Joachim](http://whitewolf.wikia.com/wiki/Joachim), of clan Salubri , following the Twilight Order                           
 * [Bethany of Ely](http://whitewolf.wikia.com/wiki/V20_Dark_Ages_Companion), of clan Salubri  
 
-### Baali
+### Baali, Bloodline of the Devil
 
 * [Cybele](http://whitewolf.wikia.com/wiki/Cybele), of clan Baali, dynasty of Nergalite , of Levant, in 700 - Bira                   
 * [Mary](http://whitewolf.wikia.com/wiki/Mary_the_Black), of clan Baali, dynasty of Molochim , of Levant, in 699 - Edessa                       
