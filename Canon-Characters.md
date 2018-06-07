@@ -1,4 +1,4 @@
-There are more than 590 canon characters in the mod.
+There are more than 600 canon characters in the mod.
 
 ## Assamites 
 [Haqim](http://whitewolf.wikia.com/wiki/Haqim), of clan Assamite                                 
