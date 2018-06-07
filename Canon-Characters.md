@@ -36,9 +36,9 @@ There are more than 701 canon characters in the mod.
 [Fatima al-Faqadi](http://whitewolf.wikia.com/wiki/Fatima_al-Faqadi), of clan Assamite, dynasty of Banu Haqim, childe of Thetmes, following the Via Sanguinius , in 904 - Balkh                       
 [Jasmin](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), of clan Assamite, dynasty of Banu Haqim , following the Sorceress, of Palma, Mallorca, Balearic Isles, in 827 - Mallorca                       
 [Tabitha al-Masri](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), of clan Assamite, dynasty of Banu Haqim , following the Warrior, of Badajoz, in 184 - Badajoz                       
-[Cybele](http://whitewolf.wikia.com/wiki/Cybele), of clan Baali, dynasty of Nergalite , of Levant, in 700 - Bira     
 
-## Baali                  
+## Baali    
+[Cybele](http://whitewolf.wikia.com/wiki/Cybele), of clan Baali, dynasty of Nergalite , of Levant, in 700 - Bira                   
 [Mary](http://whitewolf.wikia.com/wiki/Mary_the_Black), of clan Baali, dynasty of Molochim , of Levant, in 699 - Edessa                       
 [Moloch](http://whitewolf.wikia.com/wiki/Moloch), of clan Baali, dynasty of Molochim                               
 [Nergal](http://whitewolf.wikia.com/wiki/Nergal_(VTM)), of clan Baali, dynasty of Nergalite                               
