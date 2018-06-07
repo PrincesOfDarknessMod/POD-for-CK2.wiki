@@ -1,6 +1,9 @@
 There are more than 600 canon characters in the mod.
 
-## Assamites 
+## Assamites, Banu Haqim 
+
+![](https://i.imgur.com/rgew1aL.png)
+
 * [Haqim](http://whitewolf.wikia.com/wiki/Haqim), of clan Assamite                                 
 * [Sha'hiri](http://whitewolf.wikia.com/wiki/Sha%27hiri), of clan Assamite, dynasty of Banu Haqim, childe of Haqim, following the Via Sanguinius , in 662 - Alamut                       
 * [Jamal](http://whitewolf.wikia.com/wiki/Jamal), of clan Assamite, dynasty of Banu Haqim, childe of Haqim, following the Via Sanguinus , in 905 - Herat                       
@@ -37,34 +40,10 @@ There are more than 600 canon characters in the mod.
 * [Jasmin](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), of clan Assamite, dynasty of Banu Haqim , following the Sorceress, of Palma, Mallorca, Balearic Isles, in 827 - Mallorca                       
 * [Tabitha al-Masri](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), of clan Assamite, dynasty of Banu Haqim , following the Warrior, of Badajoz, in 184 - Badajoz                       
 
-## Baali    
-* [Cybele](http://whitewolf.wikia.com/wiki/Cybele), of clan Baali, dynasty of Nergalite , of Levant, in 700 - Bira                   
-* [Mary](http://whitewolf.wikia.com/wiki/Mary_the_Black), of clan Baali, dynasty of Molochim , of Levant, in 699 - Edessa                       
-* [Moloch](http://whitewolf.wikia.com/wiki/Moloch), of clan Baali, dynasty of Molochim                               
-* [Nergal](http://whitewolf.wikia.com/wiki/Nergal_(VTM)), of clan Baali, dynasty of Nergalite                               
-* [Huitzilopochtli](http://whitewolf.wikia.com/wiki/Huitzilopochtli_(VTM)), of clan Baali, dynasty of nergalite, childe of nergal                             
-* [Azaneal](http://whitewolf.wikia.com/wiki/Azaneal), of clan Baali, dynasty of Nergalite , of Levant, in 697 - Mosul                       
-* [Petaniqua](http://whitewolf.wikia.com/wiki/Petaniqua) black eyes of the wyrm, of clan Baali, dynasty of Nergalite, childe of Cybele , in 603 - Alania                       
-* [Annazir](http://whitewolf.wikia.com/wiki/Annazir), of clan Baali, dynasty of molochim, childe of moloch                             
-* [Nezahualcoyotl](http://whitewolf.wikia.com/wiki/Huitzilopochtli_(VTM)), of clan Baali, dynasty of nergalite, childe of Huitzilopochtli                             
-* [Arishat](http://whitewolf.wikia.com/wiki/Arishat), of clan Baali, dynasty of Nergalite , of Levant, in 712 - Rahbah                       
-* [Muhammad ibn Farouk](http://whitewolf.wikia.com/wiki/Dark_Ages_Europe), of clan Baali, dynasty of Nergalite , of Algarve, in 162 - Silves                       
-* [Tanitbaal-Sahar](http://whitewolf.wikia.com/wiki/Tanitbaal-Sahar), of clan Baali, dynasty of Molochim                               
-* [Anaduk](http://whitewolf.wikia.com/wiki/Mary_the_Black), of clan Baali, dynasty of Molochim                               
-* [Mirabelle](http://whitewolf.wikia.com/wiki/Mirabelle), of clan Baali, dynasty of Nergalite                               
-* [Tlazolteotl](http://whitewolf.wikia.com/wiki/The_Beast_Within) Goddess of Vice, of clan Baali, dynasty of nergalite, childe of Nezahualcoyotl                             
-* [Sahar-Hannibaal](http://whitewolf.wikia.com/wiki/Sahar-Hannibaal), of clan Baali, dynasty of Molochim , of Levant, in 730 - Palmyra                       
-* [Giotto Verducci](http://whitewolf.wikia.com/wiki/Fountains_of_Bright_Crimson), of clan Baali, dynasty of Nergalite                               
-* [Delfonso](http://whitewolf.wikia.com/wiki/The_Beast_Within), of clan Baali, dynasty of nergalite, childe of Tlazolteotl                             
-* [Sugareg](http://whitewolf.wikia.com/wiki/The_Ashen_Thief), of clan Baali, dynasty of molochim                               
-* [Al-Harim](http://whitewolf.wikia.com/wiki/Ansen), of clan Baali, dynasty of Nergalite                               
-* [Domingo](http://whitewolf.wikia.com/wiki/The_Beast_Within), of clan Baali, dynasty of nergalite, childe of delfonso                             
-* [Maureen](http://whitewolf.wikia.com/wiki/The_Ashen_Thief), of clan Baali, dynasty of molochim, childe of Sugareg                             
-* [Ansen](http://whitewolf.wikia.com/wiki/Ansen), of clan Baali, dynasty of Nergalite                               
-* [Francisca Santos dos Rodriguez](http://whitewolf.wikia.com/wiki/Francisca_Santos_dos_Rodriguez), of clan Baali, dynasty of nergalite                               
-* [Tanit](http://whitewolf.wikia.com/wiki/Tanit), of clan Baali, dynasty of Baali , following the Via Hyron , in 771 - Tyrus
-
 ## Brujah                       
+
+![](https://i.imgur.com/dHxZsCu.png)
+
 * [Brujah](http://whitewolf.wikia.com/wiki/Brujah_Antediluvian), of clan Brujah                                 
 * [Troile](http://whitewolf.wikia.com/wiki/Troile), of clan Brujah                                 
 * [Losario](http://whitewolf.wikia.com/wiki/Adana_de_Sforza), of clan Brujah, dynasty of Brujah, childe of Troile                             
@@ -119,7 +98,11 @@ There are more than 600 canon characters in the mod.
 * [Periander](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), of clan Brujah, dynasty of Brujah , of Corinth, in 481 - Korinthos                       
 * [Rafqa](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), of clan Brujah, dynasty of Azif , of Beirut, in 770 - Beirut  
 
-## Cappadocian                     
+## Cappadocians, Giovanni and the Harbingers of Skulls
+
+![](https://i.imgur.com/YOd3QfC.png)
+
+### Cappadocian                     
 * [Cappadocius](http://whitewolf.wikia.com/wiki/Cappadocius), of clan Cappadocian, dynasty of Cappadocian                               
 * [Augustus Giovanni](http://whitewolf.wikia.com/wiki/Augustus_Giovanni), of clan Cappadocian, dynasty of Giovanni, childe of Cappadocius , in 355 - Padua                       
 * [Byzar](http://whitewolf.wikia.com/wiki/Mahatma), of clan Cappadocian                                 
@@ -147,7 +130,18 @@ There are more than 600 canon characters in the mod.
 * [Constancia](http://whitewolf.wikia.com/wiki/Constancia) Oracle of Bones, of clan Cappadocian, dynasty of Cappadocian , in 752 - Galatia                       
 * [Nicomedes](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), of clan Cappadocian, dynasty of Cappadocian , of Smyrna, in 745 - Smyrna   
 
-## Followers of Set                    
+### Giovanni                  
+* [Lorenzo Putanesca](http://whitewolf.wikia.com/wiki/Lorenzo_Putanesca), of clan Giovanni, dynasty of putanesca                               
+* [Julietta Putanesca](http://whitewolf.wikia.com/wiki/Shlomo_Rothstein), of clan Giovanni, dynasty of putanesca                               
+* [Shlomo Rothstein](http://whitewolf.wikia.com/wiki/Shlomo_Rothstein), of clan Giovanni, dynasty of putanesca, childe of julietta                        
+
+### Harbingers of Skulls     
+* [Unre](http://whitewolf.wikia.com/wiki/Unre) keeper of the Golgotha, Harbingers of Skulls, dynasty of Harbingers of Skulls, childe of Japheth , of Egypt  
+
+## Followers of Set   
+
+![](https://i.imgur.com/R1TTmrj.png)
+                 
 * [Set](http://whitewolf.wikia.com/wiki/Set_(VTM)), of clan Follower of Set                                 
 * [Nakhthorheb](http://whitewolf.wikia.com/wiki/Nakhthorheb), of clan Follower of Set, dynasty of Mekhet , following the Via Serpentis , in 794 - Aswan                       
 * [Seterpenre](http://whitewolf.wikia.com/wiki/Seterpenre), of clan Follower of Set, dynasty of Mekhet , of Sinai, in 788 - Farama                       
@@ -178,6 +172,9 @@ There are more than 600 canon characters in the mod.
 * [Andreas](http://whitewolf.wikia.com/wiki/Andreas_Aegyptus), of clan Follower of Set, dynasty of Mekhet , in 502 - Rashka                       
 
 ## Gangrel
+
+![](https://i.imgur.com/xViXYsD.png)
+
 * [Ennoia](http://whitewolf.wikia.com/wiki/Ennoia), of clan Gangrel, dynasty of Gangrel                               
 * [Odin](http://whitewolf.wikia.com/wiki/Odin,_The_All-High) the All-High, of clan Gangrel, dynasty of Æsir , following the Via Einherjar                           
 * [Matasuntha](http://whitewolf.wikia.com/wiki/Matasuntha_(VTM)), of clan Gangrel, dynasty of Gangrel , in 326 - Cagliari                       
@@ -212,17 +209,12 @@ There are more than 600 canon characters in the mod.
 * [Kostbera](http://whitewolf.wikia.com/wiki/The_Ashen_Thief), of clan Gangrel , dynasty of Odin                               
 * [Kocel z Nitrava](Special request), of clan Gangrel , following the Via Humanitatis, of Orava, in 525 - Orava                       
 * [Scendrak](http://whitewolf.wikia.com/wiki/Milov_Petrenkov), of clan Gangrel , dynasty of Gangrel                               
-* [Magda](http://whitewolf.wikia.com/wiki/Magda) the witch, of clan Gangrel (should be lhiannan), dynasty of Lhiannan, childe of The Crone , of Connaught, in 9 - Connacht     
+* [Magda](http://whitewolf.wikia.com/wiki/Magda) the witch, of clan Gangrel (should be lhiannan), dynasty of Lhiannan, childe of The Crone , of Connaught, in 9 - Connacht         
 
-## Giovanni                  
-* [Lorenzo Putanesca](http://whitewolf.wikia.com/wiki/Lorenzo_Putanesca), of clan Giovanni, dynasty of putanesca                               
-* [Julietta Putanesca](http://whitewolf.wikia.com/wiki/Shlomo_Rothstein), of clan Giovanni, dynasty of putanesca                               
-* [Shlomo Rothstein](http://whitewolf.wikia.com/wiki/Shlomo_Rothstein), of clan Giovanni, dynasty of putanesca, childe of julietta                        
+## Lasombra                  
 
-## Harbingers of Skulls     
-* [Unre](http://whitewolf.wikia.com/wiki/Unre) keeper of the Golgotha, Harbingers of Skulls, dynasty of Harbingers of Skulls, childe of Japheth , of Egypt      
-
-## Lasombra                   
+![](https://i.imgur.com/1wlAZDc.png)
+ 
 * [Lasombra](http://whitewolf.wikia.com/wiki/Lasombra_(Antediluvian)), of clan Lasombra                                 
 * [Montano](http://whitewolf.wikia.com/wiki/Montano), of clan Lasombra , following the Via Noctis , in 343 - Siracusa                       
 * [Sybil](http://whitewolf.wikia.com/wiki/Sybil), of clan Lasombra, dynasty of Lasombra, childe of Lasombra, following the Via Noctis                           
@@ -286,6 +278,9 @@ There are more than 600 canon characters in the mod.
 * [Haroun el-La'il](http://whitewolf.wikia.com/wiki/Haroun_el-La%27il), of clan Lasombra, dynasty of Qabilat al-Khayal , following the Tariq el-Sama , in 860 - Sanaa    
 
 ## Malkavain                   
+
+![](https://i.imgur.com/X8o6z0C.png)
+
 * [Malkav](http://whitewolf.wikia.com/wiki/Malkav), of clan Malkavian                                 
 * [Nissiku](http://whitewolf.wikia.com/wiki/Nissiku), of clan Malkavian, dynasty of Nissiku                               
 * [Lamdiel](http://whitewolf.wikia.com/wiki/Lamdiel), of clan Malkavian, dynasty of Lamdiel                               
@@ -327,7 +322,10 @@ There are more than 600 canon characters in the mod.
 * [Midian](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)) the Mad Prince, of clan Malkavian, dynasty of Malkavian , following the Via Peccati, of Hamburg, in 261 - Hamburg                       
 * [Tolik](http://whitewolf.wikia.com/wiki/The_Cainite_Conspiracies_Anthology), of clan Malkavian
 
-## Nosferatu                                 
+## Nosferatu                
+
+![](https://i.imgur.com/eoiAivj.png)
+                 
 * [Absimiliard](http://whitewolf.wikia.com/wiki/Absimiliard), of clan Nosferatu                                 
 * [Baba Yaga](http://whitewolf.wikia.com/wiki/Baba_Yaga), of clan Nosferatu , childe of Absimiliard , of Moscow, in 575 - Moskva                       
 * [Medusa](http://whitewolf.wikia.com/wiki/Medusa_(VTM)) the Gorgon, of clan Nosferatu, dynasty of Nosferatu, childe of Absimiliard, following the Via Humanitas                           
@@ -361,7 +359,10 @@ There are more than 600 canon characters in the mod.
 * [Josef Zvi](http://whitewolf.wikia.com/wiki/Josef_Zvi), of clan Nosferatu, dynasty of Nosferatu , of Prague, in 437 - Praha                       
 * [Milesius](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), of clan Nosferatu, dynasty of Nosferatu , of Belfast  5 - Ulster
 
-## Ravnos                       
+## Ravnos              
+
+![](https://i.imgur.com/ERAF3Xi.png)
+         
 * [Zapathasura](http://whitewolf.wikia.com/wiki/Ravnos_Antediluvian), of clan Ravnos , in                        
 * [Chandraputra](http://whitewolf.wikia.com/wiki/Chandraputra), of clan Ravnos, dynasty of Ravnos, childe of Zapathasura , of India, in 1292 - Sarasvata Mandala                       
 * [Hazimel](http://whitewolf.wikia.com/wiki/Hazimel), of clan Ravnos, dynasty of Hazimel, childe of Zapathasura , in 1130 - Mandavyapura                       
@@ -380,24 +381,10 @@ There are more than 600 canon characters in the mod.
 * [Etienne ](http://whitewolf.wikia.com/wiki/Etienne_de_Fauberg%C3%A9) de Fauberge, of clan Ravnos , following the Via Caeli, of Jerusalem, in 772 - Acre                       
 * [Mritunjay](http://whitewolf.wikia.com/wiki/The_Cainite_Conspiracies_Anthology), of clan Ravnos          
 
-## Salubri                       
-* [Saulot](http://whitewolf.wikia.com/wiki/Saulot), of clan Salubri                                 
-* [Nahum ben Enosh](http://whitewolf.wikia.com/wiki/Qawiyya_el-Ghaduba), of clan Salubri, dynasty of Enosh, childe of Saulot , of Diet of Olives, in 780 - Ascalon                       
-* [Rayzeel](http://whitewolf.wikia.com/wiki/Rayzeel), of clan Salubri                                 
-* [Samiel](http://whitewolf.wikia.com/wiki/Samiel), of clan Salubri                                 
-* [Qawiyya el-Ghaduba](http://whitewolf.wikia.com/wiki/Qawiyya_el-Ghaduba) lioness of Jerusalem, of clan Salubri, dynasty of Samiel, childe of Samiel , of Diet of Olives, in 777 - Kerak                       
-* [Rebekah](http://whitewolf.wikia.com/wiki/Rebekah_(Salubri)), of clan Salubri                                 
-* [Ahab](http://whitewolf.wikia.com/wiki/Ahab) the traitor, of clan Salubri                                 
-* [Red Solomon](http://whitewolf.wikia.com/wiki/Serenna), of clan Salubri                                 
-* [Ithuriel](http://whitewolf.wikia.com/wiki/Ithuriel), of clan Salubri, dynasty of Samiel, childe of samiel                             
-* [Hillel](http://whitewolf.wikia.com/wiki/Hillel), of clan Salubri, dynasty of Samiel, childe of ithuriel                             
-* [Gabriel](http://whitewolf.wikia.com/wiki/Gabriel_(seventh_generation_Salubri)), of clan Salubri, dynasty of Samiel, childe of hillel                             
-* [Althea of Phillipus](http://whitewolf.wikia.com/wiki/Althea_of_Phillipus), of clan Salubri, dynasty of Samiel, childe of gabriel                             
-* [Adonai](http://whitewolf.wikia.com/wiki/Adonai), of clan Salubri, dynasty of Samiel                               
-* [Joachim](http://whitewolf.wikia.com/wiki/Joachim), of clan Salubri , following the Twilight Order                           
-* [Bethany of Ely](http://whitewolf.wikia.com/wiki/V20_Dark_Ages_Companion), of clan Salubri  
+## Toreador                         
 
-## Toreador                               
+![](https://i.imgur.com/xHBBb4p.png)
+      
 * [Arikel](http://whitewolf.wikia.com/wiki/Arikel), of clan Toreador                                 
 * [Michael](http://whitewolf.wikia.com/wiki/Michael_(Toreador)) the Father, of clan Toreador                                 
 * [Salianna](http://whitewolf.wikia.com/wiki/Salianna), of clan Toreador, dynasty of Toreador, childe of Michael, following the Via Regalis , in 98 - Vexin                       
@@ -446,7 +433,10 @@ There are more than 600 canon characters in the mod.
 * [Smilla Grimsson](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), of clan Toreador, dynasty of Toreador , in 1 - Vestisland                       
 * [Callisti y Castillo](http://whitewolf.wikia.com/wiki/Callisti_y_Castillo), of clan Toreador, dynasty of Toreador
 
-## Tremere                               
+## Tremere               
+
+![](https://i.imgur.com/KxHoCCI.png)
+                
 * [Tremere](http://whitewolf.wikia.com/wiki/Tremere_(Founder)), of clan Tremere , following the Code of Tremere                           
 * [Etrius](http://whitewolf.wikia.com/wiki/Etrius), of clan Tremere, dynasty of Tremere , in 515 - Tirgoviste                       
 * [Goratrix](http://whitewolf.wikia.com/wiki/Goratrix), of clan Tremere, dynasty of Tremere , in 227 - Lyon                       
@@ -483,6 +473,9 @@ There are more than 600 canon characters in the mod.
 * [Shavrael](http://whitewolf.wikia.com/wiki/Mistress_Fanchon), of clan Tremere, dynasty of Tremere , following the Code of Tremere                           
 
 ## Tzimisce
+
+![](https://i.imgur.com/bTMxS6g.png)
+
 * [Tzimisce](http://whitewolf.wikia.com/wiki/Tzimisce_(Antediluvian)), of clan Tzimisce                                 
 * [Kartarirya](http://whitewolf.wikia.com/wiki/Kartarirya) the Many-Armed, of clan Tzimisce, dynasty of Kartarirya , of Sri Lanka, in 1215 - Dakhina Desa                       
 * [Byelobog](http://whitewolf.wikia.com/wiki/Byelobog) the White God, of clan Tzimisce, dynasty of Byelobog, childe of Tzimisce , of Pinsk Marshes, Volyns'ka oblast, Ukraine, in 552 - Turov                       
@@ -520,7 +513,10 @@ There are more than 600 canon characters in the mod.
 * [Triglav](http://whitewolf.wikia.com/wiki/Triglav) the Three-Headed, of clan Tzimisce, dynasty of Tzimisce, childe of Tzimisce                             
 * [Geidas](http://whitewolf.wikia.com/wiki/Dark_Ages_Clan_Novel_12:_Ventrue), of clan Tzimisce, dynasty of Tabak , of Kybartai, in 374 - Zemigalians    
 
-## Ventrue                   
+## Ventrue    
+
+![](https://i.imgur.com/oUm8dXb.png)
+               
 * [Ventru ](http://whitewolf.wikia.com/wiki/Ventru), of clan Ventrue                                 
 * [Mithras](http://whitewolf.wikia.com/wiki/Mithras_(VTM)), of clan Ventrue, dynasty of Mithras, childe of Veddartha, following the Cult of Mithras , in 32 - Middlesex                       
 * [Alexander](http://whitewolf.wikia.com/wiki/Alexander_(Ventrue)), of clan Ventrue , in 456 - Karnten                       
@@ -610,6 +606,54 @@ There are more than 600 canon characters in the mod.
 * [Henry V](http://whitewolf.wikia.com/wiki/Guide_to_the_Anarchs), of clan Ventrue, dynasty of Hardestart , of Luxembourg, in 118 - Trier                       
 * [Democritus](http://whitewolf.wikia.com/wiki/Democritus), of clan Ventrue, dynasty of Ventrue                               
 * [Elaheh](http://whitewolf.wikia.com/wiki/The_Cainite_Conspiracies_Anthology), of clan Ventrue  
+
+## Salubri and Baali
+
+### Salubri
+
+* [Saulot](http://whitewolf.wikia.com/wiki/Saulot), of clan Salubri                                 
+* [Nahum ben Enosh](http://whitewolf.wikia.com/wiki/Qawiyya_el-Ghaduba), of clan Salubri, dynasty of Enosh, childe of Saulot , of Diet of Olives, in 780 - Ascalon                       
+* [Rayzeel](http://whitewolf.wikia.com/wiki/Rayzeel), of clan Salubri                                 
+* [Samiel](http://whitewolf.wikia.com/wiki/Samiel), of clan Salubri                                 
+* [Qawiyya el-Ghaduba](http://whitewolf.wikia.com/wiki/Qawiyya_el-Ghaduba) lioness of Jerusalem, of clan Salubri, dynasty of Samiel, childe of Samiel , of Diet of Olives, in 777 - Kerak                       
+* [Rebekah](http://whitewolf.wikia.com/wiki/Rebekah_(Salubri)), of clan Salubri                                 
+* [Ahab](http://whitewolf.wikia.com/wiki/Ahab) the traitor, of clan Salubri                                 
+* [Red Solomon](http://whitewolf.wikia.com/wiki/Serenna), of clan Salubri                                 
+* [Ithuriel](http://whitewolf.wikia.com/wiki/Ithuriel), of clan Salubri, dynasty of Samiel, childe of samiel                             
+* [Hillel](http://whitewolf.wikia.com/wiki/Hillel), of clan Salubri, dynasty of Samiel, childe of ithuriel                             
+* [Gabriel](http://whitewolf.wikia.com/wiki/Gabriel_(seventh_generation_Salubri)), of clan Salubri, dynasty of Samiel, childe of hillel                             
+* [Althea of Phillipus](http://whitewolf.wikia.com/wiki/Althea_of_Phillipus), of clan Salubri, dynasty of Samiel, childe of gabriel                             
+* [Adonai](http://whitewolf.wikia.com/wiki/Adonai), of clan Salubri, dynasty of Samiel                               
+* [Joachim](http://whitewolf.wikia.com/wiki/Joachim), of clan Salubri , following the Twilight Order                           
+* [Bethany of Ely](http://whitewolf.wikia.com/wiki/V20_Dark_Ages_Companion), of clan Salubri  
+
+### Baali
+
+* [Cybele](http://whitewolf.wikia.com/wiki/Cybele), of clan Baali, dynasty of Nergalite , of Levant, in 700 - Bira                   
+* [Mary](http://whitewolf.wikia.com/wiki/Mary_the_Black), of clan Baali, dynasty of Molochim , of Levant, in 699 - Edessa                       
+* [Moloch](http://whitewolf.wikia.com/wiki/Moloch), of clan Baali, dynasty of Molochim                               
+* [Nergal](http://whitewolf.wikia.com/wiki/Nergal_(VTM)), of clan Baali, dynasty of Nergalite                               
+* [Huitzilopochtli](http://whitewolf.wikia.com/wiki/Huitzilopochtli_(VTM)), of clan Baali, dynasty of nergalite, childe of nergal                             
+* [Azaneal](http://whitewolf.wikia.com/wiki/Azaneal), of clan Baali, dynasty of Nergalite , of Levant, in 697 - Mosul                       
+* [Petaniqua](http://whitewolf.wikia.com/wiki/Petaniqua) black eyes of the wyrm, of clan Baali, dynasty of Nergalite, childe of Cybele , in 603 - Alania                       
+* [Annazir](http://whitewolf.wikia.com/wiki/Annazir), of clan Baali, dynasty of molochim, childe of moloch                             
+* [Nezahualcoyotl](http://whitewolf.wikia.com/wiki/Huitzilopochtli_(VTM)), of clan Baali, dynasty of nergalite, childe of Huitzilopochtli                             
+* [Arishat](http://whitewolf.wikia.com/wiki/Arishat), of clan Baali, dynasty of Nergalite , of Levant, in 712 - Rahbah                       
+* [Muhammad ibn Farouk](http://whitewolf.wikia.com/wiki/Dark_Ages_Europe), of clan Baali, dynasty of Nergalite , of Algarve, in 162 - Silves                       
+* [Tanitbaal-Sahar](http://whitewolf.wikia.com/wiki/Tanitbaal-Sahar), of clan Baali, dynasty of Molochim                               
+* [Anaduk](http://whitewolf.wikia.com/wiki/Mary_the_Black), of clan Baali, dynasty of Molochim                               
+* [Mirabelle](http://whitewolf.wikia.com/wiki/Mirabelle), of clan Baali, dynasty of Nergalite                               
+* [Tlazolteotl](http://whitewolf.wikia.com/wiki/The_Beast_Within) Goddess of Vice, of clan Baali, dynasty of nergalite, childe of Nezahualcoyotl                             
+* [Sahar-Hannibaal](http://whitewolf.wikia.com/wiki/Sahar-Hannibaal), of clan Baali, dynasty of Molochim , of Levant, in 730 - Palmyra                       
+* [Giotto Verducci](http://whitewolf.wikia.com/wiki/Fountains_of_Bright_Crimson), of clan Baali, dynasty of Nergalite                               
+* [Delfonso](http://whitewolf.wikia.com/wiki/The_Beast_Within), of clan Baali, dynasty of nergalite, childe of Tlazolteotl                             
+* [Sugareg](http://whitewolf.wikia.com/wiki/The_Ashen_Thief), of clan Baali, dynasty of molochim                               
+* [Al-Harim](http://whitewolf.wikia.com/wiki/Ansen), of clan Baali, dynasty of Nergalite                               
+* [Domingo](http://whitewolf.wikia.com/wiki/The_Beast_Within), of clan Baali, dynasty of nergalite, childe of delfonso                             
+* [Maureen](http://whitewolf.wikia.com/wiki/The_Ashen_Thief), of clan Baali, dynasty of molochim, childe of Sugareg                             
+* [Ansen](http://whitewolf.wikia.com/wiki/Ansen), of clan Baali, dynasty of Nergalite                               
+* [Francisca Santos dos Rodriguez](http://whitewolf.wikia.com/wiki/Francisca_Santos_dos_Rodriguez), of clan Baali, dynasty of nergalite                               
+* [Tanit](http://whitewolf.wikia.com/wiki/Tanit), of clan Baali, dynasty of Baali , following the Via Hyron , in 771 - Tyrus
 
 ## Of Enoch, the First City
                                
