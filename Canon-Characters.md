@@ -609,6 +609,8 @@ There are more than 600 canon characters in the mod.
 
 ## Salubri and Baali
 
+![](https://i.imgur.com/SAU18Zn.png)
+
 ### Salubri, Clan of Mystics
 
 * [Saulot](http://whitewolf.wikia.com/wiki/Saulot), of clan Salubri                                 
