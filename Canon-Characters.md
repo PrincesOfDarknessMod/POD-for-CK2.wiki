@@ -579,8 +579,7 @@ There are more than 701 canon characters in the mod.
 [Geza Arpad](http://whitewolf.wikia.com/wiki/Dark_Ages_Europe), of clan Ventrue, dynasty of Arpad, childe of Bulscu, following the Via Regalis, of Estzergom, in 444 - Esztergom                       
 [Arjen Voorhies](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), of clan Ventrue, dynasty of Alexander, childe of Johannes Castelein , of Netherlands, in 80 - Holland                       
 [Olav Wiklund](http://whitewolf.wikia.com/wiki/Victorian_Age:_Vampire_Rulebook), of clan Ventrue, dynasty of Hardesadt , of Sweden, in 931 - More                       
-[Hredel](http://whitewolf.wikia.com/wiki/Rudolf_Brandl), of clan Ventrue, dynasty of Eigermann                               
-[Allan Percy](Dev Person), of clan Ventrue, dynasty of Mithras                               
+[Hredel](http://whitewolf.wikia.com/wiki/Rudolf_Brandl), of clan Ventrue, dynasty of Eigermann                   
 [Valerius](http://whitewolf.wikia.com/wiki/Valerius), of clan Ventrue, dynasty of Bindusara, childe of Bindusara , of England                         
 [Jan Pieterzoon](http://whitewolf.wikia.com/wiki/Jan_Pieterzoon), of clan Ventrue, dynasty of Hardestadt, childe of Hardestadt , of Dixie                         
 [Fortinbras](http://whitewolf.wikia.com/wiki/Dark_Ages_Europe), of clan Ventrue, dynasty of Ventrue , of Denmark, in 266 - Sjaelland                       
