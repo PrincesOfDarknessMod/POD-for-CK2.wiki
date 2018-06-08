@@ -208,7 +208,7 @@ There are more than 600 canon characters in the mod.
 * [Valborg Crooked-Eye](http://whitewolf.wikia.com/wiki/V20_Dark_Ages_Companion), of clan Gangrel , dynasty of Odin , in 275 - Nidaros                       
 * [Kostbera](http://whitewolf.wikia.com/wiki/The_Ashen_Thief), of clan Gangrel , dynasty of Odin                    
 * [Scendrak](http://whitewolf.wikia.com/wiki/Milov_Petrenkov), of clan Gangrel , dynasty of Gangrel                               
-* [Magda](http://whitewolf.wikia.com/wiki/Magda) the witch, of clan Gangrel (should be lhiannan), dynasty of Lhiannan, childe of The Crone , of Connaught, in 9 - Connacht         
+* [Magda](http://whitewolf.wikia.com/wiki/Magda) the witch, of clan Gangrel, dynasty of Lhiannan, childe of The Crone, of Connaught, in 9 - Connacht         
 
 ## Lasombra, Clan of Night                  
 
