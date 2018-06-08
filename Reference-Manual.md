@@ -10,6 +10,8 @@ Player objectives for each major clan and sect for the War of Princes.
 [**New Plots**](https://github.com/peregrine-collegia/POD/wiki/New-Political-and-Kill-Plots)
 New Political and Kill plots.  World of Darkness themed.
 
+[**Canon Characters**](https://github.com/peregrine-collegia/POD/wiki/Canon-Characters) Highly recommended characters to play.  Many are part of important dynasties that can trace their lineage back to the first vampire, Caine. The best bookmark to select a canon character for is 1230.
+
 [**Great People**](https://github.com/peregrine-collegia/POD/wiki/Great-People)
 Historical figures and personalities will spawn in their locations and time periods.  The player may choose to pursue them to embrace them - or the AI will!
 
