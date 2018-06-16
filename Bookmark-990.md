@@ -15,14 +15,16 @@ Around 999 CE, larger forces of Fenrir land in Ireland, but the Fianna manage to
 
 [European Map 1000 CE](http://history-world.org/e1000.jpg)
 
-* Get of Fenris, Scandinavia
-* Fianna, Ireland & Wales
+* Get of Fenris, Scandinavia, parts of England and Holy Roman Empire (Germany)
+* Fianna, Ireland, Scotland, Wales and Brittany
 * Black Spiral Dancers, Scotland
-* Shadowlords, Balkans, Turks, Altaics
-* Black Furies, Greece
-* Warders of Men, Italy, Sicily, the Levant, the Netherlands
+* Shadowlords, Eastern and Central Europe, Balkans, Turks, Altaics
+* Black Furies, Greece, Asia Minor and Balkans
+* Warders of Men, Italy (Salerno, Bologna), Sicily, the Levant, the Netherlands
 * Bonegnawers, India, North Africa (including Egypt), Levant, Italy 
-* Silent Striders, North Africa (excluding Egypt), Middle East 
+* Silent Striders, North Africa (excluding Egypt), Middle East (Holy Land), Spain
+* Red Talons, Caucaus Mountains, central Europe, British Isles, Russia and Scandinavia
+* Silver Fangs, Russia, England, Normandy
 
 **Silver Fang Houses**
 
