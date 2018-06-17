@@ -39,14 +39,14 @@
 * Eloine bani Verbena
 
 **The [Order of Reason](http://whitewolf.wikia.com/wiki/Order_of_Reason)** 
-* [Artificers](http://whitewolf.wikia.com/wiki/Artificers_(MTAs)) (High Artisans) 
-* [Cabal of Pure Thought](http://whitewolf.wikia.com/wiki/Cabal_of_Pure_Thought) (Gabrielites)
-* [Celestial Masters](http://whitewolf.wikia.com/wiki/Celestial_Masters)
-* [Craftmasons](http://whitewolf.wikia.com/wiki/Craftmasons)
-* [High Guild](http://whitewolf.wikia.com/wiki/High_Guild) (Grand Financiers)
-* [Hippocratic Circle](http://whitewolf.wikia.com/wiki/Hippocratic_Circle) (Cosians)
-* [Ksirafai](http://whitewolf.wikia.com/wiki/Ksirafai)
-* [Void Seekers](http://whitewolf.wikia.com/wiki/Void_Seekers)(Explorators)
+* [Artificers](http://whitewolf.wikia.com/wiki/Artificers_(MTAs)) (High Artisans): Holy Roman Empire.  2 honori in Cathy, 2 in Arabia, 1 hidden in the Ottoman Empire; 1 oversees Muslim Empires. 
+* [Cabal of Pure Thought](http://whitewolf.wikia.com/wiki/Cabal_of_Pure_Thought) (Gabrielites): Papa States, Spain and England.  
+* [Celestial Masters](http://whitewolf.wikia.com/wiki/Celestial_Masters): Holy Roman Empire
+* [Craftmasons](http://whitewolf.wikia.com/wiki/Craftmasons): France. Honorous of Languedoc is the most Influential. England, Wales, Ireland and Scotland each have one honorus as well.
+* [High Guild](http://whitewolf.wikia.com/wiki/High_Guild) (Grand Financiers): 11 of 20 honori are based in the Italian States, 3 honori over see Venice and Venetian territories.  One honorus governs Naples, Sicily and Tunis. 
+* [Hippocratic Circle](http://whitewolf.wikia.com/wiki/Hippocratic_Circle) (Cosians): Spread evenly throughout Europe.  2 honori in the Ottoman Empire.  
+* [Ksirafai](http://whitewolf.wikia.com/wiki/Ksirafai): Eastern Europe and the Ottoman Empire. 
+* [Void Seekers](http://whitewolf.wikia.com/wiki/Void_Seekers)(Explorators): 3 honori in Portugal, 1 honorus represents Alexandrians in Europe, another the League of St. Paul.  Many honori oversee exlorations: Arabia and Egypt, Cathay, Muslim Lands, the Ottoman Empire and the Courts of the Wolf. 
 
 
 **The Disparates**
