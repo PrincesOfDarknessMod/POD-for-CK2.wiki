@@ -171,11 +171,13 @@ _Last Updated - 5/15/18_
 * Wan Kuei Courts such as the [Yellow Emperor Court](http://whitewolf.wikia.com/wiki/Yellow_Emperor_Court) / [Quincunx](http://whitewolf.wikia.com/wiki/Quincunx)
 * [Taiyō no shizoku (Clans of the Sun)](http://whitewolf.wikia.com/wiki/Clans_of_the_Sun) the [Gaki](http://whitewolf.wikia.com/wiki/Gaki) [Uji](http://whitewolf.wikia.com/wiki/Uji) of [Nihon](http://whitewolf.wikia.com/wiki/Nihon_(cWOD)) of the Azure Dragon Court of Japan led by [House Bishamon](http://whitewolf.wikia.com/wiki/House_Bishamon) and House Genji.
 * [Australia](http://whitewolf.wikia.com/wiki/Australia_(cWOD)) led by Prince [Sarrasine](http://whitewolf.wikia.com/wiki/Sarrasine) of Sydney
+* [São Paulo](http://whitewolf.wikia.com/wiki/S%C3%A3o_Paulo_(cWOD)), capital of Brazil, home of the Catedral da Sé. Largest city in [South America](http://whitewolf.wikia.com/wiki/South_America_(cWOD)). Rio de Janeiro and Slavador falls into its influence.  Other large South American domains: Lima, Bogotá, Santiago, Caracas and Buenos Aires.  The Amaganti Warren of Brasília.
 
 **Werewolf Realms**
 * [Beast Courts](http://whitewolf.wikia.com/wiki/Beast_Courts)
 * Stargazers Caerns of Tibet
 * [Jindabyne Council](http://whitewolf.wikia.com/wiki/Jindabyne_Council) of Australia, led by Kanakis in 1901.
+* Den-Realms of the [Balam](http://whitewolf.wikia.com/wiki/Balam)
 
 **[Umbra realms](http://whitewolf.wikia.com/wiki/Umbra)**
 * [Malfeas](http://whitewolf.wikia.com/wiki/Malfeas_(cWOD)) led by the [Maeljin Incarna](http://whitewolf.wikia.com/wiki/Maeljin_Incarna)
