@@ -167,12 +167,15 @@ _Last Updated - 5/15/18_
 * [Libertatia](https://en.wikipedia.org/wiki/Libertatia), Pirate Anarch Free State
 * [Laibon](http://whitewolf.wikia.com/wiki/Laibon) realms of Sub-Saharan Africa
 * [Raktasadhus](http://whitewolf.wikia.com/wiki/Raktasadhu), the Blood Brahmins of India, practicioners of [Sadhana](http://whitewolf.wikia.com/wiki/Sadhana)
-** Sri Lanka court of [Kartariya](http://whitewolf.wikia.com/wiki/Kartarirya)
-** Wan Kuei Courts such as the [Yellow Emperor Court](http://whitewolf.wikia.com/wiki/Yellow_Emperor_Court) / [Quincunx](http://whitewolf.wikia.com/wiki/Quincunx)
+* Sri Lanka court of [Kartariya](http://whitewolf.wikia.com/wiki/Kartarirya)
+* Wan Kuei Courts such as the [Yellow Emperor Court](http://whitewolf.wikia.com/wiki/Yellow_Emperor_Court) / [Quincunx](http://whitewolf.wikia.com/wiki/Quincunx)
+* [Taiyō no shizoku (Clans of the Sun)](http://whitewolf.wikia.com/wiki/Clans_of_the_Sun) the [Gaki](http://whitewolf.wikia.com/wiki/Gaki) [Uji](http://whitewolf.wikia.com/wiki/Uji) of [Nihon](http://whitewolf.wikia.com/wiki/Nihon_(cWOD)) of the Azure Dragon Court of Japan led by [House Bishamon](http://whitewolf.wikia.com/wiki/House_Bishamon) and House Genji.
+* [Australia](http://whitewolf.wikia.com/wiki/Australia_(cWOD)) led by Prince [Sarrasine](http://whitewolf.wikia.com/wiki/Sarrasine) of Sydney
 
 **Werewolf Realms**
 * [Beast Courts](http://whitewolf.wikia.com/wiki/Beast_Courts)
 * Stargazers Caerns of Tibet
+* [Jindabyne Council](http://whitewolf.wikia.com/wiki/Jindabyne_Council) of Australia, led by Kanakis in 1901.
 
 **[Umbra realms](http://whitewolf.wikia.com/wiki/Umbra)**
 * [Malfeas](http://whitewolf.wikia.com/wiki/Malfeas_(cWOD)) led by the [Maeljin Incarna](http://whitewolf.wikia.com/wiki/Maeljin_Incarna)
@@ -185,7 +188,17 @@ _Last Updated - 5/15/18_
 * [Autochthonia](http://whitewolf.wikia.com/wiki/Autochthonia_(MTAs)),  a Shenti of Stasis controlled by the Technocracy, a gigantic manifestation of the Weaver 
 
 
+**Underworld**
+* [Stygia](http://whitewolf.wikia.com/wiki/Stygia_(cWOD)) led by [Charon](http://whitewolf.wikia.com/wiki/Charon_(WTO)) and the [Deathlords](http://whitewolf.wikia.com/wiki/Deathlord_(WTO)) of the [Legions](http://whitewolf.wikia.com/wiki/Legion_(WTO))
+* [Yellow Springs](http://whitewolf.wikia.com/wiki/Yellow_Springs), the Dark Kingdom of Jade controlled by [Yu Huang](http://whitewolf.wikia.com/wiki/Yu_Huang) the shade of Qin Shihuang.  It includes the hell of [Feng-tu](http://whitewolf.wikia.com/wiki/Feng-tu)
+* [Karta](http://whitewolf.wikia.com/wiki/Karta), Dark Kingdom of Clay
+* [Bush of Ghosts](http://whitewolf.wikia.com/wiki/Bush_of_Ghosts), Dark Kingdom of Ivory, led by the Ivory Queen in Africa
+* Bhuvar and [Swar](http://whitewolf.wikia.com/wiki/Swar), City of Delights, the Indian SHadowlands.
+* [Amenti](http://whitewolf.wikia.com/wiki/Amenti_(Dark_Kingdom)). Dark Kingdom of Sand, led by Osiris
+* [Islands of Flint](http://whitewolf.wikia.com/wiki/Islands_of_Flint) in North America
+* [Flayed Lands](http://whitewolf.wikia.com/wiki/Flayed_Lands), Dark Kingdom of Obsidian, in Mesoamerica
 
+(Note Stygia, [Neter-Khertet](http://whitewolf.wikia.com/wiki/Neter-Khertet), Flayed Lands and Islands of Flint would appear as on map powers in a Wraith Bookmark)
 
 **Localization**
 
