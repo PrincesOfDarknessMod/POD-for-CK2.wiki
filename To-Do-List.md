@@ -16,6 +16,7 @@ _Last Updated - 5/15/18_
 
 * More Canon Classical World of Darkness Characters
 * Final Nights/Jyhad Diaries Character History
+* Convention of Thorns characters
 * Update 1142 VTR characters.
 * Interesting characters
 
@@ -23,6 +24,7 @@ _Last Updated - 5/15/18_
 
 * Title history for DAV bookmark: Council of Ashes
 * Final Nights Title History
+* Title history for Convention of Thorns
 * Title history for Requiem bookmark
 
 **Province History**
@@ -34,7 +36,7 @@ _Last Updated - 5/15/18_
 
 **Coding**
 
-* Mid-Game Clan Objectives.  To do: Tzimisce, Lasombra, Malkavian, Nosferatu, Ravnos, Gangrel (Einherjar, Anda, Noiad), Cappadocian, Giovanni, Assamites, Baali, Salubri, Caitiff and Lilim.  Done: Toreador Dream, Brujah/Promethean Carthage, Ventrue Eternal Rome, Tremere Prime Councillor, Cainite Heresy, Ashirra, Followers of Set
+* Mid-Game Clan Objectives.  To do:  Caitiff and Lilim.  
 * Setup a default World of Darkness shattered world for any year (not just the bookmarks)
 * Increase and specialize society powers
 * Changes improvement values for VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)
@@ -74,6 +76,7 @@ _Last Updated - 5/15/18_
 * Unconquered Soul Diablerie Event Chain
 * Unlanded Vampire Childe/Werewolf Requests to join Holy Order/Mercenary Band Event
 * Vampire Blood Feast Event Chain
+* Gehenna Malkavian Seer
 
 **Supernatural Hunter Events**
 
@@ -159,8 +162,28 @@ _Last Updated - 5/15/18_
 
 **Off-Map Domains**
 * Storyteller off-map court
-* [Umbra realms](http://whitewolf.wikia.com/wiki/Umbra) such as [Malfeas](http://whitewolf.wikia.com/wiki/Malfeas_(cWOD)) , [Arcadia](http://whitewolf.wikia.com/wiki/Arcadia_(cWOD)), [Stygia](http://whitewolf.wikia.com/wiki/Stygia_(cWOD))
-* Wan Kuei Courts such as the [Yellow Emperor Court](http://whitewolf.wikia.com/wiki/Yellow_Emperor_Court)
+* Vampire Realms 
+** [Libertatia](https://en.wikipedia.org/wiki/Libertatia), Pirate Anarch Free State
+** [Laibon](http://whitewolf.wikia.com/wiki/Laibon) realms of Sub-Saharan Africa
+** [Raktasadhus](http://whitewolf.wikia.com/wiki/Raktasadhu), the Blood Brahmins of India, practicioners of [Sadhana](http://whitewolf.wikia.com/wiki/Sadhana)
+*** Sri Lanka court of [Kartariya](http://whitewolf.wikia.com/wiki/Kartarirya)
+** Wan Kuei Courts such as the [Yellow Emperor Court](http://whitewolf.wikia.com/wiki/Yellow_Emperor_Court) / [Quincunx](http://whitewolf.wikia.com/wiki/Quincunx)
+* [Werewolf Realms]
+** [Beast Courts](http://whitewolf.wikia.com/wiki/Beast_Courts)
+*** Stargazers Caerns of Tibet
+
+* [Umbra realms](http://whitewolf.wikia.com/wiki/Umbra)
+** [Malfeas](http://whitewolf.wikia.com/wiki/Malfeas_(cWOD)) led by the [Maeljin Incarna](http://whitewolf.wikia.com/wiki/Maeljin_Incarna)
+*** [Vhujnka](http://whitewolf.wikia.com/wiki/Vhujunka)
+*** [Abyss](http://whitewolf.wikia.com/wiki/Abyss_(DTF)) of [the Fallen](http://whitewolf.wikia.com/wiki/Fallen_(DTF))
+** [Arcadia](http://whitewolf.wikia.com/wiki/Arcadia_(cWOD)) led by the Sidhe [House Danaan](http://whitewolf.wikia.com/wiki/House_Danaan)
+** [Stygia](http://whitewolf.wikia.com/wiki/Stygia_(cWOD)) led by [Charon](http://whitewolf.wikia.com/wiki/Charon_(WTO)) and the [Deathlords](http://whitewolf.wikia.com/wiki/Deathlord_(WTO)) of the [Legions](http://whitewolf.wikia.com/wiki/Legion_(WTO))
+** [Doissetep](http://whitewolf.wikia.com/wiki/Doissetep), Greatest Chantry of the Order of Hermes and later the  Council of Nine Mystic Traditions
+** [City of Brass](http://whitewolf.wikia.com/wiki/City_of_Brass_(cWOD)), led by Caliph al-Dimiryat.
+** [Autochthonia](http://whitewolf.wikia.com/wiki/Autochthonia_(MTAs)),  a Shenti of Stasis controlled by the Technocracy, a gigantic manifestation of the Weaver 
+
+
+
 
 **Localization**
 
