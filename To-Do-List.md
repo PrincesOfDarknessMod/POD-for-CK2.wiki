@@ -171,8 +171,8 @@ _Last Updated - 5/15/18_
 ** Wan Kuei Courts such as the [Yellow Emperor Court](http://whitewolf.wikia.com/wiki/Yellow_Emperor_Court) / [Quincunx](http://whitewolf.wikia.com/wiki/Quincunx)
 
 **Werewolf Realms**
-** [Beast Courts](http://whitewolf.wikia.com/wiki/Beast_Courts)
-** Stargazers Caerns of Tibet
+* [Beast Courts](http://whitewolf.wikia.com/wiki/Beast_Courts)
+* Stargazers Caerns of Tibet
 
 **[Umbra realms](http://whitewolf.wikia.com/wiki/Umbra)**
 * [Malfeas](http://whitewolf.wikia.com/wiki/Malfeas_(cWOD)) led by the [Maeljin Incarna](http://whitewolf.wikia.com/wiki/Maeljin_Incarna)
