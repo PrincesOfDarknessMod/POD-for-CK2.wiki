@@ -163,12 +163,12 @@ _Last Updated - 5/15/18_
 **Off-Map Domains**
 * Storyteller off-map court
 * Vampire Realms 
-** [Libertatia](https://en.wikipedia.org/wiki/Libertatia), Pirate Anarch Free State
-** [Laibon](http://whitewolf.wikia.com/wiki/Laibon) realms of Sub-Saharan Africa
-** [Raktasadhus](http://whitewolf.wikia.com/wiki/Raktasadhu), the Blood Brahmins of India, practicioners of [Sadhana](http://whitewolf.wikia.com/wiki/Sadhana)
-*** Sri Lanka court of [Kartariya](http://whitewolf.wikia.com/wiki/Kartarirya)
+* [Libertatia](https://en.wikipedia.org/wiki/Libertatia), Pirate Anarch Free State
+* [Laibon](http://whitewolf.wikia.com/wiki/Laibon) realms of Sub-Saharan Africa
+* [Raktasadhus](http://whitewolf.wikia.com/wiki/Raktasadhu), the Blood Brahmins of India, practicioners of [Sadhana](http://whitewolf.wikia.com/wiki/Sadhana)
+** Sri Lanka court of [Kartariya](http://whitewolf.wikia.com/wiki/Kartarirya)
 ** Wan Kuei Courts such as the [Yellow Emperor Court](http://whitewolf.wikia.com/wiki/Yellow_Emperor_Court) / [Quincunx](http://whitewolf.wikia.com/wiki/Quincunx)
-* [Werewolf Realms]
+*Werewolf Realms*
 ** [Beast Courts](http://whitewolf.wikia.com/wiki/Beast_Courts)
 *** Stargazers Caerns of Tibet
 
