@@ -55,6 +55,10 @@ Many Guilds fumed under their condescending attitude, particularly the Masquers.
 * Children of Green
 * Riders of the Wheel
 
+### The Renegades
+
+* Persephone, first of [the Risen](http://whitewolf.wikia.com/wiki/Risen)
+
 ### The Dark Kingdoms
 
 **The Dark Kingdom of Ivory, the Bush of Ghosts** which claims authority over the dead of Africa.
