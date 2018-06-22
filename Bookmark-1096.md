@@ -13,9 +13,9 @@ Many Guilds fumed under their condescending attitude, particularly the Masquers.
 
 **The Dark Kingdom of Iron, Stygia**. Stygia began as the underworld for Mediterranean countries, but over the centuries has grown to claim most of the Western world.
 
-** The Hierarchy **
+### The Hierarchy
 
-** The Guilds**
+**The Guilds**
 
 * Artificers, Guildmaster: [Nhudri](http://whitewolf.wikia.com/wiki/Nhudri), and his seconds Ferrum, Smoke and Makabah.  Later led by Lord Ember.
 * Masquers
@@ -47,7 +47,7 @@ Many Guilds fumed under their condescending attitude, particularly the Masquers.
 
 **[Ferrymen](http://whitewolf.wikia.com/wiki/Ferryman)**
 
-**The Heretics / Shining Ones**
+**The Shining Ones**
 * The Fishers, led Archbishop of Stygia
 * [Belisarius](http://whitewolf.wikia.com/wiki/Belisarius)
 * The Crusaders
@@ -55,7 +55,7 @@ Many Guilds fumed under their condescending attitude, particularly the Masquers.
 * Children of Green
 * Riders of the Wheel
 
-**The Dark Kingdoms***
+### The Dark Kingdoms
 
 **The Dark Kingdom of Ivory, the Bush of Ghosts** which claims authority over the dead of Africa.
 
@@ -80,8 +80,6 @@ Many Guilds fumed under their condescending attitude, particularly the Masquers.
 * [Zyras the All-Consuming](http://whitewolf.wikia.com/wiki/Zyras)
 * [Coldheart](http://whitewolf.wikia.com/wiki/Coldheart), Cleitus the Black, Nephwrack 
 
-*** 
-
 ## COMPACT OF THE GUILDS (WTO/CWOD)
 ### 1354.1.1
 
@@ -100,7 +98,7 @@ At the urging of the Archbishop of Stygia, and with the help of many Shining one
 
 **The Dark Kingdom of Iron, Stygia**. Stygia began as the underworld for Mediterranean countries, but over the centuries has grown to claim most of the Western world.
 
-***The Hierarchy ***
+### The Hierarchy
 
 **Stygian Legions**
 
@@ -112,9 +110,6 @@ At the urging of the Archbishop of Stygia, and with the help of many Shining one
 * The Silent Legion is overseen by the Quiet Lord, and oversees the victims of Despair from the Seat of Silence.
 * The Legion of Paupers, quartered at the Seat of Golden Tears, administered by the Beggar Lord and comprising victims of Mystery and whoever the Beggar Lord can get away with.
 * The Legion of Fate, consisting of those chosen by Fate, and administered by the Ladies of Fate at the Isle of Eurydice.
-
-***The Heretics / Shining Ones***
-* Fishers
 
 **Guilds**
 * Artificers
@@ -136,7 +131,19 @@ At the urging of the Archbishop of Stygia, and with the help of many Shining one
 * Mnemoi
 * Solicitors
 
-**Renegades**
+### The Heretics / Shining Ones
+
+* The Fishers, led Archbishop of Stygia
+* [Belisarius](http://whitewolf.wikia.com/wiki/Belisarius)
+* The Crusaders
+* The Host
+* Children of Green
+* Riders of the Wheel
+
+
+### Renegades
+
+### The Dark Kingdoms
 
 **The Dark Kingdom of Ivory, the Bush of Ghosts** which claims authority over the dead of Africa.
 
@@ -144,7 +151,7 @@ At the urging of the Archbishop of Stygia, and with the help of many Shining one
 
 **Swar, the City of Delights** and the domain wherein the Indian Dead while away their existence.
 
-**Spectres**
+### Spectres
 
 * Elasheb the Eyeless
 * Kosikomor
@@ -156,7 +163,8 @@ At the urging of the Archbishop of Stygia, and with the help of many Shining one
 * Vidod the Monger
 * Zyras, the All-Consuming
 
-**Major Cities**
+### Major Cities
+
 * Cairo 400K Egyptian
 * Paris 228K French
 * Fes 150K Maghreb
