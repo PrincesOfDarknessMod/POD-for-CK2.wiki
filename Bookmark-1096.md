@@ -14,7 +14,7 @@ Many Guilds fumed under their condescending attitude, particularly the Masquers.
 **The Dark Kingdom of Iron, Stygia**. Stygia began as the underworld for Mediterranean countries, but over the centuries has grown to claim most of the Western world.
 
 **Guilds**
-* Artificers
+* Artificers, led by [Nhudri](http://whitewolf.wikia.com/wiki/Nhudri), and his seconds Ferrum, Smoke and Makabah.  Later led by Lord Ember.
 * Masquers
 * Pardonersm Guildmaster: [Sister Acceptance, Inachus](http://whitewolf.wikia.com/wiki/Sister_Acceptance)
 * Usurers
@@ -32,17 +32,18 @@ Many Guilds fumed under their condescending attitude, particularly the Masquers.
 * Solicitors
 
 **Stygian Legions**
-* The Iron Legion, headquartered at the Seat of Shadows and overseen by the Ashen Lady. The Iron Legion is comprised of the victims of Age.
-* The Skeletal Legion, claiming those taken by Disease, headquartered on the Seat of Dust and overseen by the [Skeletal Lord](http://whitewolf.wikia.com/wiki/Skeletal_Lord).
-* The Grim Legion, claiming the victims of Violence, and overseen by the [Smiling Lord](http://whitewolf.wikia.com/wiki/Smiling_Lord) at the Seat of Burning Waters.
-* The Penitent Legion, claiming the victims of Madness, overseen by the Laughing Lady and quartered at the Seat of Succor.
-* The Emerald Legion, for victims of Happenstance, maintained at the Seat of Thorns by the Emerald Lord.
-* The Silent Legion is overseen by the Quiet Lord, and oversees the victims of Despair from the Seat of Silence.
-* The Legion of Paupers, quartered at the Seat of Golden Tears, administered by the Beggar Lord and comprising victims of Mystery and whoever the Beggar Lord can get away with.
-* The Legion of Fate, consisting of those chosen by Fate, and administered by the Ladies of Fate at the Isle of Eurydice.
+* The [Iron Legion](http://whitewolf.wikia.com/wiki/Iron_Legion_(WTO)), headquartered at the Seat of Shadows and overseen by the [Ashen Lady](http://whitewolf.wikia.com/wiki/Ashen_Lady). The Iron Legion is comprised of the victims of Age.
+* The [Skeletal Legion](http://whitewolf.wikia.com/wiki/Skeletal_Legion), claiming those taken by Disease, headquartered on the Seat of Dust and overseen by the [Skeletal Lord](http://whitewolf.wikia.com/wiki/Skeletal_Lord).
+* The [Grim Legion](http://whitewolf.wikia.com/wiki/Grim_Legion), claiming the victims of Violence, and overseen by the [Smiling Lord](http://whitewolf.wikia.com/wiki/Smiling_Lord) at the Seat of Burning Waters.
+* The [Penitent Legion](http://whitewolf.wikia.com/wiki/Penitent_Legion), claiming the victims of Madness, overseen by the [Laughing Lady](http://whitewolf.wikia.com/wiki/Laughing_Lady) and quartered at the Seat of Succor.
+* The [Emerald Legion](http://whitewolf.wikia.com/wiki/Emerald_Legion), for victims of Happenstance, maintained at the Seat of Thorns by the [Emerald Lord](http://whitewolf.wikia.com/wiki/Emerald_Lord)--Smaragdus.
+* The [Silent Legion](http://whitewolf.wikia.com/wiki/Silent_Legion) is overseen by the [Quiet Lord](http://whitewolf.wikia.com/wiki/Quiet_Lord), and oversees the victims of Despair from the Seat of Silence.
+* The [Legion of Paupers](http://whitewolf.wikia.com/wiki/Legion_of_Paupers), quartered at the Seat of Golden Tears, administered by the [Beggar Lord](http://whitewolf.wikia.com/wiki/Beggar_Lord) and comprising victims of Mystery and whoever the Beggar Lord can get away with.
+* The [Legion of Fate](http://whitewolf.wikia.com/wiki/Legion_of_Fate), consisting of those chosen by [The Lady of Fate](http://whitewolf.wikia.com/wiki/Lady_of_Fate), and administered by the [Ladies of Fate](http://whitewolf.wikia.com/wiki/Ladies_of_Fate) at the Isle of Eurydice.
 
 **Heretics / Shining Ones**
 * Fishers
+* [Belisarius](http://whitewolf.wikia.com/wiki/Belisarius)
 
 **Renegades**
 
@@ -54,14 +55,15 @@ Many Guilds fumed under their condescending attitude, particularly the Masquers.
 
 **Yellow Springs, the Dark Kingdom of Jade** 
 * [Yu Haung](http://whitewolf.wikia.com/wiki/Yu_Huang), Emperor
+* [Chan](http://whitewolf.wikia.com/wiki/Chan), Court Jester
 
 **Spectres**
 
 * Elasheb the Eyeless
 * Kosikomor
-* Lamachis the Devourer
+* [Lamachis the Devourer](http://whitewolf.wikia.com/wiki/Lamachis), Onceborn Malfean
 * Mallus the Faceless
-* Mulhecturous the Filth Goddess
+* [Mulhecturous the Filth Goddess](http://whitewolf.wikia.com/wiki/Mulhecturous), Diseased Empress, the Foul One, Onceborn Malfean
 * [Rabark the Inhabited](http://whitewolf.wikia.com/wiki/Rabark), Neverborn Malfean, Leader of the Diligent Blossoms
 * [Sulabik the Death Maker](http://whitewolf.wikia.com/wiki/Sulabik)
 * Vidod the Monger
