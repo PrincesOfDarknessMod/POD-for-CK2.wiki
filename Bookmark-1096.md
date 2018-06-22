@@ -180,13 +180,6 @@ At the urging of the Archbishop of Stygia, and with the help of many Shining one
 ## Breaking of the Guilds
 ### 1598 
 
-
-in:
-Wraith: The Oblivion glossary, Classic World of Darkness events
-Breaking of the Guilds
-EDIT
- 
-SHARE
 The Breaking of the Guilds is a pivotal event in the history of Stygia.
 
 Prior to the Breaking, the thirteen Great Guilds were a formidable force in Stygian society. The Compact of the Guilds, signed in 1354, had given them enough unified force to rival even the Deathlords in power. Many Guilds, especially the Artificers, saw themselves as quite capable of leading wraithly society, even over Charon. Between their power and the constant undermining of the Heretics and Renegades, the Guilds decided to make a bid for power.
@@ -202,5 +195,5 @@ April 14th brought forth the Decree of the Breaking, in which Charon officially 
 
 Although the Guilds continued to exist in secret and remain a force of power, many never attained the level of freedom and force they had before the Breaking. Only the Artificers, Masquers, and Pardoners remained in any sort of respect and official powers, and even then officially as workers of the Hierarchy.
 
-* April 6: The Guilds rise against Charon and the Deathlords in an attempt to take over Stygia. [1]
+* April 6: The Guilds rise against Charon and the Deathlords in an attempt to take over Stygia. 
 * April 14: Charon, Emperor of Stygia, issues the Decree of the Breaking, officially having all Guilds disbanded following their unsuccessful coup attempt against the Hierarchy
