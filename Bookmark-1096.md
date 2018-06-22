@@ -13,7 +13,10 @@ Many Guilds fumed under their condescending attitude, particularly the Masquers.
 
 **The Dark Kingdom of Iron, Stygia**. Stygia began as the underworld for Mediterranean countries, but over the centuries has grown to claim most of the Western world.
 
-**Guilds**
+** The Hierarchy **
+
+** The Guilds**
+
 * Artificers, Guildmaster: [Nhudri](http://whitewolf.wikia.com/wiki/Nhudri), and his seconds Ferrum, Smoke and Makabah.  Later led by Lord Ember.
 * Masquers
 * Pardoners, Guildmaster: [Sister Acceptance, Inachus](http://whitewolf.wikia.com/wiki/Sister_Acceptance)
@@ -32,6 +35,7 @@ Many Guilds fumed under their condescending attitude, particularly the Masquers.
 * Solicitors
 
 **Stygian Legions**
+
 * The [Iron Legion](http://whitewolf.wikia.com/wiki/Iron_Legion_(WTO)), headquartered at the Seat of Shadows and overseen by the [Ashen Lady](http://whitewolf.wikia.com/wiki/Ashen_Lady). The Iron Legion is comprised of the victims of Age.
 * The [Skeletal Legion](http://whitewolf.wikia.com/wiki/Skeletal_Legion), claiming those taken by Disease, headquartered on the Seat of Dust and overseen by the [Skeletal Lord](http://whitewolf.wikia.com/wiki/Skeletal_Lord).
 * The [Grim Legion](http://whitewolf.wikia.com/wiki/Grim_Legion), claiming the victims of Violence, and overseen by the [Smiling Lord](http://whitewolf.wikia.com/wiki/Smiling_Lord) at the Seat of Burning Waters.
@@ -43,14 +47,15 @@ Many Guilds fumed under their condescending attitude, particularly the Masquers.
 
 **[Ferrymen](http://whitewolf.wikia.com/wiki/Ferryman)**
 
-**Heretics / Shining Ones**
-* The Fishers
+**The Heretics / Shining Ones**
+* The Fishers, led Archbishop of Stygia
 * [Belisarius](http://whitewolf.wikia.com/wiki/Belisarius)
+* The Crusaders
 * The Host
 * Children of Green
 * Riders of the Wheel
 
-**Renegades**
+**The Dark Kingdoms***
 
 **The Dark Kingdom of Ivory, the Bush of Ghosts** which claims authority over the dead of Africa.
 
@@ -62,7 +67,7 @@ Many Guilds fumed under their condescending attitude, particularly the Masquers.
 * [Yu Haung](http://whitewolf.wikia.com/wiki/Yu_Huang), Emperor
 * [Chan](http://whitewolf.wikia.com/wiki/Chan), Court Jester
 
-**Spectres**
+***The Spectres***
 
 * Elasheb the Eyeless
 * Kosikomor
@@ -95,7 +100,10 @@ At the urging of the Archbishop of Stygia, and with the help of many Shining one
 
 **The Dark Kingdom of Iron, Stygia**. Stygia began as the underworld for Mediterranean countries, but over the centuries has grown to claim most of the Western world.
 
+***The Hierarchy ***
+
 **Stygian Legions**
+
 * The Iron Legion, headquartered at the Seat of Shadows and overseen by the Ashen Lady. The Iron Legion is comprised of the victims of Age.
 * The Skeletal Legion, claiming those taken by Disease, headquartered on the Seat of Dust and overseen by the Skeletal Lord.
 * The Grim Legion, claiming the victims of Violence, and overseen by the Smiling Lord at the Seat of Burning Waters.
@@ -105,10 +113,10 @@ At the urging of the Archbishop of Stygia, and with the help of many Shining one
 * The Legion of Paupers, quartered at the Seat of Golden Tears, administered by the Beggar Lord and comprising victims of Mystery and whoever the Beggar Lord can get away with.
 * The Legion of Fate, consisting of those chosen by Fate, and administered by the Ladies of Fate at the Isle of Eurydice.
 
-**Heretics / Shining Ones**
+***The Heretics / Shining Ones***
 * Fishers
 
-**Great Guilds**
+**Guilds**
 * Artificers
 * Masquers
 * Pardoners
