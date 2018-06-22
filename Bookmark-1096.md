@@ -14,9 +14,9 @@ Many Guilds fumed under their condescending attitude, particularly the Masquers.
 **The Dark Kingdom of Iron, Stygia**. Stygia began as the underworld for Mediterranean countries, but over the centuries has grown to claim most of the Western world.
 
 **Guilds**
-* Artificers, led by [Nhudri](http://whitewolf.wikia.com/wiki/Nhudri), and his seconds Ferrum, Smoke and Makabah.  Later led by Lord Ember.
+* Artificers, Guildmaster: [Nhudri](http://whitewolf.wikia.com/wiki/Nhudri), and his seconds Ferrum, Smoke and Makabah.  Later led by Lord Ember.
 * Masquers
-* Pardonersm Guildmaster: [Sister Acceptance, Inachus](http://whitewolf.wikia.com/wiki/Sister_Acceptance)
+* Pardoners, Guildmaster: [Sister Acceptance, Inachus](http://whitewolf.wikia.com/wiki/Sister_Acceptance)
 * Usurers
 * Chanteurs
 * Harbingers
@@ -41,9 +41,14 @@ Many Guilds fumed under their condescending attitude, particularly the Masquers.
 * The [Legion of Paupers](http://whitewolf.wikia.com/wiki/Legion_of_Paupers), quartered at the Seat of Golden Tears, administered by the [Beggar Lord](http://whitewolf.wikia.com/wiki/Beggar_Lord) and comprising victims of Mystery and whoever the Beggar Lord can get away with.
 * The [Legion of Fate](http://whitewolf.wikia.com/wiki/Legion_of_Fate), consisting of those chosen by [The Lady of Fate](http://whitewolf.wikia.com/wiki/Lady_of_Fate), and administered by the [Ladies of Fate](http://whitewolf.wikia.com/wiki/Ladies_of_Fate) at the Isle of Eurydice.
 
+**[Ferrymen](http://whitewolf.wikia.com/wiki/Ferryman)**
+
 **Heretics / Shining Ones**
-* Fishers
+* The Fishers
 * [Belisarius](http://whitewolf.wikia.com/wiki/Belisarius)
+* The Host
+* Children of Green
+* Riders of the Wheel
 
 **Renegades**
 
@@ -66,8 +71,9 @@ Many Guilds fumed under their condescending attitude, particularly the Masquers.
 * [Mulhecturous the Filth Goddess](http://whitewolf.wikia.com/wiki/Mulhecturous), Diseased Empress, the Foul One, Onceborn Malfean
 * [Rabark the Inhabited](http://whitewolf.wikia.com/wiki/Rabark), Neverborn Malfean, Leader of the Diligent Blossoms
 * [Sulabik the Death Maker](http://whitewolf.wikia.com/wiki/Sulabik)
-* Vidod the Monger
-* [Zyras](http://whitewolf.wikia.com/wiki/Zyras), the All-Consuming
+* [Vidod the Monger](http://whitewolf.wikia.com/wiki/Vidod)
+* [Zyras the All-Consuming](http://whitewolf.wikia.com/wiki/Zyras)
+* [Coldheart](http://whitewolf.wikia.com/wiki/Coldheart), Cleitus the Black, Nephwrack 
 
 *** 
 
