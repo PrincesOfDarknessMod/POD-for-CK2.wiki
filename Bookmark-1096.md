@@ -48,7 +48,7 @@ Many Guilds fumed under their condescending attitude, particularly the Masquers.
 **[Ferrymen](http://whitewolf.wikia.com/wiki/Ferryman)**
 
 **The Shining Ones**
-* The Fishers, led Archbishop of Stygia
+* The Fishers, led Archbishop of Stygia. Their Far Shore is [The Paradise of Fishers](http://whitewolf.wikia.com/wiki/Risen)
 * [Belisarius](http://whitewolf.wikia.com/wiki/Belisarius)
 * The Crusaders
 * The Host
@@ -137,7 +137,7 @@ At the urging of the Archbishop of Stygia, and with the help of many Shining one
 
 ### The Heretics / Shining Ones
 
-* The Fishers, led Archbishop of Stygia
+* The Fishers, led Archbishop of Stygia.  Their Far Shore is [The Paradise of Fishers](http://whitewolf.wikia.com/wiki/Risen)
 * [Belisarius](http://whitewolf.wikia.com/wiki/Belisarius)
 * The Crusaders
 * The Host
