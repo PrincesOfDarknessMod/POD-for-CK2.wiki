@@ -16,7 +16,7 @@ Many Guilds fumed under their condescending attitude, particularly the Masquers.
 **Guilds**
 * Artificers
 * Masquers
-* Pardoners
+* Pardonersm Guildmaster: [Sister Acceptance, Inachus](http://whitewolf.wikia.com/wiki/Sister_Acceptance)
 * Usurers
 * Chanteurs
 * Harbingers
@@ -33,8 +33,8 @@ Many Guilds fumed under their condescending attitude, particularly the Masquers.
 
 **Stygian Legions**
 * The Iron Legion, headquartered at the Seat of Shadows and overseen by the Ashen Lady. The Iron Legion is comprised of the victims of Age.
-* The Skeletal Legion, claiming those taken by Disease, headquartered on the Seat of Dust and overseen by the Skeletal Lord.
-* The Grim Legion, claiming the victims of Violence, and overseen by the Smiling Lord at the Seat of Burning Waters.
+* The Skeletal Legion, claiming those taken by Disease, headquartered on the Seat of Dust and overseen by the [Skeletal Lord](http://whitewolf.wikia.com/wiki/Skeletal_Lord).
+* The Grim Legion, claiming the victims of Violence, and overseen by the [Smiling Lord](http://whitewolf.wikia.com/wiki/Smiling_Lord) at the Seat of Burning Waters.
 * The Penitent Legion, claiming the victims of Madness, overseen by the Laughing Lady and quartered at the Seat of Succor.
 * The Emerald Legion, for victims of Happenstance, maintained at the Seat of Thorns by the Emerald Lord.
 * The Silent Legion is overseen by the Quiet Lord, and oversees the victims of Despair from the Seat of Silence.
@@ -52,6 +52,9 @@ Many Guilds fumed under their condescending attitude, particularly the Masquers.
 
 **Swar, the City of Delights** and the domain wherein the Indian Dead while away their existence.
 
+**Yellow Springs, the Dark Kingdom of Jade** 
+* [Yu Haung](http://whitewolf.wikia.com/wiki/Yu_Huang), Emperor
+
 **Spectres**
 
 * Elasheb the Eyeless
@@ -59,10 +62,10 @@ Many Guilds fumed under their condescending attitude, particularly the Masquers.
 * Lamachis the Devourer
 * Mallus the Faceless
 * Mulhecturous the Filth Goddess
-* Rabark the Inhabited
-* Sulabik the Death Maker
+* [Rabark the Inhabited](http://whitewolf.wikia.com/wiki/Rabark), Neverborn Malfean, Leader of the Diligent Blossoms
+* [Sulabik the Death Maker](http://whitewolf.wikia.com/wiki/Sulabik)
 * Vidod the Monger
-* Zyras, the All-Consuming
+* [Zyras](http://whitewolf.wikia.com/wiki/Zyras), the All-Consuming
 
 *** 
 
