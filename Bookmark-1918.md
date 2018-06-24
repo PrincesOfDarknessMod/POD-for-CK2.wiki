@@ -1,34 +1,73 @@
 # The Great War
 ## The Fourth Great Maelstrom
+_The Night of Short Chains_
 
-**New Stygia**
+### New Stygia
+_The Imperialists_
 
-* The [Grim Legion](http://whitewolf.wikia.com/wiki/Grim_Legion), claiming the victims of Violence, and overseen by the [Smiling Lord](http://whitewolf.wikia.com/wiki/Smiling_Lord) at the Seat of Burning Waters. Based in Stygia.
-* The [Emerald Legion](http://whitewolf.wikia.com/wiki/Emerald_Legion), for victims of Happenstance, maintained at the Seat of Thorns by the [Emerald Lord](http://whitewolf.wikia.com/wiki/Emerald_Lord)--Smaragdus.
+**The [Grim Legion](http://whitewolf.wikia.com/wiki/Grim_Legion)**
+Claiming the victims of Violence, and overseen by the [Smiling Lord](http://whitewolf.wikia.com/wiki/Smiling_Lord) at the Seat of Burning Waters. Based in Stygia.
+* The Black Mask: Espionage organization behind the Night of Shrot Chains
+* The Advocates: Judge, Juries an Executioners of the Grim Legion
+
+**The [Emerald Legion](http://whitewolf.wikia.com/wiki/Emerald_Legion)**
+For victims of Happenstance, maintained at the Seat of Thorns by the [Emerald Lord](http://whitewolf.wikia.com/wiki/Emerald_Lord)--Smaragdus.
+* The Eyes of Emerald: Secret Police of the Emerald Lord. An extension of the Seven Families--Monitors, almost to a wraith.
+* The Viridian Guards: Garrison for the Seat of Throns
+
+**The [Penitent Legion](http://whitewolf.wikia.com/wiki/Penitent_Legion)**
+Claiming the victims of Madness, overseen by the new [Laughing Lady](http://whitewolf.wikia.com/wiki/Laughing_Lady) and quartered at the Seat of Succor.  
+* Flesh Corps
+* Beast Corps
 
 **The Loyalists**
 
-* The [Iron Legion](http://whitewolf.wikia.com/wiki/Iron_Legion_(WTO)), headquartered at the Seat of Shadows and overseen by the [Ashen Lady](http://whitewolf.wikia.com/wiki/Ashen_Lady). The Iron Legion is comprised of the victims of Age.
-* The [Skeletal Legion](http://whitewolf.wikia.com/wiki/Skeletal_Legion), claiming those taken by Disease, headquartered on the Seat of Dust and overseen by the [Skeletal Lord](http://whitewolf.wikia.com/wiki/Skeletal_Lord). Based in Madrid by the Spanish Flu.
-* The [Penitent Legion](http://whitewolf.wikia.com/wiki/Penitent_Legion), claiming the victims of Madness, overseen by the [Laughing Lady](http://whitewolf.wikia.com/wiki/Laughing_Lady) and quartered at the Seat of Succor.
-* The [Silent Legion](http://whitewolf.wikia.com/wiki/Silent_Legion) is overseen by the [Quiet Lord](http://whitewolf.wikia.com/wiki/Quiet_Lord), and oversees the victims of Despair from the Seat of Silence.
-* The [Legion of Paupers](http://whitewolf.wikia.com/wiki/Legion_of_Paupers), quartered at the Seat of Golden Tears, administered by the [Beggar Lord](http://whitewolf.wikia.com/wiki/Beggar_Lord) and comprising victims of Mystery and whoever the Beggar Lord can get away with.
-* The [Legion of Fate](http://whitewolf.wikia.com/wiki/Legion_of_Fate), consisting of those chosen by [The Lady of Fate](http://whitewolf.wikia.com/wiki/Lady_of_Fate), and administered by the [Ladies of Fate](http://whitewolf.wikia.com/wiki/Ladies_of_Fate) at the Isle of Eurydice.
+**The [Iron Legion](http://whitewolf.wikia.com/wiki/Iron_Legion_(WTO))**
+Headquartered at the Seat of Shadows and overseen by the [Ashen Lady](http://whitewolf.wikia.com/wiki/Ashen_Lady)--Ailiandra. The Iron Legion is comprised of the victims of Age.
+* Ministry of Intelligence: Led by Smeck, a small-time ondon pickpocket. 
+* The Iron Battalions: Premier fighting force of the Legion.  
 
-**The Heretics**
+**The [Skeletal Legion](http://whitewolf.wikia.com/wiki/Skeletal_Legion)**
+Claiming those taken by Disease, headquartered on the Seat of Dust and overseen by the [Skeletal Lord](http://whitewolf.wikia.com/wiki/Skeletal_Lord). Based in Madrid by the Spanish Flu.
+* The Hands of Bone: Palace Guard of the Skeletal Lord
+* The Breathless Dead: victims of the Spanish Influenza
 
-* The Fishers, led Archbishop of Stygia. Their Far Shore is [The Paradise of Fishers](http://whitewolf.wikia.com/wiki/Risen)
+**The [Penitent Legion](http://whitewolf.wikia.com/wiki/Penitent_Legion)**
+Claiming the victims of Madness, overseen by the  [Laughing Lady in Exile](http://whitewolf.wikia.com/wiki/Laughing_Lady).  * The Keepers
+* Skirmisher Corps
+* Phalanx Corps
+
+**The [Silent Legion](http://whitewolf.wikia.com/wiki/Silent_Legion)** 
+Overseen by the [Quiet Lord](http://whitewolf.wikia.com/wiki/Quiet_Lord), and oversees the victims of Despair from the Seat of Silence.
+* The Warriors of Lethe: Elite unit.  Palace Guard of the Seat of Silence. 
+* The Black Legion: The only really organized force in the Shadowlands of rural Russia. The Ten Thousand of Russia.
+
+**The [Legion of Paupers](http://whitewolf.wikia.com/wiki/Legion_of_Paupers)**
+Quartered at the Seat of Golden Tears, administered by the [Beggar Lord](http://whitewolf.wikia.com/wiki/Beggar_Lord) and comprising victims of Mystery and whoever the Beggar Lord can get away with.
+
+**The [Legion of Fate](http://whitewolf.wikia.com/wiki/Legion_of_Fate)**
+Consisting of those chosen by [The Lady of Fate](http://whitewolf.wikia.com/wiki/Lady_of_Fate), and administered by the [Ladies of Fate](http://whitewolf.wikia.com/wiki/Ladies_of_Fate) at the Isle of Eurydice near Iberia.
+* The Cataphractoi: 5 battalions of heavy cavalry are the premier force of the Underworld.
+*The Silver Hammers: Soulforges only Spectres, Drones and dangerous Heretics. Producers of Glisten Styigan Steel.They forge some of the most complex, beautiful and powerful Artifacts in the Underworld.
+
+### The Heretics
+
+**The Fishers**
+Led Archbishop of Stygia. Their Far Shore is [The Paradise of Fishers](http://whitewolf.wikia.com/wiki/Risen)
 * The Crusaders
 * The Host
-* Children of Green
-* Riders of the Wheel
 
-**The Renegades**
+**Children of Green**
 
+**Riders of the Wheel**
+
+### The Renegades
+
+* Vienna declares its independence of both Charon and the Smiling Lord, and proclaims itself a sovereign Kingdom.
 * Bushido Clan, led by Hirobumi Ito
 * Persephone, first of [the Risen](http://whitewolf.wikia.com/wiki/Risen)
 
-**The Guilds**
+### The Guilds
 
 * Artificers, Guildmaster: [Nhudri](http://whitewolf.wikia.com/wiki/Nhudri), and his seconds Ferrum, Smoke and Makabah.  Later led by Lord Ember.
 * Masquers
@@ -59,7 +98,7 @@
 * [Yu Haung](http://whitewolf.wikia.com/wiki/Yu_Huang), Emperor
 * [Chan](http://whitewolf.wikia.com/wiki/Chan), Court Jester
 
-**The Malfeans**
+### The Malfeans
 
 * Elasheb the Eyeless
 * Kosikomor
