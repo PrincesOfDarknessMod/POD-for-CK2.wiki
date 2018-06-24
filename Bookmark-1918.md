@@ -44,9 +44,6 @@ Overseen by the [Quiet Lord](http://whitewolf.wikia.com/wiki/Quiet_Lord), and ov
 * The Warriors of Lethe: Elite unit.  Palace Guard of the Seat of Silence. 
 * The Black Legion: The only really organized force in the Shadowlands of rural Russia. The Ten Thousand of Russia.
 
-**The [Legion of Paupers](http://whitewolf.wikia.com/wiki/Legion_of_Paupers)**
-Quartered at the Seat of Golden Tears, administered by the [Beggar Lord](http://whitewolf.wikia.com/wiki/Beggar_Lord) and comprising victims of Mystery and whoever the Beggar Lord can get away with.
-
 **The [Legion of Fate](http://whitewolf.wikia.com/wiki/Legion_of_Fate)**
 Consisting of those chosen by [The Lady of Fate](http://whitewolf.wikia.com/wiki/Lady_of_Fate), and administered by the [Ladies of Fate](http://whitewolf.wikia.com/wiki/Ladies_of_Fate) at the Isle of Eurydice near Iberia.
 * The Cataphractoi: 5 battalions of heavy cavalry are the premier force of the Underworld.
