@@ -1,21 +1,24 @@
 # The Great War
-## The Fifth Great Maelstrom
+## The Fourth Great Maelstrom
 
-### New Stygia
+**New Stygia**
 
 * The Grim Legion, commanded by the Smiling Lord
 
-## The Loyalists
+**The Loyalists**
 
 * Laughing Lady
 
-## The Heretics
+**The Heretics**
 
 * The Fishers
 
-## The Renegades
+**The Renegades**
 
-## The Malfeans
+**The Guilds**
+
+
+**The Malfeans**
 
 * Spectres, Led by Coldheart the Nephwrack
 
