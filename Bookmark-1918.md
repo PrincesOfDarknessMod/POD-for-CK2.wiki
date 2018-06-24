@@ -25,6 +25,7 @@
 
 **The Renegades**
 
+* Bushido Clan, led by Hirobumi Ito
 * Persephone, first of [the Risen](http://whitewolf.wikia.com/wiki/Risen)
 
 **The Guilds**
