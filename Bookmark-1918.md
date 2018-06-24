@@ -17,9 +17,15 @@
 
 **The Heretics**
 
-* The Fishers
+* The Fishers, led Archbishop of Stygia. Their Far Shore is [The Paradise of Fishers](http://whitewolf.wikia.com/wiki/Risen)
+* The Crusaders
+* The Host
+* Children of Green
+* Riders of the Wheel
 
 **The Renegades**
+
+* Persephone, first of [the Risen](http://whitewolf.wikia.com/wiki/Risen)
 
 **The Guilds**
 
@@ -40,7 +46,28 @@
 * Mnemoi
 * Solicitors
 
+### The Dark Kingdoms
+
+**The Dark Kingdom of Ivory, the Bush of Ghosts** which claims authority over the dead of Africa.
+
+**The Dark Kingdom of Sand, Amenti**. Home of the Gods and Undying of Ancient Egypt
+
+**Swar, the City of Delights** and the domain wherein the Indian Dead while away their existence.
+
+**Yellow Springs, the Dark Kingdom of Jade** 
+* [Yu Haung](http://whitewolf.wikia.com/wiki/Yu_Huang), Emperor
+* [Chan](http://whitewolf.wikia.com/wiki/Chan), Court Jester
+
 **The Malfeans**
 
-* Spectres, Led by Coldheart the Nephwrack
-
+* Elasheb the Eyeless
+* Kosikomor
+* [Lamachis the Devourer](http://whitewolf.wikia.com/wiki/Lamachis), Onceborn Malfean
+* Mallus the Faceless
+* [Mulhecturous the Filth Goddess](http://whitewolf.wikia.com/wiki/Mulhecturous), Diseased Empress, the Foul One, Onceborn Malfean
+* [Rabark the Inhabited](http://whitewolf.wikia.com/wiki/Rabark), Neverborn Malfean, Leader of the Diligent Blossoms
+* [Sulabik the Death Maker](http://whitewolf.wikia.com/wiki/Sulabik)
+* [Vidod the Monger](http://whitewolf.wikia.com/wiki/Vidod)
+* [Zyras the All-Consuming](http://whitewolf.wikia.com/wiki/Zyras)
+* [Coldheart](http://whitewolf.wikia.com/wiki/Coldheart), Cleitus the Black, Nephwrack 
+* [Belisarius](http://whitewolf.wikia.com/wiki/Belisarius)
