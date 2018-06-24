@@ -23,6 +23,22 @@
 
 **The Guilds**
 
+* Artificers, Guildmaster: [Nhudri](http://whitewolf.wikia.com/wiki/Nhudri), and his seconds Ferrum, Smoke and Makabah.  Later led by Lord Ember.
+* Masquers
+* Pardoners, Guildmaster: [Sister Acceptance, Inachus](http://whitewolf.wikia.com/wiki/Sister_Acceptance)
+* Usurers
+* Chanteurs
+* Harbingers
+* Oracles
+* Sandmen
+* Haunters
+* Monitors
+* Spooks
+* Proctors
+* Puppeteers
+* Alchemists
+* Mnemoi
+* Solicitors
 
 **The Malfeans**
 
