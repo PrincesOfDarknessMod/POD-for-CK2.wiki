@@ -6,9 +6,10 @@ _The Night of Short Chains_
 _The Imperialists_
 
 **The [Grim Legion](http://whitewolf.wikia.com/wiki/Grim_Legion)**
-Claiming the victims of Violence, and overseen by the [Smiling Lord](http://whitewolf.wikia.com/wiki/Smiling_Lord) at the Seat of Burning Waters. Based in Stygia.
+Claiming the victims of Violence, and overseen by the [Smiling Lord](http://whitewolf.wikia.com/wiki/Smiling_Lord) at the Seat of Burning Waters. Based in Stygia. The Smiling Lord has adopted the title--Imperator! Necropoli held include: Amsterdam, Barcelona, 
 * The Black Mask: Espionage organization behind the Night of Shrot Chains
 * The Advocates: Judge, Juries an Executioners of the Grim Legion
+
 
 **The [Emerald Legion](http://whitewolf.wikia.com/wiki/Emerald_Legion)**
 For victims of Happenstance, maintained at the Seat of Thorns by the [Emerald Lord](http://whitewolf.wikia.com/wiki/Emerald_Lord)--Smaragdus.
@@ -20,12 +21,13 @@ Claiming the victims of Madness, overseen by the new [Laughing Lady](http://whit
 * Flesh Corps
 * Beast Corps
 
-**The Loyalists**
+### The Loyalists
 
 **The [Iron Legion](http://whitewolf.wikia.com/wiki/Iron_Legion_(WTO))**
 Headquartered at the Seat of Shadows and overseen by the [Ashen Lady](http://whitewolf.wikia.com/wiki/Ashen_Lady)--Ailiandra. The Iron Legion is comprised of the victims of Age.
 * Ministry of Intelligence: Led by Smeck, a small-time ondon pickpocket. 
 * The Iron Battalions: Premier fighting force of the Legion.  
+* Anarcreon of Berlin: Otto von Bismark. Berlin is the safest location in the European Shadowlands during the Great War. Its protective perimeter stretches towards the German borders. The Day Corps is a conscript corp of every Wraith in Berlin. 
 
 **The [Skeletal Legion](http://whitewolf.wikia.com/wiki/Skeletal_Legion)**
 Claiming those taken by Disease, headquartered on the Seat of Dust and overseen by the [Skeletal Lord](http://whitewolf.wikia.com/wiki/Skeletal_Lord). Based in Madrid by the Spanish Flu.
@@ -48,7 +50,15 @@ Quartered at the Seat of Golden Tears, administered by the [Beggar Lord](http://
 **The [Legion of Fate](http://whitewolf.wikia.com/wiki/Legion_of_Fate)**
 Consisting of those chosen by [The Lady of Fate](http://whitewolf.wikia.com/wiki/Lady_of_Fate), and administered by the [Ladies of Fate](http://whitewolf.wikia.com/wiki/Ladies_of_Fate) at the Isle of Eurydice near Iberia.
 * The Cataphractoi: 5 battalions of heavy cavalry are the premier force of the Underworld.
-*The Silver Hammers: Soulforges only Spectres, Drones and dangerous Heretics. Producers of Glisten Styigan Steel.They forge some of the most complex, beautiful and powerful Artifacts in the Underworld.
+* The Silver Hammers: Soulforges only Spectres, Drones and dangerous Heretics. Producers of Glisten Styigan Steel.They forge some of the most complex, beautiful and powerful Artifacts in the Underworld.
+* William the Silent, Anacreon of Amsterdam Necropolis, was William of Orange in life.  He was deposed by the Grim Legion during the Night of Short Chains, and schemes in exile.
+
+### Neutrals
+
+**The [Legion of Paupers](http://whitewolf.wikia.com/wiki/Legion_of_Paupers)**
+Quartered at the Seat of Golden Tears, administered by the [Beggar Lord](http://whitewolf.wikia.com/wiki/Beggar_Lord) and comprising victims of Mystery and whoever the Beggar Lord can get away with.
+* Legion of the Revelations: Spies of the Beggar Lord
+* Legion of the Onyx Tear: Palace Guard of the Pauper Deathlord, numbering only 25.
 
 ### The Heretics
 
@@ -69,7 +79,7 @@ Led Archbishop of Stygia. Their Far Shore is [The Paradise of Fishers](http://wh
 
 ### The Guilds
 
-* Artificers, Guildmaster: [Nhudri](http://whitewolf.wikia.com/wiki/Nhudri), and his seconds Ferrum, Smoke and Makabah.  Later led by Lord Ember.
+* Artificers, Guildmaster: [Nhudri](http://whitewolf.wikia.com/wiki/Nhudri), and his seconds Ferrum, Smoke and Makabah.  Later led by Lord Ember. Nhudri refuses to forge materials for new lords of the Hierarchy.  The Cult of Nhudri agitages for the Guild to withdraw their support for the Grim Legion. 
 * Masquers
 * Pardoners, Guildmaster: [Sister Acceptance, Inachus](http://whitewolf.wikia.com/wiki/Sister_Acceptance)
 * Usurers
