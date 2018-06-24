@@ -6,22 +6,18 @@ _The Night of Short Chains_
 _The Imperialists_
 
 **The [Grim Legion](http://whitewolf.wikia.com/wiki/Grim_Legion)**
-Claiming the victims of Violence, and overseen by the [Smiling Lord](http://whitewolf.wikia.com/wiki/Smiling_Lord) at the Seat of Burning Waters. Based in Stygia. The Smiling Lord has adopted the title--Imperator! Necropoli held include: Amsterdam, Barcelona, 
+Claiming the victims of Violence, and overseen by the [Smiling Lord](http://whitewolf.wikia.com/wiki/Smiling_Lord) at the Seat of Burning Waters. Based in Stygia. The Smiling Lord has adopted the title--Imperator! Necropoli held include: Amsterdam, Barcelona, Brussels, Wales, Scotland, New York City (excluding Manhattan), 
 * The Black Mask: Espionage organization behind the Night of Shrot Chains
 * The Advocates: Judge, Juries an Executioners of the Grim Legion
 
-
-**The [Emerald Legion](http://whitewolf.wikia.com/wiki/Emerald_Legion)**
-For victims of Happenstance, maintained at the Seat of Thorns by the [Emerald Lord](http://whitewolf.wikia.com/wiki/Emerald_Lord)--Smaragdus.
-* The Eyes of Emerald: Secret Police of the Emerald Lord. An extension of the Seven Families--Monitors, almost to a wraith.
-* The Viridian Guards: Garrison for the Seat of Throns
-
 **The [Penitent Legion](http://whitewolf.wikia.com/wiki/Penitent_Legion)**
-Claiming the victims of Madness, overseen by the new [Laughing Lady](http://whitewolf.wikia.com/wiki/Laughing_Lady) and quartered at the Seat of Succor.  
+Claiming the victims of Madness, overseen by the new [Laughing Lady](http://whitewolf.wikia.com/wiki/Laughing_Lady) and quartered at the Seat of Succor.
 * Flesh Corps
 * Beast Corps
+* Chicago Anacreon is Joseph P. Altgeld.
 
 ### The Loyalists
+Constantinople is the administrative center for the Hierarchy operations in Russia and the Balkans.  A multi-Legionary force under the command of Wolseley combats Coldheart in Russia. 
 
 **The [Iron Legion](http://whitewolf.wikia.com/wiki/Iron_Legion_(WTO))**
 Headquartered at the Seat of Shadows and overseen by the [Ashen Lady](http://whitewolf.wikia.com/wiki/Ashen_Lady)--Ailiandra. The Iron Legion is comprised of the victims of Age.
@@ -31,8 +27,8 @@ Headquartered at the Seat of Shadows and overseen by the [Ashen Lady](http://whi
 
 **The [Skeletal Legion](http://whitewolf.wikia.com/wiki/Skeletal_Legion)**
 Claiming those taken by Disease, headquartered on the Seat of Dust and overseen by the [Skeletal Lord](http://whitewolf.wikia.com/wiki/Skeletal_Lord). Based in Madrid by the Spanish Flu.
-* The Hands of Bone: Palace Guard of the Skeletal Lord
-* The Breathless Dead: victims of the Spanish Influenza
+* The Hands of Bone: Palace Guard of the Skeletal Lord..........
+* The Breathless Dead: victims of the Spanish Influenza.
 
 **The [Penitent Legion](http://whitewolf.wikia.com/wiki/Penitent_Legion)**
 Claiming the victims of Madness, overseen by the  [Laughing Lady in Exile](http://whitewolf.wikia.com/wiki/Laughing_Lady).  * The Keepers
@@ -49,6 +45,7 @@ Consisting of those chosen by [The Lady of Fate](http://whitewolf.wikia.com/wiki
 * The Cataphractoi: 5 battalions of heavy cavalry are the premier force of the Underworld.
 * The Silver Hammers: Soulforges only Spectres, Drones and dangerous Heretics. Producers of Glisten Styigan Steel.They forge some of the most complex, beautiful and powerful Artifacts in the Underworld.
 * William the Silent, Anacreon of Amsterdam Necropolis, was William of Orange in life.  He was deposed by the Grim Legion during the Night of Short Chains, and schemes in exile.
+* The Fifth Legion, headquartered in New York City on the Isle of Manhattan. 
 
 ### Neutrals
 
@@ -56,6 +53,15 @@ Consisting of those chosen by [The Lady of Fate](http://whitewolf.wikia.com/wiki
 Quartered at the Seat of Golden Tears, administered by the [Beggar Lord](http://whitewolf.wikia.com/wiki/Beggar_Lord) and comprising victims of Mystery and whoever the Beggar Lord can get away with.
 * Legion of the Revelations: Spies of the Beggar Lord
 * Legion of the Onyx Tear: Palace Guard of the Pauper Deathlord, numbering only 25.
+
+**The [Emerald Legion](http://whitewolf.wikia.com/wiki/Emerald_Legion)**
+For victims of Happenstance, maintained at the Seat of Thorns by the [Emerald Lord](http://whitewolf.wikia.com/wiki/Emerald_Lord)--Smaragdus.
+* The Eyes of Emerald: Secret Police of the Emerald Lord. An extension of the Seven Families--Monitors, almost to a wraith.
+* The Viridian Guards: Garrison for the Seat of Thorns.
+* Belgian Martyrs Society: random Belgians executed by German Soldiers.
+* London Anacreon is Lincoln Wattston, a former tailor who is now with the Emerald Legion.
+
+* Lisbon is divided between New Stygia and the Loyalists.  Antonino Machado Santos is an enfant growing win power who is courted by both sides. 
 
 ### The Heretics
 
@@ -73,6 +79,7 @@ Led Archbishop of Stygia. Their Far Shore is [The Paradise of Fishers](http://wh
 * Vienna declares its independence of both Charon and the Smiling Lord, and proclaims itself a sovereign Kingdom.
 * Bushido Clan, led by Hirobumi Ito
 * Persephone, first of [the Risen](http://whitewolf.wikia.com/wiki/Risen)
+* Renegades gather along the ghost of the Senne in Belgium.
 
 ### The Guilds
 
