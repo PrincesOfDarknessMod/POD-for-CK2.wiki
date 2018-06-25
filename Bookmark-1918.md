@@ -31,7 +31,8 @@ Claiming those taken by Disease, headquartered on the Seat of Dust and overseen 
 * The Breathless Dead: victims of the Spanish Influenza.
 
 **The [Penitent Legion](http://whitewolf.wikia.com/wiki/Penitent_Legion)**
-Claiming the victims of Madness, overseen by the  [Laughing Lady in Exile](http://whitewolf.wikia.com/wiki/Laughing_Lady).  * The Keepers
+Claiming the victims of Madness, overseen by the  [Laughing Lady in Exile](http://whitewolf.wikia.com/wiki/Laughing_Lady). 
+* The Keepers
 * Skirmisher Corps
 * Phalanx Corps
 
