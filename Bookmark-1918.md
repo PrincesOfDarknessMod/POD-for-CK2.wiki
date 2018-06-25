@@ -6,7 +6,7 @@ _The Night of Short Chains_
 _The Imperialists_
 
 **The [Grim Legion](http://whitewolf.wikia.com/wiki/Grim_Legion)**
-Claiming the victims of Violence, and overseen by the [Smiling Lord](http://whitewolf.wikia.com/wiki/Smiling_Lord) at the Seat of Burning Waters. Based in Stygia. The Smiling Lord has adopted the title--Imperator! Necropoli held include: Amsterdam, Barcelona, Brussels, Wales, Scotland, New York City (excluding Manhattan), 
+Claiming the victims of Violence, and overseen by the [Smiling Lord](http://whitewolf.wikia.com/wiki/Smiling_Lord) at the Seat of Burning Waters. Based in Stygia. The Smiling Lord has adopted the title--Imperator! Necropoli held include: Amsterdam, Barcelona, Brussels, Paris, Wales, Scotland, New York City (excluding Manhattan), 
 * The Black Mask: Espionage organization behind the Night of Shrot Chains
 * The Advocates: Judge, Juries an Executioners of the Grim Legion
 
@@ -14,7 +14,7 @@ Claiming the victims of Violence, and overseen by the [Smiling Lord](http://whit
 Claiming the victims of Madness, overseen by the new [Laughing Lady](http://whitewolf.wikia.com/wiki/Laughing_Lady) and quartered at the Seat of Succor.
 * Flesh Corps
 * Beast Corps
-* Chicago Anacreon is Joseph P. Altgeld.
+* Chicago Anacreon is [Joseph P. Altgeld](https://en.wikipedia.org/wiki/John_Peter_Altgeld).
 
 ### The Loyalists
 Constantinople is the administrative center for the Hierarchy operations in Russia and the Balkans.  A multi-Legionary force under the command of Wolseley combats Coldheart in Russia. 
@@ -23,7 +23,7 @@ Constantinople is the administrative center for the Hierarchy operations in Russ
 Headquartered at the Seat of Shadows and overseen by the [Ashen Lady](http://whitewolf.wikia.com/wiki/Ashen_Lady)--Ailiandra. The Iron Legion is comprised of the victims of Age.
 * Ministry of Intelligence: Led by Smeck, a small-time ondon pickpocket. 
 * The Iron Battalions: Premier fighting force of the Legion.  
-* Anarcreon of Berlin: Otto von Bismark. Berlin is the safest location in the European Shadowlands during the Great War. Its protective perimeter stretches towards the German borders. The Day Corps is a conscript corp of every Wraith in Berlin. 
+* Anarcreon of Berlin: [Otto von Bismark](https://en.wikipedia.org/wiki/Otto_von_Bismarck). Berlin is the safest location in the European Shadowlands during the Great War. Its protective perimeter stretches towards the German borders. The Day Corps is a conscript corp of every Wraith in Berlin. 
 
 **The [Skeletal Legion](http://whitewolf.wikia.com/wiki/Skeletal_Legion)**
 Claiming those taken by Disease, headquartered on the Seat of Dust and overseen by the [Skeletal Lord](http://whitewolf.wikia.com/wiki/Skeletal_Lord). Based in Madrid by the Spanish Flu.
@@ -44,7 +44,7 @@ Overseen by the [Quiet Lord](http://whitewolf.wikia.com/wiki/Quiet_Lord), and ov
 Consisting of those chosen by [The Lady of Fate](http://whitewolf.wikia.com/wiki/Lady_of_Fate), and administered by the [Ladies of Fate](http://whitewolf.wikia.com/wiki/Ladies_of_Fate) at the Isle of Eurydice near Iberia.
 * The Cataphractoi: 5 battalions of heavy cavalry are the premier force of the Underworld.
 * The Silver Hammers: Soulforges only Spectres, Drones and dangerous Heretics. Producers of Glisten Styigan Steel.They forge some of the most complex, beautiful and powerful Artifacts in the Underworld.
-* William the Silent, Anacreon of Amsterdam Necropolis, was William of Orange in life.  He was deposed by the Grim Legion during the Night of Short Chains, and schemes in exile.
+* [William the Silent](https://en.wikipedia.org/wiki/William_the_Silent), Anacreon of Amsterdam Necropolis, was William of Orange in life.  He was deposed by the Grim Legion during the Night of Short Chains, and schemes in exile.
 * The Fifth Legion, headquartered in New York City on the Isle of Manhattan. 
 
 ### Neutrals
@@ -60,8 +60,8 @@ For victims of Happenstance, maintained at the Seat of Thorns by the [Emerald Lo
 * The Viridian Guards: Garrison for the Seat of Thorns.
 * Belgian Martyrs Society: random Belgians executed by German Soldiers.
 * London Anacreon is Lincoln Wattston, a former tailor who is now with the Emerald Legion.
-
-* Lisbon is divided between New Stygia and the Loyalists.  Antonino Machado Santos is an enfant growing win power who is courted by both sides. 
+* Penitent Anacreon [Pytor Tkachev](https://en.wikipedia.org/wiki/Pyotr_Tkachev) moliates a New Humanity in St. Petersburg, independent of both New Stygia and the Loyalists.
+* Lisbon is divided between New Stygia (Grim Legion) and the Loyalists (Skeletal Legion).  [Antonino Machado Santos](https://en.wikipedia.org/wiki/Bloody_Night_(Lisbon,_1921)) is an enfant growing win power who is courted by both sides. 
 
 ### The Heretics
 
@@ -69,6 +69,7 @@ For victims of Happenstance, maintained at the Seat of Thorns by the [Emerald Lo
 Led Archbishop of Stygia. Their Far Shore is [The Paradise of Fishers](http://whitewolf.wikia.com/wiki/Risen)
 * The Crusaders
 * The Host
+* The Schismatics, led by [Robert of Geneva, the "anti-Pope" Clement VII](https://en.wikipedia.org/wiki/Antipope_Clement_VII), in Parisian cathedrals and catacombs. 
 
 **Children of Green**
 
@@ -77,8 +78,8 @@ Led Archbishop of Stygia. Their Far Shore is [The Paradise of Fishers](http://wh
 ### The Renegades
 
 * Vienna declares its independence of both Charon and the Smiling Lord, and proclaims itself a sovereign Kingdom.
-* Bushido Clan, led by Hirobumi Ito
-* Persephone, first of [the Risen](http://whitewolf.wikia.com/wiki/Risen)
+* Bushido Clan, led by [Hirobumi Ito](https://en.wikipedia.org/wiki/It%C5%8D_Hirobumi)
+* [Persephone](https://en.wikipedia.org/wiki/Persephone), first of [the Risen](http://whitewolf.wikia.com/wiki/Risen)
 * Renegades gather along the ghost of the Senne in Belgium.
 
 ### The Guilds
