@@ -42,7 +42,7 @@ Headquartered at the Seat of Shadows and overseen by the [Ashen Lady](http://whi
 * [Haym Solomon](https://en.wikipedia.org/wiki/Haym_Salomon), Minsiter of Economics
 * [Adam Orleton](https://en.wikipedia.org/wiki/Adam_Orleton), late bishop of Hereford, Worcester and Wincester. Master diplomat of the legion, Minster of Legion Relations.
 * [Charles Proteus Steinmetz](https://en.wikipedia.org/wiki/Charles_Proteus_Steinmetz), Minister of Special Projects
-* [Sheilagh O'Donnel], Minister of Research & Development
+* Sheilagh O'Donnel, Minister of Research & Development
 * [Hugh of Lusignan](https://en.wikipedia.org/wiki/Hugh_of_Lusignan), Minister of the Military General, oversees all fighting battalions, and 2nd in command of the Legion in times of war.
 * [Eleanor of Aquitaine](https://en.wikipedia.org/wiki/Eleanor_of_Aquitaine), leader of the Salon
 
