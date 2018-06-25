@@ -17,7 +17,7 @@ Claiming the victims of Madness, overseen by the new [Laughing Lady](http://whit
 * Chicago Anacreon is [Joseph P. Altgeld](https://en.wikipedia.org/wiki/John_Peter_Altgeld).
 
 ### The Loyalists
-Constantinople is the administrative center for the Hierarchy operations in Russia and the Balkans.  A multi-Legionary force under the command of Wolseley combats Coldheart in Russia. 
+Constantinople is the administrative center for the Hierarchy operations in Russia and the Balkans.  A multi-Legionary force under the command of [Wolseley](https://en.wikipedia.org/wiki/Garnet_Wolseley,_1st_Viscount_Wolseley) and the Gaunt legion combats Coldheart in Russia. 
 
 **The [Iron Legion](http://whitewolf.wikia.com/wiki/Iron_Legion_(WTO))**
 Headquartered at the Seat of Shadows and overseen by the [Ashen Lady](http://whitewolf.wikia.com/wiki/Ashen_Lady)--Ailiandra. The Iron Legion is comprised of the victims of Age.
