@@ -22,6 +22,7 @@ Claiming the victims of Violence, and overseen by the [Smiling Lord](http://whit
 * Executioners: Bodyguards of the Smiling Lord
 * Hiram, the Master Scribe
 * [Heinrich von Zoller](https://en.wikipedia.org/wiki/War_of_the_Austrian_Succession), commander of the Order of Avenging Flame, a group of Equitaes. 
+* [Hypatia](https://en.wikipedia.org/wiki/Hypatia), head of the Shadowlands [Library of Alexandria](https://en.wikipedia.org/wiki/Library_of_Alexandria)
 
 **The [Penitent Legion](http://whitewolf.wikia.com/wiki/Penitent_Legion)**
 Claiming the victims of Madness, overseen by the new [Laughing Lady](http://whitewolf.wikia.com/wiki/Laughing_Lady) and quartered at the Seat of Succor.
@@ -84,6 +85,7 @@ Quartered at the Seat of Golden Tears, administered by the [Beggar Lord](http://
 * Legion of the Revelations: Spies of the Beggar Lord
 * Legion of the Onyx Tear: Palace Guard of the Pauper Deathlord, numbering only 25.
 * Legion of August: Wraiths troubled by their Shadows who attempt to resolve the mystery of their demise.
+* Fra Alonso de Nemesi "the Just", inquistor in the Order of the Unlidded Eye
 
 **The [Emerald Legion](http://whitewolf.wikia.com/wiki/Emerald_Legion)**
 For victims of Happenstance, maintained at the Seat of Thorns by the [Emerald Lord](http://whitewolf.wikia.com/wiki/Emerald_Lord)--Smaragdus.
