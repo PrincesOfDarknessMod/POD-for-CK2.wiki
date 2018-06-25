@@ -24,6 +24,9 @@ Claiming the victims of Violence, and overseen by the [Smiling Lord](http://whit
 * [Heinrich von Zoller](https://en.wikipedia.org/wiki/War_of_the_Austrian_Succession), commander of the Order of Avenging Flame, a group of Equitaes. 
 * [Hypatia](https://en.wikipedia.org/wiki/Hypatia), head of the Shadowlands [Library of Alexandria](https://en.wikipedia.org/wiki/Library_of_Alexandria)
 
+![](https://i.imgur.com/qqmULiX.jpg)
+_Great War Casualties by Country_
+
 **The [Penitent Legion](http://whitewolf.wikia.com/wiki/Penitent_Legion)**
 Claiming the victims of Madness, overseen by the new [Laughing Lady](http://whitewolf.wikia.com/wiki/Laughing_Lady) and quartered at the Seat of Succor.
 * Flesh Corps: The Tide of Horror. Banner is black with red Leviathan rampant. Leviathan is standing a gray, rocky outcropping.
