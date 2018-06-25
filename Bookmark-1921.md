@@ -56,7 +56,7 @@ Claiming those taken by Disease, headquartered on the Seat of Dust and overseen 
 * [Michal Czajkowski](https://en.wikipedia.org/wiki/Micha%C5%82_Czajkowski), Polish Revolutionary and Author. Becomes a High Overlord in charge of several thousand wraiths stationed on the Russian side of the Great Wall. 
 * [Isabella Caroline Somerset](https://en.wikipedia.org/wiki/Lady_Henry_Somerset)
 
-![Spanish Flu death rates](https://www.cairn-int.info/loadimg.php?FILE=E_POPU/E_POPU_402/E_POPU_402_0269/POPE_idPAS_D_ISBN_pu2004-02s_sa03_art03_img003.jpg)
+![Spanish Flu death rates](https://i.imgur.com/MKiWIUT.png)
 _Spanish Influenza Deaths for select European countries_
 
 **The [Penitent Legion](http://whitewolf.wikia.com/wiki/Penitent_Legion)**
