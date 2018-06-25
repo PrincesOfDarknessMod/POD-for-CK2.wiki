@@ -12,7 +12,7 @@
 1929: Fourth Great Maelstrom quelled.  Smiling Lord toppled. Charon purges all records of the Insurrection from Imperial histories, and even memories of the events begin to fade. 
 
 ### New Stygia
-_The Imperialists_
+_The Imperialists_ / _The Insurrectionists_
 
 **The [Grim Legion](http://whitewolf.wikia.com/wiki/Grim_Legion)**
 Claiming the victims of Violence, and overseen by the [Smiling Lord](http://whitewolf.wikia.com/wiki/Smiling_Lord) at the Seat of Burning Waters. Based in Stygia. The Smiling Lord has adopted the title--Imperator! Necropoli held include: Amsterdam, Barcelona, Brussels, Paris, Wales, Scotland, New York City (excluding Manhattan), 
