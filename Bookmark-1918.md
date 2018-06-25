@@ -27,7 +27,7 @@ Headquartered at the Seat of Shadows and overseen by the [Ashen Lady](http://whi
 
 **The [Skeletal Legion](http://whitewolf.wikia.com/wiki/Skeletal_Legion)**
 Claiming those taken by Disease, headquartered on the Seat of Dust and overseen by the [Skeletal Lord](http://whitewolf.wikia.com/wiki/Skeletal_Lord). Based in Madrid by the Spanish Flu.
-* The Hands of Bone: Palace Guard of the Skeletal Lord..........
+* The Hands of Bone: Palace Guard of the Skeletal Lord.
 * The Breathless Dead: victims of the Spanish Influenza.
 
 **The [Penitent Legion](http://whitewolf.wikia.com/wiki/Penitent_Legion)**
