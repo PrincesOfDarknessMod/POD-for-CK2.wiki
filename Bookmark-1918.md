@@ -1,6 +1,15 @@
 # The Great War
 ## The Fourth Great Maelstrom
-_The Night of Short Chains_
+
+1916: Fourth Great Maelstrom begins during the Battle of the Somme.  Boston Necropolis sacked by Coldheart.
+
+1917: The Night of Short Chains: European Anacreons imprisoned or soulforged. Smiling Lord claims Onyx Tower and declares himself Imperator of Stygia. 
+
+1918: Spanish Flu pandemic begins.  Armistice Day. Czar Nicholas II and family executed.  Marcus Stavaston assumes command of the Warriors of Lethe. 
+
+1920: Emerald Legion defects from New Stygia to join Loyalists.
+
+1929: Fourth Great Maelstrom quelled.  Smiling Lord toppled. Charon purges all records of the Insurrection from Imperial histories, and even memories of the events begin to fade. 
 
 ### New Stygia
 _The Imperialists_
@@ -29,6 +38,7 @@ Headquartered at the Seat of Shadows and overseen by the [Ashen Lady](http://whi
 Claiming those taken by Disease, headquartered on the Seat of Dust and overseen by the [Skeletal Lord](http://whitewolf.wikia.com/wiki/Skeletal_Lord). Based in Madrid by the Spanish Flu.
 * The Hands of Bone: Palace Guard of the Skeletal Lord.
 * The Breathless Dead: victims of the Spanish Influenza.
+* Mary Mallon Club: victims of Typhoid Mary.
 
 **The [Penitent Legion](http://whitewolf.wikia.com/wiki/Penitent_Legion)**
 Claiming the victims of Madness, overseen by the  [Laughing Lady in Exile](http://whitewolf.wikia.com/wiki/Laughing_Lady). 
@@ -62,7 +72,8 @@ For victims of Happenstance, maintained at the Seat of Thorns by the [Emerald Lo
 * Belgian Martyrs Society: random Belgians executed by German Soldiers.
 * London Anacreon is Lincoln Wattston, a former tailor who is now with the Emerald Legion.
 * Penitent Anacreon [Pytor Tkachev](https://en.wikipedia.org/wiki/Pyotr_Tkachev) moliates a New Humanity in St. Petersburg, independent of both New Stygia and the Loyalists.
-* Lisbon is divided between New Stygia (Grim Legion) and the Loyalists (Skeletal Legion).  [Antonino Machado Santos](https://en.wikipedia.org/wiki/Bloody_Night_(Lisbon,_1921)) is an enfant growing win power who is courted by both sides. 
+* Lisbon is divided between New Stygia (Grim Legion) and the Loyalists (Skeletal Legion).  [Antonino Machado Santos](https://en.wikipedia.org/wiki/Bloody_Night_(Lisbon,_1921)) is murdered in 1921 is an enfant growing win power who is courted by both sides. 
+* Vienna is divided into seven feuding citadels.
 
 ### The Heretics
 
