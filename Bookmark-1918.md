@@ -48,8 +48,9 @@ Claiming the victims of Madness, overseen by the  [Laughing Lady in Exile](http:
 
 **The [Silent Legion](http://whitewolf.wikia.com/wiki/Silent_Legion)** 
 Overseen by the [Quiet Lord](http://whitewolf.wikia.com/wiki/Quiet_Lord), and oversees the victims of Despair from the Seat of Silence.
-* The Warriors of Lethe: Elite unit.  Palace Guard of the Seat of Silence. 
-* The Black Legion: The only really organized force in the Shadowlands of rural Russia. The Ten Thousand of Russia.
+* The Warriors of Lethe: Elite unit.  Palace Guard of the Seat of Silence. Led by Marcus Stavaston.  
+* The Bleak Legion: The only really organized force in the Shadowlands of rural Russia. The Ten Thousand of Russia.
+* [Xenophon](https://en.wikipedia.org/wiki/Xenophon), leader of the [Ten Thousand](https://en.wikipedia.org/wiki/Ten_Thousand)
 
 **The [Legion of Fate](http://whitewolf.wikia.com/wiki/Legion_of_Fate)**
 Consisting of those chosen by [The Lady of Fate](http://whitewolf.wikia.com/wiki/Lady_of_Fate), and administered by the [Ladies of Fate](http://whitewolf.wikia.com/wiki/Ladies_of_Fate) at the Isle of Eurydice near Iberia.
@@ -69,6 +70,8 @@ Quartered at the Seat of Golden Tears, administered by the [Beggar Lord](http://
 For victims of Happenstance, maintained at the Seat of Thorns by the [Emerald Lord](http://whitewolf.wikia.com/wiki/Emerald_Lord)--Smaragdus.
 * The Eyes of Emerald: Secret Police of the Emerald Lord. An extension of the Seven Families--Monitors, almost to a wraith.
 * The Viridian Guards: Garrison for the Seat of Thorns.
+* Guardians of the Labyrinth
+* Order of Archimedes' Bathtub
 * Belgian Martyrs Society: random Belgians executed by German Soldiers.
 * London Anacreon is Lincoln Wattston, a former tailor who is now with the Emerald Legion.
 * Penitent Anacreon [Pytor Tkachev](https://en.wikipedia.org/wiki/Pyotr_Tkachev) moliates a New Humanity in St. Petersburg, independent of both New Stygia and the Loyalists.
@@ -93,6 +96,8 @@ Led Archbishop of Stygia. Their Far Shore is [The Paradise of Fishers](http://wh
 * Bushido Clan, led by [Hirobumi Ito](https://en.wikipedia.org/wiki/It%C5%8D_Hirobumi)
 * [Persephone](https://en.wikipedia.org/wiki/Persephone), first of [the Risen](http://whitewolf.wikia.com/wiki/Risen)
 * Renegades gather along the ghost of the Senne in Belgium.
+* Max ([Maximilien Robespierre](https://en.wikipedia.org/wiki/Maximilien_Robespierre)) now believes in true equality and and end to soulforging and a rejection of all property (including relics and artifacts).
+* Feyrh, a medieval Abbess.  Second in command of the Mnemoi Guild.  Favorite of the Beggar Lord. Despises heretics. 
 
 ### The Guilds
 
