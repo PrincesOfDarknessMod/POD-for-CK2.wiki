@@ -131,22 +131,44 @@ Led Archbishop of Stygia. Their Far Shore is [The Paradise of Fishers](http://wh
 
 ### The Guilds
 
-* Artificers, Guildmaster: [Nhudri](http://whitewolf.wikia.com/wiki/Nhudri), and his seconds Ferrum, Smoke and Makabah.  Later led by Lord Ember. Nhudri refuses to forge materials for new lords of the Hierarchy.  The Cult of Nhudri agitages for the Guild to withdraw their support for the Grim Legion. 
-* Masquers
-* Pardoners, Guildmaster: [Sister Acceptance, Inachus](http://whitewolf.wikia.com/wiki/Sister_Acceptance)
-* Usurers
-* Chanteurs
-* Harbingers
-* Oracles
-* Sandmen
-* Haunters
-* Monitors
-* Spooks
-* Proctors
-* Puppeteers
-* Alchemists
-* Mnemoi
-* Solicitors
+**Artificers**
+* [Nhudri](http://whitewolf.wikia.com/wiki/Nhudri), Grand High Artificer, and his seconds Ferrum, Smoke and Makabah.  Later led by Lord Ember. Nhudri refuses to forge materials for new lords of the Hierarchy.  The Cult of Nhudri agitages for the Guild to withdraw their support for the Grim Legion. 
+* Master of Apprentices, Lord Ember
+* Keeper of the Chain, Lady Alais Capet
+* Guardian of the Forge, Hugh Gannon
+* Ranks: Forgemasters, Journeymmen, Apprentices
+* Duncan Bessemer
+**Masquers**
+
+**Pardoners**
+
+* Guildmaster: [Sister Acceptance, Inachus](http://whitewolf.wikia.com/wiki/Sister_Acceptance)
+
+**Usurers**
+
+**Chanteurs**
+
+**Harbingers**
+
+**Oracles**
+
+**Sandmen**
+
+**Haunters**
+
+**Monitors**
+
+**Spooks**
+
+**Proctors**
+
+**Puppeteers**
+
+**Alchemists**
+
+**Mnemoi**
+
+**Solicitors**
 
 ### The Dark Kingdoms
 
