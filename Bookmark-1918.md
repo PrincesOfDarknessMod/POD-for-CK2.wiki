@@ -39,6 +39,12 @@ Claiming those taken by Disease, headquartered on the Seat of Dust and overseen 
 * The Hands of Bone: Palace Guard of the Skeletal Lord.
 * The Breathless Dead: victims of the Spanish Influenza.
 * Mary Mallon Club: victims of Typhoid Mary.
+* [Jean Baptiste Lully](https://en.wikipedia.org/wiki/Jean-Baptiste_Lully), Chanteurs Guild and wraith of the Stygia Opera House.
+* [Margaret "Peg" Woffington](https://en.wikipedia.org/wiki/Peg_Woffington), a skilled Masquer and the most infamous intelligent agent. 
+* [Michal Czajkowski](https://en.wikipedia.org/wiki/Micha%C5%82_Czajkowski), Polish Revolutionary and Author. Becomes a High Overlord in charge of several thousand wraiths stationed on the Russian side of the Great Wall. 
+* [Isabella Caroline Somerset](https://en.wikipedia.org/wiki/Lady_Henry_Somerset)
+
+
 
 **The [Penitent Legion](http://whitewolf.wikia.com/wiki/Penitent_Legion)**
 Claiming the victims of Madness, overseen by the  [Laughing Lady in Exile](http://whitewolf.wikia.com/wiki/Laughing_Lady). 
