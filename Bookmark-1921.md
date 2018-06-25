@@ -80,8 +80,10 @@ For victims of Happenstance, maintained at the Seat of Thorns by the [Emerald Lo
 * Order of Archimedes' Bathtub
 * Belgian Martyrs Society: random Belgians executed by German Soldiers.
 * London Anacreon is Lincoln Wattston, a former tailor who is now with the Emerald Legion.
+
+**Other Neutrals**
 * Penitent Anacreon [Pytor Tkachev](https://en.wikipedia.org/wiki/Pyotr_Tkachev) moliates a New Humanity in St. Petersburg, independent of both New Stygia and the Loyalists.
-* Lisbon is divided between New Stygia (Grim Legion) and the Loyalists (Skeletal Legion).  [Antonino Machado Santos](https://en.wikipedia.org/wiki/Bloody_Night_(Lisbon,_1921)) is murdered in 1921 is an enfant growing win power who is courted by both sides. 
+* Lisbon is divided between New Stygia (Grim Legion) and the Loyalists (Skeletal Legion).  [Antonino Machado Santos](https://en.wikipedia.org/wiki/Bloody_Night_(Lisbon,_1921)) is murdered in 1921 is an enfant growing with power who is courted by both sides. 
 * Vienna is divided into seven feuding citadels.
 
 ### The Heretics
