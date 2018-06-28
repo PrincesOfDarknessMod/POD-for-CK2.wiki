@@ -36,6 +36,9 @@ _Last Updated - 5/15/18_
 
 **Coding**
 
+* Increasing Ennui modifier penalties for active elder vampires.
+* Have torpor a % chance on decade pulse to remove step of ennui.
+* Potential combat for Awaken the Dynast decision.
 * Mid-Game Clan Objectives.  To do:  Caitiff and Lilim.  
 * Setup a default World of Darkness shattered world for any year (not just the bookmarks)
 * Increase and specialize society powers
