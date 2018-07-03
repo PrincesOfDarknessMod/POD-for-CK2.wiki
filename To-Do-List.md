@@ -4,7 +4,7 @@ _Last Updated - 5/15/18_
 * Modern Bookmark
 * New Map including North America
 * Gehenna Events
-* Artifacts
+* Modern Artifacts: Inventory Icons
 * Discipline updates and powers
 
 **Map**
