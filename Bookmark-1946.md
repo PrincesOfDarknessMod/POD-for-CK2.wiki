@@ -6,8 +6,7 @@
 * 1911 - The Mexican Revolution begins as the Anarchs rise up against the Camarilla, marking
 the start of the second anarch revolution.
 * 1914 - German Ventrue and French Toreadors start WW I. 
-* 1914 - 1915 - Talaq instructs his children to help the British against the Germans. Thus
-* earning independence from the British. 
+* 1914 - 1915 - Talaq instructs his children to help the British against the Germans. Thus earning independence from the British. 
 * 1917-1922 - The Bolsheviks seize control of Russia, with the help of the Brujah.
 * 1918 - London kindred try to take over the fief of Connachta in Dublin, but fail.
 * 1918 - The first world war ends. 
