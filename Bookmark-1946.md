@@ -2,6 +2,8 @@
 ## 1946
 ![](https://pre00.deviantart.net/6fbf/th/pre/f/2015/129/a/1/be_vigilant__by_thesovietpatriot12-d8st4tf.jpg)
 
+["The Rise of Soviet Vampirism"](https://www.worldofdarkness.com/article/5a5c0ac4e3764146ddb8c143/The_Rise_of_Soviet_Vampirism)
+
 **Timeline**
 * 1911 - The Mexican Revolution begins as the Anarchs rise up against the Camarilla, marking
 the start of the second anarch revolution.
@@ -34,7 +36,9 @@ that he is a Tremere. Menele's body is returned to Chicago.
 * 1945 - WW II ends. Yalta.  Japanese relocation camps are disbanded. 
 * 1946 - Britian grants Transjordon independence due to their help during WWII. 
 
-* USSR and much of the Eastern Bloc is under control of the Brujah Soviet (Sect: Anarch).  Are the Brujah Soviet the inheritors of the Lexor Brujah legacy (and bureaucracy?)
+![](https://i.imgur.com/64iJc1W.jpg)
+
+USSR and much of the Eastern Bloc is under control of the Brujah Soviet (Sect: Anarch).  Are the Brujah Soviet the inheritors of the Lexor Brujah legacy (and bureaucracy?)
 
 **Characters**
 
@@ -44,3 +48,4 @@ that he is a Tremere. Menele's body is returned to Chicago.
 * [Carlack](http://whitewolf.wikia.com/wiki/Carlak), 8th generation Brujah, Childe of Dmitra Ilyanova, Archon to the Brujah Justicar, Embraced in 1730 in Prague. After a brief tour through America, which he found too uneducated for his tastes, he found some comfort in Russia, where the revolution there and newly formed Brujah Council peeked his interests. It was during his stay his sire found him once more, and invited him to Conclave where she was announced as Justicar and in turn made Carlack her Archon. After a brief career under his sire in Russia, Carlack began working for Justicar Petrodon in 1946, specifically as an infiltrator in the new Anarch Movement. 
 * [Petrodon](http://whitewolf.wikia.com/wiki/Petrodon), 6th generation Nosferatu, childe of Cristo, Nosferatu Justicar of the Camarilla. In the modern era, Petrodon earned a reputation for brutally cracking down on the Anarchs. 
 
+![](https://i.imgur.com/AwGTVRN.png)
