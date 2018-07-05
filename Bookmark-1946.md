@@ -46,11 +46,13 @@ USSR and much of the Eastern Bloc is under control of the Brujah Soviet (Sect: A
 **Brujah Soviet**
 
 _The Ancient_
-* [Vadim the Bold](https://en.wikipedia.org/wiki/Vadim_the_Bold), Brujah, E. 800?
-* [Ivan the Fool](https://en.wikipedia.org/wiki/Ivan_the_Fool), Malkavian, E. ?
+
+* [Vadim the Bold](https://en.wikipedia.org/wiki/Vadim_the_Bold), Brujah, E. 800? in Torpor
+* [Ivan the Fool](https://en.wikipedia.org/wiki/Ivan_the_Fool), Malkavian, E. ? in Torpor
 * [Ontisfor](https://en.wikipedia.org/wiki/Ontsifor_Lukinich) "the Old Posadnik", E. 1367, childe of Vadim the Bold
 
 _The Elders (Bolbulaviks)_
+
 * [Kudeyar](https://en.wikipedia.org/wiki/Kudeyar), Brujah, E. 1580?, childe of Ontisfor
 * [Bolotnikov](https://en.wikipedia.org/wiki/Ivan_Bolotnikov) "Ivan B.", Brujah, E. 1608, childe of Ontisfor
 * [Dmitri II](https://en.wikipedia.org/wiki/False_Dmitry_II), Malkavian, E.  1610, childe of Ivan the Fool
@@ -58,6 +60,7 @@ _The Elders (Bolbulaviks)_
 * [Kondraty](https://en.wikipedia.org/wiki/Bulavin_Rebellion), Brujah, E. 1708, childe of Bolotniov
 
 _The Ancilla (Pugacheviks)_
+
 * [Zarubin](https://en.wikipedia.org/wiki/Pugachev%27s_Rebellion), Brujah, E. 1775. Commissar of Volgograd.
 * [Bäxtiär](https://en.wikipedia.org/wiki/B%C3%A4xti%C3%A4r_Qanqay%C4%B1v), E. 1774?  Commissar of Kazan, Kungur and Ufa. 
 * [Salawat](https://en.wikipedia.org/wiki/Salawat_Yulayev), Brujah, B. 1754, E. 1800
@@ -74,6 +77,7 @@ _The Neonates (Khozhdeniye v Narod)_
 * [Schedrin.](https://en.wikipedia.org/wiki/Nikolai_Schedrin) "Nikolai S", Malkavian, B. 1858, E. 1919, childe of Nikolai I.
 
 _Tributary_
+
 * [Nikolai](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), Ventrue, Childe of Anya Dyomin, Prince of St. Petersburg, Architect.  The Brujah Council allows him to remain in power as a puppet prince and a congenial face to Kindred and Camarilla from the west. He is a Tributary to the Brujah Soviet.
 
 * [The Sept of the People's Will](http://whitewolf.wikia.com/wiki/Sept_of_the_People%27s_Will): an experimental Russian sept in Gorky Park, Moscow, formed in 1902 by a number Bone Gnawer leaders who seized upon Lenin's ideas. This sept follows the social teachings of Marx. It has about 100 Bone Gnawers in it. Totem: "Marx", symbolizing the egalitarian principles of communism. True name unknown.
@@ -115,6 +119,7 @@ California, particularly Los Angeles, is under control of Anarch Barons.
 Sabbat control Mexico and much of Eastern Europe.
 
 **Russian Ravnos**
+
 * [Dimitri](http://whitewolf.wikia.com/wiki/Alexis_Sorokin), Ravnos, 5th Generation
 * [Vladovos](http://whitewolf.wikia.com/wiki/Vladovos), Ravnos, 5th generation
 * [Durga Syn](http://whitewolf.wikia.com/wiki/Durga_Syn), 6th generation, childe of Vladovos
@@ -124,6 +129,7 @@ Sabbat control Mexico and much of Eastern Europe.
 
 
 **Rasputin**
+
 [Rasputin](http://whitewolf.wikia.com/wiki/Rasputin) is Rasputin.
 
 ![](https://i.imgur.com/AwGTVRN.png)
