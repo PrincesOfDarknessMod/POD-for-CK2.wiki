@@ -32,9 +32,10 @@ that he is a Tremere. Menele's body is returned to Chicago.
 * 1941 - Hitler breaks the Molotov-Ribbentrop pact, and the Brujah have to allied with other clans to defeat the Nazis. Count Zaroff's is embraced by Arebehaluah and is abandon, Zaroff becomes Caitiff. He was a major member of the Hunt Club. Mithras is forced into torpor during a Nazi bombing raid, and is currently in hiding, awaiting for the Tremere to make their move. Many Gypsies & a lone Gangrel (Talos, 7th generation) are placed in concentration camp, in Glodker. Talos quickly embraced about 20 Gypsies and took over the camp.
 * 1942 - Japanese relocation camps are created in America.  The first self-sustaining nuclear reaction is achieved. Critias comes to Chicago to watch the atomic experiments. 
 * 1943 - DuSable is embraced by Nicolai. 
-* 1944 - Toreador Prince Don Sebastian of Los Angeles order his men to punish Jeremy MacNeil (Brujah), they went over the top, and to stop any problems the prince agreed to investigate it. It was a a cover up, and the anarchs revolted, killed the prince, and most of the other cities on the west coast were also caught up in the fights. The Domain of Los Angeles finally falls to the Anarchs. 06/06 - Allied forces land at Normandy. Los Angeles falls to the Anarchs and most of the rest of California quickly falls as well. Jeremy MacNiel is proclaimed Leader. Andrei is embraced by Siegfried. 
+* 1944 - 06/06 - Allied forces land at Normandy.  Toreador Prince Don Sebastian of Los Angeles order his men to punish Jeremy MacNeil (Brujah), they went over the top, and to stop any problems the prince agreed to investigate it. It was a a cover up, and the anarchs revolted, killed the prince, and most of the other cities on the west coast were also caught up in the fights. December 21:  Salvador Garcia raids Prince Don Sebastian Juan Dominguez's ranch, kindred society believes that Garcia defeated Don Sebastian in one-on-one combat, and this becomes a popular tale of valor for the Anarchs.  Los Angeles falls to the Anarchs and most of the rest of California quickly falls as well. Jeremy MacNeil is proclaimed Leader. Andrei is embraced by Siegfried. 
 * 1945 - WW II ends. Yalta.  Japanese relocation camps are disbanded. 
 * 1946 - Britian grants Transjordon independence due to their help during WWII. 
+* 1948: The Status Perfectus is written by Jeremy McNeil and Salvador Garcia.The Domain of Los Angeles finally falls to the Anarchs.
 
 ![](https://i.imgur.com/64iJc1W.jpg)
 
@@ -79,7 +80,15 @@ _Tributary_
 
 **American Anarchs**
 
+1944 - December 21: The Second Anarch Revolt begins. Salvador Garcia raids Prince Don Sebastian Juan Dominguez's ranch, kindred society believes that Garcia defeated Don Sebastian in one-on-one combat, and this becomes a popular tale of valor for the Anarchs.
+
+1948: The Status Perfectus is written by Jeremy McNeil and Salvador Garcia.
+
 California, particularly Los Angeles, is under control of Anarch Barons.
+
+* [Jeremy MacNeil](http://whitewolf.wikia.com/wiki/Jeremy_MacNeil), Brujah, 8th generation, B. 1631, E. 1657 defacto Anarch Baron of Los Angeles
+* [Salvador Garcia](), Brujah, 9th generation, B. 1869, E. 1892, ally of Jeremy MacNeil
+* [Dutch](http://whitewolf.wikia.com/wiki/Dutch), Brujah, 9th generation, E. 1853, Childe of Jeremy MacNeil
 
 **Camarilla**
 
