@@ -98,7 +98,7 @@ California, particularly Los Angeles, is under control of Anarch Barons.
 Sabbat control Mexico and much of Eastern Europe.
 
 **Russian Ravnos**
-*[Dimitri]http://whitewolf.wikia.com/wiki/Alexis_Sorokin), Ravnos, 5th Generation
+*[Dimitri](http://whitewolf.wikia.com/wiki/Alexis_Sorokin), Ravnos, 5th Generation
 *[Vladovos](http://whitewolf.wikia.com/wiki/Vladovos), Ravnos, 5th generation
 *[Durga Syn](http://whitewolf.wikia.com/wiki/Durga_Syn), 6th generation, childe of Vladovos
 *["Danya" Alexis Sorokin](http://whitewolf.wikia.com/wiki/Alexis_Sorokin), Russian Ravnos Art-Thief, Arsonist and Red-Lister, E. 1800s, 6th Generation, Childe of Dimitri
