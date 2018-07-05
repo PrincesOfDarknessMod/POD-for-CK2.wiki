@@ -91,9 +91,11 @@ _Tributary_
 
 California, particularly Los Angeles, is under control of Anarch Barons.
 
-* [Jeremy MacNeil](http://whitewolf.wikia.com/wiki/Jeremy_MacNeil), Brujah, 8th generation, B. 1631, E. 1657 defacto Anarch Baron of Los Angeles
+* [Jeremy MacNeil](http://whitewolf.wikia.com/wiki/Jeremy_MacNeil), Brujah, 8th generation, B. 1631, E. 1657, defacto Anarch Baron of Los Angeles
+* [Smiling Jack](http://whitewolf.wikia.com/wiki/Smiling_Jack), Brujah, 10th generation, B. 1611, E. 1654,
 * [Marguerite Foccar](http://whitewolf.wikia.com/wiki/Marguerite_Foccart), Brujah, 9th generation, E. 1768, childe of Geist, Lover of Jeremy MacNeil
 * [Crispus Attucks](http://whitewolf.wikia.com/wiki/Crispus_Attucks), Brujah, 10th generation, B. 1730 E. 1770, childe of Marguerite Foccart
+* [Tara Kearney](http://whitewolf.wikia.com/wiki/Tara_(VTM)), Brujah, 9th generation, B. 1794, E. 1822, childe of Justin Davies, Baron of San Diego
 * [Salvador Garcia](), Brujah, 9th generation, B. 1869, E. 1892, ally of Jeremy MacNeil
 * [Louis Charles Fortier de la Belliere](http://whitewolf.wikia.com/wiki/Louis_Fortier), Ventrue, 9th generation, B. 1726, E. 1754, Baron of West Los Angeles
 * [Catherine du Bois](http://whitewolf.wikia.com/wiki/Catherine_du_Bois), Ventrue, B. 1883, E. 1910, 10th generation, Childe of Louis Fortier
