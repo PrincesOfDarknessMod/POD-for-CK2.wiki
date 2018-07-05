@@ -48,14 +48,14 @@ USSR and much of the Eastern Bloc is under control of the Brujah Soviet (Sect: A
 _The Ancient_
 * [Vadim the Bold](https://en.wikipedia.org/wiki/Vadim_the_Bold), Brujah, E. 800?
 * [Ivan the Fool](https://en.wikipedia.org/wiki/Ivan_the_Fool), Malkavian, E. ?
-* [Ontisfor](https://en.wikipedia.org/wiki/Ontsifor_Lukinich) "the Old Posadnik", E. 1367, Childe of Vadim the Bold
+* [Ontisfor](https://en.wikipedia.org/wiki/Ontsifor_Lukinich) "the Old Posadnik", E. 1367, childe of Vadim the Bold
 
 _The Elders (Bolbulaviks)_
-* [Kudeyar](https://en.wikipedia.org/wiki/Kudeyar), Brujah, E. 1580?, Childe of Ontisfor
-* [Bolotnikov](https://en.wikipedia.org/wiki/Ivan_Bolotnikov) "Ivan B.", Brujah, E. 1608, Childe of Ontisfor
-* [Dmitri II](https://en.wikipedia.org/wiki/False_Dmitry_II), Malkavian, E.  1610, Childe of Ivan the Fool
-* [Alena](https://en.wikipedia.org/wiki/Alena_Arzamasskaia), Brujah, E. 1670. "На, красавицу возьми!", Chidle of Kudeyar
-* [Kondraty](https://en.wikipedia.org/wiki/Bulavin_Rebellion), Brujah, E. 1708, Childe of Bolotniov
+* [Kudeyar](https://en.wikipedia.org/wiki/Kudeyar), Brujah, E. 1580?, childe of Ontisfor
+* [Bolotnikov](https://en.wikipedia.org/wiki/Ivan_Bolotnikov) "Ivan B.", Brujah, E. 1608, childe of Ontisfor
+* [Dmitri II](https://en.wikipedia.org/wiki/False_Dmitry_II), Malkavian, E.  1610, childe of Ivan the Fool
+* [Alena](https://en.wikipedia.org/wiki/Alena_Arzamasskaia), Brujah, E. 1670. "На, красавицу возьми!", childe of Kudeyar
+* [Kondraty](https://en.wikipedia.org/wiki/Bulavin_Rebellion), Brujah, E. 1708, childe of Bolotniov
 
 _The Ancilla (Pugacheviks)_
 * [Zarubin](https://en.wikipedia.org/wiki/Pugachev%27s_Rebellion), Brujah, E. 1775. Commissar of Volgograd.
@@ -64,14 +64,14 @@ _The Ancilla (Pugacheviks)_
 
 _The Neonates (Khozhdeniye v Narod)_
 * [Dobrolyubov](https://en.wikipedia.org/wiki/Nikolay_Dobrolyubov) "Nikolay B.", Brujah, B. 1836, E. 1861
-* [Ishutin](https://en.wikipedia.org/wiki/Nikolai_Ishutin) "Nikolai I.", Malkavian, B. 1840, E. 1879, Childe of Ivan the Fool
+* [Ishutin](https://en.wikipedia.org/wiki/Nikolai_Ishutin) "Nikolai I.", Malkavian, B. 1840, E. 1879, childe of Ivan the Fool
 * [Sophia](https://en.wikipedia.org/wiki/Sophia_Perovskaya), Brujah,  B. 1853, E. 1881
 * [Sergius](https://en.wikipedia.org/wiki/Sergey_Stepnyak-Kravchinsky), Brujah, B. 1854, E. 1895
 * [Chernyshevsky](https://en.wikipedia.org/wiki/Nikolay_Chernyshevsky) "Nikolay C.", Brujah, B. 1828, E. 1889
 * [Vera](https://en.wikipedia.org/wiki/Vera_Zasulich), Brujah, B. 1849, E. 1919
 * [Anatoly](https://en.wikipedia.org/wiki/Anatoly_Lamanov), Brujah, E. 1921
 * [Popov](https://en.wikipedia.org/wiki/Dmitry_Ivanovich_Popov) "Dmitry P.", Brujah, B. 1892, E. 1921
-* [Schedrin.](https://en.wikipedia.org/wiki/Nikolai_Schedrin) "Nikolai S", Malkavian, B. 1858, E. 1919, Childe of Nikolai I.
+* [Schedrin.](https://en.wikipedia.org/wiki/Nikolai_Schedrin) "Nikolai S", Malkavian, B. 1858, E. 1919, childe of Nikolai I.
 
 _Tributary_
 * [Nikolai](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), Ventrue, Childe of Anya Dyomin, Prince of St. Petersburg, Architect.  The Brujah Council allows him to remain in power as a puppet prince and a congenial face to Kindred and Camarilla from the west. He is a Tributary to the Brujah Soviet.
