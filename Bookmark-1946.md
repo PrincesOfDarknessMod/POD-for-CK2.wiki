@@ -107,6 +107,7 @@ California, particularly Los Angeles, is under control of Anarch Barons.
 * [Joaquin Murietta](http://whitewolf.wikia.com/wiki/Joaquin_Murietta), Toreador, B. 1830, E. 1853, 6th generation, childe of Cristopher Hougton 
 * [Mariel St. John](http://whitewolf.wikia.com/wiki/Mariel_St._John), Ventrue, B. 1883 E. 1910, 9th generation, childe of Phillipe Navital
 * [Victor Girard](http://whitewolf.wikia.com/wiki/Victor_Girard), Toreador, B. 1900 E. 1932, 7th generation, childe of Don Sebastian
+* [Alonzo Guillen](http://whitewolf.wikia.com/wiki/Alonzo_Guillen), Nosferatu, B. 1803 E. 1832, 9th generation, childe of Don Armando, Autarkis
 
 _Chicago_
 
