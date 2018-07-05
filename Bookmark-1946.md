@@ -49,7 +49,7 @@ _The Ancient_
 
 * [Vadim the Bold](https://en.wikipedia.org/wiki/Vadim_the_Bold), Brujah, E. 800? in torpor
 * [Ivan the Fool](https://en.wikipedia.org/wiki/Ivan_the_Fool), Malkavian, E. ? in torpor
-* [Ontisfor](https://en.wikipedia.org/wiki/Ontsifor_Lukinich) "the Old Posadnik", E. 1367, childe of Vadim the Bold
+* [Ontisfor](https://en.wikipedia.org/wiki/Ontsifor_Lukinich) "the Old Posadnik", E. 1367, childe of Vadim the Bold, Commissar of Novgorod, Premier of the Brujah Soviet
 
 _The Elders (Bolbulaviks)_
 
@@ -75,6 +75,8 @@ _The Neonates (Khozhdeniye v Narod)_
 * [Anatoly](https://en.wikipedia.org/wiki/Anatoly_Lamanov), Brujah, E. 1921
 * [Popov](https://en.wikipedia.org/wiki/Dmitry_Ivanovich_Popov) "Dmitry P.", Brujah, B. 1892, E. 1921
 * [Schedrin.](https://en.wikipedia.org/wiki/Nikolai_Schedrin) "Nikolai S", Malkavian, B. 1858, E. 1919, childe of Nikolai I.
+* [Leonid Barofsky](http://whitewolf.wikia.com/wiki/Takuya_Shiraiwa), Brujah, 9th generation
+* [Takuya Shiraiwa](http://whitewolf.wikia.com/wiki/Takuya_Shiraiwa), Brujah, B. 1919, E. 1942, 10th generation, childe of Takuya Shiraiwa
 
 _Tributary_
 
