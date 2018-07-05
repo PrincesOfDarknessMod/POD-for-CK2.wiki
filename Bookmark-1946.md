@@ -85,6 +85,8 @@ _Tributary_
 
 **American Anarchs**
 
+_Los Angeles_
+
 1944 - December 21: The Second Anarch Revolt begins. Salvador Garcia raids Prince Don Sebastian Juan Dominguez's ranch, kindred society believes that Garcia defeated Don Sebastian in one-on-one combat, and this becomes a popular tale of valor for the Anarchs.
 
 1948: The Status Perfectus is written by Jeremy McNeil and Salvador Garcia.
