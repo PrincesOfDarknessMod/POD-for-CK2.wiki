@@ -87,8 +87,15 @@ _Tributary_
 California, particularly Los Angeles, is under control of Anarch Barons.
 
 * [Jeremy MacNeil](http://whitewolf.wikia.com/wiki/Jeremy_MacNeil), Brujah, 8th generation, B. 1631, E. 1657 defacto Anarch Baron of Los Angeles
+* [Marguerite Foccar](http://whitewolf.wikia.com/wiki/Marguerite_Foccart), Brujah, 9th generation, E. 1768, childe of Geist, Lover of Jeremy MacNeil
+* [Crispus Attucks](http://whitewolf.wikia.com/wiki/Crispus_Attucks), Brujah, 10th generation, B. 1730 E. 1770, childe of Marguerite Foccart
 * [Salvador Garcia](), Brujah, 9th generation, B. 1869, E. 1892, ally of Jeremy MacNeil
-* [Dutch](http://whitewolf.wikia.com/wiki/Dutch), Brujah, 9th generation, E. 1853, Childe of Jeremy MacNeil
+* [Louis Charles Fortier de la Belliere](http://whitewolf.wikia.com/wiki/Louis_Fortier), Ventrue, 9th generation, B. 1726, E. 1754, Baron of West Los Angeles
+* [Catherine du Bois](http://whitewolf.wikia.com/wiki/Catherine_du_Bois), Ventrue, B. 1883, E. 1910, 10th generation, Childe of Louis Fortier
+* [Elena Gutierrez](http://whitewolf.wikia.com/wiki/Elena_Gutierrez), Ventrue, B. 1883, E. 1910, 10th generation, childe of Louis Fortier
+* [Dutch](http://whitewolf.wikia.com/wiki/Dutch), Brujah, 9th generation, E. 1853, childe of Jeremy MacNeil
+
+
 
 **Camarilla**
 
@@ -97,22 +104,23 @@ California, particularly Los Angeles, is under control of Anarch Barons.
 * [Anna Petrova](http://whitewolf.wikia.com/wiki/Anna_Petrova),  Brujah archon under the command of justicar [Jaroslav Pascek](http://whitewolf.wikia.com/wiki/Jaroslav_Pascek).
 * [Petrodon](http://whitewolf.wikia.com/wiki/Petrodon), 6th generation Nosferatu, childe of Cristo, Nosferatu Justicar of the Camarilla. In the modern era, Petrodon earned a reputation for brutally cracking down on the Anarchs. 
 * [Ilyana Ravidovich](http://whitewolf.wikia.com/wiki/Ilyana_Ravidovich), Ventrue archon, Russian Chess Master. She was ghouled and also provided with copies of correspondence between the ruling Brujah Council that had arisen during the Revolution. She failed at the task, but her domitor decided to Embrace her regardless, certain that her talents would prove useful for the Clan.
-*[Tatiana Stepanov](http://whitewolf.wikia.com/wiki/Tatiana_Stepanova), Ravnos, E. 1764, 8th Generation, Childe of Vasiliy Vasilevich,  Alastor under Justicar [Lucinde](http://whitewolf.wikia.com/wiki/Lucinde)
-*[Dmitri Karolev](http://whitewolf.wikia.com/wiki/Angelique_Stravinsky), Toreador, 10th generation
-*[Angelique Stravinsky](http://whitewolf.wikia.com/wiki/Angelique_Stravinsky), Toreador, B. 1883, E. 1919, childe of Dmitri Karolev, Russian
-
+* [Tatiana Stepanov](http://whitewolf.wikia.com/wiki/Tatiana_Stepanova), Ravnos, E. 1764, 8th Generation, childe of Vasiliy Vasilevich,  Alastor under Justicar [Lucinde](http://whitewolf.wikia.com/wiki/Lucinde)
+* [Dmitri Karolev](http://whitewolf.wikia.com/wiki/Angelique_Stravinsky), Toreador, 10th generation
+* [Angelique Stravinsky](http://whitewolf.wikia.com/wiki/Angelique_Stravinsky), Toreador, B. 1883, E. 1919, childe of Dmitri Karolev, Russian
+* [Mariel St. John](http://whitewolf.wikia.com/wiki/Mariel_St._John), Ventrue, B. 1883 E. 1910, 9th generation, childe of Phillipe Navital
+* [Victor Girard](http://whitewolf.wikia.com/wiki/Victor_Girard), Toreador, B. 1900 E. 1932, 7th generation, childe of Don Sebastian
 
 **Sabbat**
 
 Sabbat control Mexico and much of Eastern Europe.
 
 **Russian Ravnos**
-*[Dimitri](http://whitewolf.wikia.com/wiki/Alexis_Sorokin), Ravnos, 5th Generation
-*[Vladovos](http://whitewolf.wikia.com/wiki/Vladovos), Ravnos, 5th generation
-*[Durga Syn](http://whitewolf.wikia.com/wiki/Durga_Syn), 6th generation, childe of Vladovos
-*["Danya" Alexis Sorokin](http://whitewolf.wikia.com/wiki/Alexis_Sorokin), Russian Ravnos Art-Thief, Arsonist and Red-Lister, E. 1800s, 6th Generation, Childe of Dimitri
-*[Vasiliy Vasilevich](http://whitewolf.wikia.com/wiki/Tatiana_Stepanova), Ravnos, 7th Generation
-*[Ivan Krenyenko](http://whitewolf.wikia.com/wiki/Ivan_Krenyenko), Ravnos
+* [Dimitri](http://whitewolf.wikia.com/wiki/Alexis_Sorokin), Ravnos, 5th Generation
+* [Vladovos](http://whitewolf.wikia.com/wiki/Vladovos), Ravnos, 5th generation
+* [Durga Syn](http://whitewolf.wikia.com/wiki/Durga_Syn), 6th generation, childe of Vladovos
+* ["Danya" Alexis Sorokin](http://whitewolf.wikia.com/wiki/Alexis_Sorokin), Russian Ravnos Art-Thief, Arsonist and Red-Lister, E. 1800s, 6th Generation, Childe of Dimitri
+* [Vasiliy Vasilevich](http://whitewolf.wikia.com/wiki/Tatiana_Stepanova), Ravnos, 7th Generation
+* [Ivan Krenyenko](http://whitewolf.wikia.com/wiki/Ivan_Krenyenko), Ravnos
 
 
 **Rasputin**
