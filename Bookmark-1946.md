@@ -67,7 +67,7 @@ _The Ancilla (Pugacheviks)_
 
 _The Neonates (Khozhdeniye v Narod)_
 * [Dobrolyubov](https://en.wikipedia.org/wiki/Nikolay_Dobrolyubov) "Nikolay B.", Brujah, B. 1836, E. 1861
-* [Ishutin](https://en.wikipedia.org/wiki/Nikolai_Ishutin) "Nikolai I.", Malkavian, B. 1840, E. 1879, childe of Ivan the Fool
+* [Ishutin](https://en.wikipedia.org/wiki/Nikolai_Ishutin) "Nikolai I.", Malkavian, B. 1840, E. 1879, childe of Dmitri II
 * [Sophia](https://en.wikipedia.org/wiki/Sophia_Perovskaya), Brujah,  B. 1853, E. 1881
 * [Sergius](https://en.wikipedia.org/wiki/Sergey_Stepnyak-Kravchinsky), Brujah, B. 1854, E. 1895
 * [Chernyshevsky](https://en.wikipedia.org/wiki/Nikolay_Chernyshevsky) "Nikolay C.", Brujah, B. 1828, E. 1889
