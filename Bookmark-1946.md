@@ -47,8 +47,8 @@ USSR and much of the Eastern Bloc is under control of the Brujah Soviet (Sect: A
 
 _The Ancient_
 
-* [Vadim the Bold](https://en.wikipedia.org/wiki/Vadim_the_Bold), Brujah, E. 800? in Torpor
-* [Ivan the Fool](https://en.wikipedia.org/wiki/Ivan_the_Fool), Malkavian, E. ? in Torpor
+* [Vadim the Bold](https://en.wikipedia.org/wiki/Vadim_the_Bold), Brujah, E. 800? in torpor
+* [Ivan the Fool](https://en.wikipedia.org/wiki/Ivan_the_Fool), Malkavian, E. ? in torpor
 * [Ontisfor](https://en.wikipedia.org/wiki/Ontsifor_Lukinich) "the Old Posadnik", E. 1367, childe of Vadim the Bold
 
 _The Elders (Bolbulaviks)_
