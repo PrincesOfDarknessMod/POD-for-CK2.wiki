@@ -100,8 +100,8 @@ California, particularly Los Angeles, is under control of Anarch Barons.
 * [Catherine du Bois](http://whitewolf.wikia.com/wiki/Catherine_du_Bois), Ventrue, B. 1883, E. 1910, 10th generation, Childe of Louis Fortier
 * [Elena Gutierrez](http://whitewolf.wikia.com/wiki/Elena_Gutierrez), Ventrue, B. 1883, E. 1910, 10th generation, childe of Louis Fortier
 * [Dutch](http://whitewolf.wikia.com/wiki/Dutch), Brujah, 9th generation, E. 1853, childe of Jeremy MacNeil
-
-
+* [Cristopher Hougton](http://whitewolf.wikia.com/wiki/Christopher_Houghton), Toreador, B. 1669, E. 1682, 5th generation, childe of [Matthew Lubbock](http://whitewolf.wikia.com/wiki/Matthew_Lubbock), sire of [Don Sebastian](http://whitewolf.wikia.com/wiki/Sebastian_Juan_Dominguez) and Joaquin Murietta
+* [Joaquin Murietta](http://whitewolf.wikia.com/wiki/Joaquin_Murietta), Toreador, B. 1830, E. 1853, 6th generation, childe of Cristopher Hougton 
 
 **Camarilla**
 
