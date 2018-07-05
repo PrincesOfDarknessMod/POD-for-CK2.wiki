@@ -4,7 +4,7 @@
 
 ["The Rise of Soviet Vampirism"](https://www.worldofdarkness.com/article/5a5c0ac4e3764146ddb8c143/The_Rise_of_Soviet_Vampirism)
 
-**Timeline**
+### Timeline
 * 1911 - The Mexican Revolution begins as the Anarchs rise up against the Camarilla, marking
 the start of the second anarch revolution.
 * 1914 - German Ventrue and French Toreadors start WW I. 
@@ -40,12 +40,47 @@ that he is a Tremere. Menele's body is returned to Chicago.
 
 USSR and much of the Eastern Bloc is under control of the Brujah Soviet (Sect: Anarch).  Are the Brujah Soviet the inheritors of the Lexor Brujah legacy (and bureaucracy?)
 
-**Characters**
+### Characters
 
-* [Nikolai](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), Ventrue, Childe of Anya Dyomin, Prince of St. Petersburg, Architect.  The Brujah Council allows him to remain in power as a puppet prince and a congenial face to Kindred and Camarilla from the west. 
-* California, particularly Los Angeles, is under control of Anarch Barons.
+**Brujah Soviet**
+
+_The Elders (Bolbulaviks)_
+* [Ivan](https://en.wikipedia.org/wiki/Ivan_Bolotnikov), Brujah, E. 1608
+* [Dmitri](https://en.wikipedia.org/wiki/False_Dmitry_II), Brujah, E.  1610
+* [Alena](https://en.wikipedia.org/wiki/Alena_Arzamasskaia), Brujah, E. 1670. "На, красавицу возьми!"
+* [Kondraty](https://en.wikipedia.org/wiki/Bulavin_Rebellion), Brujah, E. 1708
+
+_The Ancilla (Pugacheviks)_
+* [Zarubin](https://en.wikipedia.org/wiki/Pugachev%27s_Rebellion), Brujah, E. 1775. Commissar of Volgograd.
+* [Bäxtiär](https://en.wikipedia.org/wiki/B%C3%A4xti%C3%A4r_Qanqay%C4%B1v), E. 1774?  Commissar of Kazan, Kungur and Ufa. 
+* [Salawat](https://en.wikipedia.org/wiki/Salawat_Yulayev), Brujah, B. 1754, E. 1800
+
+_The Neonates (Khozhdeniye v Narod)_
+* [Nikolay B.](https://en.wikipedia.org/wiki/Nikolay_Dobrolyubov), Brujah, B. 1836, E. 1861
+* [Nikolai I.](https://en.wikipedia.org/wiki/Nikolai_Ishutin), Malkavian, B. 1840, E. 1879
+* [Sophia](https://en.wikipedia.org/wiki/Sophia_Perovskaya), Brujah,  B. 1853, E. 1881
+* [Sergius](https://en.wikipedia.org/wiki/Sergey_Stepnyak-Kravchinsky), Brujah, B. 1854, E. 1895
+* [Nikolay C.](https://en.wikipedia.org/wiki/Nikolay_Chernyshevsky), Brujah, B. 1828, E. 1889
+* [Vera](https://en.wikipedia.org/wiki/Vera_Zasulich), Brujah, B. 1849, E. 1919
+* [Anatoly](https://en.wikipedia.org/wiki/Anatoly_Lamanov), Brujah, E. 1921
+* [Popov](https://en.wikipedia.org/wiki/Dmitry_Ivanovich_Popov), Brujah, B. 1892, E. 1921
+* [Nikolai S.](https://en.wikipedia.org/wiki/Nikolai_Schedrin), Malkavian, B. 1858, E. 1919, Childe of Nikolai I.
+
+_Tributary_
+* [Nikolai](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), Ventrue, Childe of Anya Dyomin, Prince of St. Petersburg, Architect.  The Brujah Council allows him to remain in power as a puppet prince and a congenial face to Kindred and Camarilla from the west. He is a Tributary to the Brujah Soviet.
+
+**American Anarchs**
+
+California, particularly Los Angeles, is under control of Anarch Barons.
+
+**Camarilla**
+
 * [Dmitra Ilyanova](http://whitewolf.wikia.com/wiki/Dmitra_Ilyanova), 7th generation Brujah, Justicar of Clan Brujah for the Camarilla from 1920 to 1972; Embraced in the 1600s. where does here loyalty truly lie?
 * [Carlack](http://whitewolf.wikia.com/wiki/Carlak), 8th generation Brujah, Childe of Dmitra Ilyanova, Archon to the Brujah Justicar, Embraced in 1730 in Prague. After a brief tour through America, which he found too uneducated for his tastes, he found some comfort in Russia, where the revolution there and newly formed Brujah Council peeked his interests. It was during his stay his sire found him once more, and invited him to Conclave where she was announced as Justicar and in turn made Carlack her Archon. After a brief career under his sire in Russia, Carlack began working for Justicar Petrodon in 1946, specifically as an infiltrator in the new Anarch Movement. 
 * [Petrodon](http://whitewolf.wikia.com/wiki/Petrodon), 6th generation Nosferatu, childe of Cristo, Nosferatu Justicar of the Camarilla. In the modern era, Petrodon earned a reputation for brutally cracking down on the Anarchs. 
+
+**Sabbat**
+
+Sabbat control Mexico and much of Eastern Europe.
 
 ![](https://i.imgur.com/AwGTVRN.png)
