@@ -44,11 +44,17 @@ USSR and much of the Eastern Bloc is under control of the Brujah Soviet (Sect: A
 
 **Brujah Soviet**
 
+_The Ancient_
+* [Vadim the Bold](https://en.wikipedia.org/wiki/Vadim_the_Bold), Brujah, E. 800?
+* [Ivan the Fool](https://en.wikipedia.org/wiki/Ivan_the_Fool), Malkavian, E. ?
+* [Ontisfor](https://en.wikipedia.org/wiki/Ontsifor_Lukinich) "the Old Posadnik", E. 1367, Childe of Vadim the Bold
+
 _The Elders (Bolbulaviks)_
-* [Ivan](https://en.wikipedia.org/wiki/Ivan_Bolotnikov), Brujah, E. 1608
-* [Dmitri](https://en.wikipedia.org/wiki/False_Dmitry_II), Brujah, E.  1610
-* [Alena](https://en.wikipedia.org/wiki/Alena_Arzamasskaia), Brujah, E. 1670. "На, красавицу возьми!"
-* [Kondraty](https://en.wikipedia.org/wiki/Bulavin_Rebellion), Brujah, E. 1708
+* [Kudeyar](https://en.wikipedia.org/wiki/Kudeyar), Brujah, E. 1580?, Childe of Ontisfor
+* [Bolotnikov](https://en.wikipedia.org/wiki/Ivan_Bolotnikov) "Ivan B.", Brujah, E. 1608, Childe of Ontisfor
+* [Dmitri II](https://en.wikipedia.org/wiki/False_Dmitry_II), Malkavian, E.  1610, Childe of Ivan the Fool
+* [Alena](https://en.wikipedia.org/wiki/Alena_Arzamasskaia), Brujah, E. 1670. "На, красавицу возьми!", Chidle of Kudeyar
+* [Kondraty](https://en.wikipedia.org/wiki/Bulavin_Rebellion), Brujah, E. 1708, Childe of Bolotniov
 
 _The Ancilla (Pugacheviks)_
 * [Zarubin](https://en.wikipedia.org/wiki/Pugachev%27s_Rebellion), Brujah, E. 1775. Commissar of Volgograd.
@@ -56,18 +62,20 @@ _The Ancilla (Pugacheviks)_
 * [Salawat](https://en.wikipedia.org/wiki/Salawat_Yulayev), Brujah, B. 1754, E. 1800
 
 _The Neonates (Khozhdeniye v Narod)_
-* [Nikolay B.](https://en.wikipedia.org/wiki/Nikolay_Dobrolyubov), Brujah, B. 1836, E. 1861
-* [Nikolai I.](https://en.wikipedia.org/wiki/Nikolai_Ishutin), Malkavian, B. 1840, E. 1879
+* [Dobrolyubov](https://en.wikipedia.org/wiki/Nikolay_Dobrolyubov) "Nikolay B.", Brujah, B. 1836, E. 1861
+* [Ishutin](https://en.wikipedia.org/wiki/Nikolai_Ishutin) "Nikolai I.", Malkavian, B. 1840, E. 1879, Childe of Ivan the Fool
 * [Sophia](https://en.wikipedia.org/wiki/Sophia_Perovskaya), Brujah,  B. 1853, E. 1881
 * [Sergius](https://en.wikipedia.org/wiki/Sergey_Stepnyak-Kravchinsky), Brujah, B. 1854, E. 1895
-* [Nikolay C.](https://en.wikipedia.org/wiki/Nikolay_Chernyshevsky), Brujah, B. 1828, E. 1889
+* [Chernyshevsky](https://en.wikipedia.org/wiki/Nikolay_Chernyshevsky) "Nikolay C.", Brujah, B. 1828, E. 1889
 * [Vera](https://en.wikipedia.org/wiki/Vera_Zasulich), Brujah, B. 1849, E. 1919
 * [Anatoly](https://en.wikipedia.org/wiki/Anatoly_Lamanov), Brujah, E. 1921
-* [Popov](https://en.wikipedia.org/wiki/Dmitry_Ivanovich_Popov), Brujah, B. 1892, E. 1921
-* [Nikolai S.](https://en.wikipedia.org/wiki/Nikolai_Schedrin), Malkavian, B. 1858, E. 1919, Childe of Nikolai I.
+* [Popov](https://en.wikipedia.org/wiki/Dmitry_Ivanovich_Popov) "Dmitry P.", Brujah, B. 1892, E. 1921
+* [Schedrin.](https://en.wikipedia.org/wiki/Nikolai_Schedrin) "Nikolai S", Malkavian, B. 1858, E. 1919, Childe of Nikolai I.
 
 _Tributary_
 * [Nikolai](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), Ventrue, Childe of Anya Dyomin, Prince of St. Petersburg, Architect.  The Brujah Council allows him to remain in power as a puppet prince and a congenial face to Kindred and Camarilla from the west. He is a Tributary to the Brujah Soviet.
+
+* [The Sept of the People's Will](http://whitewolf.wikia.com/wiki/Sept_of_the_People%27s_Will): an experimental Russian sept in Gorky Park, Moscow, formed in 1902 by a number Bone Gnawer leaders who seized upon Lenin's ideas. This sept follows the social teachings of Marx. It has about 100 Bone Gnawers in it. Totem: "Marx", symbolizing the egalitarian principles of communism. True name unknown.
 
 **American Anarchs**
 
@@ -77,10 +85,28 @@ California, particularly Los Angeles, is under control of Anarch Barons.
 
 * [Dmitra Ilyanova](http://whitewolf.wikia.com/wiki/Dmitra_Ilyanova), 7th generation Brujah, Justicar of Clan Brujah for the Camarilla from 1920 to 1972; Embraced in the 1600s. where does here loyalty truly lie?
 * [Carlack](http://whitewolf.wikia.com/wiki/Carlak), 8th generation Brujah, Childe of Dmitra Ilyanova, Archon to the Brujah Justicar, Embraced in 1730 in Prague. After a brief tour through America, which he found too uneducated for his tastes, he found some comfort in Russia, where the revolution there and newly formed Brujah Council peeked his interests. It was during his stay his sire found him once more, and invited him to Conclave where she was announced as Justicar and in turn made Carlack her Archon. After a brief career under his sire in Russia, Carlack began working for Justicar Petrodon in 1946, specifically as an infiltrator in the new Anarch Movement. 
+* [Anna Petrova](http://whitewolf.wikia.com/wiki/Anna_Petrova),  Brujah archon under the command of justicar [Jaroslav Pascek](http://whitewolf.wikia.com/wiki/Jaroslav_Pascek).
 * [Petrodon](http://whitewolf.wikia.com/wiki/Petrodon), 6th generation Nosferatu, childe of Cristo, Nosferatu Justicar of the Camarilla. In the modern era, Petrodon earned a reputation for brutally cracking down on the Anarchs. 
+* [Ilyana Ravidovich](http://whitewolf.wikia.com/wiki/Ilyana_Ravidovich), Ventrue archon, Russian Chess Master. She was ghouled and also provided with copies of correspondence between the ruling Brujah Council that had arisen during the Revolution. She failed at the task, but her domitor decided to Embrace her regardless, certain that her talents would prove useful for the Clan.
+[Tatiana Stepanov](http://whitewolf.wikia.com/wiki/Tatiana_Stepanova), Ravnos, E. 1764, 8th Generation, Childe of Vasiliy Vasilevich,  Alastor under Justicar [Lucinde](http://whitewolf.wikia.com/wiki/Lucinde)
+[Dmitri Karolev](http://whitewolf.wikia.com/wiki/Angelique_Stravinsky), Toreador, 10th generation
+[Angelique Stravinsky](http://whitewolf.wikia.com/wiki/Angelique_Stravinsky), Toreador, B. 1883, E. 1919, childe of Dmitri Karolev, Russian
+
 
 **Sabbat**
 
 Sabbat control Mexico and much of Eastern Europe.
+
+**Russian Ravnos**
+[Dimitri]http://whitewolf.wikia.com/wiki/Alexis_Sorokin), Ravnos, 5th Generation
+[Vladovos](http://whitewolf.wikia.com/wiki/Vladovos), Ravnos, 5th generation
+[Durga Syn](http://whitewolf.wikia.com/wiki/Durga_Syn), 6th generation, childe of Vladovos
+["Danya" Alexis Sorokin](http://whitewolf.wikia.com/wiki/Alexis_Sorokin), Russian Ravnos Art-Thief, Arsonist and Red-Lister, E. 1800s, 6th Generation, Childe of Dimitri
+[Vasiliy Vasilevich](http://whitewolf.wikia.com/wiki/Tatiana_Stepanova), Ravnos, 7th Generation
+[Ivan Krenyenko](http://whitewolf.wikia.com/wiki/Ivan_Krenyenko), Ravnos
+
+
+**Rasputin**
+[Rasputin](http://whitewolf.wikia.com/wiki/Rasputin) is Rasputin.
 
 ![](https://i.imgur.com/AwGTVRN.png)
