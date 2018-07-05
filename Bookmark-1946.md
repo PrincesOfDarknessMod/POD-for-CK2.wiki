@@ -104,6 +104,8 @@ California, particularly Los Angeles, is under control of Anarch Barons.
 * [Cristopher Hougton](http://whitewolf.wikia.com/wiki/Christopher_Houghton), Toreador, B. 1669, E. 1682, 5th generation, childe of [Matthew Lubbock](http://whitewolf.wikia.com/wiki/Matthew_Lubbock), sire of [Don Sebastian](http://whitewolf.wikia.com/wiki/Sebastian_Juan_Dominguez) and Joaquin Murietta
 * [Joaquin Murietta](http://whitewolf.wikia.com/wiki/Joaquin_Murietta), Toreador, B. 1830, E. 1853, 6th generation, childe of Cristopher Hougton 
 
+
+
 **Camarilla**
 
 * [Dmitra Ilyanova](http://whitewolf.wikia.com/wiki/Dmitra_Ilyanova), 7th generation Brujah, Justicar of Clan Brujah for the Camarilla from 1920 to 1972; Embraced in the 1600s. where does here loyalty truly lie?
@@ -116,6 +118,12 @@ California, particularly Los Angeles, is under control of Anarch Barons.
 * [Angelique Stravinsky](http://whitewolf.wikia.com/wiki/Angelique_Stravinsky), Toreador, B. 1883, E. 1919, childe of Dmitri Karolev, Russian
 * [Mariel St. John](http://whitewolf.wikia.com/wiki/Mariel_St._John), Ventrue, B. 1883 E. 1910, 9th generation, childe of Phillipe Navital
 * [Victor Girard](http://whitewolf.wikia.com/wiki/Victor_Girard), Toreador, B. 1900 E. 1932, 7th generation, childe of Don Sebastian
+
+_Chicago_
+
+* [Joshua Tarnopolski](http://whitewolf.wikia.com/wiki/Joshua_Tarnopolski) "Black Jack", Brujah, 8th generation, B. 1870, E. 1913, childe of Tyler, Socialist turned Anarch
+* [Neil Graham](http://whitewolf.wikia.com/wiki/Neil_Graham), Brujah, 9th generation, B. 1904, E. 1932, childe of Joshua Tarnopolski, Communist turned Anarch
+
 
 **Sabbat**
 
