@@ -43,8 +43,6 @@ House Tremere are still mages.   Giovanni are still mages.
 * [Zubor](http://whitewolf.wikia.com/wiki/Zubor), 6th generation Tzimisce, childe of Gesu, building Obertus monasteries within Transylvania, rival of Koban
 * [Keeper of the Faith](http://whitewolf.wikia.com/wiki/Keeper_of_the_Faith), 5th generation Tzimisce, childe of [The Dracon](http://whitewolf.wikia.com/wiki/Dracon), guardian of the [Library of the Forgotten](http://whitewolf.wikia.com/wiki/Library_of_the_Forgotten) 
 * [Zdravka](http://whitewolf.wikia.com/wiki/Zdravka), 5th generation Tzimisce, childe of [The Dracon](http://whitewolf.wikia.com/wiki/Dracon) n
-* [Achmet](http://whitewolf.wikia.com/wiki/Achmet) the Dreamer, 7th Generation Salubri
-
 
 **Antonian Ventrue**
 * [Caius](http://whitewolf.wikia.com/wiki/Caius), Basileus of the Antonian Ventrue,  5th generation Ventrue, childe of [Antonius the Gaul](http://whitewolf.wikia.com/wiki/Antonius_(Constantinople))
@@ -73,7 +71,7 @@ House Tremere are still mages.   Giovanni are still mages.
 * [Malachite](http://whitewolf.wikia.com/wiki/Malachite), the Rock of Constantinople, 7th generation of Nosferatu, blood oath to Michael
 
 **The Dream Circle**
-
+* [Achmet](http://whitewolf.wikia.com/wiki/Achmet) the Dreamer, 7th Generation Salubri
 * [Gregorius Lakeritos](http://whitewolf.wikia.com/wiki/Gregorius_Lakeritos) the Wonder-Maker, 9th generation Ravnos
 
 **Elsewhere**
