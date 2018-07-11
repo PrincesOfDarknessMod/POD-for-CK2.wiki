@@ -79,24 +79,26 @@ House Tremere are still mages.   Giovanni are still mages.
 * [Achmet](http://whitewolf.wikia.com/wiki/Achmet) the Dreamer, 7th Generation Salubri
 * [Gregorius Lakeritos](http://whitewolf.wikia.com/wiki/Gregorius_Lakeritos) the Wonder-Maker, 9th generation Ravnos
 
-### The Voivodate
+### Elsewhere
+
+**The Voivodate**
 * [Noriz](http://whitewolf.wikia.com/wiki/Noriz), Corruptor of Legions, Voivode of Voivodes
 * [Koban](http://whitewolf.wikia.com/wiki/Koban), Fiend Among Fiends, 6th generation Tzimisce, childe of Noriz, Prince of [Toth](http://whitewolf.wikia.com/wiki/Bodor_Toth) (Slavonia), rival of Zubor
 
-### Hungary
+**Hungary**
 * [Dominic](http://whitewolf.wikia.com/wiki/Dominic), Brute Patriarch, War Lord of Hungary, 6th generation Brujah, waging war against the Ventrue of the Holy Roman Empire.  He is allied with Michael and The Dream
 
 ### Italy
 * [Narses](http://whitewolf.wikia.com/wiki/Narses), Archbishop of Nod, Prince of Venice, 6th generation Lasombra, rival of Belisarius.
 
-### Syria
+**Syria**
 * [Darshuf](http://whitewolf.wikia.com/wiki/Darshuf), Sultan of Damascus, 6th generation Toreador, Ray'een al-Fen dynasty, childe of Enimachia
 
-# Persia
+**Persia**
 * [Shabah](http://whitewolf.wikia.com/wiki/Shabah), 6th generation Assamite, Envoy of Alamut to Michael, in the city of Constantinople. Lover and bloodbonded to Belisarius.
 
 
-**Timeline**
+### Timeline
 
 65 - Petronius the Arbiter embraced into Toreador by Michael
 
