@@ -36,6 +36,7 @@ House Tremere are still mages.   Giovanni are still mages.
 * [Pakourianis](http://whitewolf.wikia.com/wiki/Pakourianis), the Dove, 5th generation Toreador, childe of [Michael](http://whitewolf.wikia.com/wiki/Michael_(Toreador))
 * Paul Bathalos, 5th generation Toreador, childe of [Michael](http://whitewolf.wikia.com/wiki/Michael_(Toreador))
 * [Enimachia](http://whitewolf.wikia.com/wiki/Enimachia), the deposed Prince of Damascus, 5th generation Toreador, Ray'een al-Fen dynasty, childe of [Michael](http://whitewolf.wikia.com/wiki/Michael_(Toreador)), claim on Damascus and Syria, sire of Darshuf
+* [Vashtai](http://whitewolf.wikia.com/wiki/Vashtai), 5th generation Toreador, childe of [Michael](http://whitewolf.wikia.com/wiki/Michael_(Toreador))
 
 **Dracon Tzimisce**
 * [Gesu](http://whitewolf.wikia.com/wiki/Gesu), the Saint of Divinity Within, 5th generation Tzimisce, childe of [The Dracon](http://whitewolf.wikia.com/wiki/Dracon) 
@@ -52,14 +53,18 @@ House Tremere are still mages.   Giovanni are still mages.
 * Ducas, 6th generation Ventrue, childe of Septima Dominica
 * [Alexia Theusa](http://whitewolf.wikia.com/wiki/Alexia_Theusa), Mistress of Death, 5th Generation Cappadocian, Childe of Byzar, Lover of Byzar
 
-**Children of Judas**
+**Children of Judas**, Scions of the Michaelite Toreador
 * [Khay’tall](http://whitewolf.wikia.com/wiki/Khay%27Tall), 6th generation of Followers of Set, founder of the [Children of Judas](http://whitewolf.wikia.com/wiki/Children_of_Judas_(VTM)) 
 * [Sarrasine](http://whitewolf.wikia.com/wiki/Sarrasine), 7th generation Follower of Set, childe of Khay'tall
 * [Benedict Alphonso](http://whitewolf.wikia.com/wiki/Benedict_Alphonso), 7th generation Follower of Set, childe of Khay'tall
 * [Andreas Aegyptus](http://whitewolf.wikia.com/wiki/Andreas_Aegyptus), 11th generation Follower of Set
 * [Gallaysn](http://whitewolf.wikia.com/wiki/Gallasyn), the First Fallen, 8th generation Toreador
 
-* Lexor Brujah
+**Lexor Brujah**, Scions of the Antonian Brujah
+*[Tribonius](http://whitewolf.wikia.com/wiki/Tribonius), Keeper of the [Codex of Legacies](http://whitewolf.wikia.com/wiki/Codex_of_Legacies), 6th generation Brujah, childe of Critias
+* [Theophilus](https://the-concord-of-ashes.obsidianportal.com/characters/theophilus), 7th generation Brujah, childe of Tribonius
+* [Dorotheus](https://the-concord-of-ashes.obsidianportal.com/characters/dorotheus), 7th generation Brujah, childe of Tribonius
+* [Critias](http://whitewolf.wikia.com/wiki/Critias), 5th generation Brujah, childe of Menle
 
 **Magnus Lasombra, Scions of the Michaelite Toreador**
 * [Magnus](http://whitewolf.wikia.com/wiki/Magnus), Custodian of Orthodoxy, 8th generation Lasombra
