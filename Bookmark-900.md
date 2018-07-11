@@ -28,7 +28,7 @@ House Tremere are still mages.   Giovanni are still mages.
 
 ## Characters
 
-###The Dream
+### The Dream
 
 **Michaelite Toreador**
 * [Petronius](http://whitewolf.wikia.com/wiki/Petronius), the Arbiter, 5th generation Toreador, childe of [Michael](http://whitewolf.wikia.com/wiki/Michael_(Toreador))
