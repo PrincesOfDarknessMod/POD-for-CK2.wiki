@@ -52,8 +52,8 @@ House Tremere are still mages.   Giovanni are still mages.
 * Ducas, 6th generation Ventrue, childe of Septima Dominica
 * [Alexia Theusa](http://whitewolf.wikia.com/wiki/Alexia_Theusa), Mistress of Death, 5th Generation Cappadocian, Childe of Byzar, Lover of Byzar
 
-**[Children of Judas](http://whitewolf.wikia.com/wiki/Children_of_Judas_(VTM))**
-* [Khay’tall](http://whitewolf.wikia.com/wiki/Khay%27Tall), 6th generation of Followers of Set,  
+**Children of Judas**
+* [Khay’tall](http://whitewolf.wikia.com/wiki/Khay%27Tall), 6th generation of Followers of Set, founder of the [Children of Judas](http://whitewolf.wikia.com/wiki/Children_of_Judas_(VTM)) 
 * [Sarrasine](http://whitewolf.wikia.com/wiki/Sarrasine), 7th generation Follower of Set, childe of Khay'tall
 * [Benedict Alphonso](http://whitewolf.wikia.com/wiki/Benedict_Alphonso), 7th generation Follower of Set, childe of Khay'tall
 * [Andreas Aegyptus](http://whitewolf.wikia.com/wiki/Andreas_Aegyptus), 11th generation Follower of Set
