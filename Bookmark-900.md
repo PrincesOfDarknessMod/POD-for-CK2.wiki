@@ -26,6 +26,47 @@ Clan Salubri and the Al-Amin still exist.
 Mithras is in torpor in England.  No Fiefs of the Black Cross. 
 House Tremere are still mages.   Giovanni are still mages.
 
+## Characters
+
+###The Dream
+
+**Michaelite Toreador**
+* [Petronius](http://whitewolf.wikia.com/wiki/Petronius), the Arbiter, 5th generation Toreador, childe of [Michael](http://whitewolf.wikia.com/wiki/Michael_(Toreador))
+* [Anthemios of Thralles](http://whitewolf.wikia.com/wiki/Anthemios_of_Thralles), Muse of Architecture, 5th generation Toreador, childe of [Michael](http://whitewolf.wikia.com/wiki/Michael_(Toreador))
+* [Pakourianis](http://whitewolf.wikia.com/wiki/Pakourianis), the Dove, 5th generation Toreador, childe of [Michael](http://whitewolf.wikia.com/wiki/Michael_(Toreador))
+* Paul Bathalos, 5th generation Toreador, childe of [Michael](http://whitewolf.wikia.com/wiki/Michael_(Toreador))
+* [Enimachia](http://whitewolf.wikia.com/wiki/Enimachia), the deposed Prince of Damascus, 5th generation Toreador, Ray'een al-Fen dynasty, childe of [Michael](http://whitewolf.wikia.com/wiki/Michael_(Toreador)), claim on Damascus and Syria, sire of Darshuf
+
+**Dracon Tzimisce**
+* [Gesu](http://whitewolf.wikia.com/wiki/Gesu), the Saint of Divinity Within, 5th generation Tzimisce, childe of [The Dracon](http://whitewolf.wikia.com/wiki/Dracon) 
+* [Symeon](http://whitewolf.wikia.com/wiki/Symeon), 6th generation Tzimisce, childe of Gesu, twin of Gesu
+* [Zubor](http://whitewolf.wikia.com/wiki/Zubor), 6th generation Tzimisce, childe of Gesu, building Obertus monasteries within Transylvania, rival of Koban
+
+** Antonian Ventrue **
+* [Caius](http://whitewolf.wikia.com/wiki/Caius), Basileus of the Antonian Ventrue,  5th generation Ventrue, childe of [Antonius the Gaul](http://whitewolf.wikia.com/wiki/Antonius_(Constantinople))
+* [Septima Dominica](http://whitewolf.wikia.com/wiki/Septima_Dominica), 5th generation Ventrue, childe of Antonius the Gaul
+* [Belisarius](http://whitewolf.wikia.com/wiki/Belisarius), 5th generation Ventrue, childe of Antonius the Gaul, wandering the Mediterranean with Shabah, but welcome to return to Constantinople. Lover and bloodbonded to Shabah
+* Nicepherus, 6th generation Ventrue, childe of Septima Dominica
+* Ducas, 6th generation Ventrue, childe of Septima Dominica
+
+* Khay’tall of the Children of Judas 
+* Lexor Brujah
+
+** Magnus Lasombra, Scions of the Michaelite Toreador
+* [Magnus](http://whitewolf.wikia.com/wiki/Magnus), Custodian of Orthodoxy, 8th generation Lasombra
+* Sarah the Chaste, 9th generation Lasombra, childe of Magnus
+* [Peter the Humble](http://whitewolf.wikia.com/wiki/Peter_the_Humble), Dark Acolyte, 9th generation Lasombra, childe of Magnus
+
+* Malachite Nosferatu
+
+* [Dominic](http://whitewolf.wikia.com/wiki/Dominic), Brute Patriarch, War Lord of Hungary, 6th generation Brujah, waging war against the Ventrue of the Holy Roman Empire.  He is allied with Michael and The Dream
+* [Narses](http://whitewolf.wikia.com/wiki/Narses), Archbishop of Nod, Prince of Venice, 6th generation Lasombra, rival of Belisarius.
+* [Alfonzo of Venice](http://whitewolf.wikia.com/wiki/Alfonzo), 7th generation Lasombra, childe of Narses
+
+* [Shabah](http://whitewolf.wikia.com/wiki/Shabah), 6th generation Assamite, Envoy of Alamut to Michael, in the city of Constantinople. Lover and bloodbonded to Belisarius.
+* [Darshuf](http://whitewolf.wikia.com/wiki/Darshuf), Sultan of Damascus, 6th generation Toreador, Ray'een al-Fen dynasty, childe of Enimachia
+
+* [Koban], Fiend Among Fiends, 6th generation Tzimisce, childe of Noriz, Prince of [Toth](http://whitewolf.wikia.com/wiki/Bodor_Toth) (Slavonia), rival of Zubor
 
 **Timeline**
 
@@ -77,7 +118,7 @@ Pre-800: Alexander establishes his Grand Court in Paris
 
 890 - Fifth Council of Constantinople: Gesu and Symeon lead Tzimisce, Michael starts falling in Torpor; leaving Petronius the Arbiter as leader of the Toreador and the city.
 
-900: Dracon missing, Michael Torpor, Antonius destroyed.  Constantinople ruled by Petronius the Arbiter of the Michaelite Toreador, Gesu and Symeon of the Dracon Tzimisce and Caius of the Antonian Ventrue.  Also present: Khay’tall of the Children of Judas, Lexor Brujah, Magnus Lasombra. Malachite Nosferatu
+900: The Dracon missing, Michael has entered torpor, Antonius was destroyed.  Constantinople ruled by Petronius the Arbiter of the Michaelite Toreador, Gesu and Symeon of the Dracon Tzimisce and Caius of the Antonian Ventrue.  Also present: Khay’tall of the Children of Judas, Lexor Brujah, Magnus Lasombra. Malachite Nosferatu
 The Dream includes most of Greece and Anatolia
 
 947 - Hardestadt embraced into Ventrue
