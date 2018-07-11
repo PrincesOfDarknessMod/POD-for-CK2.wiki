@@ -41,32 +41,50 @@ House Tremere are still mages.   Giovanni are still mages.
 * [Gesu](http://whitewolf.wikia.com/wiki/Gesu), the Saint of Divinity Within, 5th generation Tzimisce, childe of [The Dracon](http://whitewolf.wikia.com/wiki/Dracon) 
 * [Symeon](http://whitewolf.wikia.com/wiki/Symeon), 6th generation Tzimisce, childe of Gesu, twin of Gesu
 * [Zubor](http://whitewolf.wikia.com/wiki/Zubor), 6th generation Tzimisce, childe of Gesu, building Obertus monasteries within Transylvania, rival of Koban
+* [Keeper of the Faith](http://whitewolf.wikia.com/wiki/Keeper_of_the_Faith), 5th generation Tzimisce, childe of [The Dracon](http://whitewolf.wikia.com/wiki/Dracon), guardian of the [Library of the Forgotten](http://whitewolf.wikia.com/wiki/Library_of_the_Forgotten) 
+* [Zdravka](http://whitewolf.wikia.com/wiki/Zdravka), 5th generation Tzimisce, childe of [The Dracon](http://whitewolf.wikia.com/wiki/Dracon) n
+* [Achmet](http://whitewolf.wikia.com/wiki/Achmet) the Dreamer, 7th Generation Salubri
 
-** Antonian Ventrue **
+
+**Antonian Ventrue**
 * [Caius](http://whitewolf.wikia.com/wiki/Caius), Basileus of the Antonian Ventrue,  5th generation Ventrue, childe of [Antonius the Gaul](http://whitewolf.wikia.com/wiki/Antonius_(Constantinople))
 * [Septima Dominica](http://whitewolf.wikia.com/wiki/Septima_Dominica), 5th generation Ventrue, childe of Antonius the Gaul
 * [Belisarius](http://whitewolf.wikia.com/wiki/Belisarius), 5th generation Ventrue, childe of Antonius the Gaul, wandering the Mediterranean with Shabah, but welcome to return to Constantinople. Lover and bloodbonded to Shabah
 * Nicepherus, 6th generation Ventrue, childe of Septima Dominica
 * Ducas, 6th generation Ventrue, childe of Septima Dominica
+* [Alexia Theusa](http://whitewolf.wikia.com/wiki/Alexia_Theusa), Mistress of Death, 5th Generation Cappadocian, Childe of Byzar, Lover of Byzar
 
-* Khay’tall of the Children of Judas 
+**[Children of Judas](http://whitewolf.wikia.com/wiki/Children_of_Judas_(VTM))**
+* [Khay’tall](http://whitewolf.wikia.com/wiki/Khay%27Tall), 6th generation of Followers of Set,  
+* [Sarrasine](http://whitewolf.wikia.com/wiki/Sarrasine), 7th generation Follower of Set, childe of Khay'tall
+* [Benedict Alphonso](http://whitewolf.wikia.com/wiki/Benedict_Alphonso), 7th generation Follower of Set, childe of Khay'tall
+* [Andreas Aegyptus](http://whitewolf.wikia.com/wiki/Andreas_Aegyptus), 11th generation Follower of Set
+* [Gallaysn](http://whitewolf.wikia.com/wiki/Gallasyn), the First Fallen, 8th generation Toreador
+
 * Lexor Brujah
 
-** Magnus Lasombra, Scions of the Michaelite Toreador
+**Magnus Lasombra, Scions of the Michaelite Toreador**
 * [Magnus](http://whitewolf.wikia.com/wiki/Magnus), Custodian of Orthodoxy, 8th generation Lasombra
 * Sarah the Chaste, 9th generation Lasombra, childe of Magnus
 * [Peter the Humble](http://whitewolf.wikia.com/wiki/Peter_the_Humble), Dark Acolyte, 9th generation Lasombra, childe of Magnus
+* [Alfonzo of Venice](http://whitewolf.wikia.com/wiki/Alfonzo), Cainite Heresy Priest of the Latin Quarter, 7th generation Lasombra, childe of Narses
 
-* Malachite Nosferatu
+**Malachite Nosferatu, Scions of Michaelite Toreador**
+* [Malachite](http://whitewolf.wikia.com/wiki/Malachite), the Rock of Constantinople, 7th generation of Nosferatu, blood oath to Michael
 
+**The Dream Circle**
+
+* [Gregorius Lakeritos](http://whitewolf.wikia.com/wiki/Gregorius_Lakeritos) the Wonder-Maker, 9th generation Ravnos
+
+**Elsewhere**
 * [Dominic](http://whitewolf.wikia.com/wiki/Dominic), Brute Patriarch, War Lord of Hungary, 6th generation Brujah, waging war against the Ventrue of the Holy Roman Empire.  He is allied with Michael and The Dream
 * [Narses](http://whitewolf.wikia.com/wiki/Narses), Archbishop of Nod, Prince of Venice, 6th generation Lasombra, rival of Belisarius.
-* [Alfonzo of Venice](http://whitewolf.wikia.com/wiki/Alfonzo), 7th generation Lasombra, childe of Narses
-
-* [Shabah](http://whitewolf.wikia.com/wiki/Shabah), 6th generation Assamite, Envoy of Alamut to Michael, in the city of Constantinople. Lover and bloodbonded to Belisarius.
 * [Darshuf](http://whitewolf.wikia.com/wiki/Darshuf), Sultan of Damascus, 6th generation Toreador, Ray'een al-Fen dynasty, childe of Enimachia
 
-* [Koban], Fiend Among Fiends, 6th generation Tzimisce, childe of Noriz, Prince of [Toth](http://whitewolf.wikia.com/wiki/Bodor_Toth) (Slavonia), rival of Zubor
+* [Shabah](http://whitewolf.wikia.com/wiki/Shabah), 6th generation Assamite, Envoy of Alamut to Michael, in the city of Constantinople. Lover and bloodbonded to Belisarius.
+
+
+* [Koban](http://whitewolf.wikia.com/wiki/Koban), Fiend Among Fiends, 6th generation Tzimisce, childe of Noriz, Prince of [Toth](http://whitewolf.wikia.com/wiki/Bodor_Toth) (Slavonia), rival of Zubor
 
 **Timeline**
 
