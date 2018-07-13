@@ -36,7 +36,7 @@ that he is a Tremere. Menele's body is returned to Chicago.
 * 1945 - WW II ends. Yalta.  Japanese relocation camps are disbanded. 
 * 1946 - Britian grants Transjordon independence due to their help during WWII. 
 * 1948: The Status Perfectus is written by Jeremy McNeil and Salvador Garcia.The Domain of Los Angeles finally falls to the Anarchs.
-* 1953: Fidel Castro with Brujah allies start a [revolution in Cuba](https://en.wikipedia.org/wiki/Cuban_Revolution).
+* 1953: Fidel [Castro with Brujah allies](http://whitewolf.wikia.com/wiki/Lisette_Vizquel) start a [revolution in Cuba](https://en.wikipedia.org/wiki/Cuban_Revolution).
 * 1959: Fidel Castro with his Brujah allies are successful in their revolution in Cuba.  The Brujah Soviet extends to the Caribbean.  [Lisette Vizquel](http://whitewolf.wikia.com/wiki/Lisette_Vizquel) and her family flee to Miami.
 
 ![](https://i.imgur.com/64iJc1W.jpg)
