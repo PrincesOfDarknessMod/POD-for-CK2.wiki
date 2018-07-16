@@ -43,7 +43,7 @@ House Tremere are still mages.   Giovanni are still mages.
 * [Symeon](http://whitewolf.wikia.com/wiki/Symeon), 6th generation Tzimisce, childe of Gesu, twin of Gesu
 * [Zubor](http://whitewolf.wikia.com/wiki/Zubor), 6th generation Tzimisce, childe of Gesu, building Obertus monasteries within Transylvania, rival of Koban
 * [Keeper of the Faith](http://whitewolf.wikia.com/wiki/Keeper_of_the_Faith), 5th generation Tzimisce, childe of [The Dracon](http://whitewolf.wikia.com/wiki/Dracon), guardian of the [Library of the Forgotten](http://whitewolf.wikia.com/wiki/Library_of_the_Forgotten) 
-* [Zdravka](http://whitewolf.wikia.com/wiki/Zdravka), 5th generation Tzimisce, childe of [The Dracon](http://whitewolf.wikia.com/wiki/Dracon) n
+* [Zdravka](http://whitewolf.wikia.com/wiki/Zdravka), 5th generation Tzimisce, childe of [The Dracon](http://whitewolf.wikia.com/wiki/Dracon)
 
 **Antonian Ventrue**
 * [Caius](http://whitewolf.wikia.com/wiki/Caius), Basileus of the Antonian Ventrue,  5th generation Ventrue, childe of [Antonius the Gaul](http://whitewolf.wikia.com/wiki/Antonius_(Constantinople))
