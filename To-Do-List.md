@@ -131,7 +131,6 @@ _Last Updated - 7/3/18_
 * Serpentis 4: The Form of the Cobra portrait
 * Fix Changeling/Fae portraits for all cultures
 * Werewolf Coat of Arms: Bone Gnawers, Black Furies, Children of Gaia
-* Vampire Coat of Arms.  To do: Follower of Set, Cappadocian, Ravnos, Giovanni, Inconnu, Promethean
 * Uncanon Coat of Arms for Canon characters
 * Hunter Endowment traits
 * Shadow unit model
@@ -139,6 +138,7 @@ _Last Updated - 7/3/18_
 * Animated Skeleton model
 * Szlachta model
 * Formori model
+* More Modern Clothing
 
 **Plots & Objectives**
 
