@@ -1,5 +1,5 @@
 # Red Star
-## 1946
+## 1959
 ![](https://pre00.deviantart.net/6fbf/th/pre/f/2015/129/a/1/be_vigilant__by_thesovietpatriot12-d8st4tf.jpg)
 
 ["The Rise of Soviet Vampirism"](https://www.worldofdarkness.com/article/5a5c0ac4e3764146ddb8c143/The_Rise_of_Soviet_Vampirism)
