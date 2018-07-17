@@ -52,13 +52,13 @@ _The Ancient_
 * [Ivan the Fool](https://en.wikipedia.org/wiki/Ivan_the_Fool), Malkavian, E. ? in torpor
 * [Ontisfor](https://en.wikipedia.org/wiki/Ontsifor_Lukinich) "the Old Posadnik", Brujah, E. 1367, 8th generation, childe of [Natalya Svyatoslav](https://the-concord-of-ashes.obsidianportal.com/characters/natalya-syvatoslav), Commissar of Novgorod, Premier of the Brujah Soviet
 
-_The Elders (Bolbulaviks)_
+_The Elders (Bolbulniks)_
 
 * [Kudeyar](https://en.wikipedia.org/wiki/Kudeyar), Brujah, E. 1580?, 9th generation, childe of Ontisfor
 * [Bolotnikov](https://en.wikipedia.org/wiki/Ivan_Bolotnikov) "Ivan B.", Brujah, 9th generation, E. 1608, childe of Ontisfor
 * [Dmitri II](https://en.wikipedia.org/wiki/False_Dmitry_II), Malkavian, E.  1610, childe of Ivan the Fool
 * [Alena](https://en.wikipedia.org/wiki/Alena_Arzamasskaia), Brujah, E. 1670. "На, красавицу возьми!", 10th generation, childe of Kudeyar
-* [Kondraty](https://en.wikipedia.org/wiki/Bulavin_Rebellion), Brujah, E. 1708, 10th generation, childe of Bolotniov
+* [Kondraty](https://en.wikipedia.org/wiki/Bulavin_Rebellion), Brujah, E. 1708, 10th generation, childe of Bolotnikov
 
 _The Ancilla (Pugacheviks)_
 
