@@ -57,27 +57,27 @@ _The Elders (Bolbulniks)_
 * [Kudeyar](https://en.wikipedia.org/wiki/Kudeyar), Brujah, E. 1580?, 9th generation, childe of Ontisfor
 * [Bolotnikov](https://en.wikipedia.org/wiki/Ivan_Bolotnikov) "Ivan B.", Brujah, 9th generation, E. 1608, childe of Ontisfor
 * [Dmitri II](https://en.wikipedia.org/wiki/False_Dmitry_II), Malkavian, E.  1610, childe of Ivan the Fool
-* [Alena](https://en.wikipedia.org/wiki/Alena_Arzamasskaia), Brujah, E. 1670. "На, красавицу возьми!", 10th generation, childe of Kudeyar
-* [Kondraty](https://en.wikipedia.org/wiki/Bulavin_Rebellion), Brujah, E. 1708, 10th generation, childe of Bolotnikov
+* [Alena](https://en.wikipedia.org/wiki/Alena_Arzamasskaia), Brujah, E. 1670. "На, красавицу возьми!", 10th generation, childe of Kudeyar, grandchilde of Ontisfor
+* [Kondraty](https://en.wikipedia.org/wiki/Bulavin_Rebellion), Brujah, E. 1708, 10th generation, childe of Bolotnikov, grandchilde of Ontisfor
 
 _The Ancilla (Pugacheviks)_
 
 * [Leonid Barofsky](http://whitewolf.wikia.com/wiki/Takuya_Shiraiwa), Brujah, 9th generation, childe of Ontisfor
-* [Zarubin](https://en.wikipedia.org/wiki/Pugachev%27s_Rebellion), Brujah, 11th generation, E. 1775, childe of Kudeyar, Commissar of Volgograd.
-* [Bäxtiär](https://en.wikipedia.org/wiki/B%C3%A4xti%C3%A4r_Qanqay%C4%B1v), 11th generation, E. 1774? childe of Bolotnikov,  Commissar of Kazan, Kungur and Ufa. 
-* [Salawat](https://en.wikipedia.org/wiki/Salawat_Yulayev), Brujah, 11th generation, B. 1754, E. 1800, childe of Alena
+* [Zarubin](https://en.wikipedia.org/wiki/Pugachev%27s_Rebellion), Brujah, 11th generation, E. 1775, childe of Kudeyar, grandchilde of Ontisfor, Commissar of Volgograd.
+* [Bäxtiär](https://en.wikipedia.org/wiki/B%C3%A4xti%C3%A4r_Qanqay%C4%B1v), 11th generation, E. 1774? childe of Bolotnikov, grandchilde of Ontisfor,  Commissar of Kazan, Kungur and Ufa. 
+* [Salawat](https://en.wikipedia.org/wiki/Salawat_Yulayev), Brujah, 11th generation, B. 1754, E. 1800, childe of Alena, grandchilde of Kudeyar, great grandchilde of Ontisfor
 
 _The Neonates (Khozhdeniye v Narod)_
-* [Dobrolyubov](https://en.wikipedia.org/wiki/Nikolay_Dobrolyubov) "Nikolay B.", 11th generation, Brujah, B. 1836, E. 1861, childe of Kondraty
-* [Ishutin](https://en.wikipedia.org/wiki/Nikolai_Ishutin) "Nikolai I.", Malkavian, B. 1840, E. 1879, childe of Dmitri II
-* [Sophia](https://en.wikipedia.org/wiki/Sophia_Perovskaya), Brujah, 12th generation, B. 1853, E. 1881, childe of Zarubin
-* [Sergius](https://en.wikipedia.org/wiki/Sergey_Stepnyak-Kravchinsky), 12th generation,  Brujah, B. 1854, E. 1895, childe of Bäxtiär
-* [Chernyshevsky](https://en.wikipedia.org/wiki/Nikolay_Chernyshevsky) "Nikolay C.", Brujah, 12th generation,  B. 1828, E. 1889, childe of Salawat
-* [Vera](https://en.wikipedia.org/wiki/Vera_Zasulich), Brujah, 11th generation,  B. 1849, E. 1919, childe of Alena
-* [Anatoly](https://en.wikipedia.org/wiki/Anatoly_Lamanov), Brujah, 12th generation, E. 1921, childe of Dobrolyubov
-* [Popov](https://en.wikipedia.org/wiki/Dmitry_Ivanovich_Popov) "Dmitry P.", Brujah, 10th generation, B. 1892, E. 1921, childe of Leonid Barofsky
-* [Schedrin.](https://en.wikipedia.org/wiki/Nikolai_Schedrin) "Nikolai S", Malkavian, B. 1858, E. 1919, childe of Nikolai I.
-* [Takuya Shiraiwa](http://whitewolf.wikia.com/wiki/Takuya_Shiraiwa), Brujah, B. 1919, E. 1942, 10th generation, childe of Leonid Barofsky
+* [Dobrolyubov](https://en.wikipedia.org/wiki/Nikolay_Dobrolyubov) "Nikolay B.", 11th generation, Brujah, B. 1836, E. 1861, childe of Kondraty,  grandchilde of Bolotnikov, great grandchilde of Ontisfor
+* [Ishutin](https://en.wikipedia.org/wiki/Nikolai_Ishutin) "Nikolai I.", Malkavian, B. 1840, E. 1879, childe of Dmitri II, grandchilde of Ivan the Fool
+* [Sophia](https://en.wikipedia.org/wiki/Sophia_Perovskaya), Brujah, 12th generation, B. 1853, E. 1881, childe of Zarubin, grandchilde of Kudeyar, great grandchilde of Ontisfor
+* [Sergius](https://en.wikipedia.org/wiki/Sergey_Stepnyak-Kravchinsky), 12th generation,  Brujah, B. 1854, E. 1895, childe of Bäxtiär, grandchilde of Bolotnikov, great grandchilde of Ontisfor
+* [Chernyshevsky](https://en.wikipedia.org/wiki/Nikolay_Chernyshevsky) "Nikolay C.", Brujah, 12th generation,  B. 1828, E. 1889, childe of Salawat, grandchilde of Alena, great grandchilde of Kudeyar, great great grandchilde of Ontisfor
+* [Vera](https://en.wikipedia.org/wiki/Vera_Zasulich), Brujah, 11th generation,  B. 1849, E. 1919, childe of Alena, grandchilde of Kudeyar, great grandchilde of Ontisfor
+* [Anatoly](https://en.wikipedia.org/wiki/Anatoly_Lamanov), Brujah, 12th generation, E. 1921, childe of Dobrolyubov, grandchilde of Kondraty,  great grandchilde of Bolotnikov, great great grandchilde of Ontisfor
+* [Popov](https://en.wikipedia.org/wiki/Dmitry_Ivanovich_Popov) "Dmitry P.", Brujah, 10th generation, B. 1892, E. 1921, childe of Leonid Barofsky, granchilde of Ontisfor
+* [Schedrin.](https://en.wikipedia.org/wiki/Nikolai_Schedrin) "Nikolai S", Malkavian, B. 1858, E. 1919, childe of Nikolai Ishutin, grandchilde of Dmitri II, 
+* [Takuya Shiraiwa](http://whitewolf.wikia.com/wiki/Takuya_Shiraiwa), Brujah, B. 1919, E. 1942, 10th generation, childe of Leonid Barofsky, granchilde of Ontisfor
 
 _Tributary_
 
