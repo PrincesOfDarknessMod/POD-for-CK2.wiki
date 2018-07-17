@@ -85,6 +85,8 @@ _Tributary_
 
 * [The Sept of the People's Will](http://whitewolf.wikia.com/wiki/Sept_of_the_People%27s_Will): an experimental Russian sept in Gorky Park, Moscow, formed in 1902 by a number Bone Gnawer leaders who seized upon Lenin's ideas. This sept follows the social teachings of Marx. It has about 100 Bone Gnawers in it. Totem: "Marx", symbolizing the egalitarian principles of communism. True name unknown.
 
+![](https://i.imgur.com/e2YhtVS.jpg)
+
 **American Anarchs**
 
 _Los Angeles_
