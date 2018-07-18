@@ -61,7 +61,7 @@ House Tremere are still mages.   Giovanni are still mages.
 * [Gallaysn](http://whitewolf.wikia.com/wiki/Gallasyn), the First Fallen, 8th generation Toreador
 
 **Lexor Brujah**, Scions of the Antonian Brujah
-*[Tribonius](http://whitewolf.wikia.com/wiki/Tribonius), Keeper of the [Codex of Legacies](http://whitewolf.wikia.com/wiki/Codex_of_Legacies), 6th generation Brujah, childe of Critias
+* [Tribonius](http://whitewolf.wikia.com/wiki/Tribonius), Keeper of the [Codex of Legacies](http://whitewolf.wikia.com/wiki/Codex_of_Legacies), 6th generation Brujah, childe of Critias
 * [Theophilus](https://the-concord-of-ashes.obsidianportal.com/characters/theophilus), 7th generation Brujah, childe of Tribonius
 * [Dorotheus](https://the-concord-of-ashes.obsidianportal.com/characters/dorotheus), 7th generation Brujah, childe of Tribonius
 * [Critias](http://whitewolf.wikia.com/wiki/Critias), 5th generation Brujah, childe of Menle
