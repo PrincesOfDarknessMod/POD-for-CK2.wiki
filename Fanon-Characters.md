@@ -3,3 +3,7 @@ Player characters made by players of the mod and submitted for everyone to enjoy
 * [Jegor Dănești](https://github.com/peregrine-collegia/POD/wiki/Jegor-D%C4%83ne%C8%99ti), 8th generation Toreador, Volgirre bloodline, Anarch, Vlach, born in 1793
 * [Lucian Soire](https://github.com/peregrine-collegia/POD/wiki/Lucian-Soire), 7th generation Lasombra antitrbu, Camarilla, English, born in 1655
 * [Castore Emeric](https://github.com/peregrine-collegia/POD/wiki/Castore-Emeric), 8th generation Malkavian, Camarilla, Italian, born in 1394
+* Jannik Kozanis, Eztergom 1505, childe of Paul Cordwood
+* Dallas de Roigne, unlanded, childe of Arishat
+* Mungo McArlahn, Clydesdale 1505, childe of Alabaster
+* Jazmin bint Salman al-Saud, Oshrusana 1230, childe of Karim
