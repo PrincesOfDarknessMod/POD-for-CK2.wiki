@@ -6,4 +6,4 @@ Player characters made by players of the mod and submitted for everyone to enjoy
 * Jannik Kozanis, Eztergom 1505, childe of Paul Cordwood
 * Dallas de Roigne, unlanded, childe of Arishat
 * Mungo McArlahn, Clydesdale 1505, childe of Alabaster
-* Jazmin bint Salman al-Saud, Oshrusana 1230, childe of Karim
+* [Jazmin bint Salman al-Saud](https://github.com/peregrine-collegia/POD/wiki/Jazmin-bint-Salman-al-Saud), 9th generation Assamite, Pesian, Oshrusana 1230, childe of Karim
