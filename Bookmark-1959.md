@@ -102,7 +102,7 @@ California, particularly Los Angeles, is under control of Anarch Barons.
 * [Marguerite Foccar](http://whitewolf.wikia.com/wiki/Marguerite_Foccart), Brujah, 9th generation, E. 1768, childe of Geist, Lover of Jeremy MacNeil
 * [Crispus Attucks](http://whitewolf.wikia.com/wiki/Crispus_Attucks), Brujah, 10th generation, B. 1730 E. 1770, childe of Marguerite Foccart
 * [Tara Kearney](http://whitewolf.wikia.com/wiki/Tara_(VTM)), Brujah, 9th generation, B. 1794, E. 1822, childe of Justin Davies, Baron of San Diego
-* [Salvador Garcia](), Brujah, 9th generation, B. 1869, E. 1892, ally of Jeremy MacNeil
+* [Salvador Garcia](http://whitewolf.wikia.com/wiki/Salvador_Garc%C3%ADa), Brujah, 9th generation, B. 1869, E. 1892, ally of Jeremy MacNeil
 * [Louis Charles Fortier de la Belliere](http://whitewolf.wikia.com/wiki/Louis_Fortier), Ventrue, 9th generation, B. 1726, E. 1754, Baron of West Los Angeles
 * [Catherine du Bois](http://whitewolf.wikia.com/wiki/Catherine_du_Bois), Ventrue, B. 1883, E. 1910, 10th generation, Childe of Louis Fortier
 * [Elena Gutierrez](http://whitewolf.wikia.com/wiki/Elena_Gutierrez), Ventrue, B. 1883, E. 1910, 10th generation, childe of Louis Fortier
@@ -111,7 +111,11 @@ California, particularly Los Angeles, is under control of Anarch Barons.
 * [Joaquin Murietta](http://whitewolf.wikia.com/wiki/Joaquin_Murietta), Toreador, B. 1830, E. 1853, 6th generation, childe of Cristopher Hougton 
 * [Mariel St. John](http://whitewolf.wikia.com/wiki/Mariel_St._John), Ventrue, B. 1883 E. 1910, 9th generation, childe of Phillipe Navital
 * [Victor Girard](http://whitewolf.wikia.com/wiki/Victor_Girard), Toreador, B. 1900 E. 1932, 7th generation, childe of Don Sebastian
+* [Isaac Abrams](http://whitewolf.wikia.com/wiki/Isaac_Abrams), Toreador, Baron of Hollywood
 * [Alonzo Guillen](http://whitewolf.wikia.com/wiki/Alonzo_Guillen), Nosferatu, B. 1803 E. 1832, 9th generation, childe of Don Armando, Autarkis
+* [Alistair Grout](http://whitewolf.wikia.com/wiki/Alistair_Grout), Malkavian, 
+* [Gary Golden](http://whitewolf.wikia.com/wiki/Gary_Golden), embraced into clan Nosfertu in 1960. 
+* [Jeanette/Therese Voerman](http://whitewolf.wikia.com/wiki/Jeanette_Voerman), Malkavian, 6th generation, Baron of Santa Monica, e. "two lifetimes agao", childe of [Jacob](http://whitewolf.wikia.com/wiki/Jacob_(Malkavian))
 
 _Chicago_
 
