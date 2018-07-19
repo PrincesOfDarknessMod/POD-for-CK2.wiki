@@ -5,5 +5,5 @@ Player characters made by players of the mod and submitted for everyone to enjoy
 * [Castore Emeric](https://github.com/peregrine-collegia/POD/wiki/Castore-Emeric), 8th generation Malkavian, Camarilla, Italian, born in 1394
 * Jannik Kozanis, Eztergom 1505, childe of Paul Cordwood
 * Dallas de Roigne, unlanded, childe of Arishat
-* [Mungo "Mad Fucker" McArlahn], 6th generation Malkavian, Anarch, Scottish, Clydesdale 1505, childe of Alabaster, born in 1298
+* [Mungo "Mad Fucker" McArlahn](https://github.com/peregrine-collegia/POD/wiki/Mungo-McArlahn), 6th generation Malkavian, Anarch, Scottish, Clydesdale 1505, childe of Alabaster, born in 1298
 * [Jazmin bint Salman al-Saud](https://github.com/peregrine-collegia/POD/wiki/Jazmin-bint-Salman-al-Saud), 9th generation Assamite, Pesian, Oshrusana 1230, childe of Karim
