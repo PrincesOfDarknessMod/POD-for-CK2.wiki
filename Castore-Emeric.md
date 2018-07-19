@@ -1,11 +1,10 @@
-Name: Castore Emeric
-Age: 112 (in 1506)
-8th Generation Malkavian (Camarilla)
-Culture: Italian
-Religion: Malkavian (Camarilla)
-Education: Grey Eminence
-Traits: Attractive, Lustful, Greedy, Gluttonous, Paitent, Gregarious, Arbitrary, Frail, Lunatic
-Disciplines: Auspex 3, Obfuscate 2, Dementation 2
+* Age: 112 (in 1506)
+* 8th Generation Malkavian (Camarilla)
+* Culture: Italian
+* Religion: Malkavian (Camarilla)
+* Education: Grey Eminence
+* Traits: Attractive, Lustful, Greedy, Gluttonous, Paitent, Gregarious, Arbitrary, Frail, Lunatic
+* Disciplines: Auspex 3, Obfuscate 2, Dementation 2
 
 Castore Emeric in his small amount of time as a mortal, used to grow grapes for wines in his family vineyard in the slightly-Northern parts of Italy. Helping the family grow a small business from living of the hardwork from his backyard. Though over time it slowly grew, things grew darker for the family over the winter seasons, unsure of how to handle the losses that the family seemed to constantly have around this time of year.
 
