@@ -15,6 +15,8 @@ New Political and Kill plots.  World of Darkness themed.
 [**Great People**](https://github.com/peregrine-collegia/POD/wiki/Great-People)
 Historical figures and personalities will spawn in their locations and time periods.  The player may choose to pursue them to embrace them - or the AI will!
 
+[**Fanon Characters**](https://github.com/peregrine-collegia/POD/wiki/Fanon-Characters) Player characters made by players of the mod and submitted for everyone to enjoy. You can submit your own on our discord server.
+
 [**Narrative Events**](https://github.com/peregrine-collegia/POD/wiki/Narrative-Events)
 Princes of Darkness has major narrative events that reshape the world.
 
