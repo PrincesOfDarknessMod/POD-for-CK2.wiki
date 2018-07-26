@@ -21,3 +21,5 @@
 [Fanon Characters](https://github.com/peregrine-collegia/POD/wiki/Fanon-Characters)
 
 [TO DO](https://github.com/peregrine-collegia/POD/wiki/To-Do-List)
+
+“Portions of the materials are the copyrights and trademarks of White Wolf Publishing AB, and are used with permission. All rights reserved. For more information please visit white-wolf.com.”
