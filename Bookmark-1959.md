@@ -50,7 +50,7 @@ USSR and much of the Eastern Bloc is under control of the Brujah Soviet (Sect: A
 _The Ancient_
 
 * [Ivan the Fool](https://en.wikipedia.org/wiki/Ivan_the_Fool), Malkavian, E. ? in torpor
-* [Ontisfor](https://en.wikipedia.org/wiki/Ontsifor_Lukinich) "the Old Posadnik", Brujah, E. 1367, 8th generation, childe of [Natalya Svyatoslav](https://the-concord-of-ashes.obsidianportal.com/characters/natalya-syvatoslav), Commissar of Novgorod, Premier of the Brujah Soviet
+* [Ontisfor](https://en.wikipedia.org/wiki/Ontsifor_Lukinich) "the Old Posadnik", Brujah, E. 1367, 8th generation, childe of [Natalya Svyatoslav](https://the-concord-of-ashes.obsidianportal.com/characters/natalya-syvatoslav), Commissar of Novgorod, Premier of the Brujah Soviet, Province 415 Novgorod 
 
 _The Elders (Bolbulniks)_
 
@@ -81,7 +81,7 @@ _The Neonates (Khozhdeniye v Narod)_
 
 _Tributary_
 
-* [Nikolai](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), Ventrue, Childe of Anya Dyomin, Prince of St. Petersburg, Architect.  The Brujah Council allows him to remain in power as a puppet prince and a congenial face to Kindred and Camarilla from the west. He is a Tributary to the Brujah Soviet.
+* [Nikolai](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), Ventrue, Childe of Anya Dyomin, Prince of St. Petersburg, Architect.  The Brujah Council allows him to remain in power as a puppet prince and a congenial face to Kindred and Camarilla from the west. He is a Tributary to the Brujah Soviet. Province 411 Vodi.
 
 * [The Sept of the People's Will](http://whitewolf.wikia.com/wiki/Sept_of_the_People%27s_Will): an experimental Russian sept in Gorky Park, Moscow, formed in 1902 by a number Bone Gnawer leaders who seized upon Lenin's ideas. This sept follows the social teachings of Marx. It has about 100 Bone Gnawers in it. Totem: "Marx", symbolizing the egalitarian principles of communism. True name unknown.
 
