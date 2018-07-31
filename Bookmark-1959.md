@@ -65,7 +65,7 @@ _The Ancilla (Pugacheviks)_
 * [Leonid Barofsky](http://whitewolf.wikia.com/wiki/Takuya_Shiraiwa), Brujah, 9th generation, childe of Ontisfor
 * [Zarubin](https://en.wikipedia.org/wiki/Pugachev%27s_Rebellion), Brujah, 11th generation, E. 1775, childe of Kudeyar, grandchilde of Ontisfor, Province 511 Qazan/Kazan
 * [Bäxtiär](https://en.wikipedia.org/wiki/B%C3%A4xti%C3%A4r_Qanqay%C4%B1v), 11th generation, E. 1774? childe of Bolotnikov, grandchilde of Ontisfor,  Commissar of Kazan, Kungur and Ufa. Province 886 Perm.
-* [Salawat](https://en.wikipedia.org/wiki/Salawat_Yulayev), Brujah, 11th generation, B. 1754, E. 1800, childe of Alena, grandchilde of Kudeyar, great grandchilde of Ontisfor
+* [Salawat](https://en.wikipedia.org/wiki/Salawat_Yulayev), Brujah, 11th generation, B. 1754, E. 1800, childe of Alena, grandchilde of Kudeyar, great grandchilde of Ontisfor, Bashkir folk hereo, Culture Pecheneg, Province 615 Bashkirs
 
 _The Neonates (Khozhdeniye v Narod)_
 * [Dobrolyubov](https://en.wikipedia.org/wiki/Nikolay_Dobrolyubov) "Nikolay B.", 11th generation, Brujah, B. 1836, E. 1861, childe of Kondraty,  grandchilde of Bolotnikov, great grandchilde of Ontisfor
