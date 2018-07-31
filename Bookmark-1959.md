@@ -69,7 +69,7 @@ _The Ancilla (Pugacheviks)_
 
 _The Neonates (Khozhdeniye v Narod)_
 * [Dobrolyubov](https://en.wikipedia.org/wiki/Nikolay_Dobrolyubov) "Nikolay B.", 11th generation, Brujah, B. 1836, E. 1861, childe of Kondraty,  grandchilde of Bolotnikov, great grandchilde of Ontisfor, Province 584 Nizhny Novgorod
-* [Ishutin](https://en.wikipedia.org/wiki/Nikolai_Ishutin) "Nikolai I.", Malkavian, B. 1840, E. 1879, childe of Dmitri II, grandchilde of Ivan the Fool
+* [Ishutin](https://en.wikipedia.org/wiki/Nikolai_Ishutin) "Nikolai I.", Malkavian, B. 1840, E. 1879, childe of Dmitri II, grandchilde of Ivan the Fool, Province 592 Burtasy
 * [Sophia](https://en.wikipedia.org/wiki/Sophia_Perovskaya), Brujah, 12th generation, B. 1853, E. 1881, childe of Zarubin, grandchilde of Kudeyar, great grandchilde of Ontisfor
 * [Sergey](https://en.wikipedia.org/wiki/Sergey_Nechayev), 12th generation,  Brujah, B. 1847, E. 1882, childe of Bäxtiär, grandchilde of Bolotnikov, great grandchilde of Ontisfor
 * [Chernyshevsky](https://en.wikipedia.org/wiki/Nikolay_Chernyshevsky) "Nikolay C.", Brujah, 12th generation,  B. 1828, E. 1889, childe of Salawat, grandchilde of Alena, great grandchilde of Kudeyar, great great grandchilde of Ontisfor
