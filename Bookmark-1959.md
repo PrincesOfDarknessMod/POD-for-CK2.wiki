@@ -72,7 +72,7 @@ _The Neonates (Khozhdeniye v Narod)_
 * [Ishutin](https://en.wikipedia.org/wiki/Nikolai_Ishutin) "Nikolai I.", Malkavian, B. 1840, E. 1879, childe of Dmitri II, grandchilde of Ivan the Fool, Province 592 Burtasy
 * [Sophia](https://en.wikipedia.org/wiki/Sophia_Perovskaya), Brujah, 12th generation, B. 1853, E. 1881, childe of Zarubin, grandchilde of Kudeyar, great grandchilde of Ontisfor
 * [Sergey](https://en.wikipedia.org/wiki/Sergey_Nechayev), 12th generation,  Brujah, B. 1847, E. 1882, childe of Bäxtiär, grandchilde of Bolotnikov, great grandchilde of Ontisfor, Province 583 Suzdal
-* [Chernyshevsky](https://en.wikipedia.org/wiki/Nikolay_Chernyshevsky) "Nikolay C.", Brujah, 12th generation,  B. 1828, E. 1889, childe of Salawat, grandchilde of Alena, great grandchilde of Kudeyar, great great grandchilde of Ontisfor
+* [Chernyshevsky](https://en.wikipedia.org/wiki/Nikolay_Chernyshevsky) "Nikolay C.", Brujah, 12th generation,  B. 1828, E. 1889, childe of Salawat, grandchilde of Alena, great grandchilde of Kudeyar, great great grandchilde of Ontisfor, Province 594 Sarkel
 * [Vera](https://en.wikipedia.org/wiki/Vera_Zasulich), Brujah, 11th generation,  B. 1849, E. 1919, childe of Alena, grandchilde of Kudeyar, great grandchilde of Ontisfor
 * [Anatoly](https://en.wikipedia.org/wiki/Anatoly_Lamanov), Brujah, 12th generation, E. 1921, childe of Dobrolyubov, grandchilde of Kondraty,  great grandchilde of Bolotnikov, great great grandchilde of Ontisfor
 * [Popov](https://en.wikipedia.org/wiki/Dmitry_Ivanovich_Popov) "Dmitry P.", Brujah, 10th generation, B. 1892, E. 1921, childe of Leonid Barofsky, granchilde of Ontisfor
