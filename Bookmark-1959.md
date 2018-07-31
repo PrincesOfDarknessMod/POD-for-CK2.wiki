@@ -76,7 +76,7 @@ _The Neonates (Khozhdeniye v Narod)_
 * [Vera](https://en.wikipedia.org/wiki/Vera_Zasulich), Brujah, 11th generation,  B. 1849, E. 1919, childe of Alena, grandchilde of Kudeyar, great grandchilde of Ontisfor, Province 568 Smolensk
 * [Anatoly](https://en.wikipedia.org/wiki/Anatoly_Lamanov), Brujah, 12th generation, E. 1921, childe of Dobrolyubov, grandchilde of Kondraty,  great grandchilde of Bolotnikov, great great grandchilde of Ontisfor
 * [Popov](https://en.wikipedia.org/wiki/Dmitry_Ivanovich_Popov) "Dmitry P.", Brujah, 10th generation, B. 1892, E. 1921, childe of Leonid Barofsky, granchilde of Ontisfor
-* [Schedrin.](https://en.wikipedia.org/wiki/Nikolai_Schedrin) "Nikolai S", Malkavian, B. 1858, E. 1919, childe of Nikolai Ishutin, grandchilde of Dmitri II, 
+* [Schedrin.](https://en.wikipedia.org/wiki/Nikolai_Schedrin) "Nikolai S", Malkavian, B. 1858, E. 1919, childe of Nikolai Ishutin, grandchilde of Dmitri II, Omsk
 * [Takuya Shiraiwa](http://whitewolf.wikia.com/wiki/Takuya_Shiraiwa), Brujah, B. 1919, E. 1942, 10th generation, childe of Leonid Barofsky, granchilde of Ontisfor
 
 _Tributary_
