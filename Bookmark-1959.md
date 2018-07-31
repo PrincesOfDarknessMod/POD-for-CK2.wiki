@@ -54,9 +54,9 @@ _The Ancient_
 
 _The Elders (Bolbulniks)_
 
-* [Kudeyar](https://en.wikipedia.org/wiki/Kudeyar), Brujah, E. 1580?, 9th generation, childe of Ontisfor
-* [Bolotnikov](https://en.wikipedia.org/wiki/Ivan_Bolotnikov) "Ivan B.", Brujah, 9th generation, E. 1608, childe of Ontisfor
-* [Dmitri II](https://en.wikipedia.org/wiki/False_Dmitry_II), Malkavian, E.  1610, childe of Ivan the Fool
+* [Kudeyar](https://en.wikipedia.org/wiki/Kudeyar), Brujah, E. 1580?, 9th generation, childe of Ontisfor, Province 563 Lower Don.
+* [Bolotnikov](https://en.wikipedia.org/wiki/Ivan_Bolotnikov) "Ivan B.", Brujah, 9th generation, E. 1608, childe of Ontisform, Tula, Province 577 Pronsk
+* [Dmitri II](https://en.wikipedia.org/wiki/False_Dmitry_II), Malkavian, E.  1610, childe of Ivan the Fool, Barony of Tushino in Moscow, Province 570 Tver
 * [Alena](https://en.wikipedia.org/wiki/Alena_Arzamasskaia), Brujah, E. 1670. "На, красавицу возьми!", 10th generation, childe of Kudeyar, grandchilde of Ontisfor
 * [Kondraty](https://en.wikipedia.org/wiki/Bulavin_Rebellion), Brujah, E. 1708, 10th generation, childe of Bolotnikov, grandchilde of Ontisfor
 
