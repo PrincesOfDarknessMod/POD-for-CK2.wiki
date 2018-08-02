@@ -60,7 +60,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * [1666 CE Paths of Enlightenment](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1666) (VTM/CWOD)
 * [1921 CE The Great War](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1921) (WTO/CWOD)
 * [1959 CE Red Star](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1959) (VTM/CWOD)
-* [1970 CE Accordance War](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1970)
+* [1970 CE Accordance War](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1970) (CTD/CWOD)
 
 **Ars Magica / Mage: the Ascencion**
 * [410 CE Dark Age of Magica](https://github.com/peregrine-collegia/POD/wiki/Bookmark-410) (MTA/CWOD)
