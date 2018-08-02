@@ -13,3 +13,8 @@ May 1, 1970: [The Night of the Iron Knives, the Beltaine Massacre](http://whitew
 * [Rat Breath](http://whitewolf.wikia.com/wiki/Rat_Breath), Unseelie Redcap Wilder, bodyguard and lover of Lady Alexandria ap Fiona.
 * [Alcaeus](http://whitewolf.wikia.com/wiki/Alcaeus), Satyr, Freedom Tragos
 * Krolt Breathstealer, General, Troll, Troll 6th Legion
+* General Lyros 
+* Eastland Troll Army
+* 4th Troll Commons Infantry 
+* Green Brigade
+* Sergeant Gornthall
