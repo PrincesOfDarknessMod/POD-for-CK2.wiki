@@ -1,10 +1,10 @@
 _Last Updated - 7/3/18_
 
 **Next Dev Cycle**
-* Modern Bookmark
+* <s>Modern Bookmark</s>
 * New Map including North America
 * Gehenna Events
-* Modern Artifacts: Inventory Icons
+* <s>Modern Artifacts: Inventory Icons</s>
 * Discipline updates and powers
 
 **Map**
@@ -15,7 +15,7 @@ _Last Updated - 7/3/18_
 **Character History**
 
 * More Canon Classical World of Darkness Characters
-* Final Nights/Jyhad Diaries Character History
+* <s>Final Nights/Jyhad Diaries Character History</s>
 * Convention of Thorns characters
 * Update 1142 VTR characters.
 * Interesting characters
@@ -23,7 +23,7 @@ _Last Updated - 7/3/18_
 **Title History**
 
 * Title history for DAV bookmark: Council of Ashes
-* Final Nights Title History
+* <s>Final Nights Title History</s>
 * Title history for Convention of Thorns
 * Title history for Requiem bookmark
 
@@ -31,8 +31,8 @@ _Last Updated - 7/3/18_
 
 * Final Nights/Jyhad Diaries City Population Growth
 * Final Nights/Jyhad Diaries Flavor Buildings
-* Add Ceoris Chantry building
-* Add Tremere Chantry building
+* <s>Add Ceoris Chantry building</s>
+* <s>Add Tremere Chantry building</s>
 
 **Coding**
 
@@ -49,7 +49,8 @@ _Last Updated - 7/3/18_
 * Bloodlines (Dynasties/Societies):  Danava, Daitya, Nagaraja,  Wu Zao, Al-Amin, Salubri Warriors, Salubri Healers, Ravnos Jati, Impundulu, Bonsam, Ramanga
 * Wan Kuei (Kuei-Jin) as a clan. 
 * Hunter endowments
-* Final Nights Equipment
+* <s>Final Nights Equipment</s>
+* PENTEX equipment advertisement events
 
 **Religion**
 * Raktasadhus (sect of Hindu Vampires:  Daitya, Danava, Nagaraja, Ravnos and Salubri) replacing Mayaparisatya
@@ -59,12 +60,10 @@ _Last Updated - 7/3/18_
 * White-Tiger Courts (Tibet)
 * Remove vanilla religions?
 
-**Events**
-
 **Vampire Events**
 
 * Vaulderie
-* Renfield style tutorial for new players. 
+* <s>Renfield style tutorial for new players. </s>
 * AI Vampire Frenzy Event
 * Player Character Vampire Frenzy Event
 * Elysium Violation Event
@@ -113,7 +112,7 @@ _Last Updated - 7/3/18_
 * Serpentis 5: Heart of Darkness: Immune to Staking
 * Auspex 2: Allow Court Seer Minor Title/Court Position? 
 * Auspex 3: Spirit's Touch: Scrying/Blood Thirst
-* Chimerstry 3: Change apperance temporarily/Blood Thirst.
+* Chimerstry 3: Change appearance temporarily/Blood Thirst.
 * Chimerstry 4: Change appearance permanently/Blood Thirst. 
 * Chimerstry 5: Horrid Reality: Targeted character becomes Lunatic/Blood Thirst.
 * Prisoner Decision: Stake Vampire
@@ -138,7 +137,7 @@ _Last Updated - 7/3/18_
 * Animated Skeleton model
 * Szlachta model
 * Formori model
-* More Modern Clothing
+* <s>More Modern Clothing</s>
 
 **Plots & Objectives**
 
