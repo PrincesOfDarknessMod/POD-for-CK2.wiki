@@ -50,7 +50,7 @@ _Last Updated - 7/3/18_
 * Wan Kuei (Kuei-Jin) as a clan. 
 * Hunter endowments
 * <s>Final Nights Equipment</s>
-* PENTEX equipment advertisement events
+* <s>PENTEX equipment advertisement events</s>
 
 **Religion**
 * Raktasadhus (sect of Hindu Vampires:  Daitya, Danava, Nagaraja, Ravnos and Salubri) replacing Mayaparisatya
@@ -78,7 +78,7 @@ _Last Updated - 7/3/18_
 * Unconquered Soul Diablerie Event Chain
 * Unlanded Vampire Childe/Werewolf Requests to join Holy Order/Mercenary Band Event
 * Vampire Blood Feast Event Chain
-* Gehenna Malkavian Seer
+* <s>Gehenna Malkavian Seer</s>
 
 **Supernatural Hunter Events**
 
