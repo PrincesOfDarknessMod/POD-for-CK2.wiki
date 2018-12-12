@@ -133,6 +133,13 @@ _Chicago_
 * [Dmitri Karolev](http://whitewolf.wikia.com/wiki/Angelique_Stravinsky), Toreador, 10th generation
 * [Angelique Stravinsky](http://whitewolf.wikia.com/wiki/Angelique_Stravinsky), Toreador, B. 1883, E. 1919, childe of Dmitri Karolev, Russian
 
+_Veracruz_
+* [Datura](https://whitewolf.fandom.com/wiki/Datura), Ventrue, 6th Generation, Sire of Lodin, Prince of Veracruz
+* [Eletria](https://whitewolf.fandom.com/wiki/Eletria), Toreador, 5th Generation, Childe of [Helena](https://whitewolf.fandom.com/wiki/Helena_(VTM)), lover of Datura and Lodin
+
+_Chicago_
+* [Lodin](https://whitewolf.fandom.com/wiki/Lodin), Ventrue, E. 1852, 7th Generation, Childe of [Datura](https://whitewolf.fandom.com/wiki/Datura), Prince of [Chicago](https://whitewolf.fandom.com/wiki/Chicago_(WOD))
+
 **Sabbat**
 
 Sabbat control Mexico and much of Eastern Europe.
