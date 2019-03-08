@@ -19,7 +19,9 @@
 * 444 BCE Vedavati unite death Thanatoic sects into Chakravanti.
 * 430 BCE [Cretheus](https://whitewolf.fandom.com/wiki/Cretheus) embraced by Mithras.
 * 400 BCE Split between Acousmatic and Mathmatic factions sparks War of Hermes. It lasts until 100 BCE. (354 AUC)
+* 390 BCE Cisalpine Celts defeat Rome; Glass Walkers prevent Fianna from cleansing the city of Wyrm Taint.
 * 395 BCE Lysander embraced by Artemis Orthia.
+* 342 BCE Lyle is embraced by a Ventrue sire.
 * 323 BCE [Olympias](https://whitewolf.fandom.com/wiki/Petaniqua) embraced by [Cybele](https://whitewolf.fandom.com/wiki/Cybele).
 * 308 BCE [Alexia Theusa](https://whitewolf.fandom.com/wiki/Alexia_Theusa) embraced by Byzar.
 * 300? BCE [Eternal Senate](https://whitewolf.fandom.com/wiki/Eternal_Senate) formed in Rome by [Collat](https://whitewolf.fandom.com/wiki/Collat).
@@ -38,6 +40,7 @@
 
 ### Carthage
 * [Troile](https://whitewolf.fandom.com/wiki/Troile), 3rd Generation Brujah
+* [Himilcar](https://whitewolf.fandom.com/wiki/Himilcar) the Pale, Brujah, Monarch of Carthage
 * [Moloch](https://whitewolf.fandom.com/wiki/Moloch), 4th Generation Baali
 * [Helena](https://whitewolf.fandom.com/wiki/Helena_(VTM)) of Argos, 4th Generation Toreador, Childe of [Minos](https://whitewolf.fandom.com/wiki/Minos_(Toreador)), in Carthage
 * [Prias](https://whitewolf.fandom.com/wiki/Prias_(VTM)), Ghoul of [Helena](https://whitewolf.fandom.com/wiki/Helena_(VTM)), in Carthage
