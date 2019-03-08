@@ -13,16 +13,21 @@
 * 599 BCE [Dionysius](https://whitewolf.fandom.com/wiki/Dionysius_(VTM)) embraced by Japheth
 * 560 BCE Pythagoras of Samos travels to Egypt, cult of Thoth in decline
 * 550 BCE Cyrus the Great establishes Persian Empire
-* 545 BCE Cult of Hermes flourishes. 
+* 545 BCE Cult of Hermes (it is called the Cult of Mercury in Rome) flourishes. 
+* 514 BCE The Night of Fana. The Kamil, or Entelechy, appears. Beginning of the Ahl-i-Batin.
 * 500 BCE Achaemenid Empire. Taftani are hailed as great mystics.
+* 490 BCE - 250 BCE: Within a relatively short period of time, viziers establish four great cities through use of magic: Ad, Thamud, Tasm, and Jadis are build by the Taftâni. The Taftâni kings and warlords of these cities engage in increasingly destructive battles until all four a blasted beyond recognition.
 * 480 BCE [Julia Antasia](https://whitewolf.fandom.com/wiki/Julia_Antasia) embraced.
 * 444 BCE Vedavati unite death Thanatoic sects into Chakravanti.
 * 430 BCE [Cretheus](https://whitewolf.fandom.com/wiki/Cretheus) embraced by Mithras.
-* 400 BCE Split between Acousmatic and Mathmatic factions sparks War of Hermes. It lasts until 100 BCE. (354 AUC)
+* 400 BCE Hippocrates founds the Cosian Circle.
+* 400 BCE Split between Acousmatic and Mathmatic factions sparks War of Hermes. It lasts until 100 BCE. (354 AUC) 400 BCE-100 BCE: One hundred years after Pythagoras' death, his followers split into two groups: Acousmatics who are devoted to Pythogoras' rites and sayings; and the Mathematic faction, who are devoted to number theory and music. Conflicts between the two come to a head during the War of Hermes. The Mathematicals migrate to Plato's Academy as the Cults of Mercury, while the Acousmatics die out.
 * 390 BCE Cisalpine Celts defeat Rome; Glass Walkers prevent Fianna from cleansing the city of Wyrm Taint.
 * 395 BCE Lysander embraced by Artemis Orthia.
 * 342 BCE Lyle is embraced by a Ventrue sire.
-* 323 BCE [Olympias](https://whitewolf.fandom.com/wiki/Petaniqua) embraced by [Cybele](https://whitewolf.fandom.com/wiki/Cybele).
+* 323 BCE [Olympias](https://whitewolf.fandom.com/wiki/Petaniqua) embraced by [Cybele].(https://whitewolf.fandom.com/wiki/Cybele).
+* 323 BCE - 30 BCE: The Black Furies establish the [Sept of the Bloodied Stair](https://whitewolf.fandom.com/wiki/Sept_of_the_Bloodied_Stair) in Alexandria's Kom ash-Shuqqafa catacombs, with a Caern of Enigmas and Rage.
+* 320 BCE [Necross](https://whitewolf.fandom.com/wiki/Necross) embraced. 
 * 308 BCE [Alexia Theusa](https://whitewolf.fandom.com/wiki/Alexia_Theusa) embraced by Byzar.
 * 300? BCE [Eternal Senate](https://whitewolf.fandom.com/wiki/Eternal_Senate) formed in Rome by [Collat](https://whitewolf.fandom.com/wiki/Collat).
 * **300 BCE Himalayan wars end. (454 AUC)**
@@ -58,6 +63,7 @@
 * [Tanitbaal-Sahar](https://whitewolf.fandom.com/wiki/Tanitbaal-Sahar) of Tyre, 6th Generation Baali, Childe of Tanit
 * [Hippocrates](https://en.wikipedia.org/wiki/Hippocrates), founder of the Cosian Circle
 * [Tryphosa](https://whitewolf.fandom.com/wiki/Tryphosa) the Seer, 5th Generation Malkavian
+* [Necross](https://whitewolf.fandom.com/wiki/Necross), 5th Generation Malkavian
 
 ### Syracuse
 * [Alchia](https://whitewolf.fandom.com/wiki/Alchias), Prince of Syracuse 
