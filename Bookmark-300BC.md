@@ -34,14 +34,9 @@
 * 100 BCE War of Hermes ends. (654 AUC) 
 * 100? BCE: Cappadocians seize Eciyes/Argaeus from a Malkavian cult (654? AUC)
 
-
-
 ## Characters
 
-* [Hippocrates](https://en.wikipedia.org/wiki/Hippocrates), founder of the Cosian Circle
-
 ### Carthage
-
 * [Troile](https://whitewolf.fandom.com/wiki/Troile), 3rd Generation Brujah
 * [Moloch](https://whitewolf.fandom.com/wiki/Moloch), 4th Generation Baali
 * [Helena](https://whitewolf.fandom.com/wiki/Helena_(VTM)) of Argos, 4th Generation Toreador, Childe of [Minos](https://whitewolf.fandom.com/wiki/Minos_(Toreador)), in Carthage
@@ -50,7 +45,6 @@
 * [Altamira](https://whitewolf.fandom.com/wiki/Altamira) of Iberia, 5th Generation Brujah
 
 ### Rome
-
 * [Collat](https://whitewolf.fandom.com/wiki/Collat), 5th Generation Ventrue, Childe of [Tinia](https://whitewolf.fandom.com/wiki/Tinia)
 * [Julia Antasia](https://whitewolf.fandom.com/wiki/Julia_Antasia), 5th Generation Ventrue, Childe of [Tinia](https://whitewolf.fandom.com/wiki/Tinia)
 * [Camilla](https://whitewolf.fandom.com/wiki/Camilla), 6th Generation Ventrue, Childe of Collat.
@@ -63,7 +57,6 @@
 * [Tryphosa](https://whitewolf.fandom.com/wiki/Tryphosa) the Seer, 5th Generation Malkavian
 
 ### Syracuse
-
 * [Alchia](https://whitewolf.fandom.com/wiki/Alchias), Prince of Syracuse 
 * [Artemis Orthia](https://whitewolf.fandom.com/wiki/Artemis_Orthia), 4th Generation Ventrue, former patron of the Spartans, Syracuse 
 * [Lysander](https://whitewolf.fandom.com/wiki/Lysander_(VTM)), 5th Veneration Ventrue, Spartan General, Prince of Tarrentum
@@ -74,13 +67,12 @@
 * [The Dyonysian](https://whitewolf.fandom.com/wiki/Dionysian), 5th Generation Malkavian
 * [Cybele](https://whitewolf.fandom.com/wiki/Cybele), 4th Generation Malkavian, Delphi
 * [Olympias](https://whitewolf.fandom.com/wiki/Petaniqua), 5th Generation Malkavian, Childe of Cybele, Delphi
+* [Hippocrates](https://en.wikipedia.org/wiki/Hippocrates), founder of the Cosian Circle
 
 ### Cyprus
-
 * [The Dracon](https://whitewolf.fandom.com/wiki/Dracon), 4th Generation Tzimisce, Childe of the Eldest
 
 ### Dacia
-
 * [Yorak](https://whitewolf.fandom.com/wiki/Yorak), Voivode among Voivodes
 
 ### Anatolia
