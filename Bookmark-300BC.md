@@ -25,7 +25,7 @@
 * 390 BCE Cisalpine Celts defeat Rome; Glass Walkers prevent Fianna from cleansing the city of Wyrm Taint.
 * 395 BCE Lysander embraced by Artemis Orthia.
 * 342 BCE Lyle is embraced by a Ventrue sire.
-* 323 BCE [Olympias](https://whitewolf.fandom.com/wiki/Petaniqua) embraced by [Cybele].(https://whitewolf.fandom.com/wiki/Cybele).
+* 323 BCE [Olympias](https://whitewolf.fandom.com/wiki/Petaniqua) embraced by [Cybele](https://whitewolf.fandom.com/wiki/Cybele).
 * 323 BCE - 30 BCE: The Black Furies establish the [Sept of the Bloodied Stair](https://whitewolf.fandom.com/wiki/Sept_of_the_Bloodied_Stair) in Alexandria's Kom ash-Shuqqafa catacombs, with a Caern of Enigmas and Rage.
 * 320 BCE [Necross](https://whitewolf.fandom.com/wiki/Necross) embraced. 
 * 308 BCE [Alexia Theusa](https://whitewolf.fandom.com/wiki/Alexia_Theusa) embraced by Byzar.
