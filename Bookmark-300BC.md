@@ -61,6 +61,7 @@
 * [Tanitbaal-Sahar](https://whitewolf.fandom.com/wiki/Tanitbaal-Sahar) of Tyre, 6th Generation Baali, Childe of Tanit
 * [Hippocrates](https://en.wikipedia.org/wiki/Hippocrates), founder of the Cosian Circle
 * [Tryphosa](https://whitewolf.fandom.com/wiki/Tryphosa) the Seer, 5th Generation Malkavian
+
 ### Syracuse
 
 * [Alchia](https://whitewolf.fandom.com/wiki/Alchias), Prince of Syracuse 
@@ -84,22 +85,17 @@
 
 ### Anatolia
 * [Byzar](https://whitewolf.fandom.com/wiki/Mahatma), 4th Generation Cappadocian, [Byzantium](https://whitewolf.fandom.com/wiki/Constantinople_(WOD))
-* [Alexia Theusa]([Alexia Theusa](https://whitewolf.fandom.com/wiki/Alexia_Theusa)) of Athens, 5th Generation Cappadocian, Childe of Byzar, Byzantium
+* [Alexia Theusa](https://whitewolf.fandom.com/wiki/Alexia_Theusa)) of Athens, 5th Generation Cappadocian, Childe of Byzar, Byzantium
 * [Caias](https://whitewolf.fandom.com/wiki/Caias_Koine), 4th Generation Cappadocian, Master of E
 * [Japheth](https://whitewolf.fandom.com/wiki/Japheth), 4th Generation Cappaodcian
 * [Constancia](https://whitewolf.fandom.com/wiki/Constancia), 5th Generation Cappadocian, Childe of Japheth
 
-
 ### Levant
 * [Tanit](https://whitewolf.fandom.com/wiki/Tanit), 5th Generation Baali, Childe of Moloch, Prince of Tyre
-
-
 
 ### Gaul
 * [Erik Eigermann](https://whitewolf.fandom.com/wiki/Erik_Eigermann), 4th Generation Ventrue, Childe of Veddhartha
 * [Antiorix](https://whitewolf.fandom.com/wiki/Antonius_(Constantinople)), 4th Generation Ventrue, Childe of Veddhartha
-
-
 
 ### Mage: The Ascension factions
 
