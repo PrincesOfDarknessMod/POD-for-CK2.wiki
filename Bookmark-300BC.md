@@ -101,5 +101,33 @@
 
 
 
+### Mage: The Ascension factions
+
+* Mathematics (Reed of Djehuty/Daedalans/Order of Reason/Technolcracy:
+> * Dídagma Kolégio (Collegium Praecepti/Artificers/Iteration X)
+> * Brotherhood of the Rule (Craftmasons/High Guild/Invisible Exchequer/Syndicate)
+> * Cosian Circle (Hippocratic Circle/Æsculpian Order/Progenitors)
+> * Argonauts (Void Seekers/Explorators/Void Engineers)
+> * Collegium Astrologia (Celestial Masters/Explorators/Void Engineers)
+
+* Acousmatics (Cult of Mercury/Order of Hermes)
+* Chakravanti (Euthantos)
+* Messianic Voices (Chœur Céleste/Celestial Chorus)
+* Mithraic Singers (Chœur Céleste/Celestial Chorus)
+* Spirit-Talkers (Dreamspeakers/Kha'vadi)
+* Aeduna (The Old Faith/Verbenae/Verbena)
+* Valdaermen (Verbenae/Verbena)
+* Aretusi (Kitab al-Alacir/House Golo/Natural Philosophers Guild/Voltarian Order/Electrodyne Engineers/Sons of Ether)
+* Ahl-i-Batin
+* Ixoi (Ksirafai/House Janissary)
+* Sahajiya (Seers of Chronos/Cult of Ectasy)
+* Lions of Zion
+* Taftani
+* Nif'ur en'Daah (Nephandi)
+* Akashayana (Akashic Brotherhood)
+* Bat-Binah
+
+
+
 (Start date of Imperator: Rome)
 
