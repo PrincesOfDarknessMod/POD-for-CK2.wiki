@@ -40,7 +40,7 @@
 
 * [Hippocrates](https://en.wikipedia.org/wiki/Hippocrates), founder of the Cosian Circle
 
-### [Carthage](https://whitewolf.fandom.com/wiki/Carthage_(WOD)
+### Carthage
 
 * [Troile](https://whitewolf.fandom.com/wiki/Troile), 3rd Generation Brujah
 * [Moloch](https://whitewolf.fandom.com/wiki/Moloch), 4th Generation Baali
@@ -49,7 +49,7 @@
 * [Meneleus](https://whitewolf.fandom.com/wiki/Menele) of Sparta, 4th Generation Brujah, Childe of Troile
 * [Altamira](https://whitewolf.fandom.com/wiki/Altamira) of Iberia, 5th Generation Brujah
 
-### [Rome](https://whitewolf.fandom.com/wiki/Rome_(WOD))
+### Rome
 
 * [Collat](https://whitewolf.fandom.com/wiki/Collat), 5th Generation Ventrue, Childe of [Tinia](https://whitewolf.fandom.com/wiki/Tinia)
 * [Julia Antasia](https://whitewolf.fandom.com/wiki/Julia_Antasia), 5th Generation Ventrue, Childe of [Tinia](https://whitewolf.fandom.com/wiki/Tinia)
