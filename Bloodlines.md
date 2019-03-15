@@ -1,13 +1,13 @@
+**Kindred Bloodlines:**
 
+**Garou Bloodlines:**
 
-Bloodlines requiring Holy Fury DLC:
+**Mage Bloodlines:**
 
-Arpad
+**Bloodlines requiring Holy Fury DLC:**
 
-Nevsky
-
-Premyslid
-
-Timur
-
-Wallace
+* Arpad
+* Alexander Nevsky
+* Premyslid
+* Timur
+* William Wallace
