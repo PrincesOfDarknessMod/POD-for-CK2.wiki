@@ -16,6 +16,8 @@
 
 [Canon Characters](https://github.com/peregrine-collegia/POD/wiki/Canon-Characters)
 
+[Bloodlines](https://github.com/peregrine-collegia/POD/wiki/Bloodlines)
+
 [Great People](https://github.com/peregrine-collegia/POD/wiki/Great-People)
 
 [Fanon Characters](https://github.com/peregrine-collegia/POD/wiki/Fanon-Characters)
