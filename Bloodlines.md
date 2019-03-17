@@ -1,7 +1,32 @@
 ## Kindred Bloodlines:
 
+### Brujah
+* Bay't Mushakis Brujah: The Children of Carthage pushed back the Ventrue after their great atrocity. They still protect the Middle East and beyond from their ancient foe.
+* Hannibal Brujah: The lineage of the great foe of Rome is made of great strategists… but often oblivious to political intrigues.
+* Losario Brujah: An oddity of their clan, this Italian lineage is made of astute, wise and political Brujah, often seen as princes or kingmakers.
+* Leeland Brujah: The centerpiece of any Anarch movement, the Leeland lineage will never relent until all Tyrants have been dealt with permanently.
+* Menele Brujah: The philosopher King was a paragon of Carthage. His dynasty respects wisdom and cunning, but takes a very hard stance on any hints of betrayal.
+* Dominic Brujah: The Mercenary Lord of Carthage burns with hatred for all the cowardly Ventrue who destroyed his beloved utopia.
+* Gersakkun Brujah: A mysterious part of Troile's legacy, the children of Gersakkun are respected for their ancient link to the phoenician cradle of the clan.
+* True Brujah: The true Childrens of Brujah are recluse scholars, watching the pitiful 'main clan' angering himself into oblivion.
+* Guillaume Brujah: The master of Burgundy is a shrewd and efficient administrator, and a seeker of Golconda.
+* Azif Brujah: The conniving Jerusalemite known as Azif is a known diablerist and his lineage carry this shame in their veins.
+
 ### Gangrel
 * **Anda Gangrel**: The Anda themselves believed they were scions of Itügen, the earth goddess of Mongolian religion. Dobrul was her favored son, cursed by the Wan Kuei.
+
+### Toreador
+* Nephilim Toreador: The heirs of Michael are the legacy of the greatest utopia the cainite world has ever seen : Constantinople.
+* Salianna Toreador: The Queen of the Courts of Love is the powerful matriarch of a grand lineage of political minded Toreador.
+* Callisti Toreador: Artists, thieves, envious, the lineage of the mysterious Spanish Methuselah is many things and more.
+* Nicholas Toreador: Lost in history, Nicholas has failed to make any impressions on the cainite world. His lineage has a mountain to climb.
+* Andrew Toreador: The 'archangel' of Normandy is a charismatic individual rumored to have dealings with the Cainite Heresy.
+* Helena Toreador: Beautiful doesn't even start to describe the lineage of the Troyan. Even a glance from them seems like a blessing from the heavens.
+* Baldr Toreador: The northern Toreador are still passionate individuals, seeking beauty in the far reaches of Europe.
+* Lubbock Toreador: A fairly minor lineage of the Toreador clan, the Lubbock always seek to prove their artistic worth to their peers.
+* Vollgirre Toreador: Cruel and spiteful, the French Baron was also blind to the intrigues of those he saw as his lessers.
+* Apollo Toreador: Even by Toreador standards, Apollo cainites are quick to love and quicker to depress over lost love.
+* Rayeen al-Fen Toreador: Scribes and scholars of the eastern world, this lineage faces a schism between elders and younglings.
 
 ### Ventrue
 * **Alexander Ventrue**: Often mistaken for a Toreador, the Prince of Paris is a lover of arts and beauty... but also prone to jealousy and indolence.
@@ -20,48 +45,6 @@
 * **Veddartha Ventrue**: His very existence is a mystery and everything regarding this vampire and his potential lineage is a secret well kept.
 
 
-baytmushakis Bay't Mushakis Brujah
-baytmushakis : The Children of Carthage pushed back the Ventrue after their great atrocity. They still protect the Middle East and beyond from their ancient foe.
-hannibal Hannibal Brujah
-hannibal : The lineage of the great foe of Rome is made of great strategists… but often oblivious to political intrigues.
-losario Losario Brujah
-losario : An oddity of their clan, this Italian lineage is made of astute, wise and political Brujah, often seen as princes or kingmakers.
-leeland Leeland Brujah
-leeland : The centerpiece of any Anarch movement, the Leeland lineage will never relent until all Tyrants have been dealt with permanently.
-menele Menele Brujah
-menele : The philosopher King was a paragon of Carthage. His dynasty respects wisdom and cunning, but takes a very hard stance on any hints of betrayal.
-dominic Dominic Brujah
-dominic : The Mercenary Lord of Carthage burns with hatred for all the cowardly Ventrue who destroyed his beloved utopia.
-gersakkun Gersakkun Brujah
-gersakkun : A mysterious part of Troile's legacy, the children of Gersakkun are respected for their ancient link to the phoenician cradle of the clan.
-truebrujah True Brujah
-truebrujah : The true Childrens of Brujah are recluse scholars, watching the pitiful 'main clan' angering himself into oblivion.
-guillaume Guillaume Brujah
-guillaume : The master of Burgundy is a shrewd and efficient administrator, and a seeker of Golconda.
-azif Azif Brujah
-azif : The conniving Jerusalemite known as Azif is a known diablerist and his lineage carry this shame in their veins.
-nephilim Nephilim Toreador
-nephilim : The heirs of Michael are the legacy of the greatest utopia the cainite world has ever seen : Constantinople.
-salianna Salianna Toreador
-salianna : The Queen of the Courts of Love is the powerful matriarch of a grand lineage of political minded Toreador.
-callisti Callisti Toreador
-callisti : Artists, thieves, envious, the lineage of the mysterious Spanish Methuselah is many things and more.
-nicholas Nicholas Toreador
-nicholas : Lost in history, Nicholas has failed to make any impressions on the cainite world. His lineage has a mountain to climb.
-andrew Andrew Toreador
-andrew : The 'archangel' of Normandy is a charismatic individual rumored to have dealings with the Cainite Heresy.
-helena Helena Toreador
-helena : Beautiful doesn't even start to describe the lineage of the Troyan. Even a glance from them seems like a blessing from the heavens.
-baldr Baldr Toreador
-baldr : The northern Toreador are still passionate individuals, seeking beauty in the far reaches of Europe.
-lubbock Lubbock Toreador
-lubbock : A fairly minor lineage of the Toreador clan, the Lubbock always seek to prove their artistic worth to their peers.
-vollgirre Vollgirre Toreador
-vollgirre : Cruel and spiteful, the French Baron was also blind to the intrigues of those he saw as his lessers.
-apollo Apollo Toreador
-apollo : Even by Toreador standards, Apollo cainites are quick to love and quicker to depress over lost love.
-rayeenalfen Rayeen al-Fen Toreador
-rayeenalfen : Scribes and scholars of the eastern world, this lineage faces a schism between elders and younglings.
 nissiku Nissiku Malkavian
 nissiku : The clever Prince, first childe of Malkav, is a mysterious being determined to bring down the mirage that is sanity.
 baytmajnoon Bay't Majnoon Malkavian
