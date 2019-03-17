@@ -12,7 +12,16 @@
 * **Menele**: The philosopher King was a paragon of Carthage. His dynasty respects wisdom and cunning, but takes a very hard stance on any hints of betrayal.* True Brujah: The true Childrens of Brujah are recluse scholars, watching the pitiful 'main clan' angering himself into oblivion.
 
 ### Gangrel
+* **Aajav**: This mongol lineage is one of impressive dueling and leadership skills, perhaps the last hurrah of the dying pagan world.
 * **Anda Gangrel**: The Anda themselves believed they were scions of Itügen, the earth goddess of Mongolian religion. Dobrul was her favored son, cursed by the Wan Kuei.
+* **Hukros**: This theologian is responsible for the creation of the Path of Lilith, an aberration to many Cainites prizing their biblical origin story.
+* **Kurru**: The God-King of Nubia was soundly beaten by the Setite clan long before Christ. His lineage is still one of pride and empire building.
+* **Lhiannan**: The druidic bloodline is fighting a losing battle against Christianity and all its followers, living or not.
+* **Odin**: The Einherjar, children of Caharl, are slowly losing ground to the followers of the Cross. But they won't go down without a brutal, epic final battle.
+* **Matasuntha**: The Hun nearly destroyed Rome once and is still whispered among the Ventrue as one of the greatest foe the clan has ever defeated.
+* **Rufus**: Solitary and brooding, the Basque vampire is only interested on being left alone.
+* **Vola**: A wild woman of the Icelandic wastes, Vola 'the Red' is a consummate raider and an uncaring mistress.
+* **Wah'Sheen**: Near-Asian Gangrel friendly, but wary, towards Islam, these vampires are nomadic and decentralized by nature.
 
 ### Laibon
 * **al-L'ama**: Of dubious loyalty to any sect, this lineage is plagued by internal conflicts akin to the clan as a whole.
@@ -72,24 +81,6 @@
 * **Tinia**: The Etruscan 'goddess' was a seeker of sensations and innovations at any cost. Mistress of the Italian peninsula, she left it one night without a trace.
 * **Veddartha**: His very existence is a mystery and everything regarding this vampire and his potential lineage is a secret well kept.
 
-wahsheen Wah'Sheen Gangrel
-wahsheen : Oriental Gangrels friendly, but wary, towards Islam, these vampires are nomadic and decentralized by nature.
-lhiannan Lhiannan
-lhiannan : The druidic bloodline is fighting a losing battle against Christianity and all its followers, living or not.
-odin Odin Gangrel
-odin : The Einherjar, children of Caharl, are slowly losing ground to the followers of the Cross. But they won't go down without a brutal, epic final battle.
-rufus Rufus Gangrel
-rufus : Solitary and brooding, the Basque vampire is only interested on being left alone.
-matasuntha Matasuntha Gangrel
-matasuntha : The Hun nearly destroyed Rome once and is still whsipered among the Ventrue as one of the greatest foe the clan has ever defeated.
-hukros Hukros Gangrel
-hukros : This theologist is responsable for the creation of the Path of Lilith, an aberration to many cainites prizing their biblical origin story.
-aajav Aajav Gangrel
-aajav : This mongol lineage is one of impressive dueling and leadership skills, perhaps the last hurrah of the dying pagan world.
-kurru Kurru Gangrel
-kurru : The God-King of Nubia was soundly beaten by the Setite clan long before Christ. His lineage is still one of pride and empire buidling.
-vola Vola Gangrel
-vola : A wild woman of the Icelandic wastes, Vola 'the Red' is a consummate raider and an uncaring mistress.
 kartarirya Kartarirya Tzimisce
 kartarirya : First Childe of Tzimisce, this bloodthirsty warrior rampages across India from his lair in Sri Lanka.
 byelobog Byelobog Tzimisce
