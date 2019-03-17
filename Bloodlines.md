@@ -22,6 +22,14 @@
 * **Leelan**d: The centerpiece of any Anarch movement, the Leeland lineage will never relent until all Tyrants have been dealt with permanently.
 * **Menele**: The philosopher King was a paragon of Carthage. His dynasty respects wisdom and cunning, but takes a very hard stance on any hints of betrayal.* True Brujah: The true Childrens of Brujah are recluse scholars, watching the pitiful 'main clan' angering himself into oblivion.
 
+### Cappadocian
+* **Byzar**: The reclusive Childe is the founder of one of the greatest city of the world, and operates behind the shadows to keep it his.
+* **Giovanni**: The Italian necromancers are a very close knit family and hide many unsavory secrets.
+* **Japhet**: The loyal Childe is a peace loving and reclusive man, but if slighted, he will go to great lengths to obtain revenge.
+* **Lamia**: The Cappadocian clan female bodyguards are fearsome warriors, and devoted worshipers of Lilith.
+* **Lazarene**: The rebel Childe is a man of strange alliances, untold knowledge and few friends.
+* **Premascine**: Utterly loyal to Ambrogino Giovanni, this small subgroup of the Giovanni family is single minded in its research of knowledge and power.
+
 ### Followers of Set
 * **Jormungandr**: This strange breed of Norse Setite is divided between the true believers of the great serpent and the greedy opportunists.
 * **Kahina**: This mistress of the Dream Court is a scheming sorceress working for her mysterious sire, the Sleeping Lord.
@@ -82,6 +90,15 @@
 * **Yima**: Perhaps only a myth, this Childe of Absimilliard was allegedly spared by the clan curse and has kept a normal appearance.
 * **Zvi**: The Jewish Prince of Prague is one of rebellion and rulership by trial. The Ventrue didn't take kindly of the slaying of their old prince at his hands though.
 
+### Ravnos
+**Alexandrite**: Native to Egypt, this lineage is renowned for his formal adherence to etiquette and severe self control.
+**Bay't Mujrim**: The 'criminals' are even less welcome in the muslim world than they are in the christian one, but their skills often find use.
+**Chandraputra**: The prestigious main lineage of the clan is the guardian of the Ravnos true legacy and identity.
+**Hazimel**: The prodigal Childe story is a long one, full of sorrow, betrayals, hubris and ultimately, redemption.
+**Lakeritos**: The  'wonder maker' had made himself needed in Constantinople but didn't survive long after the city's fall.
+**Ravana**: The Great Enemy has cast his lot with demons, sorcerers and even more vile things, forever cursing clan Ravnos by his mere existence.
+**Rroma**: The stereotypical thief and liar has become the more numerous branch of the Ravnos clan in mainland Europe.
+
 ### Toreador
 * **Apollo**: Even by Toreador standards, Apollo cainites are quick to love and quicker to depress over lost love.
 * **Andrew**: The 'archangel' of Normandy is a charismatic individual rumored to have dealings with the Cainite Heresy.
@@ -132,32 +149,6 @@
 * **Veddartha**: His very existence is a mystery and everything regarding this vampire and his potential lineage is a secret well kept.
 
 
-alexandrite Alexandrite Ravnos
-alexandrite : Native to Egypt, this lineage is renowned for his formal adherence to etiquette and severe self control.
-chandraputra Chandraputra Ravnos
-chandraputra : The prestigious main lineage of the clan is the guardian of the Ravnos true legacy and identity.
-hazimel Hazimel Ravnos
-hazimel : The prodigal Childe story is a long one, full of sorrow, betrayals, hubris and ultimately, redemption.
-ravana Ravana Ravnos
-ravana : The Great Enemy has cast his lot with demons, sorcerers and even more vile things, forever cursing clan Ravnos by his mere existence.
-rroma Rroma Ravnos
-rroma : The stereotypical thief and liar has become the more numerous branch of the Ravnos clan in mainland Europe.
-baytmujrim Bay't Mujrim Ravnos
-baytmujrim : The 'criminals' are even less welcome in the muslim world than they are in the christian one, but their skills often find use.
-lakeritos Lakeritos Ravnos
-lakeritos : The  'wonder maker' had made himself needed in Constantinople but didn't survive long after the city's fall.
-giovanni Giovanni Cappadocian
-giovanni : The Italian necromancers are a very close knit family and hide many unsavories secrets.
-lazarene Lazarene Cappadocian
-lazarene : The rebel Childe is a man of strange alliances, untold knowledge and few friends.
-japhet Japhet Cappadocian
-japhet : The loyal Childe is a peace loving and reclusive man, but if slighted, he will go to great lenghts to obtain revenge.
-byzar Byzar Cappadocian
-byzar : The reclusive Childe is the founder of one of the greatest city of the world, and operates behind the shadows to keep it his.
-premascine Premascine Cappadocian
-premascine : Utterly loyal to Ambrogino Giovanni, this small subgroup of the Giovanni family is single minded in its research of knowledge and power.
-lamia Lamia Cappadocian
-lamia : The cappadocian clan female bodyguards are fearsome warriors, and devoted worshippers of Lilith.
 molochim Molochim Baali
 molochim : The heirs of Carthage's true legacy are utter monsters or unlikely guardians of humanity, depending on who you ask.
 nergalite Nergalite Baali
