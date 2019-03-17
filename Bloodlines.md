@@ -12,8 +12,8 @@
 * **Ur-Shulgi**: The Herald of Destruction is probably the most fearsome vampire to still been active to this night. No one knows if he still only a vampire anymore.
 
 ### Baali
-**Molochim**: The heirs of Carthage's true legacy are utter monsters or unlikely guardians of humanity, depending on who you ask.
-**Nergalite**: The devil worshippers want to see the world burn after a long, screaming agony.
+* **Molochim**: The heirs of Carthage's true legacy are utter monsters or unlikely guardians of humanity, depending on who you ask.
+* **Nergalite**: The devil worshippers want to see the world burn after a long, screaming agony.
 
 ### Brujah
 * **Azif**: The conniving Jerusalemite known as Azif is a known diablerist and his lineage carry this shame in their veins.
