@@ -32,7 +32,7 @@
 * **Vola**: A wild woman of the Icelandic wastes, Vola 'the Red' is a consummate raider and an uncaring mistress.
 * **Wah'Sheen**: Near-Asian Gangrel friendly, but wary, towards Islam, these vampires are nomadic and decentralized by nature.
 
-### Laibon
+### Lasombra
 * **al-L'ama**: Of dubious loyalty to any sect, this lineage is plagued by internal conflicts akin to the clan as a whole.
 * **Blue Eye**: A mostly forgotten and unknown Childe of Lasombra. Said to be a native of a strange continent.
 * **Boukephos**: Second Childe of Lasombra, Boukephos was a Philosopher King of Greece, and retains his teaching habits in the night life. 
@@ -62,14 +62,14 @@
 * **Plague**: Handmaiden and lover of Malkav, the Plague Bride was broken by her Sire's death and is still trying to make sense of it to this night.
 
 ### Nosferatu
-**Absalon**: The shadow master of Denmark has recently lost control of his country after a long self imposed exile. His foes should take care not to think him dead though.
-**Alexius**: An ex prelate of the Eastern Roman Empire, Alexius was a skilled strategist and fighter.
-Trajan: Locked in a bitter feud with his rivals, this Nosferatu is one of the first to establish the characteristic web of information of his clan.
-**Bay't Mutasharid**: A key pillar of the Ashirra sect, the muslim nosferatus are stalwart guardians of the holy sites of Islam.
-**Vrykolakas**: The Matriarch is, with Baba Yaga, probably the only Childe of Absimilliard not bound blood to him. As such, she is a figure of mystery and reverence.
-**Yagnatia**: The Little Grandmother is an horrifying creature running away from even more horrifying creatures.
-**Yima**: Perhaps only a myth, this Childe of Absimilliard was allegedly spared by the clan curse and has kept a normal appearance.
-**Zvi**: The Jewish Prince of Prague is one of rebellion and rulership by trial. The Ventrue didn't take kindly of the slaying of their old prince at his hands though.
+* **Absalon**: The shadow master of Denmark has recently lost control of his country after a long self imposed exile. His foes should take care not to think him dead though.
+* **Alexius**: An ex prelate of the Eastern Roman Empire, Alexius was a skilled strategist and fighter.
+* Trajan: Locked in a bitter feud with his rivals, this Nosferatu is one of the first to establish the characteristic web of information of his clan.
+* **Bay't Mutasharid**: A key pillar of the Ashirra sect, the muslim nosferatus are stalwart guardians of the holy sites of Islam.
+* **Vrykolakas**: The Matriarch is, with Baba Yaga, probably the only Childe of Absimilliard not bound blood to him. As such, she is a figure of mystery and reverence.
+* **Yagnatia**: The Little Grandmother is an horrifying creature running away from even more horrifying creatures.
+* **Yima**: Perhaps only a myth, this Childe of Absimilliard was allegedly spared by the clan curse and has kept a normal appearance.
+* **Zvi**: The Jewish Prince of Prague is one of rebellion and rulership by trial. The Ventrue didn't take kindly of the slaying of their old prince at his hands though.
 
 ### Toreador
 * **Apollo**: Even by Toreador standards, Apollo cainites are quick to love and quicker to depress over lost love.
