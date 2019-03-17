@@ -11,6 +11,15 @@
 * **Leelan**d: The centerpiece of any Anarch movement, the Leeland lineage will never relent until all Tyrants have been dealt with permanently.
 * **Menele**: The philosopher King was a paragon of Carthage. His dynasty respects wisdom and cunning, but takes a very hard stance on any hints of betrayal.* True Brujah: The true Childrens of Brujah are recluse scholars, watching the pitiful 'main clan' angering himself into oblivion.
 
+### Followers of Set
+* **Jormungandr**: This strange breed of Norse Setite is divided between the true believers of the great serpent and the greedy opportunists.
+* **Kahina**: This mistress of the Dream Court is a scheming sorceress working for her mysterious sire, the Sleeping Lord.
+* **Khaibit**: The main Setite lineage is the blood of a God, the founders of nations and the leaders of the only true religion.
+* **Isis**: The infamous Kemintiri, consort of Set, is one of the most well known and feared opponent of the Setite clan. Her schemes are the scale of legends.
+* **Nefertiti**: This consort of Set is prone to succumb to random and inefficient scheming, often finding herself outwitted by the most unlikely of opponent.
+* **Sarrasine**: Ambitious and ruthless, Sarrasine was always his own man, never to be tied to only allegiance besides himself.
+* **Tawaret**: The fierce rival of Kemintiri famously defeated her during an epic battle, earning the fame of a Goddess of War for herself.
+
 ### Gangrel
 * **Aajav**: This mongol lineage is one of impressive dueling and leadership skills, perhaps the last hurrah of the dying pagan world.
 * **Anda Gangrel**: The Anda themselves believed they were scions of Itügen, the earth goddess of Mongolian religion. Dobrul was her favored son, cursed by the Wan Kuei.
@@ -52,6 +61,16 @@
 * **Nissiku**: The clever Prince, first childe of Malkav, is a mysterious being determined to bring down the mirage that is sanity.
 * **Plague**: Handmaiden and lover of Malkav, the Plague Bride was broken by her Sire's death and is still trying to make sense of it to this night.
 
+### Nosferatu
+**Absalon**: The shadow master of Denmark has recently lost control of his country after a long self imposed exile. His foes should take care not to think him dead though.
+**Alexius**: An ex prelate of the Eastern Roman Empire, Alexius was a skilled strategist and fighter.
+Trajan: Locked in a bitter feud with his rivals, this Nosferatu is one of the first to establish the characteristic web of information of his clan.
+**Bay't Mutasharid**: A key pillar of the Ashirra sect, the muslim nosferatus are stalwart guardians of the holy sites of Islam.
+**Vrykolakas**: The Matriarch is, with Baba Yaga, probably the only Childe of Absimilliard not bound blood to him. As such, she is a figure of mystery and reverence.
+**Yagnatia**: The Little Grandmother is an horrifying creature running away from even more horrifying creatures.
+**Yima**: Perhaps only a myth, this Childe of Absimilliard was allegedly spared by the clan curse and has kept a normal appearance.
+**Zvi**: The Jewish Prince of Prague is one of rebellion and rulership by trial. The Ventrue didn't take kindly of the slaying of their old prince at his hands though.
+
 ### Toreador
 * **Apollo**: Even by Toreador standards, Apollo cainites are quick to love and quicker to depress over lost love.
 * **Andrew**: The 'archangel' of Normandy is a charismatic individual rumored to have dealings with the Cainite Heresy.
@@ -64,6 +83,10 @@
 * **Rayeen al-Fen**: Scribes and scholars of the eastern world, this lineage faces a schism between elders and younglings.
 * **Salianna**: The Queen of the Courts of Love is the powerful matriarch of a grand lineage of political minded Toreador.
 * **Vollgirre**: Cruel and spiteful, the French Baron was also blind to the intrigues of those he saw as his lessers.
+
+### Tremere
+* **Tremere**: The Usurper clan is besieged by powerful foes, but can count on the close bounds of blood and loyalty of its members.
+* **Goratrix**: The prodigal apprentice of Tremere is as powerful as he is ambitious. A dangerous duo for both friends and foes.
 
 ### Tzimisce
 * **Andeleon**: Sometimes credited of bringing Vicissitude to the clan, this Greek childe of Tzimisce is one of the True Black Hand most well kept secret.
@@ -97,40 +120,6 @@
 * **Tinia**: The Etruscan 'goddess' was a seeker of sensations and innovations at any cost. Mistress of the Italian peninsula, she left it one night without a trace.
 * **Veddartha**: His very existence is a mystery and everything regarding this vampire and his potential lineage is a secret well kept.
 
-yagnatia Yagnatia Nosferatu
-yagnatia : The Little Grandmother is an horrifying creature running away from even more horrifying creatures.
-zvi Zvi Nosferatu
-zvi : The Jewish Prince of Prague is one of rebellion and rulership by trial. The ventrue didn't take kindly of the slaying of their old prince at his hands though.
-vrykolakas Vrykolakas Nosferatu
-vrykolakas : The Matriarch is, with Baba Yaga, probably the only Childe of Absimilliard not bound blood to him. As such, she is a figure of mystery and reverence.
-trajan Trajan Nosferatu
-trajan : Locked in a bitter feud with his rivals, this nosferatu is one of the first to establish the characteristic web of information of his clan.
-baytmutasharid Bay't Mutasharid Nosferatu
-baytmutasharid : A key pillar of the Ashirra sect, the muslim nosferatus are stalwart guardians of the holy sites of Islam.
-absalon Absalon Nosferatu
-absalon : The shadow master of Denmark has recently lost control of his country after a long self imposed exile. His foes should take care not to think him dead though.
-yima Yima Nosferatu
-yima : Perhaps only a myth, this Childe of Absimilliard was allegedly spared by the clan curse and has kept a normal appearance.
-alexius Alexius Nosferatu
-alexius : An ex prelate of the Eastern Roman Empire, Alexius was a skilled strategist and fighter.
-tremere Tremere
-tremere : The Usurper clan is besieged by powerful foes, but can count on the close bounds of blood and loyalty of its members.
-goratrix Goratrix Tremere
-goratrix : The prodigal apprentice of Tremere is as powerful as he is ambitious. A dangerous duo for both friends and foes.
-khaibit Khaibit Setite
-khabit : The main Setite lineage is the blood of a God, the founders of nations and the leaders of the only true religion.
-sarrasine Sarrasine Setite
-sarrasine : Ambitious and ruthless, Sarrasine was always his own man, never to be tied to only allegeance besides himself.
-jormungandr Jormungandr Setite
-jormungandr : This strange breed of Norse Setite is divided between the true believers of the great serpent and the greedy opportunists.
-kahina Kahina Setite
-kahina : Ths mistress of the Dream Court is a scheming sorceress working for her mysterious sire, the Sleeping Lord.
-isis Isis Setite
-isis : The infamous Kemintiri, consort of Set, is one of the most well known and feared opponent of the Setite clan. Her schemes are the scale of legends.
-tawaret Tawaret Setite
-tawaret : The fierce rival of Kemintiri famously defeated her during an epic battle, earning the fame of a Goddess of War for herself.
-nefertiti Nefertiti Setite
-nefertiti : This consort of Set is prone to succumb to random and inefficient scheming, often finding herself outwitted by the most unlikely of opponent.
 nabonidus Nabonidus Assamite
 nabonidus : A loyal agent of the Tal'Mahe'Ra, Nabonidus isn't above using personal feelings and manipulation to achieve his goals.
 shahiri Sha'Hiri Assamite
