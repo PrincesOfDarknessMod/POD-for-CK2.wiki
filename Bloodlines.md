@@ -65,6 +65,22 @@
 * **Salianna**: The Queen of the Courts of Love is the powerful matriarch of a grand lineage of political minded Toreador.
 * **Vollgirre**: Cruel and spiteful, the French Baron was also blind to the intrigues of those he saw as his lessers.
 
+### Tzimisce
+* **Andeleon**: Sometimes credited of bringing Vicissitude to the clan, this Greek childe of Tzimisce is one of the True Black Hand most well kept secret.
+* **Byelobog**: A wild vampire, aloof from the politics of his clan, the 'White God' is a dark deity of the Slavic pantheon.
+* **Demdemeh**: Ths African Tzimisce impressed the Eldest with his acceptance to change and is leading a blooming civilization despite his aberrant malformations.
+* **Djavakhi**: Cruel, even by Tzimisce standards, and ambitious to a fault, the Djavakhi lineage is one of brutal ambition.
+* **Draco**n: The rebel Childe of Tzimisce is an enigma. A survivor wishing for death, a lover spurning love and a father cursing his own progeny.
+* **Grozny**: The Butcher of Rus dwells in Kiev and doesn't allow anyone else to enter his city.
+* **Kartariry**a: First Childe of Tzimisce, this bloodthirsty warrior rampages across India from his lair in Sri Lanka.
+* **Rustovitch**: The Voivode of Voivode's grasp on his clan is tenuous at best, bit its mere existence is a testament to Vladimir political skill and sheer resilience.
+* **Ruthvenski**: Caretaker of the resting place of Tzimisce himself, the Ruthven lineage carry prestige among the clan, despite its troubling genealogy.
+* **Tabak**: An influential aristocrat among the Tzimisce, Tabak takes pride in choosing his childer with great care.
+* **Triglav**: Second of command of Yorak and prophet of the Clan, Triglav was slain by the Dracon, starting a feud between their lineages.
+* **Vykos**: The son of Constantinople is a learned hedonist, broker of peace between his clan and the German Ventrue.
+* **Yaroslavich**: One of the most thoroughly evil vampire to walk the earth, Hedeon is a chaotic aberration caring only his whims.
+* **Yorak**: The leader of the Cathedral of Flesh and custodian of Tzimisce during his centuries of recovery, Yorak was the most important member of his clan for millenias.
+
 ### Ventrue
 * **Alexander**: Often mistaken for a Toreador, the Prince of Paris is a lover of arts and beauty... but also prone to jealousy and indolence.
 * **Antonian**: The Architect of Constantinople, member of the Dream, was a vampire of overwhelming passion.
@@ -81,34 +97,6 @@
 * **Tinia**: The Etruscan 'goddess' was a seeker of sensations and innovations at any cost. Mistress of the Italian peninsula, she left it one night without a trace.
 * **Veddartha**: His very existence is a mystery and everything regarding this vampire and his potential lineage is a secret well kept.
 
-kartarirya Kartarirya Tzimisce
-kartarirya : First Childe of Tzimisce, this bloodthirsty warrior rampages across India from his lair in Sri Lanka.
-byelobog Byelobog Tzimisce
-byelobog : A wild vampire, aloof from the politics of his clan, the 'White God' is a dark deity of the Slavic pantheon.
-yaroslavich Yaroslavich Tzimisce
-yaroslavich : One of the most thoroughly evil vampire to walk the earth, Hedeon is a chaotic aberration caring only his whims.
-triglav Triglav Tzimisce
-triglav : Second of command of Yorak and prophet of the Clan, Triglav was slain by the Dracon, starting a feud between their lineages.
-rustovitch Rustovitch Tzimisce
-rustovitch : The Voivode of Voivode's grasp on his clan is tenuous at best, bit its mere existence is a testament to Vladimir political skill and sheer resilience.
-ruthvenski Ruthvenski Tzimisce
-ruthvenski : Caretaker of the resting place of Tzimisce himself, the Ruthven lineage carry prestige among the clan, despite its troubling genealogy.
-grozny Grozny Tzimisce
-grozny : The Butcher of Rus dwells in Kiev and doesn't allow anyone else to enter his city.
-vykos Vykos Tzimisce
-vykos : The son of Constantinople is a learned hedonist, broker of peace between his clan and the German Ventrue.
-dracon Dracon Tzimisce
-dracon : The rebel Childe of Tzimisce is an enigma. A survivor wishing for death, a lover spurning love and a father cursing his own progeny.
-yorak Yorak Tzimisce
-yorak : The leader of the Cathedral of Flesh and custodian of Tzimisce during his centuries of recovery, Yorak was the most important member of his clan for millenias.
-tabak Tabak Tzimisce
-tabak : An influential aristocrat among the Tzimisce, Tabak takes pride in choosing his childer with great care.
-djavakhi Djavakhi Tzimisce
-djavakhi : Cruel, even by Tzimisce standards, and ambitious to a fault, the Djavakhi lineage is one of brutal ambition.
-andeleon Andeleon Tzimisce
-andeleon : Sometimes credited of bringing Vicissitude to the clan, this Greek childe of Tzimisce is one of the True Black Hand most well kept secret.
-demdemeh Demdemeh Tzimisce
-demdemeh : Ths African Tzimisce impressed the Eldest with his acceptance to change and is leading a blooming civilization despite his aberrant malformations.
 yagnatia Yagnatia Nosferatu
 yagnatia : The Little Grandmother is an horrifying creature running away from even more horrifying creatures.
 zvi Zvi Nosferatu
