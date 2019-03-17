@@ -1,4 +1,15 @@
 ## Kindred Bloodlines:
+### Assamite
+* **Abu Ilaf**: A seeker of Golconda, Abu Ilaf is aloof of Alamut politics and seek worthy students and teachers.
+* **Anath**: The Queen of War and Love is the mysterious progenitor of some of the more famous, and infamous, Assamite to have ever walked the Earth.
+* **Anosh**: The heretic follower of Lilith is a man stuck between the main clan and the fearsome True Black Hand. Still, he endures and even prospers.
+* **Azrael**: Izhim is the Thrice Cursed, the first victim of the Baali Curse and one of the founders of the True Black Hand.
+* **Nakurtum**: One of the rare female embraced by Haqim, Nakurtum is ambitious and wishes for grand sweeping changes to the old order of the clan.
+* **Jamal**: This Childe of Haqim is the most fervent proponent of Islam among the clan. In the coming schism, he is the favorite.
+* **Nabonidus**: A loyal agent of the Tal'Mahe'Ra, Nabonidus isn't above using personal feelings and manipulation to achieve his goals.
+* **Sha'Hiri**: This ancient Assamite has kept the clan together since the disappearance of Haqim. Some says his presence is the only barrier between stability and a brutal schism.
+* **Thetmes**: The loyal right hand of Ur-Shulgi and leader of the Web of Knives is a powerful vampire, but has serious issues keeping his progeny in line.
+* **Ur-Shulgi**: The Herald of Destruction is probably the most fearsome vampire to still been active to this night. No one knows if he still only a vampire anymore.
 
 ### Brujah
 * **Azif**: The conniving Jerusalemite known as Azif is a known diablerist and his lineage carry this shame in their veins.
@@ -120,26 +131,7 @@
 * **Tinia**: The Etruscan 'goddess' was a seeker of sensations and innovations at any cost. Mistress of the Italian peninsula, she left it one night without a trace.
 * **Veddartha**: His very existence is a mystery and everything regarding this vampire and his potential lineage is a secret well kept.
 
-nabonidus Nabonidus Assamite
-nabonidus : A loyal agent of the Tal'Mahe'Ra, Nabonidus isn't above using personal feelings and manipulation to achieve his goals.
-shahiri Sha'Hiri Assamite
-shahiri : This ancient Assamite has kept the clan together since the disappearance of Haqim. Some says his presence is the only barrier between stability and a brutal schism.
-anath Anath Assamite
-anath : The Queen of War and Love is the mysterious progenitor of some of the more famous, and infamous, Assamite to have ever walked the Earth.
-jamal Jamal Assamite
-jamal : This Childe of Haqim is the most fervent proponent of Islam among the clan. In the coming schism, he is the favorite.
-urshulgi Ur-Shulgi Assamite
-urshulgi : The Herald of Destruction is probably the most fearsome vampire to still been active to this night. No one knows if he still only a vampire anymore.
-thetmes Thetmes Assamite
-thetmes : The loyal right hand of Ur-Shulgi and leader of the Web of Knives is a powerful vampire, but has serious issues keeping his progeny in line.
-anosh Anosh Assamite
-anosh : The heretic follower of Lilith is a man stuck between the main clan and the fearsome True Black Hand. Still, he endures and even prosperes.
-azrael Azrael Assamite
-azrael : Izhim is the Thrice Cursed, the first victim of the Baali Curse and one of the founders of the True Black Hand.
-nakurtum Nakurtum Assamite
-nakurtum : One of the rare female embraced by Haqim, Nakurtum is ambitious and wishes for grand sweeping changes to the old order of the clan.
-abuilaf Abu Ilaf Assamite
-abuilaf : A seeker of Golconda, Abu Ilaf is aloof of Alamut politics and seek worthy students and teachers.
+
 alexandrite Alexandrite Ravnos
 alexandrite : Native to Egypt, this lineage is renowned for his formal adherence to etiquette and severe self control.
 chandraputra Chandraputra Ravnos
