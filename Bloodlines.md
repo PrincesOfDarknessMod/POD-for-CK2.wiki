@@ -1,35 +1,25 @@
-### Kindred Bloodlines:
+## Kindred Bloodlines:
 
-anda Anda Gangrel
-anda : The Anda themselves believed they were scions of Itügen, the earth goddess of Mongolian religion. Dobrul was her favored son, cursed by the Wan Kuei.
-tinia Tinia Ventrue
-tinia : The Etruscan 'goddess' was a seeker of sensations and innovations at any cost. Mistress of the Italian peninsula, she left it one night without a trace.
-hardestadt Hardestadt Ventrue
-hardestadt : The German Ventrue have supplanted their Roman cousins as masters of the clan. Regal and loyalists to a fault, they are the model of any true Ventrue.
-mithras Mithras Ventrue
-mithras : The Once and Forever King of England is perhaps one of the most influential Ventrue of History. His lineage carry great strenght and expectations.
-alexander Alexander Ventrue
-alexander : Often mistaken for a Toreador, the Prince of Paris is a lover of arts and beauty... but also prone to jealousy and indolence.
-antonian Antonian Ventrue
-antonian : The Architect of Constantinople, member of the Dream, was a vampire of overwhelming passion.
-antonius Antonius Ventrue
-antonius : The Boy-King of Cairo has dreams of Godhood and little patience for competing challengers to his claim.
-camilla Camilla Ventrue
-camilla : The Eternal Consul was once master of Rome, uniter of vampire kind and destroyer of Troile and unholy Carthage. His lineage sweels with rightful pride.
-eigermann Eigermann Ventrue
-eigermann : One of the few Ventrue to always refuse Roman's rule, his lineage are the true ancestors of Germany's vampire.
-artemis Artemis Ventrue
-artemis : The beloved of Ventrue was a fierce battle maiden and lover of philosophy. She was the first to charge hated Carthage, and the first to fall.
-bindusara Bindusara Ventrue
-bindusara : An oddity among the Ventrue, Bindusara is a scholar with very poor understandings of politics, making his lineage challenged to hold their own as kings of the night.
-veddartha Veddartha Ventrue
-veddartha : His very existence is a mystery and everything regarding this vampire and his potential lineage is a secret well kept.
-arakur Arakur Ventrue
-arakur : Cruel and bestial, the Arakur lineage seems also prone to bad decisions at a whim, reflecting their foolish ancestor.
-medon Medon Ventrue
-medon : The God King of the Aegean was blinded by his hubris and was the first of his age to be killed by mere kine.
-nefermeriisis Nefer-Meri-Isis Ventrue
-nefermeriisis : Defiant and rebel, this lineage is prideful on its connection to the legendary woman who fought Set himself to a standstill.
+### Gangrel
+* **Anda Gangrel**: The Anda themselves believed they were scions of Itügen, the earth goddess of Mongolian religion. Dobrul was her favored son, cursed by the Wan Kuei.
+
+### Ventrue
+* **Alexander Ventrue**: Often mistaken for a Toreador, the Prince of Paris is a lover of arts and beauty... but also prone to jealousy and indolence.
+* **Antonian Ventrue**: The Architect of Constantinople, member of the Dream, was a vampire of overwhelming passion.
+* **Antonius Ventrue**: The Boy-King of Cairo has dreams of Godhood and little patience for competing challengers to his claim.
+* **Arakur Ventrue**: Cruel and bestial, the Arakur lineage seems also prone to bad decisions at a whim, reflecting their foolish ancestor.
+* **Artemis Ventrue**: The beloved of Ventrue was a fierce battle maiden and lover of philosophy. She was the first to charge hated Carthage, and the first to fall.
+* **Bindusara Ventrue**: An oddity among the Ventrue, Bindusara is a scholar with very poor understandings of politics, making his lineage challenged to hold their own as kings of the night.
+* **Camilla Ventrue**: The Eternal Consul was once master of Rome, uniter of vampire kind and destroyer of Troile and unholy Carthage. His lineage sweels with rightful pride.
+* **Eigermann Ventrue**: One of the few Ventrue to always refuse Roman's rule, his lineage are the true ancestors of Germany's vampire.
+* **Hardestadt Ventrue**: The German Ventrue have supplanted their Roman cousins as masters of the clan. Regal and loyalists to a fault, they are the model of any true Ventrue.
+* **Medon Ventrue**: The God King of the Aegean was blinded by his hubris and was the first of his age to be killed by mere kine.
+* **Mithras Ventrue**: The Once and Forever King of England is perhaps one of the most influential Ventrue of History. His lineage carry great strenght and expectations.
+* **Nefer-Meri-Isis Ventrue**: Defiant and rebel, this lineage is prideful on its connection to the legendary woman who fought Set himself to a standstill.
+* **Tinia Ventrue**: The Etruscan 'goddess' was a seeker of sensations and innovations at any cost. Mistress of the Italian peninsula, she left it one night without a trace.
+* **Veddartha Ventrue**: His very existence is a mystery and everything regarding this vampire and his potential lineage is a secret well kept.
+
+
 baytmushakis Bay't Mushakis Brujah
 baytmushakis : The Children of Carthage pushed back the Ventrue after their great atrocity. They still protect the Middle East and beyond from their ancient foe.
 hannibal Hannibal Brujah
