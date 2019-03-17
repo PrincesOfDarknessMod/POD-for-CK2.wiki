@@ -14,6 +14,22 @@
 ### Gangrel
 * **Anda Gangrel**: The Anda themselves believed they were scions of Itügen, the earth goddess of Mongolian religion. Dobrul was her favored son, cursed by the Wan Kuei.
 
+### Laibon
+* **al-L'ama**: Of dubious loyalty to any sect, this lineage is plagued by internal conflicts akin to the clan as a whole.
+* **Blue Eye**: A mostly forgotten and unknown Childe of Lasombra. Said to be a native of a strange continent.
+* **Boukephos**: Second Childe of Lasombra, Boukephos was a Philosopher King of Greece, and retains his teaching habits in the night life. 
+* **De Ruiz**: The master of Christian Iberia is a fierce foe of the Andalusian Ashirra, and intends his future victory as his first power-play in the grand scheme of things.
+* **Gratiano**: The Veronese is the youngest Childe of Lasombra. Proud and ambitious to a fault, his destiny won't be an easy one.
+* **Karotos**: An almost unknown Childe of Lasombra, only recorded as Sylvester de Ruiz and Ambrosio Monçada ancestor.
+* **Khanom Mehr**: One of the elusive 4th generation guardians of Lasombra's tomb, known for her devious tactics.
+* **Kiasyd**: Created by the Lasombra Marconius, this bloodline presents fae like traits and a brooding contenance.
+* **Montano**: The eldest childe of Lasombra is a staunch loyalist, his sire's keeper and a master of obtenebration without compare.
+* **Narses**: The lineage of the great Heretic has an heavy burden to bear, the stain and the legacy of the Cainite Heresy is theirs by right.
+* **Qabilat al-Khayal**: The Muslim Lasombra are fighting for their survival against the Christians who have exiled them from the clan.
+* **Sybil**: This mysterious figure, believed to be from another continent altogether, is rumored to be the only female Lasombra ever truly embraced.
+* **Tepelit**: One of the protectors of Lasombra's tomb, rumored to be the owner of powerful artifacts.
+* **Tubalcain**: Master of Domination, this Childe of Lasombra is an old foe of the powerful Mithras of London, continuing the millennia old feud between their respective clans.
+
 ### Malkavian
 * **Banes**: Plagued by a split personality, the Banes lineage is a complex amalgam of Tyrants and Caretakers, often at the same time.
 * **Bay't Majnoon**: Scholars and oracles of the Middle-East, these Malkavians enjoy a more respected reputation than their western cousins.
@@ -56,34 +72,6 @@
 * **Tinia**: The Etruscan 'goddess' was a seeker of sensations and innovations at any cost. Mistress of the Italian peninsula, she left it one night without a trace.
 * **Veddartha**: His very existence is a mystery and everything regarding this vampire and his potential lineage is a secret well kept.
 
-kiasyd Kiasyd
-kiasyd : Created by the Lasombra Marconius, this bloodline presents fae like traits and a brooding contenance.
-montano Montano Lasombra
-montano : The eldest childe of Lasombra is a staunch loyalist, his sire's keeper and a master of obtenebration without compare.
-deruiz De Ruiz Lasombra
-deruiz : The master of Christian Iberia is a fierce foe of the andalusian Ashirra, and intends his future victory as his first powerplay in the grand scheme of things.
-narses Narses Lasombra
-narses : The lineage of the great Heretic has an heavy burden to bear, the stain and the legacy of the Cainite Heresy is theirs by right.
-boukephos Boukephos Lasombra
-boukephos : Second Childe of Lasombra, Boukephos was a Philosopher King of Greece, and retains his teaching habits in the night life. 
-sybil Sybil Lasombra
-sybil : This mysterious figure, believed to be from another continent altogether, is rumored to be the only female Lasombra ever truly embraced.
-gratiano Gratiano Lasombra
-gratiano : The Veronese is the youngest Childe of Lasombra. Proud and ambitious to a fault, his destiny won't be an easy one.
-khanommehr Khanom Mehr Lasombra
-khanommehr : One of the elusive 4th generation guardians of Lasombra's tomb, known for her devious tactics.
-karotos Karotos Lasombra
-karotos : An almost unknown Childe of Lasombra, only recorded as Sylvester de Ruiz and Ambrosio Monçada ancestor.
-qabilatalkhayal Qabilat al-Khayal Lasombra
-qabilatalkhayal : The Muslim Lasombra are fighting for their survival against the Christians who have exied them from the clan.
-allama al-L'ama Lasombra
-allama : Of dubious loyalty to any sect, this lineage is plagued by internal conflicts akin to the clan as a whole.
-tubalcain Tubalcain Lasombra
-tubalcain : Master of Domination, this Childe of Lasombra is an old foe of the powerful Mithras of London, continuing the millenia old feud between their respective clans.
-tepelit Tepelit Lasombra
-tepelit : One of the protectors of Lasombra's tomb, rumored to be the owner of powerfuls artefacts.
-blueeye Blue Eye Lasombra
-blueeye : A mostly forgotten and unknown Childe of Lasombra. Said to be a native of a strange continent.
 wahsheen Wah'Sheen Gangrel
 wahsheen : Oriental Gangrels friendly, but wary, towards Islam, these vampires are nomadic and decentralized by nature.
 lhiannan Lhiannan
