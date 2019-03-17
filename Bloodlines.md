@@ -1,72 +1,61 @@
 ## Kindred Bloodlines:
 
 ### Brujah
-* Bay't Mushakis Brujah: The Children of Carthage pushed back the Ventrue after their great atrocity. They still protect the Middle East and beyond from their ancient foe.
-* Hannibal Brujah: The lineage of the great foe of Rome is made of great strategists… but often oblivious to political intrigues.
-* Losario Brujah: An oddity of their clan, this Italian lineage is made of astute, wise and political Brujah, often seen as princes or kingmakers.
-* Leeland Brujah: The centerpiece of any Anarch movement, the Leeland lineage will never relent until all Tyrants have been dealt with permanently.
-* Menele Brujah: The philosopher King was a paragon of Carthage. His dynasty respects wisdom and cunning, but takes a very hard stance on any hints of betrayal.
-* Dominic Brujah: The Mercenary Lord of Carthage burns with hatred for all the cowardly Ventrue who destroyed his beloved utopia.
-* Gersakkun Brujah: A mysterious part of Troile's legacy, the children of Gersakkun are respected for their ancient link to the phoenician cradle of the clan.
-* True Brujah: The true Childrens of Brujah are recluse scholars, watching the pitiful 'main clan' angering himself into oblivion.
-* Guillaume Brujah: The master of Burgundy is a shrewd and efficient administrator, and a seeker of Golconda.
-* Azif Brujah: The conniving Jerusalemite known as Azif is a known diablerist and his lineage carry this shame in their veins.
+* **Azif**: The conniving Jerusalemite known as Azif is a known diablerist and his lineage carry this shame in their veins.
+* **Bay't Mushakis**: The Children of Carthage pushed back the Ventrue after their great atrocity. They still protect the Middle East and beyond from their ancient foe.
+* **Dominic**: The Mercenary Lord of Carthage burns with hatred for all the cowardly Ventrue who destroyed his beloved utopia.
+* **Gersakkun**: A mysterious part of Troile's legacy, the children of Gersakkun are respected for their ancient link to the Phoenician cradle of the clan.
+* **Guillaume**: The master of Burgundy is a shrewd and efficient administrator, and a seeker of Golconda.
+* **Hannibal**: The lineage of the great foe of Rome is made of great strategists… but often oblivious to political intrigues.
+* **Losario**: An oddity of their clan, this Italian lineage is made of astute, wise and political Brujah, often seen as princes or kingmakers.
+* **Leelan**d: The centerpiece of any Anarch movement, the Leeland lineage will never relent until all Tyrants have been dealt with permanently.
+* **Menele**: The philosopher King was a paragon of Carthage. His dynasty respects wisdom and cunning, but takes a very hard stance on any hints of betrayal.* True Brujah: The true Childrens of Brujah are recluse scholars, watching the pitiful 'main clan' angering himself into oblivion.
 
 ### Gangrel
 * **Anda Gangrel**: The Anda themselves believed they were scions of Itügen, the earth goddess of Mongolian religion. Dobrul was her favored son, cursed by the Wan Kuei.
 
+### Malkavian
+* **Banes**: Plagued by a split personality, the Banes lineage is a complex amalgam of Tyrants and Caretakers, often at the same time.
+* **Bay't Majnoon**: Scholars and oracles of the Middle-East, these Malkavians enjoy a more respected reputation than their western cousins.
+* **Brahina**: The lineage of Indian priests is surprisingly sane, and was the catalyst for many majors events in the clan history.
+* **De Laurent**: Relentless scholar, De Laurent has made many friends, and many more foes during his travels around the world.
+* **Eater**: Rumored to feed on 'True Names', the Eater is a dark legend among Malkavians, and his lineage is mostly silent about their progenitor.
+* **Izaha**: The Biblical Elimelech of Judea is a fearsome monster, having long ago shredded any remnants of sanity in his mind.
+* **Lamdiel**: Not much is known about Lamdiel, except his fascination about appearing as visions into the dreams and nightmarrs of his lineage.
+* **Lerterimas**: This Finiish lineage is one of witches and abhorrent spells, only dedicated to doom and darkness.
+* **Midiann**: The prince of Hamburg is a puppet of stronger Cainites, his lineage is often found in situations way over their heads.
+* **Nissiku**: The clever Prince, first childe of Malkav, is a mysterious being determined to bring down the mirage that is sanity.
+* **Plague**: Handmaiden and lover of Malkav, the Plague Bride was broken by her Sire's death and is still trying to make sense of it to this night.
+
 ### Toreador
-* Nephilim Toreador: The heirs of Michael are the legacy of the greatest utopia the cainite world has ever seen : Constantinople.
-* Salianna Toreador: The Queen of the Courts of Love is the powerful matriarch of a grand lineage of political minded Toreador.
-* Callisti Toreador: Artists, thieves, envious, the lineage of the mysterious Spanish Methuselah is many things and more.
-* Nicholas Toreador: Lost in history, Nicholas has failed to make any impressions on the cainite world. His lineage has a mountain to climb.
-* Andrew Toreador: The 'archangel' of Normandy is a charismatic individual rumored to have dealings with the Cainite Heresy.
-* Helena Toreador: Beautiful doesn't even start to describe the lineage of the Troyan. Even a glance from them seems like a blessing from the heavens.
-* Baldr Toreador: The northern Toreador are still passionate individuals, seeking beauty in the far reaches of Europe.
-* Lubbock Toreador: A fairly minor lineage of the Toreador clan, the Lubbock always seek to prove their artistic worth to their peers.
-* Vollgirre Toreador: Cruel and spiteful, the French Baron was also blind to the intrigues of those he saw as his lessers.
-* Apollo Toreador: Even by Toreador standards, Apollo cainites are quick to love and quicker to depress over lost love.
-* Rayeen al-Fen Toreador: Scribes and scholars of the eastern world, this lineage faces a schism between elders and younglings.
+* **Apollo**: Even by Toreador standards, Apollo cainites are quick to love and quicker to depress over lost love.
+* **Andrew**: The 'archangel' of Normandy is a charismatic individual rumored to have dealings with the Cainite Heresy.
+* **Baldr**: The northern Toreador are still passionate individuals, seeking beauty in the far reaches of Europe.
+* **Callisti**: Artists, thieves, envious, the lineage of the mysterious Spanish Methuselah is many things and more.
+* **Helena**: Beautiful doesn't even start to describe the lineage of the Troyan. Even a glance from them seems like a blessing from the heavens.
+* **Lubbock**: A fairly minor lineage of the Toreador clan, the Lubbock always seek to prove their artistic worth to their peers.
+* **Nephilim**: The heirs of Michael are the legacy of the greatest utopia the cainite world has ever seen : Constantinople.
+* **Nicholas**: Lost in history, Nicholas has failed to make any impressions on the cainite world. His lineage has a mountain to climb.
+* **Rayeen al-Fen**: Scribes and scholars of the eastern world, this lineage faces a schism between elders and younglings.
+* **Salianna**: The Queen of the Courts of Love is the powerful matriarch of a grand lineage of political minded Toreador.
+* **Vollgirre**: Cruel and spiteful, the French Baron was also blind to the intrigues of those he saw as his lessers.
 
 ### Ventrue
-* **Alexander Ventrue**: Often mistaken for a Toreador, the Prince of Paris is a lover of arts and beauty... but also prone to jealousy and indolence.
-* **Antonian Ventrue**: The Architect of Constantinople, member of the Dream, was a vampire of overwhelming passion.
-* **Antonius Ventrue**: The Boy-King of Cairo has dreams of Godhood and little patience for competing challengers to his claim.
-* **Arakur Ventrue**: Cruel and bestial, the Arakur lineage seems also prone to bad decisions at a whim, reflecting their foolish ancestor.
-* **Artemis Ventrue**: The beloved of Ventrue was a fierce battle maiden and lover of philosophy. She was the first to charge hated Carthage, and the first to fall.
-* **Bindusara Ventrue**: An oddity among the Ventrue, Bindusara is a scholar with very poor understandings of politics, making his lineage challenged to hold their own as kings of the night.
-* **Camilla Ventrue**: The Eternal Consul was once master of Rome, uniter of vampire kind and destroyer of Troile and unholy Carthage. His lineage sweels with rightful pride.
-* **Eigermann Ventrue**: One of the few Ventrue to always refuse Roman's rule, his lineage are the true ancestors of Germany's vampire.
-* **Hardestadt Ventrue**: The German Ventrue have supplanted their Roman cousins as masters of the clan. Regal and loyalists to a fault, they are the model of any true Ventrue.
-* **Medon Ventrue**: The God King of the Aegean was blinded by his hubris and was the first of his age to be killed by mere kine.
-* **Mithras Ventrue**: The Once and Forever King of England is perhaps one of the most influential Ventrue of History. His lineage carry great strenght and expectations.
-* **Nefer-Meri-Isis Ventrue**: Defiant and rebel, this lineage is prideful on its connection to the legendary woman who fought Set himself to a standstill.
-* **Tinia Ventrue**: The Etruscan 'goddess' was a seeker of sensations and innovations at any cost. Mistress of the Italian peninsula, she left it one night without a trace.
-* **Veddartha Ventrue**: His very existence is a mystery and everything regarding this vampire and his potential lineage is a secret well kept.
+* **Alexander**: Often mistaken for a Toreador, the Prince of Paris is a lover of arts and beauty... but also prone to jealousy and indolence.
+* **Antonian**: The Architect of Constantinople, member of the Dream, was a vampire of overwhelming passion.
+* **Antonius**: The Boy-King of Cairo has dreams of Godhood and little patience for competing challengers to his claim.
+* **Arakur**: Cruel and bestial, the Arakur lineage seems also prone to bad decisions at a whim, reflecting their foolish ancestor.
+* **Artemis**: The beloved of Ventrue was a fierce battle maiden and lover of philosophy. She was the first to charge hated Carthage, and the first to fall.
+* **Bindusara**: An oddity among the Ventrue, Bindusara is a scholar with very poor understandings of politics, making his lineage challenged to hold their own as kings of the night.
+* **Camilla**: The Eternal Consul was once master of Rome, uniter of vampire kind and destroyer of Troile and unholy Carthage. His lineage swells with rightful pride.
+* **Eigermann**: One of the few Ventrue to always refuse Roman's rule, his lineage are the true ancestors of Germany's vampire.
+* **Hardestadt**: The German Ventrue have supplanted their Roman cousins as masters of the clan. Regal and loyalists to a fault, they are the model of any true Ventrue.
+* **Medon**: The God King of the Aegean was blinded by his hubris and was the first of his age to be killed by mere kine.
+* **Mithras**: The Once and Forever King of England is perhaps one of the most influential Ventrue of History. His lineage carry great strength and expectations.
+* **Nefer-Meri-Isis**: Defiant and rebel, this lineage is prideful on its connection to the legendary woman who fought Set himself to a standstill.
+* **Tinia**: The Etruscan 'goddess' was a seeker of sensations and innovations at any cost. Mistress of the Italian peninsula, she left it one night without a trace.
+* **Veddartha**: His very existence is a mystery and everything regarding this vampire and his potential lineage is a secret well kept.
 
-
-nissiku Nissiku Malkavian
-nissiku : The clever Prince, first childe of Malkav, is a mysterious being determined to bring down the mirage that is sanity.
-baytmajnoon Bay't Majnoon Malkavian
-baytmajnoon : Scholars and oracles of the Middle-East, these malkavians enjoy a more respected reputation than their western cousins.
-lamdiel Lamdiel Malkavian
-lamdiel : Not much is known about Lamdiel, except his fascination about appearing as visions into the dreams and nightmars of his lineage.
-eater Eater Malkavian
-eater : Rumored to feed on 'True Names', the Eater is a dark legend among malkavians, and his lineage is mostly silent about their progenitor.
-brahina Brahina Malkavian
-brahina : The lineage of Indian priests is surprinsigly sane, and was the catalyst for many majors events in the clan history.
-delaurent De Laurent Malkavian
-delaurent : Relentless scholar, De Laurent has made namy friends, and many more foes during his travels around the world.
-midian Midian Malkavian
-midian : The prince of Hamburg is a puppet of stronger cainites, his lineage is often found in situations way over their heads.
-banes Banes Malkavian
-banes : Plagued by a split personality, the Banes lineage is a complex amalgam of Tyrants and Caretakers, often at the same time.
-plague Plague Malkavian
-plague : Handmaiden and lover of Malkav, the Plague Bride was broken by her Sire's death and is still tryting to make sense of it to this night.
-izaha Izaha Malkavian
-izaha : The Biblical Elimelech of Judea is a fearsome monster, having long ago shreded any remnants of sanity in his mind.
-lerterimas Lerterimas Malkavian
-lerterimas : This Finiish lineage is one of witches and abhorrents spells, only dedicated to doom and darkness.
 kiasyd Kiasyd
 kiasyd : Created by the Lasombra Marconius, this bloodline presents fae like traits and a brooding contenance.
 montano Montano Lasombra
