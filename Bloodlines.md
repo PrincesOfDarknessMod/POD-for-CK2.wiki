@@ -11,6 +11,10 @@
 * **Thetmes**: The loyal right hand of Ur-Shulgi and leader of the Web of Knives is a powerful vampire, but has serious issues keeping his progeny in line.
 * **Ur-Shulgi**: The Herald of Destruction is probably the most fearsome vampire to still been active to this night. No one knows if he still only a vampire anymore.
 
+### Baali
+**Molochim**: The heirs of Carthage's true legacy are utter monsters or unlikely guardians of humanity, depending on who you ask.
+**Nergalite**: The devil worshippers want to see the world burn after a long, screaming agony.
+
 ### Brujah
 * **Azif**: The conniving Jerusalemite known as Azif is a known diablerist and his lineage carry this shame in their veins.
 * **Bay't Mushakis**: The Children of Carthage pushed back the Ventrue after their great atrocity. They still protect the Middle East and beyond from their ancient foe.
@@ -91,13 +95,19 @@
 * **Zvi**: The Jewish Prince of Prague is one of rebellion and rulership by trial. The Ventrue didn't take kindly of the slaying of their old prince at his hands though.
 
 ### Ravnos
-**Alexandrite**: Native to Egypt, this lineage is renowned for his formal adherence to etiquette and severe self control.
-**Bay't Mujrim**: The 'criminals' are even less welcome in the muslim world than they are in the christian one, but their skills often find use.
-**Chandraputra**: The prestigious main lineage of the clan is the guardian of the Ravnos true legacy and identity.
-**Hazimel**: The prodigal Childe story is a long one, full of sorrow, betrayals, hubris and ultimately, redemption.
-**Lakeritos**: The  'wonder maker' had made himself needed in Constantinople but didn't survive long after the city's fall.
-**Ravana**: The Great Enemy has cast his lot with demons, sorcerers and even more vile things, forever cursing clan Ravnos by his mere existence.
-**Rroma**: The stereotypical thief and liar has become the more numerous branch of the Ravnos clan in mainland Europe.
+* **Alexandrite**: Native to Egypt, this lineage is renowned for his formal adherence to etiquette and severe self control.
+* **Bay't Mujrim**: The 'criminals' are even less welcome in the muslim world than they are in the christian one, but their skills often find use.
+* **Chandraputra**: The prestigious main lineage of the clan is the guardian of the Ravnos true legacy and identity.
+* **Hazimel**: The prodigal Childe story is a long one, full of sorrow, betrayals, hubris and ultimately, redemption.
+* **Lakeritos**: The  'wonder maker' had made himself needed in Constantinople but didn't survive long after the city's fall.
+* **Ravana**: The Great Enemy has cast his lot with demons, sorcerers and even more vile things, forever cursing clan Ravnos by his mere existence.
+* **Rroma**: The stereotypical thief and liar has become the more numerous branch of the Ravnos clan in mainland Europe.
+
+### Salubri
+* **Enosh**: The wise counsel of this lineage of salubris has avoided many critical mistakes of being made.
+* **Rayzeel**: The first healer of the Salubri is a songstress capable of healing body, mind and soul.
+* **Samiel**: The first warrior of the Salubri felled deamons by the dozens and, allegedly, defeated Tzimisce himself in single combat before dying from his wounds.
+* **Twilight**: As the cainite world burns around them, the Twilight Order still accomplishes its duty of hunting and killing monsters.
 
 ### Toreador
 * **Apollo**: Even by Toreador standards, Apollo cainites are quick to love and quicker to depress over lost love.
@@ -147,20 +157,6 @@
 * **Nefer-Meri-Isis**: Defiant and rebel, this lineage is prideful on its connection to the legendary woman who fought Set himself to a standstill.
 * **Tinia**: The Etruscan 'goddess' was a seeker of sensations and innovations at any cost. Mistress of the Italian peninsula, she left it one night without a trace.
 * **Veddartha**: His very existence is a mystery and everything regarding this vampire and his potential lineage is a secret well kept.
-
-
-molochim Molochim Baali
-molochim : The heirs of Carthage's true legacy are utter monsters or unlikely guardians of humanity, depending on who you ask.
-nergalite Nergalite Baali
-nergalite : The devil worshippers want to see the world burn after a long, screaming agony.
-samiel Samiel Salubri
-samiel : The first warrior of the Salubri felled deamons by the dozens and, allegedly, defeated Tzimisce himself in single combat before dying from his wounds.
-enosh Enosh Salubri
-enosh : The wise counsel of this lineage of salubris has avoided many critical mistakes of being made.
-rayzeel Rayzeel Salubri
-rayzeel : The first healer of the Salubri is a songstress capable of healing body, mind and soul.
-twilight Twilight Salubri
-twilight : As the cainite world burns around them, the Twilight Order still accomplishes its duty of hunting and killing monsters.
 
 **Caitiff**
 * Unbound: The lineage of the Stoneman shuns the very ties of the blood that makes the Cainite society what it is.
