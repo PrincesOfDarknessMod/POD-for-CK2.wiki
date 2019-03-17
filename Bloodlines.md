@@ -23,8 +23,12 @@
 * **Guillaume**: The master of Burgundy is a shrewd and efficient administrator, and a seeker of Golconda.
 * **Hannibal**: The lineage of the great foe of Rome is made of great strategists… but often oblivious to political intrigues.
 * **Losario**: An oddity of their clan, this Italian lineage is made of astute, wise and political Brujah, often seen as princes or kingmakers.
-* **Leelan**d: The centerpiece of any Anarch movement, the Leeland lineage will never relent until all Tyrants have been dealt with permanently.
+* **Leeland**: The centerpiece of any Anarch movement, the Leeland lineage will never relent until all Tyrants have been dealt with permanently.
 * **Menele**: The philosopher King was a paragon of Carthage. His dynasty respects wisdom and cunning, but takes a very hard stance on any hints of betrayal.* True Brujah: The true Childrens of Brujah are recluse scholars, watching the pitiful 'main clan' angering himself into oblivion.
+
+### Caitiff
+* **Unbound**: The lineage of the Stoneman shuns the very ties of the blood that makes the Cainite society what it is.
+
 
 ### Cappadocian
 * **Byzar**: The reclusive Childe is the founder of one of the greatest city of the world, and operates behind the shadows to keep it his.
@@ -157,9 +161,6 @@
 * **Nefer-Meri-Isis**: Defiant and rebel, this lineage is prideful on its connection to the legendary woman who fought Set himself to a standstill.
 * **Tinia**: The Etruscan 'goddess' was a seeker of sensations and innovations at any cost. Mistress of the Italian peninsula, she left it one night without a trace.
 * **Veddartha**: His very existence is a mystery and everything regarding this vampire and his potential lineage is a secret well kept.
-
-**Caitiff**
-* Unbound: The lineage of the Stoneman shuns the very ties of the blood that makes the Cainite society what it is.
 
 ### Garou Bloodlines:
 * **Ashina**: Expert blacksmiths, the occidental Ashina are suddenly cut from their oriental brethren by the Anda invasion.
