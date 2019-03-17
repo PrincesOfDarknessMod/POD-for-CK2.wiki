@@ -162,6 +162,12 @@
 * Unbound: The lineage of the Stoneman shuns the very ties of the blood that makes the Cainite society what it is.
 
 ### Garou Bloodlines:
+* **Ashina**: Expert blacksmiths, the occidental Ashina are suddenly cut from their oriental brethren by the Anda invasion.
+* **Bladdud**: The Uniter of the Welsh Fianna is perhaps the last hope for his tribe to repel the undead followers of Mithras from Britannia.
+* **Drededoom**: Seeking to free the Wyrm from its chains, Drededoom will carve a bloody path in the islands if need be.
+* **Leukippes**: The forebear of the legend of the Amazons, fearsome female warriors of Scythia. 
+* **Mockmaw**: Mockmaw's pack was seduced by the dark aura of Petanique and follows her around like very dangerous puppies.
+* **Tvarivich**: The greatest dynasty of the Silver Fang is the blood of rulers, heroes and martyrs.
 
 ### Mage Bloodlines:
 
