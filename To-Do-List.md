@@ -9,6 +9,7 @@ _Last Updated - 3/19/2019_
 * fix floating clothing 
 * remove nudity for hedonist/lustful/seducer characters.  Players think its a bug not a feature.
 * remove cannibal event from seclusion from disease.  Maybe remove go into seclusion entirely for vampires.
+* shadow inquisition war not firing. Event pops up, character is created but rebel title and event troops don't spawn.
 
 **Exposure**
 
