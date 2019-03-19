@@ -27,6 +27,7 @@ Rebranding of the Muslim Decadence system to use to show weakening of the Masque
 * Should Jyhad (Holy War) reduce Exposure?
 
 **Ennui**
+
 As vampire age, they lose interest with the world.  Create a five tier trait of increasing penalties for ennui. 
 * Increasing Ennui modifier penalties for active elder vampires.
 * Have torpor a % chance on decade pulse to remove step of ennui.
