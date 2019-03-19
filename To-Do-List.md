@@ -5,7 +5,7 @@ Rebranding of the Muslim Decadence system to use to show weakening of the Masque
 * Create a different GUI Icon for Exposure.  Instead of a bunch of grapes used by decadence, use an eye. Maybe a blue "evil eye". 
 * Exposure effects:   Less than 25%: Increase Direct Vassal Limit and Demense Limit.  60%: Get the "Suppress Evidence" decision.  75%: chance to be targeted by an Inquisition/Hunter invasion. Higher exposure lowers your direct vassal limit and demense limit, lower exposure increases direct vassal limit and demense limit. 
 * Rename "Decadent" trait localization to *Exposed*. 
-* Traits that increase exposure: wroth, gluttonous, drunkard, impaler, slothful, arbitrary, lustful, hedonist, wight, diabolist, Brujah, Gangrel, Malkavian, Nosferatu, Cappadocian, Lunatic, 
+* Traits that increase exposure: wroth, gluttonous, drunkard, impaler, slothful, arbitrary, lustful, hedonist, wight, diabolist, Brujah, Gangrel, Malkavian, Nosferatu, Cappadocian, lunatic, Knows Too Much
 * Traits that decrease exposure: paranoid, deceitful, shrewd, craven, obfuscate (each rank decreases exposure more), diligent, temperate, quick, genius, intrigue education traits
 * Societies that increase exposure: Via Hyron, Via Peccati, Via Mutationis, Tariq el-Shai'tan, Derech Lilit, Code of Samiel, Order of the Sable Rose, Cainite Heresy
 * Societies that decrease exposure: Via Caeli, Via Humanitas, Via Regalis, Via Bestiae, Tariq Umma, Tariq al-Sama,  Via Sanguinus, Twilight Order, Order of Bitter Ashes, Path of the Eightfold Wheel
@@ -23,28 +23,24 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * check that Jyhad CB rewards county titles, not just baronies.  Maybe revert to Ducal level, since a duchy is equivalent to a modern greater metropolitan area.
 
 **Vampire Events**
-
 * Vaulderie
-* <s>Renfield style tutorial for new players. </s>
-* AI Vampire Frenzy Event
-* Player Character Vampire Frenzy Event
+* AI Vampire Frenzy Event (Increase Exposure)
+* Player Character Vampire Frenzy Event (Increase Exposure)
+* Bad Hunting Event/Province Modifier (Increase Exposure)
+* Good Hunting Event/Province Modifier (Decrease Exposure)
+* Masquerade Improved Event/Province Modifier (Decrease Exposure)
+* Witch Hunter Threat Subsides/Province Modifier (Decrease Exposure)
+* Wight Appears in Your Domain Event 
 * Elysium Violation Event
-* Bad Hunting Event/Province Modifier
-* Good Hunting Event/Province Modifier
-* Witch Hunter Threat Subsides/Province Modifier
-* Wight Appears in Your Domain Event
 * Grand Elysium Decision/Event Chain
-* Masquerade Improved Event/Province Modifier
-* Unlanded Vampire Courtier Requests to Embrace Childe Event
-* Unlanded Vampire Courtier Embraces Childe Without Permission Event
+* Unlanded Vampire Courtier Requests to Embrace Childe Event 
+* Unlanded Vampire Courtier Embraces Childe Without Permission Event (Greatly Increases Exposure)
 * Unconquered Soul Diablerie Event Chain
 * Unlanded Vampire Childe/Werewolf Requests to join Holy Order/Mercenary Band Event
-* Vampire Blood Feast Event Chain
-* <s>Gehenna Malkavian Seer</s>
+* Vampire Blood Feast Event Chain 
 
 **Supernatural Hunter Events**
-
-* Witch Hunters Event/Province Modifier
+* Witch Hunters Event/Province Modifier (Increase Exposure)
 * Player Character Attacked By Witch Hunters Event
 * Knows Too Much Mortal becomes Supe Hunter
 * Knows Too Much Mortal exposes Vampire to Masquerade Breach
@@ -53,7 +49,6 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * Knows Too Much Mortal attempts to black mail Prince
 
 **Decisions**
-
 * Auspex power idea:  Auspex 3+: Reveal Hidden:  Targeted decision gives a % chance to find the hideout of a character in_hiding but not in torpor.  Then assigns a temporary flag  to targeted character that prevents their returning to hiding for a period of time. Level of obfuscate directly counters levels of auspex.
 * Vicissitude 1: Malleable Visage: Set Graphical Culture/Intrigue Bonus/Diplomacy Bonus/Blood Thirst
 * Serpentis 2: Tongue of Asp: Create temporary character modifier/Combat Rating/Blood Thirst
@@ -95,7 +90,6 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * Hunter endowments
 
 **Societies**
-
 * Justicar Archons (V:tM)
 * Werewolf Totems (W:tA)
 * Societies/Roads/Paths need to have powers.
@@ -104,12 +98,10 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * Secret Religions for Mage Traditions.
 
 **Character History**
-
 * Convention of Thorns characters
 * Interesting characters
 
 **Title History**
-
 * Title history for Convention of Thorns
 
 **Province History**
@@ -124,7 +116,6 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * Remove vanilla religions?
 
 **Graphics**
-
 * Improve custom animations
 * Animate Gargoyle unit model
 * Final Nights/Jyhad Diaries unit models 
@@ -141,16 +132,13 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * Formori model
 
 **Plots & Objectives**
-
 * Find Torpored Antediluvian Plot
 * Diablerize Torpored Methuselah Plot
 * Objective: Golconda
 * Objective: Become Human
 
 **Werewolf Events**
-
 * Werewolf Moot Event Chain
-
 
 **Map**
 * New Map including North America
@@ -184,7 +172,6 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * [City of Brass](http://whitewolf.wikia.com/wiki/City_of_Brass_(cWOD)), led by Caliph al-Dimiryat.
 * [Autochthonia](http://whitewolf.wikia.com/wiki/Autochthonia_(MTAs)),  a Shenti of Stasis controlled by the Technocracy, a gigantic manifestation of the Weaver 
 
-
 **Underworld**
 * [Stygia](http://whitewolf.wikia.com/wiki/Stygia_(cWOD)) led by [Charon](http://whitewolf.wikia.com/wiki/Charon_(WTO)) and the [Deathlords](http://whitewolf.wikia.com/wiki/Deathlord_(WTO)) of the [Legions](http://whitewolf.wikia.com/wiki/Legion_(WTO))
 * [Yellow Springs](http://whitewolf.wikia.com/wiki/Yellow_Springs), the Dark Kingdom of Jade controlled by [Yu Huang](http://whitewolf.wikia.com/wiki/Yu_Huang) the shade of Qin Shihuang.  It includes the hell of [Feng-tu](http://whitewolf.wikia.com/wiki/Feng-tu)
@@ -196,7 +183,3 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * [Flayed Lands](http://whitewolf.wikia.com/wiki/Flayed_Lands), Dark Kingdom of Obsidian, in Mesoamerica
 
 (Note Stygia, [Neter-Khertet](http://whitewolf.wikia.com/wiki/Neter-Khertet), Flayed Lands and Islands of Flint would appear as on map powers in a Wraith Bookmark)
-
-**Localization**
-
-* We need a ton of this. 
