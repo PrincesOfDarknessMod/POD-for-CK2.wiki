@@ -11,6 +11,7 @@ _Last Updated - 3/19/2019_
 * remove cannibal event from seclusion from disease.  Maybe remove go into seclusion entirely for vampires.
 
 **Exposure**
+
 Rebranding of the Muslim Decadence system to use to show weakening of the Masquerade.  Exposure has a value both in the realm and on individual characters. Rename "Decadence" to "Exposure" in localization.
 * Create a different GUI Icon for Exposure.  Instead of a bunch of grapes used by decadence, use an eye. Maybe a blue "evil eye". 
 * Realm Exposure effects:   Less than 25%: Increase Direct Vassal Limit and Demense Limit.  60%: Get the "Suppress Evidence" decision.  75%: chance to be targeted by an Inquisition/Hunter invasion. Higher exposure lowers your direct vassal limit and demense limit, lower exposure increases direct vassal limit and demense limit. 
