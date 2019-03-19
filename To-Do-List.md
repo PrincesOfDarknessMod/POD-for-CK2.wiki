@@ -46,6 +46,7 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * Unconquered Soul Diablerie Event Chain
 * Unlanded Vampire Childe/Werewolf Requests to join Holy Order/Mercenary Band Event
 * Vampire Blood Feast Event Chain 
+* More Gehenna Events
 
 **Supernatural Hunter Events**
 * Witch Hunters Event/Province Modifier (Increase Exposure)
@@ -82,9 +83,6 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * Train Hunter Endowments
 
 **Coding**
-* Adapt Dueling for Vampire Dueling.  Vampire Victor can choose: Diablerie, Destruction, Staking or Release
-
-* Gehenna Events
 * Potential combat event for Awaken the Dynast decision.
 * Mid-Game Clan Objectives.  To do:  Caitiff and Lilim.  
 * Adapt mod for Holy Fury Shattered World/Random World
