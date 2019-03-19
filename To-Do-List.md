@@ -22,51 +22,6 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 **Bug fixing**
 * check that Jyhad CB rewards county titles, not just baronies.  Maybe revert to Ducal level, since a duchy is equivalent to a modern greater metropolitan area.
 
-**Coding**
-* Adapt Dueling for Vampire Dueling.  Vampire Victor can choose: Diablerie, Destruction, Staking or Release
-* Masquerade as decadence
-* Gehenna Events
-* Potential combat event for Awaken the Dynast decision.
-* Mid-Game Clan Objectives.  To do:  Caitiff and Lilim.  
-* Adapt mod for Holy Fury Shattered World/Random World
-* Increase and specialize society powers
-* Changes improvement values for VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)
-* Revenant discipline assignment and training.  Also fix disciplines for embraced revenants.
-* Add revenant special troops.
-* Set revenant mercenaries to use revenant special troops. 
-* Bloodlines (Dynasties/Societies):  Danava, Daitya, Nagaraja,  Wu Zao, Al-Amin, Salubri Warriors, Salubri Healers, Ravnos Jati, Impundulu, Bonsam, Ramanga
-* Wan Kuei (Kuei-Jin) as a clan. 
-* Hunter endowments
-
-**Societies**
-
-* Justicar Archons (V:tM)
-* Werewolf Totems (W:tA)
-* Societies/Roads/Paths need to have powers.
-* Give Celestial Chorus access to mortal monastic orders.
-* Create societies for Hermetic Houses.
-* Secret Religions for Mage Traditions.
-
-**Character History**
-
-* Convention of Thorns characters
-* Interesting characters
-
-**Title History**
-
-* Title history for Convention of Thorns
-
-**Province History**
-* Move Khazakstan to Khazak culture after 1300. 
-
-**Religion**
-* Raktasadhus (sect of Hindu Vampires:  Daitya, Danava, Nagaraja, Ravnos and Salubri) replacing Mayaparisatya
-* Infinite Thunder Courts (East India, Sri Lanka, Bangladesh)
-* Tibet make Aksashic Brotherhood dominant for Mages, reducing Cult of Ecstasy and Euthanatoi. 
-* Black Tortoise Court (with the Mongols) 
-* White-Tiger Courts (Tibet)
-* Remove vanilla religions?
-
 **Vampire Events**
 
 * Vaulderie
@@ -122,6 +77,51 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * Prisoner Decision: Unstake Vampire
 * Werewolf create klaive decision
 * Train Hunter Endowments
+
+**Coding**
+* Adapt Dueling for Vampire Dueling.  Vampire Victor can choose: Diablerie, Destruction, Staking or Release
+* Masquerade as decadence
+* Gehenna Events
+* Potential combat event for Awaken the Dynast decision.
+* Mid-Game Clan Objectives.  To do:  Caitiff and Lilim.  
+* Adapt mod for Holy Fury Shattered World/Random World
+* Increase and specialize society powers
+* Changes improvement values for VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)
+* Revenant discipline assignment and training.  Also fix disciplines for embraced revenants.
+* Add revenant special troops.
+* Set revenant mercenaries to use revenant special troops. 
+* Bloodlines (Dynasties/Societies):  Danava, Daitya, Nagaraja,  Wu Zao, Al-Amin, Salubri Warriors, Salubri Healers, Ravnos Jati, Impundulu, Bonsam, Ramanga
+* Wan Kuei (Kuei-Jin) as a clan. 
+* Hunter endowments
+
+**Societies**
+
+* Justicar Archons (V:tM)
+* Werewolf Totems (W:tA)
+* Societies/Roads/Paths need to have powers.
+* Give Celestial Chorus access to mortal monastic orders.
+* Create societies for Hermetic Houses.
+* Secret Religions for Mage Traditions.
+
+**Character History**
+
+* Convention of Thorns characters
+* Interesting characters
+
+**Title History**
+
+* Title history for Convention of Thorns
+
+**Province History**
+* Move Khazakstan to Khazak culture after 1300. 
+
+**Religion**
+* Raktasadhus (sect of Hindu Vampires:  Daitya, Danava, Nagaraja, Ravnos and Salubri) replacing Mayaparisatya
+* Infinite Thunder Courts (East India, Sri Lanka, Bangladesh)
+* Tibet make Aksashic Brotherhood dominant for Mages, reducing Cult of Ecstasy and Euthanatoi. 
+* Black Tortoise Court (with the Mongols) 
+* White-Tiger Courts (Tibet)
+* Remove vanilla religions?
 
 **Graphics**
 
