@@ -1,46 +1,29 @@
-_Last Updated - 7/3/18_
+_Last Updated - 3/19/2019_
 
-**Next Dev Cycle**
-* <s>Modern Bookmark</s>
-* New Map including North America
-* Gehenna Events
-* <s>Modern Artifacts: Inventory Icons</s>
-* Discipline updates and powers
+**Exposure**
+Rebranding of the Muslim Decadence system to use to show weakening of the Masquerade.  Exposure has a value both in the realm and on individual characters.
+* Rename "Decadent" trait to *Exposed*
+* Traits that increase exposure: wroth, gluttonous, drunkard, impaler, slothful, arbitrary, lustful, hedonist, wight, diabolist, brujah, gangrel, malkavian, nosferatu
+* Traits that decrease exposure: paranoid, deceitful, shrewd, craven, obfuscate (each rank decreases exposure more), diligent, temperate, quick, genius
+* Societies that increase exposure: Via Hyron, Via Peccati, Tariq Shai'tan
+* Societies that decrease exposure: Via Caeli, Via Humanitas, Tariq Umma, 
+* Rename "Straighten Up" Decision to "Cover Up*.  If they accept, they will immediately lose "Exposed" trait and will not become "exposed" again. If they refuse, you can either gain a reason to imprison them (Masquerade violation), or declare a blood hunt on them (any non-"exposed" character may duel them freely); note that invoking Masquerade vioation will not remove the "Exposed: trait. If you have high Diplomacy, Intrigue, or Learning, you can either persuade them further, scare them, or debate them, respectively; if successful, the "Exposed" trait will also be removed. Each Cover Up attempt costs 100 loyalty (piety). You can also buy a favor from exposed relatives and force them to cover up using the favor after they refused during the first attempt.
+* Addressing personal exposure: decision "Suppress evidence", costs gold and gain some temporary negative modifiers to show attention and resources are going to suppress evidence showing that you have violated the masquerade.
+* Should Jyhad (Holy War) reduce Exposure?
 
-**Map**
 
-* Final Nights/Jyhad Diaries map
-* Final Nights/Jyhad Diaries buildings
-
-**Character History**
-
-* More Canon Classical World of Darkness Characters
-* <s>Final Nights/Jyhad Diaries Character History</s>
-* Convention of Thorns characters
-* Update 1142 VTR characters.
-* Interesting characters
-
-**Title History**
-
-* Title history for DAV bookmark: Council of Ashes
-* <s>Final Nights Title History</s>
-* Title history for Convention of Thorns
-* Title history for Requiem bookmark
-
-**Province History**
-
-* Final Nights/Jyhad Diaries City Population Growth
-* Final Nights/Jyhad Diaries Flavor Buildings
-* <s>Add Ceoris Chantry building</s>
-* <s>Add Tremere Chantry building</s>
+**Bug fixing**
+* check that Jyhad CB rewards county titles, not just baronies.  Maybe revert to Ducal level, since a duchy is equivalent to a modern greater metropolitan area.
 
 **Coding**
-
+* Adapt Dueling for Vampire Dueling.  Vampire Victor can choose: Diablerie, Destruction, Staking or Release
+* Masquerade as decadence
+* Gehenna Events
 * Increasing Ennui modifier penalties for active elder vampires.
 * Have torpor a % chance on decade pulse to remove step of ennui.
-* Potential combat for Awaken the Dynast decision.
+* Potential combat event for Awaken the Dynast decision.
 * Mid-Game Clan Objectives.  To do:  Caitiff and Lilim.  
-* Setup a default World of Darkness shattered world for any year (not just the bookmarks)
+* Adapt mod for Holy Fury Shattered World/Random World
 * Increase and specialize society powers
 * Changes improvement values for VTM/DAV Independent Clan Disciplines (Serpentis, Necromancy, etc...)
 * Revenant discipline assignment and training.  Also fix disciplines for embraced revenants.
@@ -49,8 +32,27 @@ _Last Updated - 7/3/18_
 * Bloodlines (Dynasties/Societies):  Danava, Daitya, Nagaraja,  Wu Zao, Al-Amin, Salubri Warriors, Salubri Healers, Ravnos Jati, Impundulu, Bonsam, Ramanga
 * Wan Kuei (Kuei-Jin) as a clan. 
 * Hunter endowments
-* <s>Final Nights Equipment</s>
-* <s>PENTEX equipment advertisement events</s>
+
+**Societies**
+
+* Justicar Archons (V:tM)
+* Werewolf Totems (W:tA)
+* Societies/Roads/Paths need to have powers.
+* Give Celestial Chorus access to mortal monastic orders.
+* Create societies for Hermetic Houses.
+* Secret Religions for Mage Traditions.
+
+**Character History**
+
+* Convention of Thorns characters
+* Interesting characters
+
+**Title History**
+
+* Title history for Convention of Thorns
+
+**Province History**
+* Move Khazakstan to Khazak culture after 1300. 
 
 **Religion**
 * Raktasadhus (sect of Hindu Vampires:  Daitya, Danava, Nagaraja, Ravnos and Salubri) replacing Mayaparisatya
@@ -90,10 +92,6 @@ _Last Updated - 7/3/18_
 * Knows Too Much Mortal requests Vampiric Embrace
 * Knows Too Much Mortal attempts to black mail Prince
 
-**Werewolf Events**
-
-* Werewolf Moot Event Chain
-
 **Decisions**
 
 * Auspex power idea:  Auspex 3+: Reveal Hidden:  Targeted decision gives a % chance to find the hideout of a character in_hiding but not in torpor.  Then assigns a temporary flag  to targeted character that prevents their returning to hiding for a period of time. Level of obfuscate directly counters levels of auspex.
@@ -122,7 +120,7 @@ _Last Updated - 7/3/18_
 
 **Graphics**
 
-* Animate Werewolf Crinos unit model
+* Improve custom animations
 * Animate Gargoyle unit model
 * Final Nights/Jyhad Diaries unit models 
 * Tzimisce Vicissitude form portraits: Chiropteran, Dracul forms 
@@ -132,12 +130,10 @@ _Last Updated - 7/3/18_
 * Werewolf Coat of Arms: Bone Gnawers, Black Furies, Children of Gaia
 * Uncanon Coat of Arms for Canon characters
 * Hunter Endowment traits
-* Shadow unit model
 * Vozhd unit model
 * Animated Skeleton model
 * Szlachta model
 * Formori model
-* <s>More Modern Clothing</s>
 
 **Plots & Objectives**
 
@@ -145,22 +141,14 @@ _Last Updated - 7/3/18_
 * Diablerize Torpored Methuselah Plot
 * Objective: Golconda
 * Objective: Become Human
-* Objective: Rule for a century
 
-**Societies**
+**Werewolf Events**
 
-* Justicar Archons (V:tM)
-* Societies/Roads/Paths need to have powers.
-* Give Celestial Chorus access to mortal monastic orders.
-* Create societies for Hermetic Houses.
-* Secret Religions for Mage Traditions.
-* Werewolf Lodges (W:tF)
-* Werewolf Totems (W:tA)
-* Invictus Guilds (V:tR)
-* Lancea Sanctum Monastic Orders and Heresies (V:tR)
-* Circle of the Crone Cults (V:tR)
-* Ordo Dracul Sworn (V:tR)
-* Werewolf Lodges (W:tF)
+* Werewolf Moot Event Chain
+
+
+**Map**
+* New Map including North America
 
 **Off-Map Domains**
 * Storyteller off-map court
