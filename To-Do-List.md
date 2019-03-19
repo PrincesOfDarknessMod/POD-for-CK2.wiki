@@ -1,12 +1,23 @@
 _Last Updated - 3/19/2019_
 
+**Vampire Dueling**
+* Adapt Dueling for Vampire Dueling.  Vampire Victor can choose: Diablerie, Destruction, Staking or Release
+* Remove dishonorable duel opinion modifier for battling old characters
+
+**Bug fixing**
+* check that Jyhad CB rewards county titles, not just baronies.  Maybe revert to Ducal level, since a duchy is equivalent to a modern greater metropolitan area.
+* fix floating clothing 
+* remove nudity for hedonist/lustful/seducer characters.  Players think its a bug not a feature.
+* remove cannibal event from seclusion from disease.  Maybe remove go into seclusion entirely for vampires.
+
 **Exposure**
 Rebranding of the Muslim Decadence system to use to show weakening of the Masquerade.  Exposure has a value both in the realm and on individual characters. Rename "Decadence" to "Exposure" in localization.
 * Create a different GUI Icon for Exposure.  Instead of a bunch of grapes used by decadence, use an eye. Maybe a blue "evil eye". 
-* Exposure effects:   Less than 25%: Increase Direct Vassal Limit and Demense Limit.  60%: Get the "Suppress Evidence" decision.  75%: chance to be targeted by an Inquisition/Hunter invasion. Higher exposure lowers your direct vassal limit and demense limit, lower exposure increases direct vassal limit and demense limit. 
-* Rename "Decadent" trait localization to *Exposed*. 
-* Traits that increase exposure: wroth, gluttonous, drunkard, impaler, slothful, arbitrary, lustful, hedonist, wight, diabolist, Brujah, Gangrel, Malkavian, Nosferatu, Cappadocian, lunatic, Knows Too Much
-* Traits that decrease exposure: paranoid, deceitful, shrewd, craven, obfuscate (each rank decreases exposure more), diligent, temperate, quick, genius, intrigue education traits
+* Realm Exposure effects:   Less than 25%: Increase Direct Vassal Limit and Demense Limit.  60%: Get the "Suppress Evidence" decision.  75%: chance to be targeted by an Inquisition/Hunter invasion. Higher exposure lowers your direct vassal limit and demense limit, lower exposure increases direct vassal limit and demense limit. 
+* Rename "Decadent" trait localization to *Exposed*.
+* Exposed Trait effects: -opinion from others.  Should there be increase degrees of exposure? 
+* Traits that increase exposure: wroth, gluttonous, drunkard, impaler, slothful, arbitrary, lustful, hedonist, lunatic, honest, trusting, possessed, imbecile, inbred, slow, cannibal, wight, diabolist, vampire, ghoul, revenant, wraith, Brujah, Gangrel, Malkavian, Nosferatu, Cappadocian, werewolf, Knows Too Much
+* Traits that decrease exposure: paranoid, deceitful, shrewd, craven, diligent, temperate, quick, genius, intrigue education, obfuscate (each rank decreases exposure more)
 * Societies that increase exposure: Via Hyron, Via Peccati, Via Mutationis, Tariq el-Shai'tan, Derech Lilit, Code of Samiel, Order of the Sable Rose, Cainite Heresy
 * Societies that decrease exposure: Via Caeli, Via Humanitas, Via Regalis, Via Bestiae, Tariq Umma, Tariq al-Sama,  Via Sanguinus, Twilight Order, Order of Bitter Ashes, Path of the Eightfold Wheel
 * Societies that are neutral on exposure: Via Ossium, Via Noctis, Via Paradoxi, Order of the Black Cross, Order of Saint Ladre, Path of the Watchful Gods, 
@@ -18,9 +29,6 @@ Rebranding of the Muslim Decadence system to use to show weakening of the Masque
 As vampire age, they lose interest with the world.  Create a five tier trait of increasing penalties for ennui. 
 * Increasing Ennui modifier penalties for active elder vampires.
 * Have torpor a % chance on decade pulse to remove step of ennui.
-
-**Bug fixing**
-* check that Jyhad CB rewards county titles, not just baronies.  Maybe revert to Ducal level, since a duchy is equivalent to a modern greater metropolitan area.
 
 **Vampire Events**
 * Vaulderie
@@ -75,7 +83,7 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 
 **Coding**
 * Adapt Dueling for Vampire Dueling.  Vampire Victor can choose: Diablerie, Destruction, Staking or Release
-* Masquerade as decadence
+
 * Gehenna Events
 * Potential combat event for Awaken the Dynast decision.
 * Mid-Game Clan Objectives.  To do:  Caitiff and Lilim.  
