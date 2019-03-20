@@ -34,6 +34,7 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * Have torpor a % chance on decade pulse to remove step of ennui.
 
 **Vampire Events**
+* Rename Blood Thirst to Hunger as that is the term V5 uses.
 * Vaulderie
 * AI Vampire Frenzy Event (Increase Exposure)
 * Player Character Vampire Frenzy Event (Increase Exposure)
