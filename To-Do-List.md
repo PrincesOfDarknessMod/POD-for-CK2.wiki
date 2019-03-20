@@ -62,6 +62,10 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * Knows Too Much Mortal attempts to black mail Prince
 
 **Decisions**
+* Animalism 2: Song of Serenity: pull a vampire from frenzy.
+* Animalism 3: Beckoning: Get an animal familiar. 
+* Animalism 4: Subsume the Spirit: temporarily get an animal portrait and animal related stat buff.
+* Animalism 5: Drawing Out the Beast. Force another vampire to frenzy. If invoker fails, they frenzy instead.
 * Auspex power idea:  Auspex 3+: Reveal Hidden:  Targeted decision gives a % chance to find the hideout of a character in_hiding but not in torpor.  Then assigns a temporary flag  to targeted character that prevents their returning to hiding for a period of time. Level of obfuscate directly counters levels of auspex.
 * Vicissitude 1: Malleable Visage: Set Graphical Culture/Intrigue Bonus/Diplomacy Bonus/Blood Thirst
 * Serpentis 2: Tongue of Asp: Create temporary character modifier/Combat Rating/Blood Thirst
