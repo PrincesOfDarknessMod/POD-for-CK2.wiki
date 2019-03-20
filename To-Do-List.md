@@ -119,7 +119,7 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * [The Masuloleum](https://whitewolf.fandom.com/wiki/Venice_(WOD)#Vampire:_The_Masquerade): Giovanni HQ in Venice 
 * [Castel d'Ombro](https://whitewolf.fandom.com/wiki/Castle_of_Shadows): Castle of Shadows, Lasombra HQ under Montano in the Dark Ages. Ruined in the Anarch Revolt.
 * [Kaymakli](https://whitewolf.fandom.com/wiki/Kaymakli): Monastery of the All-Savior, Enegup.  Cappadocian motherhouse of [Erciyes](https://whitewolf.fandom.com/wiki/Erciyes).  Then a tomb.
-* [Derinkyuyu](https://whitewolf.fandom.com/wiki/Derinkuyu]: Another Cappadocian underground city near Kaymakli.
+* [Derinkyuyu](https://whitewolf.fandom.com/wiki/Derinkuyu): Another Cappadocian underground city near Kaymakli.
 * [Alamut](https://whitewolf.fandom.com/wiki/Alamut): Eagles Nest. HQ of the Banu Haqim (Assamites).
 * [Heartsblood](https://whitewolf.fandom.com/wiki/Heartsblood_(Assamite)): A great magical well in Alamut.
 * [Sernog Monastery](https://whitewolf.fandom.com/wiki/Sernog_Monastery): Resting place of the Tzimisce antediluvian.
