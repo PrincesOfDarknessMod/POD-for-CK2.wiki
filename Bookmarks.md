@@ -49,6 +49,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 * 1789 CE French Revolution Changeling: the Lost, Dark Eras Changeling (CTL/DE/WOD)
 
 **Classic World of Darkness**
+* [300 BCE/454 AUC](https://github.com/peregrine-collegia/POD/wiki/Bookmark-300BC) Start Date for Imperator: Rome
 * 200 CE Dance of the Black Spiral: White Howlers Descend into Malfeas (WTA/CWOD)
 * [900 CE Constantinople By Night](https://github.com/peregrine-collegia/POD/wiki/Bookmark-900) Vampire: the Masquerade, Dark Ages Vampire (VTM/DAV/CWOD)
 * [990 CE War of the Fenrir](https://github.com/peregrine-collegia/POD/wiki/Bookmark-990) Werewolf: the Apocalypse, Dark Ages Werewolf (WTA/DAW/CWOD)
