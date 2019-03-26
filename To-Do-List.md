@@ -55,7 +55,15 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * Unlanded Vampire Childe/Werewolf Requests to join Holy Order/Mercenary Band Event
 * Vampire Blood Feast Event Chain 
 
-**More Gehenna Events**
+**More [Gehenna Events](https://whitewolf.fandom.com/wiki/Gehenna_(event))**
+
+* The Threefold Breaking
+* The War of the Children: the Anarch Revolt
+* The Rise and Return of the Dragon: Dracula
+* The Making and Breaking of the Compact of Kindred
+* The Martyred Innocence
+* The Web of Power
+* The Cracking of the World
 * The [Dancing Plague of Strasbourg](https://www.theguardian.com/stage/2018/jul/05/bizarre-dance-epidemic-of-summer-1518-strasbourg), 1518
 * First 14th Generation Vampire
 * First 15th Generation Vampire
