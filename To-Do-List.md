@@ -33,6 +33,10 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * Increasing Ennui modifier penalties for active elder vampires.
 * Have torpor a % chance on decade pulse to remove step of ennui.
 
+**Blood Resonance**
+
+* Modify vampire feeding to give resonance draining characters with certain traits.
+
 **Vampire Events**
 * Rename Blood Thirst to Hunger as that is the term V5 uses.
 * Vaulderie
@@ -50,7 +54,15 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * Unconquered Soul Diablerie Event Chain
 * Unlanded Vampire Childe/Werewolf Requests to join Holy Order/Mercenary Band Event
 * Vampire Blood Feast Event Chain 
-* More Gehenna Events
+
+**More Gehenna Events**
+* The [Dancing Plague of Strasbourg](https://www.theguardian.com/stage/2018/jul/05/bizarre-dance-epidemic-of-summer-1518-strasbourg), 1518
+* First 14th Generation Vampire
+* First 15th Generation Vampire
+* [Time of the Thin Blood](https://whitewolf.fandom.com/wiki/Time_of_Thin_Blood) 
+* The [Red Star](https://whitewolf.fandom.com/wiki/Red_Star)
+* The [Withering](https://whitewolf.fandom.com/wiki/Withering)
+
 
 **Supernatural Hunter Events**
 * Witch Hunters Event/Province Modifier (Increase Exposure)
@@ -91,6 +103,8 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * Train Hunter Endowments
 
 **Coding**
+* Thin bloods
+* Thin Blood alchemy
 * Potential combat event for Awaken the Dynast decision.
 * Mid-Game Clan Objectives.  To do:  Caitiff and Lilim.  
 * Adapt mod for Holy Fury Shattered World/Random World
