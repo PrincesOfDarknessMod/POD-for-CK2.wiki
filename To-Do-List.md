@@ -147,7 +147,8 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * [Heartsblood](https://whitewolf.fandom.com/wiki/Heartsblood_(Assamite)): A great magical well in Alamut.
 * [Sernog Monastery](https://whitewolf.fandom.com/wiki/Sernog_Monastery): Resting place of the Tzimisce antediluvian.
 * [Weeping Stone](https://whitewolf.fandom.com/wiki/Weeping_Stone): Sacred relic and pilgrimage site of the Lost Tribe (Black Hand) in Iraq. 
-* [Yiaros](https://whitewolf.fandom.com/wiki/Yiaros): Greek island domain of Anushin-Rawan.  An Elysium for Kindred.
+* [Yiaros](https://whitewolf.fandom.com/wiki/Yiaros): Greek island domain of the Ventrue, Anushin-Rawan.  An Elysium for Kindred.
+* [Wallbrook Mithraeum](https://whitewolf.fandom.com/wiki/London_(WOD)) in [London](https://en.wikipedia.org/wiki/London_Mithraeum). Temple and Haven of the Ventrue, Mithras.
 * [Chorazin](https://whitewolf.fandom.com/wiki/Chorazin): Baali well.
 * [Mashkan-shapir](https://whitewolf.fandom.com/wiki/Mashkan-shapir): Baali city.
 * [Necropolis of Rome](https://whitewolf.fandom.com/wiki/Necropolis_(RFR)), see [Iconic Locations of the Necropolis](https://blood-of-rome.obsidianportal.com/wikis/main-page)
