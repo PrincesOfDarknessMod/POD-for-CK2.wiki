@@ -150,7 +150,7 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * [Yiaros](https://whitewolf.fandom.com/wiki/Yiaros): Greek island domain of Anushin-Rawan.  An Elysium for Kindred.
 * [Chorazin](https://whitewolf.fandom.com/wiki/Chorazin): Baali well.
 * [Mashkan-shapir](https://whitewolf.fandom.com/wiki/Mashkan-shapir): Baali city.
-* [Necropolis of Rome](https://whitewolf.fandom.com/wiki/Necropolis_(RFR))
+* [Necropolis of Rome](https://whitewolf.fandom.com/wiki/Necropolis_(RFR)), see [Iconic Locations of the Necropolis](https://blood-of-rome.obsidianportal.com/wikis/main-page)
 * [SchreckNet](https://whitewolf.fandom.com/wiki/SchreckNet); Nosferatu Network
 * [Penetex Subsidaries](https://whitewolf.fandom.com/wiki/Pentex#Pentex_Subsidiaries) and [Projects](https://whitewolf.fandom.com/wiki/Pentex#Projects)
 
