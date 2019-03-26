@@ -154,6 +154,7 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * [Necropolis of Rome](https://whitewolf.fandom.com/wiki/Necropolis_(RFR)), see [Iconic Locations of the Necropolis](https://blood-of-rome.obsidianportal.com/wikis/main-page)
 * [SchreckNet](https://whitewolf.fandom.com/wiki/SchreckNet); Nosferatu Network
 * [Penetex Subsidaries](https://whitewolf.fandom.com/wiki/Pentex#Pentex_Subsidiaries) and [Projects](https://whitewolf.fandom.com/wiki/Pentex#Projects)
+* [Notable Havens](https://whitewolf.fandom.com/wiki/Haven_(VTM)#Notable_Havens)
 
 **[Founding Temple](https://whitewolf.fandom.com/wiki/Founding_Temple)s of Set**
 * Ombos, located at Naqada, former resting place of the Setite Antediluvian
