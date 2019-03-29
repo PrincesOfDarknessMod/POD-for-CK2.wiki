@@ -33,8 +33,8 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * Increasing Ennui modifier penalties for active elder vampires.
 * Have torpor a % chance on decade pulse to remove step of ennui.
 
-
-
+**V5 Hunger**
+* Rename Blood Thirst to Hunger as that is the term V5 uses.
 
 **V5 Blood Resonance**: Modify vampire feeding to give resonance draining characters with certain traits.
 * Choleric
@@ -53,7 +53,6 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * Siren: Diplomacy 
 
 **Vampire Events**
-* Rename Blood Thirst to Hunger as that is the term V5 uses.
 * Vaulderie
 * AI Vampire Frenzy Event (Increase Exposure)
 * Player Character Vampire Frenzy Event (Increase Exposure)
@@ -61,7 +60,8 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * Good Hunting Event/Province Modifier (Decrease Exposure)
 * Masquerade Improved Event/Province Modifier (Decrease Exposure)
 * Witch Hunter Threat Subsides/Province Modifier (Decrease Exposure)
-* Wight Appears in Your Domain Event 
+* Wight Appears in Your Domain Event (Increases Exposure)
+* Destroying a Wight (Decrease exposure)
 * Elysium Violation Event
 * Grand Elysium Decision/Event Chain
 * Unlanded Vampire Courtier Requests to Embrace Childe Event 
