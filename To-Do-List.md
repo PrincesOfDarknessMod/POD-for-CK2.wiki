@@ -37,21 +37,39 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 **V5 Hunger**
 * Rename Blood Thirst to Hunger as that is the term V5 uses.
 
-**V5 Blood Resonance**: Modify vampire feeding to give resonance draining characters with certain traits.
-* Choleric
-* Melancholy
-* Phlegmatic
-* Sanguine
-
 **V5 Predatory Types**: 
 * Alleycat: Martial + Combat_Rating
 * [Phlebotomist](https://en.wikipedia.org/wiki/Phlebotomy#History) ([Bloodletting](https://en.wikipedia.org/wiki/Bloodletting#In_the_ancient_world)): Learning
-* Cleaver: Diplomacy + Intrigue; feed exclusively from one mortal family dynasty; hunting human decision disallowed
+* Familias ("Cleaver"): Diplomacy + Intrigue; feed exclusively from one mortal family dynasty; hunting human decision disallowed. "Morian Sacrifice" decision. 
 * Consensualist: Diplomacy + Intrigue
-* Farmer: Stewardship; hunt human decision replaced by "thin the herd" decision
+* Farmer: Stewardship; hunt human decision replaced by "Thin the Herd" decision
 * Osiris: Diplomacy + Stewardship
 * Sandman: Intrigue
 * Siren: Diplomacy 
+
+**V5 Blood Resonance**: Modify vampire feeding to give resonance draining characters with certain traits.
+* Choleric (Wroth, Envious, Proud, Zealous ) +1 combat_rating
+** Bully Dyscrasis: Wroth: +1 combat_rating
+** Envy Dyscrasis: Envious: +1 combat_rating
+** Principled Dyscrasis: Zealous: +1 combat rating
+** Vengeful Dyscrasis: (has rival or other high negative opinion modifier): +1 combat_rating
+** Vicious Dyscrasis: Impaler, Cruel: +1 diplomacy
+** Driving Dyscrasis: Maybe buy Celerity or Vigor
+* Melancholy (Depressed, Erudite, Craven, Genius, Quick, Scholar)
+** In Mourning Dyscrasis: 
+** Lost Love Dyscrasis: +1 diplomacy
+** Lost Relative Dyscrasis: +
+** Massive Failure Dyscrasis: 
+** Nostalgic Dyscrasis: +1 learning
+** Recalling Dyscrasis: May purchase Resilience or Obfuscate
+* Phlegmatic (Slothful, Patient, Content, Cynical, Gluttonous, Shy)
+** Comfortably Numb Dyscrasis: Slothful +1 combat_rating
+** Chill Dyscrasis: Content/Patient: Resistant to Frenzy
+** Eating Your Emotions Dyscrasis: Gluttonous: Allows eating/digest food, -Masquerade Exposure
+** Given Up Dyscrasis: less hunger
+** Procrastinate: 
+** Lone Wolf: Shy: +1 Intrigue
+* Sanguine (Hedonist, Arbitrary, Drunkard, Gregarious )
 
 **Vampire Events**
 * Vaulderie
