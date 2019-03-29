@@ -128,6 +128,7 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * Train Hunter Endowments
 
 **Coding**
+* Rename "favor" to "boon" in localizations
 * Thin bloods
 * Thin Blood alchemy
 * Potential combat event for Awaken the Dynast decision.
