@@ -5,6 +5,7 @@ _Last Updated - 3/19/2019_
 * Remove dishonorable duel opinion modifier for battling old characters
 
 **Bug fixing**
+* 2015 newly created vampire childer do not (or ever) get their default clan disciplines.
 * check that Jyhad CB rewards county titles, not just baronies.  Maybe revert to Ducal level, since a duchy is equivalent to a modern greater metropolitan area.
 * fix floating clothing 
 * remove nudity for hedonist/lustful/seducer characters.  Players think its a bug not a feature.
