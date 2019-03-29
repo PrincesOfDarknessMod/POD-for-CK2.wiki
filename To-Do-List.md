@@ -33,9 +33,9 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * Increasing Ennui modifier penalties for active elder vampires.
 * Have torpor a % chance on decade pulse to remove step of ennui.
 
-**Blood Resonance**
 
-* Modify vampire feeding to give resonance draining characters with certain traits.
+**V5**
+* Blood Resonance: Modify vampire feeding to give resonance draining characters with certain traits.
 
 **Vampire Events**
 * Rename Blood Thirst to Hunger as that is the term V5 uses.
