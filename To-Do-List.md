@@ -35,7 +35,22 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 
 
 **V5**
+
 * Blood Resonance: Modify vampire feeding to give resonance draining characters with certain traits.
+** Choleric
+** Melancholy
+** Phlegmatic
+** Sanguine
+
+* Predatory Types
+** Alleycat: Martial + Combat_Rating
+** [Phlebotomist](https://en.wikipedia.org/wiki/Phlebotomy#History) ([Bloodletting](https://en.wikipedia.org/wiki/Bloodletting#In_the_ancient_world)): Learning
+** Cleaver: Diplomacy + Intrigue; feed exclusively from one family; hunting human decision disallowed
+** Consensualist: Diplomacy + Intrigue
+** Farmer: Stewardship; hunt human decision replaced by "thin the herd" decision
+** Osiris: Diplomacy + Stewardship
+** Sandman: Intrigue
+** Siren: Diplomacy 
 
 **Vampire Events**
 * Rename Blood Thirst to Hunger as that is the term V5 uses.
