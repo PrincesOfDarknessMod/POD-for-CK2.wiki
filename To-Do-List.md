@@ -45,12 +45,12 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * Farmer: Stewardship; hunt human decision replaced by "Thin the Herd" decision
 * Osiris: Diplomacy + Stewardship
 * Sandman: Intrigue
-* Siren: Diplomacy 
+* Siren: Diplomacy *
 
 **V5 Blood Resonance**: Modify vampire feeding to give resonance draining characters with certain traits.
 Choleric (Wroth, Envious, Proud, Zealous ) +1 combat_rating
-* * Bully Dyscrasis: Wroth: +1 combat_rating
-* * Envy Dyscrasis: Envious: +1 combat_rating
+* * Bully Dyscrasis: Wroth: +1 combat_rating * * 
+* * Envy Dyscrasis: Envious: +1 combat_rating * * 
 * * Principled Dyscrasis: Zealous: +1 combat rating
 * * Vengeful Dyscrasis: (has rival or other high negative opinion modifier): +1 combat_rating
 * * Vicious Dyscrasis: Impaler, Cruel: +1 diplomacy
