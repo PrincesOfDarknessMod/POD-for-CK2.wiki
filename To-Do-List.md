@@ -48,28 +48,28 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * Siren: Diplomacy 
 
 **V5 Blood Resonance**: Modify vampire feeding to give resonance draining characters with certain traits.
-* Choleric (Wroth, Envious, Proud, Zealous ) +1 combat_rating
-** Bully Dyscrasis: Wroth: +1 combat_rating
-** Envy Dyscrasis: Envious: +1 combat_rating
-** Principled Dyscrasis: Zealous: +1 combat rating
-** Vengeful Dyscrasis: (has rival or other high negative opinion modifier): +1 combat_rating
-** Vicious Dyscrasis: Impaler, Cruel: +1 diplomacy
-** Driving Dyscrasis: Maybe buy Celerity or Vigor
-* Melancholy (Depressed, Erudite, Craven, Genius, Quick, Scholar)
-** In Mourning Dyscrasis: 
-** Lost Love Dyscrasis: +1 diplomacy
-** Lost Relative Dyscrasis: +
-** Massive Failure Dyscrasis: 
-** Nostalgic Dyscrasis: +1 learning
-** Recalling Dyscrasis: May purchase Resilience or Obfuscate
-* Phlegmatic (Slothful, Patient, Content, Cynical, Gluttonous, Shy)
-** Comfortably Numb Dyscrasis: Slothful +1 combat_rating
-** Chill Dyscrasis: Content/Patient: Resistant to Frenzy
-** Eating Your Emotions Dyscrasis: Gluttonous: Allows eating/digest food, -Masquerade Exposure
-** Given Up Dyscrasis: less hunger
-** Procrastinate: 
-** Lone Wolf: Shy: +1 Intrigue
-* Sanguine (Hedonist, Arbitrary, Drunkard, Gregarious )
+Choleric (Wroth, Envious, Proud, Zealous ) +1 combat_rating
+* * Bully Dyscrasis: Wroth: +1 combat_rating
+* * Envy Dyscrasis: Envious: +1 combat_rating
+* * Principled Dyscrasis: Zealous: +1 combat rating
+* * Vengeful Dyscrasis: (has rival or other high negative opinion modifier): +1 combat_rating
+* * Vicious Dyscrasis: Impaler, Cruel: +1 diplomacy
+* * Driving Dyscrasis: Maybe buy Celerity or Vigor
+Melancholy (Depressed, Erudite, Craven, Genius, Quick, Scholar)
+* * In Mourning Dyscrasis: 
+* * Lost Love Dyscrasis: +1 diplomacy
+* * Lost Relative Dyscrasis: +
+* * Massive Failure Dyscrasis: 
+* * Nostalgic Dyscrasis: +1 learning
+* * Recalling Dyscrasis: May purchase Resilience or Obfuscate
+Phlegmatic (Slothful, Patient, Content, Cynical, Gluttonous, Shy)
+* * Comfortably Numb Dyscrasis: Slothful +1 combat_rating
+* * Chill Dyscrasis: Content/Patient: Resistant to Frenzy
+* * Eating Your Emotions Dyscrasis: Gluttonous: Allows eating/digest food, -Masquerade Exposure
+* * Given Up Dyscrasis: less hunger
+* * Procrastinate: 
+* * Lone Wolf: Shy: +1 Intrigue
+Sanguine (Hedonist, Arbitrary, Drunkard, Gregarious )
 
 **Vampire Events**
 * Vaulderie
