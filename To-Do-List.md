@@ -1,13 +1,13 @@
 _Last Updated - 3/19/2019_
 
 **Vampire Dueling**
-* Adapt Dueling for Vampire Dueling.  Vampire Victor can choose: Diablerie, Destruction, Staking or Release
+* <s>Adapt Dueling for Vampire Dueling.  Vampire Victor can choose: Diablerie, Destruction, Staking or Release</s>
 * <s>Remove dishonorable duel opinion modifier for battling old characters</s>
 * <s>Do not allow vampires in torpor to be duelled<s>
 
 **Bug fixing**
-* 2015 newly created vampire childer do not (or ever) get their default clan disciplines.
-* check that Jyhad CB rewards county titles, not just baronies.  Maybe revert to Ducal level, since a duchy is equivalent to a modern greater metropolitan area.
+<s>* 2015 newly created vampire childer do not (or ever) get their default clan disciplines.</s>
+<s>* check that Jyhad CB rewards county titles, not just baronies.  Maybe revert to Ducal level, since a duchy is equivalent to a modern greater metropolitan area.</s>
 * fix floating clothing 
 * remove nudity for hedonist/lustful/seducer characters.  Players think its a bug not a feature.
 * remove cannibal event from seclusion from disease.  Maybe remove go into seclusion entirely for vampires.
