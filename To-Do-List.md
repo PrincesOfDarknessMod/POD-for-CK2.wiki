@@ -19,9 +19,9 @@ Rebranding of the Muslim Decadence system to use to show weakening of the Masque
 * <s>Create a different GUI Icon for Exposure.  Instead of a bunch of grapes used by decadence, use an eye. Maybe a blue "evil eye".</s> 
 * Realm Exposure effects: Less than 25%: Increase Direct Vassal Limit and Demense Limit.  60%: Get the "Suppress Evidence" decision.  75%: chance to be targeted by an Inquisition/Hunter invasion. Higher exposure lowers your direct vassal limit and demense limit, lower exposure increases direct vassal limit and demense limit. 
 * <s>Rename "Decadent" trait localization to *Exposed*.</s>
-* Exposed Trait effects: -opinion from others.  Should there be increase degrees of exposure? 
-* Traits that increase exposure: wroth, gluttonous, drunkard, impaler, slothful, arbitrary, lustful, hedonist, lunatic, honest, trusting, possessed, imbecile, inbred, slow, cannibal, wight, diabolist, vampire, ghoul, revenant, wraith, Brujah, Gangrel, Malkavian, Nosferatu, Cappadocian, werewolf, Knows Too Much
-* Traits that decrease exposure: paranoid, deceitful, shrewd, craven, diligent, temperate, quick, genius, intrigue education, obfuscate (each rank decreases exposure more)
+* <s>Exposed Trait effects: -opinion from others.  Should there be increase degrees of exposure? </s>
+* <s>Traits that increase exposure: wroth, gluttonous, drunkard, impaler, slothful, arbitrary, lustful, hedonist, lunatic, honest, trusting, possessed, imbecile, inbred, slow, cannibal, wight, diabolist, vampire, ghoul, revenant, wraith, Brujah, Gangrel, Malkavian, Nosferatu, Cappadocian, werewolf, Knows Too Much</s>
+* <s>Traits that decrease exposure: paranoid, deceitful, shrewd, craven, diligent, temperate, quick, genius, intrigue education, obfuscate (each rank decreases exposure more)</s>
 * Societies that increase exposure: Via Hyron, Via Peccati, Via Mutationis, Tariq el-Shai'tan, Derech Lilit, Code of Samiel, Order of the Sable Rose, Cainite Heresy
 * Societies that decrease exposure: Via Caeli, Via Humanitas, Via Regalis, Via Bestiae, Tariq Umma, Tariq al-Sama,  Via Sanguinus, Twilight Order, Order of Bitter Ashes, Path of the Eightfold Wheel
 * Societies that are neutral on exposure: Via Ossium, Via Noctis, Via Paradoxi, Order of the Black Cross, Order of Saint Ladre, Path of the Watchful Gods, 
