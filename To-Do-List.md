@@ -54,7 +54,7 @@ Third Choice:
 
 Learning:
 * ![](https://ck2.paradoxwikis.com/images/a/a5/Staff_of_Asclepius_positive_modifier.png) [Phlebotomist](https://en.wikipedia.org/wiki/Phlebotomy#History) ([Bloodletting](https://en.wikipedia.org/wiki/Bloodletting#In_the_ancient_world), "Bagger"): Learning. -Exposure, get trait physician
-* ![https://ck2.paradoxwikis.com/images/b/b8/Piety_positive_modifier.png](https://ck2.paradoxwikis.com/File:Church_positive_modifier.png) Cenobite ("Scene Queen" who preys on Monasteries/Nunneries/Religious Communities): Learning, Monk/Nun Trait, Religious Education Lifestyle, +church opinion 
+* ![](https://ck2.paradoxwikis.com/images/b/b8/Piety_positive_modifier.png) Cenobite ("Scene Queen" who preys on Monasteries/Nunneries/Religious Communities): Learning, Monk/Nun Trait, Religious Education Lifestyle, +church opinion 
 Martial:
 * ![](https://ck2.paradoxwikis.com/images/0/0a/Cat_positive_modifier.pngg) Alleycat: Martial + Combat_Rating 
 Intrigue: 
@@ -65,7 +65,7 @@ Diplomacy:
 * ![](https://ck2.paradoxwikis.com/images/7/7e/Diplomatic_actions_positive_modifier.png) Consensualist: Diplomacy. +Exposure
 * ![](https://ck2.paradoxwikis.com/images/8/8a/Pagan_religion_positive_modifier.png) Osiris: Diplomacy + Stewardship, +Exposure
 * ![](https://ck2.paradoxwikis.com/images/3/3b/Love_positive_modifier.png) Siren: Diplomacy + Intrigue, +sex_appeal_opinion
-* ![](https://ck2.paradoxwikis.com/images/9/9a/Council_positive_modifier.png) Gentry ("Scene Queen" who preys on the upper class): Diplomacy + Stewardship, get Groomed trait, +feudal opinion
+* ![](https://ck2.paradoxwikis.com/images/b/b6/Titles_positive_modifier.png) Gentry ("Scene Queen" who preys on the upper class): Diplomacy + Stewardship, get Groomed trait, +feudal opinion
 
 
 **V5 Blood Resonance**: Modify vampire feeding to give resonance draining characters with certain traits.
