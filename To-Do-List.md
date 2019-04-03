@@ -39,14 +39,31 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * Rename Blood Thirst to Hunger as that is the term V5 uses.
 
 **V5 Predatory Types**: 
-* Alleycat: Martial + Combat_Rating
-* [Phlebotomist](https://en.wikipedia.org/wiki/Phlebotomy#History) ([Bloodletting](https://en.wikipedia.org/wiki/Bloodletting#In_the_ancient_world)): Learning. -Exposure
-* Familias ("Cleaver"): Diplomacy + Intrigue; feed exclusively from one mortal family dynasty; hunting human decision disallowed. "Morian Sacrifice" decision. +Exposure
-* Consensualist: Diplomacy + Intrigue. +Exposure
+
+First choice: Kine, Animals or Kindred
+
+Kine:
+Animal:
 * Farmer: Stewardship; hunt human decision replaced by "Thin the Herd" decision. -Exposure
-* Osiris: Diplomacy + Stewardship. +Exposure
-* Sandman: Intrigue. -Exposure
-* Siren: Diplomacy 
+Kindred: 
+* Blood Leech ("Headhunter"): hunt only vampires. -exposure, +bloodpotency, +combat_rating, +intrigue, - opinion
+Second Choice: Martial, Learning, Martial, Intrigue
+Third Choice:
+Learning:
+* [Phlebotomist](https://en.wikipedia.org/wiki/Phlebotomy#History) ([Bloodletting](https://en.wikipedia.org/wiki/Bloodletting#In_the_ancient_world), "Bagger"): Learning. -Exposure, get trait physician ![](https://ck2.paradoxwikis.com/images/a/a5/Staff_of_Asclepius_positive_modifier.png)
+* Cenobite ("Scene Queen" who preys on Monasteries/Nunneries/Religious Communities): Learning, Monk/Nun Trait, Religious Education Lifestyle, +church opinion ![](https://ck2.paradoxwikis.com/File:Church_positive_modifier.png)
+Martial:
+* Alleycat: Martial + Combat_Rating ![](https://ck2.paradoxwikis.com/images/9/9d/Martial_positive_modifier.png)
+Intrigue: 
+* Cauchemar ("Sandman"): Intrigue. -Exposure
+* Familias ("Cleaver"): Diplomacy + Intrigue; feed exclusively from one mortal family dynasty; hunting human decision disallowed. "Morian Sacrifice" decision. +Exposure
+* Footpad ("Scene Queen" who preys on the lower class): Intrigue, Intrigue Education Lifestyle, get Uncouth trait, +city opinion
+Diplomacy:
+* Consensualist: Diplomacy. +Exposure
+* Osiris: Diplomacy + Stewardship, +Exposure
+* Siren: Diplomacy + Intrigue, +sex_appeal_opinion
+* Gentry ("Scene Queen" who preys on the upper class): Diplomacy + Stewardship, get Groomed trait, +feudal opinion
+
 
 **V5 Blood Resonance**: Modify vampire feeding to give resonance draining characters with certain traits.
 
