@@ -18,6 +18,8 @@
 
 [Bloodlines](https://github.com/peregrine-collegia/POD/wiki/Bloodlines)
 
+[Predator Types](https://github.com/peregrine-collegia/POD/wiki/Predator-Types)
+
 [Great People](https://github.com/peregrine-collegia/POD/wiki/Great-People)
 
 [Fanon Characters](https://github.com/peregrine-collegia/POD/wiki/Fanon-Characters)
