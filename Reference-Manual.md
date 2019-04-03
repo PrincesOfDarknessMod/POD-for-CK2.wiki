@@ -14,6 +14,8 @@ New Political and Kill plots.  World of Darkness themed.
 
 [**Bloodlines**](https://github.com/peregrine-collegia/POD/wiki/Bloodlines) Powerful vampires, particularly canon Methuselah vampires, can form bloodlines.  We have more than a hundred available. 
 
+[**Predator Types**](https://github.com/peregrine-collegia/POD/wiki/Predator-Types) How and who you hunt.
+
 [**Great People**](https://github.com/peregrine-collegia/POD/wiki/Great-People)
 Historical figures and personalities will spawn in their locations and time periods.  The player may choose to pursue them to embrace them - or the AI will!
 
