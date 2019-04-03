@@ -54,7 +54,8 @@ Third Choice:
 
 Learning:
 * ![](https://ck2.paradoxwikis.com/images/a/a5/Staff_of_Asclepius_positive_modifier.png) [Phlebotomist](https://en.wikipedia.org/wiki/Phlebotomy#History) ([Bloodletting](https://en.wikipedia.org/wiki/Bloodletting#In_the_ancient_world), "Bagger"): Learning. -Exposure, get trait physician
-* ![](https://ck2.paradoxwikis.com/images/b/b8/Piety_positive_modifier.png) Cenobite ("Scene Queen" who preys on Monasteries/Nunneries/Religious Communities): Learning, Monk/Nun Trait, Religious Education Lifestyle, +church opinion 
+* ![](https://ck2.paradoxwikis.com/Modifiers#/media/File:Church_positive_modifier.png) Cenobite ("Scene Queen" who preys on Monasteries/Nunneries/Religious Communities): Learning, Monk/Nun Trait, Religious Education Lifestyle, +church opinion 
+
 Martial:
 * ![](https://ck2.paradoxwikis.com/images/0/0a/Cat_positive_modifier.pngg) Alleycat: Martial + Combat_Rating 
 Intrigue: 
