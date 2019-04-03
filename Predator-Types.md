@@ -5,8 +5,8 @@ First choice: Kine, Animals or Kindred
 * ![](https://ck2.paradoxwikis.com/images/5/51/Dog_positive_modifier.png) Farmer: You feed only from animals, not kine. Stewardship; hunt human decision replaced by "Thin the Herd" decision. -exposure; get animalism_1
 * ![](https://ck2.paradoxwikis.com/images/d/d2/Death_positive_modifier.png) Blood Leech ("Headhunter"): You feed only from other vampires, not kine. -exposure, +bloodpotency, +combat_rating, +intrigue, -opinion, get necromancy_1
 * ![](https://ck2.paradoxwikis.com/images/a/a5/Staff_of_Asclepius_positive_modifier.png) [Phlebotomist](https://en.wikipedia.org/wiki/Phlebotomy#History) ([Bloodletting]  (https://en.wikipedia.org/wiki/Bloodletting#In_the_ancient_world), "Bagger"): Learning. -Exposure, get trait physician, get thaumaturgy_1
-* ![]() Bedlamite: feeds from the insane. Learning. get trait lunatic, paranoid or depressed. -exposure ; get dementation_1
-* ![](https://ck2.paradoxwikis.com/Modifiers#/media/File:Church_positive_modifier.png) Cenobite ("Scene Queen" who preys on Monasteries/Nunneries/Religious Communities): Learning, Monk/Nun Trait, Religious Education Lifestyle, +church opinion, get auspex_1 
+* ![](https://ck2.paradoxwikis.com/images/b/b1/Stars_positive_modifier.png) Bedlamite: feeds from the insane. Learning. get trait lunatic, paranoid or depressed. -exposure ; get dementation_1
+* ![](https://ck2.paradoxwikis.com/images/b/bb/Church_positive_modifier.png) Cenobite ("Scene Queen" who preys on Monasteries/Nunneries/Religious Communities): Learning, Monk/Nun Trait, Religious Education Lifestyle, +church opinion, get auspex_1 
 * ![](https://ck2.paradoxwikis.com/images/0/0a/Cat_positive_modifier.png) Alleycat: Martial + Combat_Rating, get vigor_1 
 * ![](https://ck2.paradoxwikis.com/images/6/62/Bed_positive_modifier.png) Cauchemar ("Sandman"): Intrigue. -Exposure, get obfuscate_1
 * ![](https://ck2.paradoxwikis.com/images/b/be/Characters_positive_modifier.png) Familias ("Cleaver"): Diplomacy + Intrigue; feed exclusively from one mortal family dynasty; hunting human decision disallowed. "Morian Sacrifice" decision. +Exposure; get dominate_1
