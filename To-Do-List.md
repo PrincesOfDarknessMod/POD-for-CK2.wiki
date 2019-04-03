@@ -57,11 +57,13 @@ Learning:
 * ![](https://ck2.paradoxwikis.com/Modifiers#/media/File:Church_positive_modifier.png) Cenobite ("Scene Queen" who preys on Monasteries/Nunneries/Religious Communities): Learning, Monk/Nun Trait, Religious Education Lifestyle, +church opinion 
 
 Martial:
-* ![](https://ck2.paradoxwikis.com/images/0/0a/Cat_positive_modifier.pngg) Alleycat: Martial + Combat_Rating 
+* ![](https://ck2.paradoxwikis.com/images/0/0a/Cat_positive_modifier.png) Alleycat: Martial + Combat_Rating 
+
 Intrigue: 
 * ![](https://ck2.paradoxwikis.com/images/6/62/Bed_positive_modifier.png) Cauchemar ("Sandman"): Intrigue. -Exposure
 * ![](https://ck2.paradoxwikis.com/images/b/be/Characters_positive_modifier.png) Familias ("Cleaver"): Diplomacy + Intrigue; feed exclusively from one mortal family dynasty; hunting human decision disallowed. "Morian Sacrifice" decision. +Exposure
 * ![](https://ck2.paradoxwikis.com/images/c/cc/Rats_positive_modifier.png) Footpad ("Scene Queen" who preys on the lower class): Intrigue, Intrigue Education Lifestyle, get Uncouth trait, +city opinion
+
 Diplomacy:
 * ![](https://ck2.paradoxwikis.com/images/7/7e/Diplomatic_actions_positive_modifier.png) Consensualist: Diplomacy. +Exposure
 * ![](https://ck2.paradoxwikis.com/images/8/8a/Pagan_religion_positive_modifier.png) Osiris: Diplomacy + Stewardship, +Exposure
