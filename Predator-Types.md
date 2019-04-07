@@ -1,7 +1,5 @@
 **V5 Predatory Types**: 
 
-First choice: Kine, Animals or Kindred
-
 * ![](https://ck2.paradoxwikis.com/images/5/51/Dog_positive_modifier.png) Farmer: You feed only from animals, not kine. Stewardship; hunt human decision replaced by "Thin the Herd" decision. -exposure; get animalism_1
 * ![](https://ck2.paradoxwikis.com/images/d/d2/Death_positive_modifier.png) Blood Leech ("Headhunter"): You feed only from other vampires, not kine. -exposure, +bloodpotency, +combat_rating, +intrigue, -opinion, get auspex_1
 * ![](https://ck2.paradoxwikis.com/images/a/a5/Staff_of_Asclepius_positive_modifier.png) [Phlebotomist](https://en.wikipedia.org/wiki/Phlebotomy#History) ([Bloodletting](https://en.wikipedia.org/wiki/Bloodletting#In_the_ancient_world), "Bagger"): Learning. -Exposure, get trait physician, get necromancy_1
