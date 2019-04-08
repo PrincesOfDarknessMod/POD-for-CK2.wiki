@@ -38,7 +38,7 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 **V5 Hunger**
 * Rename Blood Thirst to Hunger as that is the term V5 uses.
 
-**V5 Predatory Types**: 
+<s>**V5 Predatory Types**: 
 
 First choice: Kine, Animals or Kindred
 
@@ -69,7 +69,7 @@ Diplomacy:
 * ![](https://ck2.paradoxwikis.com/images/8/8a/Pagan_religion_positive_modifier.png) Osiris: Diplomacy + Stewardship, +Exposure
 * ![](https://ck2.paradoxwikis.com/images/3/3b/Love_positive_modifier.png) Siren: Diplomacy + Intrigue, +sex_appeal_opinion
 * ![](https://ck2.paradoxwikis.com/images/b/b6/Titles_positive_modifier.png) Gentry ("Scene Queen" who preys on the upper class): Diplomacy + Stewardship, get Groomed trait, +feudal opinion
-
+</s>
 
 **V5 Blood Resonance**: Modify vampire feeding to give resonance draining characters with certain traits.
 
