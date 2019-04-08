@@ -38,38 +38,37 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 **V5 Hunger**
 * Rename Blood Thirst to Hunger as that is the term V5 uses.
 
-<s>**V5 Predatory Types**: 
+<s>**V5 Predatory Types**:</s>
 
-First choice: Kine, Animals or Kindred
+<s>First choice: Kine, Animals or Kindred</s>
 
-Animal:
-* ![](https://ck2.paradoxwikis.com/images/5/51/Dog_positive_modifier.png) Farmer: Stewardship; hunt human decision replaced by "Thin the Herd" decision. -Exposure
+<s>Animal:</s>
+* <s>![](https://ck2.paradoxwikis.com/images/5/51/Dog_positive_modifier.png) Farmer: Stewardship; hunt human decision replaced by "Thin the Herd" decision. -Exposure</s>
 
-Kindred: 
-* ![](https://ck2.paradoxwikis.com/images/d/d2/Death_positive_modifier.png) Blood Leech ("Headhunter"): hunt only vampires. -exposure, +bloodpotency, +combat_rating, +intrigue, - opinion
+Kindred: </s>
+* <s>![](https://ck2.paradoxwikis.com/images/d/d2/Death_positive_modifier.png) Blood Leech ("Headhunter"): hunt only vampires. -exposure, +bloodpotency, +combat_rating, +intrigue, - opinion</s>
 
-Second Choice: Martial, Learning, Martial, Intrigue
+<s>Second Choice: Martial, Learning, Martial, Intrigue</s>
 
-Third Choice:
+<s>Third Choice:</s>
 
-Learning:
-* ![](https://ck2.paradoxwikis.com/images/a/a5/Staff_of_Asclepius_positive_modifier.png) [Phlebotomist](https://en.wikipedia.org/wiki/Phlebotomy#History) ([Bloodletting](https://en.wikipedia.org/wiki/Bloodletting#In_the_ancient_world), "Bagger"): Learning. -Exposure, get trait physician
-* ![](https://ck2.paradoxwikis.com/Modifiers#/media/File:Church_positive_modifier.png) Cenobite ("Scene Queen" who preys on Monasteries/Nunneries/Religious Communities): Learning, Monk/Nun Trait, Religious Education Lifestyle, +church opinion 
+<s>Learning:</s>
+* <s>![](https://ck2.paradoxwikis.com/images/a/a5/Staff_of_Asclepius_positive_modifier.png) [Phlebotomist](https://en.wikipedia.org/wiki/Phlebotomy#History) ([Bloodletting](https://en.wikipedia.org/wiki/Bloodletting#In_the_ancient_world), "Bagger"): Learning. -Exposure, get trait physician</s>
+* <s>![](https://ck2.paradoxwikis.com/Modifiers#/media/File:Church_positive_modifier.png) Cenobite ("Scene Queen" who preys on Monasteries/Nunneries/Religious Communities): Learning, Monk/Nun Trait, Religious Education Lifestyle, +church opinion </s>
 
-Martial:
-* ![](https://ck2.paradoxwikis.com/images/0/0a/Cat_positive_modifier.png) Alleycat: Martial + Combat_Rating 
+<s>Martial:</s>
+* <s>![](https://ck2.paradoxwikis.com/images/0/0a/Cat_positive_modifier.png) Alleycat: Martial + Combat_Rating </s>
 
-Intrigue: 
-* ![](https://ck2.paradoxwikis.com/images/6/62/Bed_positive_modifier.png) Cauchemar ("Sandman"): Intrigue. -Exposure
-* ![](https://ck2.paradoxwikis.com/images/b/be/Characters_positive_modifier.png) Familias ("Cleaver"): Diplomacy + Intrigue; feed exclusively from one mortal family dynasty; hunting human decision disallowed. "Morian Sacrifice" decision. +Exposure
-* ![](https://ck2.paradoxwikis.com/images/c/cc/Rats_positive_modifier.png) Footpad ("Scene Queen" who preys on the lower class): Intrigue, Intrigue Education Lifestyle, get Uncouth trait, +city opinion
+<s>Intrigue: </s>
+* <s>![](https://ck2.paradoxwikis.com/images/6/62/Bed_positive_modifier.png) Cauchemar ("Sandman"): Intrigue. -Exposure</s>
+* <s>![](https://ck2.paradoxwikis.com/images/b/be/Characters_positive_modifier.png) Familias ("Cleaver"): Diplomacy +Intrigue; feed exclusively from one mortal family dynasty; hunting human decision disallowed. "Morian Sacrifice" decision. +Exposure</s>
+* <s>![](https://ck2.paradoxwikis.com/images/c/cc/Rats_positive_modifier.png) Footpad ("Scene Queen" who preys on the lower class): Intrigue, Intrigue Education Lifestyle, get Uncouth trait, +city opinion</s>
 
-Diplomacy:
-* ![](https://ck2.paradoxwikis.com/images/7/7e/Diplomatic_actions_positive_modifier.png) Consensualist: Diplomacy. +Exposure
-* ![](https://ck2.paradoxwikis.com/images/8/8a/Pagan_religion_positive_modifier.png) Osiris: Diplomacy + Stewardship, +Exposure
-* ![](https://ck2.paradoxwikis.com/images/3/3b/Love_positive_modifier.png) Siren: Diplomacy + Intrigue, +sex_appeal_opinion
-* ![](https://ck2.paradoxwikis.com/images/b/b6/Titles_positive_modifier.png) Gentry ("Scene Queen" who preys on the upper class): Diplomacy + Stewardship, get Groomed trait, +feudal opinion
-</s>
+<s>Diplomacy:</s>
+* <s>![](https://ck2.paradoxwikis.com/images/7/7e/Diplomatic_actions_positive_modifier.png) Consensualist: Diplomacy. +Exposure</s>
+* <s>![](https://ck2.paradoxwikis.com/images/8/8a/Pagan_religion_positive_modifier.png) Osiris: Diplomacy + Stewardship, +Exposure</s>
+* <s>![](https://ck2.paradoxwikis.com/images/3/3b/Love_positive_modifier.png) Siren: Diplomacy + Intrigue, +sex_appeal_opinion</s>
+* <s>![](https://ck2.paradoxwikis.com/images/b/b6/Titles_positive_modifier.png) Gentry ("Scene Queen" who preys on the upper class): Diplomacy + Stewardship, get Groomed trait, +feudal opinion</s>
 
 **V5 Blood Resonance**: Modify vampire feeding to give resonance draining characters with certain traits.
 
