@@ -1,5 +1,9 @@
 454 AUC (300 BC)
 
+[Map of Alexander's Empire in 323 BCE](http://worldhistorymaps.info/images/Alexander_323bc.jpg)
+
+[Map of 300 BCE](http://worldhistorymaps.info/images/East-Hem_300bc.jpg)
+
 ### Time Line
 * 8000 BCE [Yorak](https://whitewolf.fandom.com/wiki/Yorak) embraced by the Eldest.
 * 7225 BCE [Japheth](https://whitewolf.fandom.com/wiki/Japheth) embraced by Cappadocius.
