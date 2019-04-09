@@ -1,6 +1,6 @@
 **Princes of Darkness**
 
-[FORUM](http://forum.paradoxplaza.com/forum/showthread.php?808621-MOD-Princes-of-Darkness-(Vampires-Werewolves-etc...))
+[Forum](http://forum.paradoxplaza.com/forum/showthread.php?808621-MOD-Princes-of-Darkness-(Vampires-Werewolves-etc...))
 
 [Reference Manual](https://github.com/peregrine-collegia/POD/wiki/Reference-Manual)
 
