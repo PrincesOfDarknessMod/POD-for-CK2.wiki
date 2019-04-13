@@ -11,13 +11,13 @@ _Last Updated - 3/19/2019_
 * fix floating clothing 
 * <s>remove nudity for hedonist/lustful/seducer characters.  Players think its a bug not a feature. </s>
 * <s>remove cannibal event from seclusion from disease.  Maybe remove go into seclusion entirely for vampires.</s>
-* shadow inquisition war not firing. Event pops up, character is created but rebel title and event troops don't spawn.
+* <s>shadow inquisition war not firing. Event pops up, character is created but rebel title and event troops don't spawn.</s>
 
 **Exposure**
 
 Rebranding of the Muslim Decadence system to use to show weakening of the Masquerade.  Exposure has a value both in the realm and on individual characters. Rename "Decadence" to "Exposure" in localization.
 * <s>Create a different GUI Icon for Exposure.  Instead of a bunch of grapes used by decadence, use an eye. Maybe a blue "evil eye".</s> 
-* Realm Exposure effects: Less than 25%: Increase Direct Vassal Limit and Demense Limit.  60%: Get the "Suppress Evidence" decision.  75%: chance to be targeted by an Inquisition/Hunter invasion. Higher exposure lowers your direct vassal limit and demense limit, lower exposure increases direct vassal limit and demense limit. 
+* <s>Realm Exposure effects: Less than 25%: Increase Direct Vassal Limit and Demense Limit.  60%: Get the "Suppress Evidence" decision.  75%: chance to be targeted by an Inquisition/Hunter invasion. Higher exposure lowers your direct vassal limit and demense limit, lower exposure increases direct vassal limit and demense limit. </s>
 * <s>Rename "Decadent" trait localization to *Exposed*.</s>
 * <s>Exposed Trait effects: -opinion from others.  Should there be increase degrees of exposure? </s>
 * <s>Traits that increase exposure: wroth, gluttonous, drunkard, impaler, slothful, arbitrary, lustful, hedonist, lunatic, honest, trusting, possessed, imbecile, inbred, slow, cannibal, wight, diabolist, vampire, ghoul, revenant, wraith, Brujah, Gangrel, Malkavian, Nosferatu, Cappadocian, werewolf, Knows Too Much</s>
@@ -27,7 +27,6 @@ Rebranding of the Muslim Decadence system to use to show weakening of the Masque
 * Societies that are neutral on exposure: Via Ossium, Via Noctis, Via Paradoxi, Order of the Black Cross, Order of Saint Ladre, Path of the Watchful Gods, 
 * <s>Rename "Straighten Up" Decision to "Cover Up*.  If they accept, they will immediately lose "Exposed" trait and will not become "exposed" again. If they refuse, you can either gain a reason to imprison them (Masquerade violation), or declare a blood hunt on them (any non-"exposed" character may duel them freely); note that invoking Masquerade vioation will not remove the "Exposed: trait. If you have high Diplomacy, Intrigue, or Learning, you can either persuade them further, scare them, or debate them, respectively; if successful, the "Exposed" trait will also be removed. Each Cover Up attempt costs 100 loyalty (piety). You can also buy a favor from exposed relatives and force them to cover up using the favor after they refused during the first attempt.</s>
 * <s>Addressing personal exposure: decision "Suppress evidence", costs gold and gain some temporary negative modifiers to show attention and resources are going to suppress evidence showing that you have violated the masquerade.</s>
-* Should Jyhad (Holy War) reduce Exposure?
 
 **Ennui**
 
