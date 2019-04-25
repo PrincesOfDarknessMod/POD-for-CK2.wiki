@@ -1,33 +1,16 @@
-_Last Updated - 3/19/2019_
+_Last Updated - 4/25/2019_
 
-**Vampire Dueling**
-* <s>Adapt Dueling for Vampire Dueling.  Vampire Victor can choose: Diablerie, Destruction, Staking or Release</s>
-* <s>Remove dishonorable duel opinion modifier for battling old characters</s>
-* <s>Do not allow vampires in torpor to be duelled<s>
 
 **Bug fixing**
-* <s>2015 newly created vampire childer do not (or ever) get their default clan disciplines.</s>
-* <s>check that Jyhad CB rewards county titles, not just baronies.  Maybe revert to Ducal level, since a duchy is equivalent to a modern greater metropolitan area.</s>
-* <s>fix floating clothing </s>
-* <s>fix court chaplain appointment </s>
-* <s>remove nudity for hedonist/lustful/seducer characters.  Players think its a bug not a feature. </s>
-* <s>remove cannibal event from seclusion from disease.  Maybe remove go into seclusion entirely for vampires.</s>
-* <s>shadow inquisition war not firing. Event pops up, character is created but rebel title and event troops don't spawn.</s>
+* fix Primogen Republic changing due to POD government maintenance event
+* add prisoner = no  limit to Masquerade Breach event
 
 **Exposure**
 
-Rebranding of the Muslim Decadence system to use to show weakening of the Masquerade.  Exposure has a value both in the realm and on individual characters. Rename "Decadence" to "Exposure" in localization.
-* <s>Create a different GUI Icon for Exposure.  Instead of a bunch of grapes used by decadence, use an eye. Maybe a blue "evil eye".</s> 
-* <s>Realm Exposure effects: Less than 25%: Increase Direct Vassal Limit and Demense Limit.  60%: Get the "Suppress Evidence" decision.  75%: chance to be targeted by an Inquisition/Hunter invasion. Higher exposure lowers your direct vassal limit and demense limit, lower exposure increases direct vassal limit and demense limit. </s>
-* <s>Rename "Decadent" trait localization to *Exposed*.</s>
-* <s>Exposed Trait effects: -opinion from others.  Should there be increase degrees of exposure? </s>
-* <s>Traits that increase exposure: wroth, gluttonous, drunkard, impaler, slothful, arbitrary, lustful, hedonist, lunatic, honest, trusting, possessed, imbecile, inbred, slow, cannibal, wight, diabolist, vampire, ghoul, revenant, wraith, Brujah, Gangrel, Malkavian, Nosferatu, Cappadocian, werewolf, Knows Too Much</s>
-* <s>Traits that decrease exposure: paranoid, deceitful, shrewd, craven, diligent, temperate, quick, genius, intrigue education, obfuscate (each rank decreases exposure more)</s>
+* Add hunter attack character duel , not just and army spawn
 * Societies that increase exposure: Via Hyron, Via Peccati, Via Mutationis, Tariq el-Shai'tan, Derech Lilit, Code of Samiel, Order of the Sable Rose, Cainite Heresy
 * Societies that decrease exposure: Via Caeli, Via Humanitas, Via Regalis, Via Bestiae, Tariq Umma, Tariq al-Sama,  Via Sanguinus, Twilight Order, Order of Bitter Ashes, Path of the Eightfold Wheel
 * Societies that are neutral on exposure: Via Ossium, Via Noctis, Via Paradoxi, Order of the Black Cross, Order of Saint Ladre, Path of the Watchful Gods, 
-* <s>Rename "Straighten Up" Decision to "Cover Up*.  If they accept, they will immediately lose "Exposed" trait and will not become "exposed" again. If they refuse, you can either gain a reason to imprison them (Masquerade violation), or declare a blood hunt on them (any non-"exposed" character may duel them freely); note that invoking Masquerade vioation will not remove the "Exposed: trait. If you have high Diplomacy, Intrigue, or Learning, you can either persuade them further, scare them, or debate them, respectively; if successful, the "Exposed" trait will also be removed. Each Cover Up attempt costs 100 loyalty (piety). You can also buy a favor from exposed relatives and force them to cover up using the favor after they refused during the first attempt.</s>
-* <s>Addressing personal exposure: decision "Suppress evidence", costs gold and gain some temporary negative modifiers to show attention and resources are going to suppress evidence showing that you have violated the masquerade.</s>
 
 **Ennui**
 
@@ -40,35 +23,7 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 
 <s>**V5 Predatory Types**:</s>
 
-<s>First choice: Kine, Animals or Kindred</s>
-
-<s>Animal:</s>
-* <s>![](https://ck2.paradoxwikis.com/images/5/51/Dog_positive_modifier.png) Farmer: Stewardship; hunt human decision replaced by "Thin the Herd" decision. -Exposure</s>
-
-Kindred: </s>
-* <s>![](https://ck2.paradoxwikis.com/images/d/d2/Death_positive_modifier.png) Blood Leech ("Headhunter"): hunt only vampires. -exposure, +bloodpotency, +combat_rating, +intrigue, - opinion</s>
-
-<s>Second Choice: Martial, Learning, Martial, Intrigue</s>
-
-<s>Third Choice:</s>
-
-<s>Learning:</s>
-* <s>![](https://ck2.paradoxwikis.com/images/a/a5/Staff_of_Asclepius_positive_modifier.png) [Phlebotomist](https://en.wikipedia.org/wiki/Phlebotomy#History) ([Bloodletting](https://en.wikipedia.org/wiki/Bloodletting#In_the_ancient_world), "Bagger"): Learning. -Exposure, get trait physician</s>
-* <s>![](https://ck2.paradoxwikis.com/Modifiers#/media/File:Church_positive_modifier.png) Cenobite ("Scene Queen" who preys on Monasteries/Nunneries/Religious Communities): Learning, Monk/Nun Trait, Religious Education Lifestyle, +church opinion </s>
-
-<s>Martial:</s>
-* <s>![](https://ck2.paradoxwikis.com/images/0/0a/Cat_positive_modifier.png) Alleycat: Martial + Combat_Rating </s>
-
-<s>Intrigue: </s>
-* <s>![](https://ck2.paradoxwikis.com/images/6/62/Bed_positive_modifier.png) Cauchemar ("Sandman"): Intrigue. -Exposure</s>
-* <s>![](https://ck2.paradoxwikis.com/images/b/be/Characters_positive_modifier.png) Familias ("Cleaver"): Diplomacy +Intrigue; feed exclusively from one mortal family dynasty; hunting human decision disallowed. "Morian Sacrifice" decision. +Exposure</s>
-* <s>![](https://ck2.paradoxwikis.com/images/c/cc/Rats_positive_modifier.png) Footpad ("Scene Queen" who preys on the lower class): Intrigue, Intrigue Education Lifestyle, get Uncouth trait, +city opinion</s>
-
-<s>Diplomacy:</s>
-* <s>![](https://ck2.paradoxwikis.com/images/7/7e/Diplomatic_actions_positive_modifier.png) Consensualist: Diplomacy. +Exposure</s>
-* <s>![](https://ck2.paradoxwikis.com/images/8/8a/Pagan_religion_positive_modifier.png) Osiris: Diplomacy + Stewardship, +Exposure</s>
-* <s>![](https://ck2.paradoxwikis.com/images/3/3b/Love_positive_modifier.png) Siren: Diplomacy + Intrigue, +sex_appeal_opinion</s>
-* <s>![](https://ck2.paradoxwikis.com/images/b/b6/Titles_positive_modifier.png) Gentry ("Scene Queen" who preys on the upper class): Diplomacy + Stewardship, get Groomed trait, +feudal opinion</s>
+* change cooldown on changing predator type to 50 or 100 years, not 10 years.
 
 **V5 Blood Resonance**: Modify vampire feeding to give resonance draining characters with certain traits.
 
@@ -132,7 +87,7 @@ Kindred: </s>
 * The [Red Star](https://whitewolf.fandom.com/wiki/Red_Star)
 * The [Withering](https://whitewolf.fandom.com/wiki/Withering)
 * The Calling
-* The Gehenna Crusade]
+* The Gehenna Crusade
 
 **Supernatural Hunter Events**
 * Witch Hunters Event/Province Modifier (Increase Exposure)
