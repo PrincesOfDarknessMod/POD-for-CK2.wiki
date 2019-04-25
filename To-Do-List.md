@@ -4,6 +4,7 @@ _Last Updated - 4/25/2019_
 **Bug fixing**
 * fix Primogen Republic changing due to POD government maintenance event
 * add prisoner = no  limit to Masquerade Breach event
+* add cool down on gehenna prophecies
 
 **Exposure**
 
