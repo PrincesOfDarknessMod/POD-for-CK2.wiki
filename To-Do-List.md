@@ -12,6 +12,7 @@ _Last Updated - 4/25/2019_
 * Societies that decrease exposure: Via Caeli, Via Humanitas, Via Regalis, Via Bestiae, Tariq Umma, Tariq al-Sama,  Via Sanguinus, Twilight Order, Order of Bitter Ashes, Path of the Eightfold Wheel
 * Societies that are neutral on exposure: Via Ossium, Via Noctis, Via Paradoxi, Order of the Black Cross, Order of Saint Ladre, Path of the Watchful Gods, 
 * check imprison failures for Masquerade Breach event
+* Free Casus Belli against neighboring realm with exposed liege.  Winning decreases exposure.
 
 **Ennui**
 
