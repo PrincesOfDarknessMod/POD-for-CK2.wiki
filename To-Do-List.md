@@ -2,7 +2,7 @@ _Last Updated - 4/25/2019_
 
 
 **Bug fixing**
-* add prisoner = no  limit to Masquerade Breach event
+* <s>add prisoner = no  limit to Masquerade Breach event</s>
 * add cool down on gehenna prophecies
 
 **Exposure**
