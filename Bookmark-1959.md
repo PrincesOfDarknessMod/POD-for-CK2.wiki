@@ -144,6 +144,8 @@ _Chicago_
 
 Sabbat control Mexico and much of Eastern Europe.
 
+![](https://i.imgur.com/lwlW6ov.jpg)
+
 **Russian Ravnos**
 
 * [Dimitri](http://whitewolf.wikia.com/wiki/Alexis_Sorokin), Ravnos, 5th Generation
