@@ -2,6 +2,8 @@
 
 [Forum](http://forum.paradoxplaza.com/forum/showthread.php?808621-MOD-Princes-of-Darkness-(Vampires-Werewolves-etc...))
 
+[Discord](https://discord.gg/2E4CGEQ)
+
 [Reference Manual](https://github.com/peregrine-collegia/POD/wiki/Reference-Manual)
 
 [New Player Guide](https://docs.google.com/viewer?url=https://github.com/peregrine-collegia/POD/raw/master/Current/PoD%20-%20New%20Player%20Guide.pdf)
