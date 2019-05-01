@@ -7,6 +7,7 @@ _Last Updated - 4/25/2019_
 * fix the spy-on option. Nerf it first, no more abductions/murder. 
 * Also, the society is... wonkie. Whenever I reach the last rank I just start sending the same artifact to my family-members/characters I want to help. Because I can just spam the decision and get a new artifact. Again and again.
 * Have AI pick better marriages.
+* Vamps should be able to heal scarring that happens after embrace
 
 **Exposure**
 
