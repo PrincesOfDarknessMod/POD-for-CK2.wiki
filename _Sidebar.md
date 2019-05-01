@@ -14,6 +14,8 @@
 
 [1230](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1230)  [1505](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1505) [2015](https://github.com/peregrine-collegia/POD/wiki/Bookmark-2015) [787](https://github.com/peregrine-collegia/POD/wiki/Bookmark-787) [1466](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1466) [1215](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1215) 
 
+[Objectives in 1230](https://github.com/peregrine-collegia/POD/wiki/1230-Clan-and-Sect-Objectives)
+
 [Canon Characters](https://github.com/peregrine-collegia/POD/wiki/Canon-Characters)
 
 [Bloodlines](https://github.com/peregrine-collegia/POD/wiki/Bloodlines)
