@@ -10,6 +10,7 @@ _Last Updated - 5/1/2019_
 * Remove attraction bonus for scarring
 * Weaken acquisition of duel experience improving combat rating
 * Localization: vigor5, dementation, gangrel whip, Daimonion mispelling
+* Release from prison should automagickally unstake a staked vampire
 
 **Exposure**
 
@@ -130,8 +131,6 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * Chimerstry 3: Change appearance temporarily/Blood Thirst.
 * Chimerstry 4: Change appearance permanently/Blood Thirst. 
 * Chimerstry 5: Horrid Reality: Targeted character becomes Lunatic/Blood Thirst.
-* Prisoner Decision: Stake Vampire
-* Prisoner Decision: Unstake Vampire
 * Werewolf create klaive decision
 * Train Hunter Endowments
 
