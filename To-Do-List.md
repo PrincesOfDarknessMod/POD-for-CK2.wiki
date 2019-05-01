@@ -1,13 +1,15 @@
 _Last Updated - 4/25/2019_
 
-
 **Bug fixing**
 * <s>add prisoner = no  limit to Masquerade Breach event</s>
 * add cool down on gehenna prophecies
 * fix the spy-on option. Nerf it first, no more abductions/murder. 
-* Also, the society is... wonkie. Whenever I reach the last rank I just start sending the same artifact to my family-members/characters I want to help. Because I can just spam the decision and get a new artifact. Again and again.
+* society grand masters that receive and artifact should have that artifact as untradeable.
 * Have AI pick better marriages.
 * Vamps should be able to heal scarring that happens after embrace
+* Remove attraction bonus for scarring
+* Weaken acquisition of duel experience improving combat rating
+* Localization: vigor5, dementation, gangrel whip
 
 **Exposure**
 
