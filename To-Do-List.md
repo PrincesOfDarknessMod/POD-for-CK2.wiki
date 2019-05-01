@@ -17,6 +17,15 @@ _Last Updated - 4/25/2019_
 * Societies that are neutral on exposure: Via Ossium, Via Noctis, Via Paradoxi, Order of the Black Cross, Order of Saint Ladre, Path of the Watchful Gods, 
 * check imprison failures for Masquerade Breach event
 * Free Casus Belli against neighboring realm with exposed liege.  Winning decreases exposure.
+* AI Vampire Frenzy Event (Increase Exposure)
+* Player Character Vampire Frenzy Event (Increase Exposure)
+* Bad Hunting Event/Province Modifier (Increase Exposure)
+* Good Hunting Event/Province Modifier (Decrease Exposure)
+* Masquerade Improved Event/Province Modifier (Decrease Exposure)
+* Witch Hunters Event/Province Modifier (Increase Exposure)
+* Witch Hunter Threat Subsides/Province Modifier (Decrease Exposure)
+* Wight Appears in Your Domain Event (Increases Exposure)
+* Destroying a Wight (Decrease exposure)
 
 **Ennui**
 
@@ -60,19 +69,10 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 **Sanguine** (Hedonist, Arbitrary, Drunkard, Gregarious )
 
 **Vampire Events**
+* Clan gatherings
 * Vaulderie
-* AI Vampire Frenzy Event (Increase Exposure)
-* Player Character Vampire Frenzy Event (Increase Exposure)
-* Bad Hunting Event/Province Modifier (Increase Exposure)
-* Good Hunting Event/Province Modifier (Decrease Exposure)
-* Masquerade Improved Event/Province Modifier (Decrease Exposure)
-* Witch Hunter Threat Subsides/Province Modifier (Decrease Exposure)
-* Wight Appears in Your Domain Event (Increases Exposure)
-* Destroying a Wight (Decrease exposure)
 * Elysium Violation Event
 * Grand Elysium Decision/Event Chain
-* Unlanded Vampire Courtier Requests to Embrace Childe Event 
-* Unlanded Vampire Courtier Embraces Childe Without Permission Event (Greatly Increases Exposure)
 * Unconquered Soul Diablerie Event Chain
 * Unlanded Vampire Childe/Werewolf Requests to join Holy Order/Mercenary Band Event
 * Vampire Blood Feast Event Chain 
@@ -96,8 +96,6 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * The Gehenna Crusade
 
 **Supernatural Hunter Events**
-* Witch Hunters Event/Province Modifier (Increase Exposure)
-* Player Character Attacked By Witch Hunters Event
 * Knows Too Much Mortal becomes Supe Hunter
 * Knows Too Much Mortal exposes Vampire to Masquerade Breach
 * Knows Too Much Mortal requests Ghouldom
