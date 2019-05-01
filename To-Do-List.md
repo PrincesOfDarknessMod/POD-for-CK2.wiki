@@ -2,17 +2,18 @@ _Last Updated - 5/1/2019_
 
 **Bug fixing**
 * <s>add prisoner = no  limit to Masquerade Breach event</s>
-* add cool down on gehenna prophecies
+* add cool down on Gehenna prophecies
 * fix the spy-on option. Nerf it first, no more abductions/murder. 
 * society grand masters that receive and artifact should have that artifact as untradeable.
 * Have AI pick better marriages.
 * Vamps should be able to heal scarring that happens after embrace
 * Remove attraction bonus for scarring
 * Weaken acquisition of duel experience improving combat rating
-* Localization: vigor5, dementation, gangrel whip
+* Localization: vigor5, dementation, gangrel whip, Daimonion mispelling
 
 **Exposure**
 
+* Introduction event explaining Masquerade dynamics
 * Add hunter attack character duel , not just and army spawn
 * Weaken hunter attack armies on AI.
 * Societies that increase exposure: Via Hyron, Via Peccati, Via Mutationis, Tariq el-Shai'tan, Derech Lilit, Code of Samiel, Order of the Sable Rose, Cainite Heresy
