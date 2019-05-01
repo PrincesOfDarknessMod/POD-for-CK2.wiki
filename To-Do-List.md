@@ -4,10 +4,14 @@ _Last Updated - 4/25/2019_
 **Bug fixing**
 * <s>add prisoner = no  limit to Masquerade Breach event</s>
 * add cool down on gehenna prophecies
+* fix the spy-on option. Nerf it first, no more abductions/murder. 
+* Also, the society is... wonkie. Whenever I reach the last rank I just start sending the same artifact to my family-members/characters I want to help. Because I can just spam the decision and get a new artifact. Again and again.
+* Have AI pick better marriages.
 
 **Exposure**
 
 * Add hunter attack character duel , not just and army spawn
+* Weaken hunter attack armies on AI.
 * Societies that increase exposure: Via Hyron, Via Peccati, Via Mutationis, Tariq el-Shai'tan, Derech Lilit, Code of Samiel, Order of the Sable Rose, Cainite Heresy
 * Societies that decrease exposure: Via Caeli, Via Humanitas, Via Regalis, Via Bestiae, Tariq Umma, Tariq al-Sama,  Via Sanguinus, Twilight Order, Order of Bitter Ashes, Path of the Eightfold Wheel
 * Societies that are neutral on exposure: Via Ossium, Via Noctis, Via Paradoxi, Order of the Black Cross, Order of Saint Ladre, Path of the Watchful Gods, 
