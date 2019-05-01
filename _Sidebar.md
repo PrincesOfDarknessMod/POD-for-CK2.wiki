@@ -24,6 +24,8 @@
 
 [Great People](https://github.com/peregrine-collegia/POD/wiki/Great-People)
 
+[Great Works](https://github.com/peregrine-collegia/POD/wiki/Great-Works)
+
 [Fanon Characters](https://github.com/peregrine-collegia/POD/wiki/Fanon-Characters)
 
 [TO DO](https://github.com/peregrine-collegia/POD/wiki/To-Do-List)
