@@ -101,7 +101,7 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 * [Time of the Thin Blood](https://whitewolf.fandom.com/wiki/Time_of_Thin_Blood) 
 * The [Red Star](https://whitewolf.fandom.com/wiki/Red_Star)
 * The [Withering](https://whitewolf.fandom.com/wiki/Withering)
-* The Calling
+* The Beckoning
 * The Gehenna Crusade
 
 **Supernatural Hunter Events**
