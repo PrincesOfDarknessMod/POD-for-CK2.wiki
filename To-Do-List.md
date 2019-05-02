@@ -11,6 +11,8 @@ _Last Updated - 5/1/2019_
 * Weaken acquisition of duel experience improving combat rating
 * Localization: vigor5, dementation, gangrel whip, Daimonion mispelling
 * Release from prison should automagickally unstake a staked vampire
+* [Christine De Pizan should be wolf-blooded](https://whitewolf.fandom.com/wiki/Christine_de_Pizan).
+* [Gilles de Rais bani Ex Miscellanea](https://whitewolf.fandom.com/wiki/1431_(WOD)) is a mage of the Cabal of Pure Thought who turns Nephandus and eventually the Maeljin Hellbringer, of the Urge-Wyrm of Violence.
 
 **Exposure**
 
