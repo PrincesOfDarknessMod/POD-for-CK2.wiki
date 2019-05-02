@@ -23,7 +23,7 @@
 **Primi of the Council of Nine**
 * Ahl-i-Batin (Batini), represented by [Ali-beh-shaar](https://whitewolf.fandom.com/wiki/Ali-beh-shaar)
 * Akashic Brotherhood, represented by Wu Jin (assisted by Cheng Sa)
-* Chakravanti (Euthanatoi), represented by Chalech (founded)
+* Chakravanti (Euthanatoi), represented by Chalech (founded), Pomegranate Deme Chantry in Corone, Greece
 * Chœur Céleste, represented by [Valoran](https://whitewolf.fandom.com/wiki/Valoran)
 * Dream-speakers, represented by [Star-of-Eagles](https://whitewolf.fandom.com/wiki/Star-of-Eagles) (founded)
 * Order of Hermes, represented by Magister [Baldric LaSalle](https://whitewolf.fandom.com/wiki/Baldric_LaSalle)
@@ -46,7 +46,6 @@ Other Tradition Mages
 * [Portohos Fitz-Empress](https://whitewolf.fandom.com/wiki/Porthos_Fitz-Empress), Order of Hermes
 * Assam the Wanderer, student of Akrites Salonikas, Seers of Chronos
 * [Naioba](https://whitewolf.fandom.com/wiki/Naioba), Akashic Brotherhood
-* Chalech, Pomegranate Deme Chantry in Corone, Greece
 * Teiresias Penthilus
 * Hermetic William Castille bani Flambeau, killed in 1449
 * [Nicodemus Mulhouse](https://whitewolf.fandom.com/wiki/Nichodemus_Mulhouse), Master Archivist of the Council of Nine Mystic Traditions
