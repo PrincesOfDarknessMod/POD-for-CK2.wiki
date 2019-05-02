@@ -86,11 +86,11 @@ As vampire age, they lose interest with the world.  Create a five tier trait of 
 
 **More [Gehenna Events](https://whitewolf.fandom.com/wiki/Gehenna_(event))**
 
-* Burn, Babylon, Burn
-* The Silver Treed Bleeds, its roots rot and it will fall. 
+* [Burn, Babylon, Burn](https://en.wikipedia.org/wiki/Siege_of_Baghdad_(1258))
+* [The Silver Treed Bleeds, its roots rot and it falls])(https://whitewolf.fandom.com/wiki/1388_(WOD)) 
 * The Threefold Breaking
-* The War of the Children: the Anarch Revolt
-* The Rise and Return of the Dragon: Dracula
+* [The War of the Children: First Anarch Revolt](https://whitewolf.fandom.com/wiki/Anarch_Revolt#First_Anarch_Revolt)
+* [The Rise and Return of the Dragon: Dracula](https://whitewolf.fandom.com/wiki/Dracula_(VTM))
 * The Making and Breaking of the Compact of Kindred
 * The Martyred Innocence
 * The Web of Power
