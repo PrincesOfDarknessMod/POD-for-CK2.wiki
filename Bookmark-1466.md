@@ -5,6 +5,10 @@
 
 [European Map 1400 CE](http://history-world.org/e1400.jpg)
 
+**Events**
+* Siege of Doissetep, 1448.   Don Terro Gonzaga of Aragon and Duc Francis Nevers of Languedoc (both of the Order of Reason) attack Doissetep
+* [Battle of Harz](https://whitewolf.fandom.com/wiki/Battle_of_Harz), 1472
+
 **The [Council of Nine Mystick Traditions](http://whitewolf.wikia.com/wiki/Council_of_Nine_Mystic_Traditions)**
 * [Ahl-i-Batin](http://whitewolf.wikia.com/wiki/Ahl-i-Batin)
 * [Akashic Brotherhood](http://whitewolf.wikia.com/wiki/Akashic_Brotherhood)
@@ -60,8 +64,7 @@ Other Tradition Mages
 * [Hippocratic Circle](http://whitewolf.wikia.com/wiki/Hippocratic_Circle) (Cosians): Spread evenly throughout Europe.  2 honori in the Ottoman Empire.  
 * [Ksirafai](http://whitewolf.wikia.com/wiki/Ksirafai): Eastern Europe and the Ottoman Empire. 
 * [Void Seekers](http://whitewolf.wikia.com/wiki/Void_Seekers)(Explorators): 3 honori in Portugal, 1 honorus represents Alexandrians in Europe, another the League of St. Paul.  Many honori oversee exlorations: Arabia and Egypt, Cathay, Muslim Lands, the Ottoman Empire and the Courts of the Wolf. 
-* [Battle of Harz](https://whitewolf.fandom.com/wiki/Battle_of_Harz), 1472
-* Siege of Doissetep, 1448.   Don Terro Gonzaga of Aragon and Duc Francis Nevers of Languedoc (both of the Order of Reason) attack Doissetep
+
 
 **The Disparates**
 * [Lions of Zion](http://whitewolf.wikia.com/wiki/Lions_of_Zion)
