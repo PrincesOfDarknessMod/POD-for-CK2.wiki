@@ -2,6 +2,15 @@ _Last Updated - 5/1/2019_
 
 **Bug fixing**
 * <s>add prisoner = no  limit to Masquerade Breach event</s>
+* fix mytheceria
+* restrict rituals to learning + thaumaturgy, not tremere + thaumaturgy (except gargogyles)
+* check custom portraits for ck2 vanilla update issue, ctd
+* fix kiaysd disciplines
+* let some kiaysd become giants?
+* check shadow inquisition firing
+* consider disabling a waking methuselah auto usurping titles from players, but leave for AI
+* make Elder Vitae, Lupine Blood and Corporeal Reservoir consumable and give related blood modifier
+* allow a prisoner decision to drain a prisoner into stored blood artifacts
 * add cool down on Gehenna prophecies
 * fix the spy-on option. Nerf it first, no more abductions/murder. 
 * society grand masters that receive and artifact should have that artifact as untradeable.
