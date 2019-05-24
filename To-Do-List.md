@@ -2,6 +2,7 @@ _Last Updated - 5/17/2019_
 
 **Bug fixing**
 * <s>add prisoner = no  limit to Masquerade Breach event</s>
+* fix abomination shapeshift 
 * fix mytheceria
 * restrict rituals to learning + thaumaturgy, not tremere + thaumaturgy (except gargogyles)
 * check custom portraits for ck2 vanilla update issue, ctd
@@ -22,6 +23,8 @@ _Last Updated - 5/17/2019_
 * Release from prison should automagickally unstake a staked vampire
 * [Christine De Pizan should be wolf-blooded](https://whitewolf.fandom.com/wiki/Christine_de_Pizan).
 * [Gilles de Rais bani Ex Miscellanea](https://whitewolf.fandom.com/wiki/1431_(WOD)) is a mage of the Cabal of Pure Thought who turns Nephandus and eventually the Maeljin Hellbringer, of the Urge-Wyrm of Violence.
+* Redo Shadow Inquisition events as they are causing crash, or remove them for now
+* Allow revenants to inherit disciplines from parents
 
 **Exposure**
 
