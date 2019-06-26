@@ -25,7 +25,7 @@ Lonely brooding castles are fashionable for the undead, and a good place to fort
 - Caravan : _Requires Desert/Steppe terrain_ : Gives +Tax Income.
 - Flesh Labs : _Requires Vicissitude 2+_ : Gives Szlachta Troops.
 
-
+.
 
 - For City holdings : 
 
@@ -45,7 +45,7 @@ Cities are the true centers of power of the vampire world. They find blood and i
 
 
 
-
+.
 - For Temple holdings :
 
 Vampires aren't very fond of holy places. As such, most vampires don't have access to truly great buildings in temples, making them lackluster for their use. But, some clans have learned to master the hallowed grounds to their advantage.
