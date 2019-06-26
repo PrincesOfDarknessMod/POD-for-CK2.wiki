@@ -39,7 +39,7 @@ Cities are the true centers of power of the vampire world. They find blood and i
 - Prison : Gives Military Techpoints and Garrison Size.
 - Guild Ward : Gives +Piety/Loyalty.
 - Slums : Gives Levy Size and Garrison Size.
-- Abattoir : _Requires Animalism 2+ _: Gives Levy Size.
+- Abattoir : _Requires Animalism 2+_ : Gives Levy Size.
 - Asylum : _Requires Malkavian_ : Gives Economy Techpoints.
 - The Rack : _Requires Brothel+Tavern chains completed_ : Gives a large +Piety.
 
@@ -57,8 +57,8 @@ Vampires aren't very fond of holy places. As such, most vampires don't have acce
 - Necropolis : _Requires Mortis/Necromancy 3+_. Gives Heavy Infantry.
 - Rookery : _Requires Tremere or Thaumaturgy 3+_ : Gives Gargoyles troops.
 - Oubliette : _Requires Obtenetration 2+_ : Gives Heavy Infantry.
-- Leper Colony : _Requires Nosferatu _: Gives Light Infantry.
-- Blood Cult : _Requires Malkavian or Setite _: Gives Light Infantry.
+- Leper Colony : _Requires Nosferatu _ : Gives Light Infantry.
+- Blood Cult : _Requires Malkavian or Setite _ : Gives Light Infantry.
 - Flesh Chapel : _Requires Vicissitude 3+_ : Gives Vozhd troops.
 
 
