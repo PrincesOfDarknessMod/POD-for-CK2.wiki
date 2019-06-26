@@ -22,6 +22,8 @@
 
 [Bloodlines](https://github.com/peregrine-collegia/POD/wiki/Bloodlines)
 
+[Buildings](https://github.com/peregrine-collegia/POD/wiki/Buildings)
+
 [Predator Types](https://github.com/peregrine-collegia/POD/wiki/Predator-Types)
 
 [Great People](https://github.com/peregrine-collegia/POD/wiki/Great-People)
