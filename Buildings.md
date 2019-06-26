@@ -7,7 +7,7 @@ Example of levels for a Brothel :
 - Bribed Whore (Level 1) : Level 1 of a branch, always cost gold. You will first have to get by using cold, hard cash to get things started.
 - Influenced Pimp (Level 2) : Level 2, costs prestige. Now, you are using your personal band of merry men to take the next step, hence prestige. 
 - Ghouled Madam (Level 2.G) : A sidegrade, here for Vampires. A more hands on approach on things that requires a loyal group of followers to keep things in line. Hence cost piety (loyalty in the mod).
--Controlled Brothel (Level 3) : Level 3, cost prestige. Pretty much the same as Level 2, but on a larger scale.
+- Controlled Brothel (Level 3) : Level 3, cost prestige. Pretty much the same as Level 2, but on a larger scale.
 - Conditioned Whores (Level 3.C) : Power based sidegrade, some powers give the opportunity to use your influence in unexpected ways. Dominate, for the example here, always give you the opportunity to get some cheap light infantry out of your influence network.
 
 
