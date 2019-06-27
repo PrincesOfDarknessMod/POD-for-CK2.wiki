@@ -86,7 +86,9 @@ Vampires aren't very fond of holy places. As such, most vampires don't have acce
 - Hellhound Kennels : _Require Animalism 1+_ ; Gives +Light Cavalry. Only 1 level.
 - Blood Cult : _Requires Malkavian or Setite_ : Gives Light Infantry.
 - Flesh Chapel : _Requires Vicissitude 3+_ : Gives Vozhd troops.
+
 .
+
 
 - Others : 
 
