@@ -94,9 +94,9 @@ Vampires aren't very fond of holy places. As such, most vampires don't have acce
 
 - Others : 
 
-- Some Bloodlines have access to unique, powerful buildings similar to the vanilla game.
+Some Bloodlines have access to unique, powerful buildings similar to the vanilla game.
 
-- Some populous medieval cities are especially important to vampires, giving them prestige, gold and troops by their mere existence. Expect any vampire holding such city to punch far above his weight. These cities are : 
+Some populous medieval cities are especially important to vampires, giving them prestige, gold and troops by their mere existence. Expect any vampire holding such city to punch far above his weight. These cities are : 
 
     Baghdad 250K Levantine
     Cairo 200-250K Egyptian
