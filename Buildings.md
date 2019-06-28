@@ -1,5 +1,7 @@
 Buildings in PoD represent your influence over the mortal populace of a specific county. You are playing a supernatural ruler and, as such, must take care that you can pull as much ressources from the sleeping masses as you can in order to win over your competition.
 
+
+
 Most buildings follow this path of upgrade : 
 
 Example of levels for a Monastery :
@@ -92,7 +94,9 @@ Vampires aren't very fond of holy places. As such, most vampires don't have acce
 
 - Others : 
 
-Some populous medieval cities are especially important to vampires, giving them prestige, gold and troops by their mere existence. Expect any vampire holding such city to punch far above his weight. These cities are : 
+- Some Bloodlines have access to unique, powerful buildings similar to the vanilla game.
+
+- Some populous medieval cities are especially important to vampires, giving them prestige, gold and troops by their mere existence. Expect any vampire holding such city to punch far above his weight. These cities are : 
 
     Baghdad 250K Levantine
     Cairo 200-250K Egyptian
