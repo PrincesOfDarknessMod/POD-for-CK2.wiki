@@ -1,13 +1,15 @@
-List of compatible mods for Princes of Darkness for CK2 version 3.1 or higher
+## List of compatible mods for Princes of Darkness for CK2 version 3.1 or higher
 
 [Link to the official (New) POD mod thread](https://forum.paradoxplaza.com/forum/index.php?threads/mod-princes-of-darkness-vampires-werewolves-etc.808621/)
 
-Direct Sub mods: 
+### Direct Sub mods: 
+
 1. Wererabbits (Fully compatible)
 
-2. Prince of Darkness unit pack (Fully compatible but requires all Cosmetic CK2 DLC. This means all portrait and unit packs.)
+1. Prince of Darkness unit pack (Fully compatible but requires all Cosmetic CK2 DLC. This means all portrait and unit packs.)
 
-Other mods:
+### Other mods:
+
 1. Sketchy Cheat Menu/ Partially compatible. Using the "Fully upgrade holding" cheat will crash your game.
 
 2. Kurushimi's extended cheats/ fully compatible, requires Sketchy Cheat Menu
@@ -37,9 +39,9 @@ to get pregnant and ruin the immersion of the mod.
 12. Performance ++ [by Trexeth] version (April 18, 2019 update)/ Fully Compatible
 
 13. Touch of Fate Cheat God mod version (July 15, 2019 update)/ Fully Compatible -I like to disable the wolf child and immortality options
-in the rules selection menu before starting the game for better immersion
+in the rules selection menu befor1. 1. e starting the game for better immersion
 
-INCOMPATIBLE MODS:
+### INCOMPATIBLE MODS:
 
 1. Any Complete Overhaul Mod. This includes A Game of Thrones, Elder Kings, Warhammer, the Historical Immersion Project (HIP), etc.
 
