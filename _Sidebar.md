@@ -36,7 +36,7 @@
 
 [Gooogle Docs](https://drive.google.com/open?id=131G31rzPdwWw3819pgLAA_GI-nmjmWxO)
 
-[Compatiblity](https://github.com/peregrine-collegia/POD/wiki/Mod-Compatiblity) with other mods
+[Compatibility](https://github.com/peregrine-collegia/POD/wiki/Mod-Compatibility) with other mods
 
 ***
 
