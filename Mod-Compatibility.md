@@ -18,11 +18,7 @@
 
 5. Ultimate tool tip: Version (July 5 2019 update)/ Fully Compatible
 
-6. Legalized Gay Marriage: Version (February 26 2019 update) / Fully compatible/ For more immersion, go download the non-steam version on
-their website (There's a link on the steam page if you can't find it) and go into the folder "/Documents/Paradox Interactive/Crusader Kings 2/
-mods/legalized gay marriage/decisions" and delete the file "Have child decisions." Then go to the "Events" folder and delete the file
-"Child_bearing events" then go to "Localization" and delete the file "Childbearing_loc.svc". This removes the ability for your vampire
-to get pregnant and ruin the immersion of the mod.
+6. Legalized Gay Marriage: Version (February 26 2019 update) / Fully compatible/ For more immersion, go download the non-steam version on their website (There's a link on the steam page if you can't find it) and go into the folder "/Documents/Paradox Interactive/Crusader Kings 2/mods/legalized gay marriage/decisions" and delete the file "Have child decisions." Then go to the "Events" folder and delete the file "Child_bearing events" then go to "Localization" and delete the file "Childbearing_loc.svc". This removes the ability for your vampire to get pregnant and ruin the immersion of the mod.
 
 7. Visible health and fertility: Version (July 14 2019 update)/ Fully Compatible
 
@@ -39,10 +35,18 @@ to get pregnant and ruin the immersion of the mod.
 13. Touch of Fate Cheat God mod version (July 15, 2019 update)/ Fully Compatible -I like to disable the wolf child and immortality options
 in the rules selection menu before starting the game for better immersion
 
+14. Prevent Vassal Wars Conclave version (April 16, 2019 update)/ Fully Compatible
+
+15. Proper Northmen (a portrait mod)/ version (Jun 6, 2019 update)/ Fully Compatible
+
 ### INCOMPATIBLE MODS:
 
 1. Any Complete Overhaul Mod. This includes A Game of Thrones, Elder Kings, Warhammer, the Historical Immersion Project (HIP), etc.
 
-2. Lesbocracy: Version (June 1 2019 update)
+2. Lesbocracy: 
 
-3. Anime Portraits
+3. Most portrait packs (Not all. Some of the specific ones as stated above work fine). This includes Anime Portraits, CPRplus- Cultures
+and Portraits Revamped, etc. / This mod adds a lot of new portraits and will most likely conflict with most other portrait mods.
+
+4. Attribute Succession, Heroic Dynasty, Enatic and Cognatic Flavor Events, Shield Maiden Dynasty/ This is all a set of mods by the same
+developer that require each other. This conflicts with the duel system implemented by POD and ruins a sizable chunk of gameplay.
