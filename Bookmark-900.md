@@ -100,16 +100,21 @@ House Tremere are still mages.   Giovanni are still mages.
 **Sicily: the City-States and the Sea of Shadows**
 * [Montano](https://whitewolf.fandom.com/wiki/Montano), 4th Gen. Lasombra. First childe of the clan founder of the magisters. Rules Castel d'Ombro in Sicily, seat of his clan in Siracusa. Head of the Amici noctis.
 * [Boukephos](http://whitewolf.wikia.com/wiki/Boukephos). 4th Gen Lasombra. Middle childe of Lasombra. Wanderer.  Sire of Marconius.
+* [Marconius](http://whitewolf.wikia.com/wiki/Marconius). 5th Gen Lasombra. Kiasyd. Abyss Mystic. Oubliette Prisoner in Castel d'Ombro.
+* [Landulf II](https://whitewolf.fandom.com/wiki/Landulf_II), 6th Gen Tzimisce neonate. childe of [Sycorax](https://whitewolf.fandom.com/wiki/Sycorax), Koldunic Sorcerer
+
 
 **British islands (and its French dependencies): The Baronies of Avalon**
 * [Mithras](http://whitewolf.wikia.com/wiki/Mithras), Ventrue, 4th generation, Saxon (originally Persian), Baronies of Avalon, Prince of London. Cult of Mithras. Cynic, authoritative methuselah, with high diplomatic abilities. 
 * [Marcus Verus](http://whitewolf.wikia.com/wiki/Marcus_Verus), 5th Generation Ventrue, Baron of Chester, Childe of Mithras
+* [Magda](https://whitewolf.fandom.com/wiki/Magda), 5th generation Lhiannan Gangrel, the "Witch of Connaught" 
 
 **France: The Grand Court**
 * [Alexaneder](https://whitewolf.fandom.com/wiki/Alexander_(Ventrue)), 4th Generation Toreador, Prince of Paris
 * [Gaius Marcellus](https://whitewolf.fandom.com/wiki/Gaius_Marcellus), 5th Generation Toreador, childe of Alexander
 * [Geoffrey du Temple](https://whitewolf.fandom.com/wiki/Geoffrey_du_Temple), 5th Generation Toreador, childe of Alexander
 * [Esclarmonde la Noir ](https://whitewolf.fandom.com/wiki/Esclarmonde_la_Noire), 7th Generation Toreador, Queen of Toulouse
+* [Melusine d'Anjou ](https://whitewolf.fandom.com/wiki/Melusine_d'Anjou), 7th Generation Toreador, childe of Charles of Poitiers. Queen of Anjou
 * [Guillaume](https://whitewolf.fandom.com/wiki/Guillaume), 5th Generation Brujah, Prince of Geneva, Upper Burgundy
 
 **Germany**
@@ -133,6 +138,10 @@ House Tremere are still mages.   Giovanni are still mages.
 
 **Persia**
 * [Sha'hiri](http://whitewolf.wikia.com/wiki/Sha%27hiri), [The Old Man of the Mountain](http://whitewolf.wikia.com/wiki/Old_Man_of_the_Mountain), Eldest of the Assamites
+* [Jamal](https://whitewolf.fandom.com/wiki/Jamal), 4th generation Assamite, Ashirra
+* [Thetmes](https://whitewolf.fandom.com/wiki/Thetmes), 5th generation Assamite, childe of Sha'hiri
+* [Elijah Ahmed
+](https://whitewolf.fandom.com/wiki/Elijah_Ahmed), 6th generation Assamite, childe of Thetmes
 * [Shabah](http://whitewolf.wikia.com/wiki/Shabah), 6th generation Assamite, Envoy of Alamut to Michael, in the city of Constantinople. Lover and bloodbonded to Belisarius.
 
 **Arabia**
@@ -140,8 +149,13 @@ House Tremere are still mages.   Giovanni are still mages.
 
 **Africa**
 * [Antonius](http://whitewolf.wikia.com/wiki/Antonius_(Cairo)), 5th Generation Ventrue, Prince of Cairo (b. 110, e. 130)
+* [Nakhthorheb](https://whitewolf.fandom.com/wiki/Nakhthorheb), 4th Generation Follower of Set,  First Son, is the leader of the Hierophants of the Followers of Set, Phaoroh of Tanis
 * [Marcellus](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), Prince of Alexandria, Toreador
 * [Usama ibn Jabar](http://whitewolf.wikia.com/wiki/Usama_ibn_Jabar), Sultan of Fez (Morocco), Brujah, 7th Generation, Ashirra
+* [Sycorax](https://whitewolf.fandom.com/wiki/Sycorax), 5th generation Tzimisce, Nigeria
+
+**Mongolia**
+[Dobrul the Brave](https://whitewolf.fandom.com/wiki/Dobrul_the_Brave), 4th Generation Gangrel, Leader of the Anda and Via Yasaq.
 
 
 ### Timeline
