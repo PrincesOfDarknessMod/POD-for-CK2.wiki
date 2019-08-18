@@ -81,6 +81,14 @@ House Tremere are still mages.   Giovanni are still mages.
 
 ### Elsewhere
 
+**Greece**
+*[Dionysius](https://whitewolf.fandom.com/wiki/Dionysius_(VTM)), 5th generation Cappadocian, Childe of Japheth, Prince of Athens, author of the [Pact of Athens](https://whitewolf.fandom.com/wiki/Pact_of_Athens), Road of Humanity
+
+**Cappadocia**
+* [Japheth](https://whitewolf.fandom.com/wiki/Japheth), 4th Generation Cappadocian, Erciyes, Via Ossium
+* [Constancia](https://whitewolf.fandom.com/wiki/Constancia), 5th Generation Cappadocian, Priestess of Bones, Matron of the Erciyes Temple, Childe of Japheth, Via Ossium
+
+
 **The Voivodate**
 * [Noriz](http://whitewolf.wikia.com/wiki/Noriz), Corruptor of Legions, Voivode of Voivodes
 * [Koban](http://whitewolf.wikia.com/wiki/Koban), Fiend Among Fiends, 6th generation Tzimisce, childe of Noriz, Prince of [Toth](http://whitewolf.wikia.com/wiki/Bodor_Toth) (Slavonia), rival of Zubor
@@ -95,7 +103,8 @@ House Tremere are still mages.   Giovanni are still mages.
 * [Gutka](http://whitewolf.wikia.com/wiki/Gutka), the Salt Queen, 5th generation Nosferatu, Childe of Baba Yaga, lair in a mine Krakow, Poland
 
 **Italy**
-* [Narses](http://whitewolf.wikia.com/wiki/Narses), Archbishop of Nod, Prince of Venice, 6th generation Lasombra, rival of Belisarius.
+* [Narses](http://whitewolf.wikia.com/wiki/Narses), Archbishop of Nod, Prince of Venice, 6th generation Lasombra, rival of Belisarius, Cainite Heresy
+* [Alfonzo of Venice](https://whitewolf.fandom.com/wiki/Alfonzo_of_Venice), childe of Narses, 7th generation Lasombra, Cainite Heresy
 * [Constantius](https://whitewolf.fandom.com/wiki/List_of_Princes_(VTM)), 5th Generation Ventrue, Prince of Rome
 
 **Sicily: the City-States and the Sea of Shadows**
@@ -104,9 +113,10 @@ House Tremere are still mages.   Giovanni are still mages.
 * [Marconius](http://whitewolf.wikia.com/wiki/Marconius). 5th Gen Lasombra. Kiasyd. Abyss Mystic. Oubliette Prisoner in Castel d'Ombro.
 * [Landulf II](https://whitewolf.fandom.com/wiki/Landulf_II), 6th Gen Tzimisce neonate. childe of [Sycorax](https://whitewolf.fandom.com/wiki/Sycorax), Koldunic Sorcerer
 
-** Spain **
-[Silvester de Ruiz](https://whitewolf.fandom.com/wiki/Silvester_de_Ruiz), 5th generation Lasombra, childe of 	
+**Spain**
+*[Silvester de Ruiz](https://whitewolf.fandom.com/wiki/Silvester_de_Ruiz), 5th generation Lasombra, childe of 	
 Cleobolus
+* Bishop Vibius Fimbria, Lasombra, Cainite Heresy
 
 **British islands (and its French dependencies): The Baronies of Avalon**
 * [Mithras](http://whitewolf.wikia.com/wiki/Mithras) in Torpor, Ventrue, 4th generation, Saxon (originally Persian), Baronies of Avalon, Prince of London. Cult of Mithras. Cynic, authoritative methuselah, with high diplomatic abilities. 
@@ -228,13 +238,15 @@ The Dream includes most of Greece and Anatolia
 
 989 - Jurgen von Verden embraced into Ventrue by Hardestadt the Elder
 
-1005 - Giovanni embraced into Cappodocian
+1005 - Giovanni embraced into Cappodocian Clan in the hollows of Erciyes 
 
 1001 - Septima Dominica of the Antonian Ventrue destroyed by witchhunters
 
-1002: Sascha Vykos embraced into Tzimisce by Symeon
+1005 - Augustus Giovanni was brought into clan Cappadocian
 
-1022- Tremere become vampires
+1002 - Sascha Vykos embraced into Tzimisce by Symeon
+
+1022 - House Tremere become vampires
 
 1044 - Bela Rusenko embraced into Cappodician
 
