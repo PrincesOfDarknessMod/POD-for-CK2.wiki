@@ -88,8 +88,34 @@ House Tremere are still mages.   Giovanni are still mages.
 **Hungary**
 * [Dominic](http://whitewolf.wikia.com/wiki/Dominic), Brute Patriarch, War Lord of Hungary, 6th generation Brujah, waging war against the Ventrue of the Holy Roman Empire.  He is allied with Michael and The Dream
 
-### Italy
+**Shadow Curtain**
+* [Baba Yaga](http://whitewolf.wikia.com/wiki/Baba_Yaga), Little Grandmother of the Shadow Curtain, 4th generation Nosferatu Methuselah, Hag Queen of Russia, Prince of Moscow
+* [Viktor](http://whitewolf.wikia.com/wiki/Viktor), 6th generation Gangrel, blood bound to Baba Yaga, General of Baba Yaga's Army of the Night
+* [Sharkala the Cruel](http://whitewolf.wikia.com/wiki/Sharkala), Zmei (Wyrm Dragon), Vassal of Baba Yaga
+* [Darvag Grozny](http://whitewolf.wikia.com/wiki/Darvag_Grozny), 6th generation Tzimisce – Diabolised a Nosferatu. Claims Kiev as his land.  Ally of Baba Yaga.
+* [Gutka](http://whitewolf.wikia.com/wiki/Gutka), the Salt Queen, 5th generation Nosferatu, Childe of Baba Yaga, lair in a mine Krakow, Poland
+
+**Italy**
 * [Narses](http://whitewolf.wikia.com/wiki/Narses), Archbishop of Nod, Prince of Venice, 6th generation Lasombra, rival of Belisarius.
+
+**Sicily: the City-States and the Sea of Shadows**
+* Montano . 4º Gen. Lasombra. First childe of the clan founder of the magisters. Rules Castel d'Ombro in Sicily, seat of his clan in Siracusa. Head of the Amici noctis.
+* [Boukephos](http://whitewolf.wikia.com/wiki/Boukephos). 4th Gen Lasombra. Middle childe of Lasombra. Wanderer.  Sire of Marconius.
+
+**British islands (and its French dependencies): The Baronies of Avalon**
+* [Mithras](http://whitewolf.wikia.com/wiki/Mithras), Ventrue, 4th generation, Saxon (originally Persian), Baronies of Avalon, Prince of London. Cult of Mithras. Cynic, authoritative methuselah, with high diplomatic abilities. 
+* [Marcus Verus](http://whitewolf.wikia.com/wiki/Marcus_Verus), 5th Generation Ventrue, Baron of Chester, Childe of Mithras
+
+**Germany**
+* [Erik Eigermann](http://whitewolf.wikia.com/wiki/Erik_Eigermann), 4th generation Ventrue, prince of Berlin,  Duke of Brandenburg, sire of Ilse Reinegger
+* [Ilse_Reinegger](http://whitewolf.wikia.com/wiki/Ilse_Reinegger), 5th generation Ventrue, prince of Belitz, Salzwedel, Altmark; childe of Erik Eigermann, sire of Gustav Breidenstein.
+
+**Scandinavia**
+* [Odin](https://whitewolf.fandom.com/wiki/Odin,_The_All-High), The All-High, 4th Generation Gangrel Methuselah and God of the Einherjar, Konungr of Uppsala
+* [Ulfsdottir](https://whitewolf.fandom.com/wiki/Ulfsdottir), childe of the All-High
+
+**Cyprus**
+* Nehemiah - 6th Brujah-  Lord of the Domain of Cyprus. Disinterested in politics and crusading. Enforces the Old Ways in his dominions.
 
 **Syria**
 * [Darshuf](http://whitewolf.wikia.com/wiki/Darshuf), Sultan of Damascus, 6th generation Toreador, Ray'een al-Fen dynasty, childe of Enimachia
@@ -98,7 +124,16 @@ House Tremere are still mages.   Giovanni are still mages.
 * [Tanit](https://whitewolf.fandom.com/wiki/Tanit), shadowruler of Tyre, 5th-generation Baali, Order of Moloch, Childe of Moloch
 
 **Persia**
+* [Sha'hiri](http://whitewolf.wikia.com/wiki/Sha%27hiri), [The Old Man of the Mountain](http://whitewolf.wikia.com/wiki/Old_Man_of_the_Mountain), Eldest of the Assamites
 * [Shabah](http://whitewolf.wikia.com/wiki/Shabah), 6th generation Assamite, Envoy of Alamut to Michael, in the city of Constantinople. Lover and bloodbonded to Belisarius.
+
+**Arabia**
+* [Suleiman ibn Abdullah](http://whitewolf.wikia.com/wiki/Suleiman_ibn_Abdullah), Mullah of the Ashirra, 7th Generation Lasombra, in Medina (e. 299)
+
+**Africa**
+* [Antonius](http://whitewolf.wikia.com/wiki/Antonius_(Cairo)), 5th Generation Ventrue, Prince of Cairo (b. 110, e. 130)
+* [Marcellus](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), Prince of Alexandria, Toreador
+* [Usama ibn Jabar](http://whitewolf.wikia.com/wiki/Usama_ibn_Jabar), Sultan of Fez (Morocco), Brujah, 7th Generation, Ashirra
 
 
 ### Timeline
