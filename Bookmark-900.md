@@ -92,14 +92,13 @@ House Tremere are still mages.   Giovanni are still mages.
 * [Baba Yaga](http://whitewolf.wikia.com/wiki/Baba_Yaga), Little Grandmother of the Shadow Curtain, 4th generation Nosferatu Methuselah, Hag Queen of Russia, Prince of Moscow
 * [Viktor](http://whitewolf.wikia.com/wiki/Viktor), 6th generation Gangrel, blood bound to Baba Yaga, General of Baba Yaga's Army of the Night
 * [Sharkala the Cruel](http://whitewolf.wikia.com/wiki/Sharkala), Zmei (Wyrm Dragon), Vassal of Baba Yaga
-* [Darvag Grozny](http://whitewolf.wikia.com/wiki/Darvag_Grozny), 6th generation Tzimisce – Diabolised a Nosferatu. Claims Kiev as his land.  Ally of Baba Yaga.
 * [Gutka](http://whitewolf.wikia.com/wiki/Gutka), the Salt Queen, 5th generation Nosferatu, Childe of Baba Yaga, lair in a mine Krakow, Poland
 
 **Italy**
 * [Narses](http://whitewolf.wikia.com/wiki/Narses), Archbishop of Nod, Prince of Venice, 6th generation Lasombra, rival of Belisarius.
 
 **Sicily: the City-States and the Sea of Shadows**
-* Montano . 4º Gen. Lasombra. First childe of the clan founder of the magisters. Rules Castel d'Ombro in Sicily, seat of his clan in Siracusa. Head of the Amici noctis.
+* [Montano](https://whitewolf.fandom.com/wiki/Montano), 4th Gen. Lasombra. First childe of the clan founder of the magisters. Rules Castel d'Ombro in Sicily, seat of his clan in Siracusa. Head of the Amici noctis.
 * [Boukephos](http://whitewolf.wikia.com/wiki/Boukephos). 4th Gen Lasombra. Middle childe of Lasombra. Wanderer.  Sire of Marconius.
 
 **British islands (and its French dependencies): The Baronies of Avalon**
