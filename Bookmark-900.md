@@ -105,6 +105,13 @@ House Tremere are still mages.   Giovanni are still mages.
 * [Mithras](http://whitewolf.wikia.com/wiki/Mithras), Ventrue, 4th generation, Saxon (originally Persian), Baronies of Avalon, Prince of London. Cult of Mithras. Cynic, authoritative methuselah, with high diplomatic abilities. 
 * [Marcus Verus](http://whitewolf.wikia.com/wiki/Marcus_Verus), 5th Generation Ventrue, Baron of Chester, Childe of Mithras
 
+**France: The Grand Court**
+* [Alexaneder](https://whitewolf.fandom.com/wiki/Alexander_(Ventrue)), 4th Generation Toreador, Prince of Paris
+* [Gaius Marcellus](https://whitewolf.fandom.com/wiki/Gaius_Marcellus), 5th Generation Toreador, childe of Alexander
+* [Geoffrey du Temple](https://whitewolf.fandom.com/wiki/Geoffrey_du_Temple), 5th Generation Toreador, childe of Alexander
+* [Esclarmonde la Noir ](https://whitewolf.fandom.com/wiki/Esclarmonde_la_Noire), 7th Generation Toreador, Queen of Toulouse
+* [Guillaume](https://whitewolf.fandom.com/wiki/Guillaume), 5th Generation Brujah, Prince of Geneva, Upper Burgundy
+
 **Germany**
 * [Erik Eigermann](http://whitewolf.wikia.com/wiki/Erik_Eigermann), 4th generation Ventrue, prince of Berlin,  Duke of Brandenburg, sire of Ilse Reinegger
 * [Ilse_Reinegger](http://whitewolf.wikia.com/wiki/Ilse_Reinegger), 5th generation Ventrue, prince of Belitz, Salzwedel, Altmark; childe of Erik Eigermann, sire of Gustav Breidenstein.
