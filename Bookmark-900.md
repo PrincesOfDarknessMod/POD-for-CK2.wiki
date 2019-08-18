@@ -105,6 +105,9 @@ House Tremere are still mages.   Giovanni are still mages.
 * [Narses](http://whitewolf.wikia.com/wiki/Narses), Archbishop of Nod, Prince of Venice, 6th generation Lasombra, rival of Belisarius, Cainite Heresy
 * [Alfonzo of Venice](https://whitewolf.fandom.com/wiki/Alfonzo_of_Venice), childe of Narses, 7th generation Lasombra, Cainite Heresy
 * [Constantius](https://whitewolf.fandom.com/wiki/List_of_Princes_(VTM)), 5th Generation Ventrue, Prince of Rome
+* [Cretheus](https://whitewolf.fandom.com/wiki/Cretheus), 5th generation Ventrue, childe of Mithras, student of Saulot, seeking Golconda, forming the Inconnu
+* [Mokur](https://whitewolf.fandom.com/wiki/Mokur), 4th generation Salubri, residing in Tuscany, forming the Inconnu and searching for Golconda
+* [Pentweret](https://whitewolf.fandom.com/wiki/Pentweret), 6th generation Follower of Set, childe of Isenkhebe, student of Mokur, seeking Golconda
 
 **Sicily: the City-States and the Sea of Shadows**
 * [Montano](https://whitewolf.fandom.com/wiki/Montano), 4th Gen. Lasombra. First childe of the clan founder of the magisters. Rules Castel d'Ombro in Sicily, seat of his clan in Siracusa. Head of the Amici noctis.
@@ -174,6 +177,15 @@ Cleobolus
 [Dobrul the Brave](https://whitewolf.fandom.com/wiki/Dobrul_the_Brave), 4th Generation Gangrel, Leader of the Anda and Via Yasaq.
 
 
+### Major Plot Events
+* 1022: Rise of the [Tremere](https://whitewolf.fandom.com/wiki/Tremere_(VTM)), and the beginning of the [Omen War](https://whitewolf.fandom.com/wiki/Omen_War)
+* Embrace of the [Giovanni](https://whitewolf.fandom.com/wiki/Giovanni) by Clan Cappadocian
+* 1121: Tremere warlocks create [Gargoyles](https://whitewolf.fandom.com/wiki/Gargoyle_(VTM))
+* 1133: Tremere diablerizes [Saulot](https://whitewolf.fandom.com/wiki/Saulot)
+* Formation of the [Inconnu](https://whitewolf.fandom.com/wiki/Inconnu)
+* 1202: Order of Hermes launches a Wizards March against Clan Tremere, starting the [Massasa War](https://whitewolf.fandom.com/wiki/Massasa_War)
+* 1204: [Bitter Crusade](https://whitewolf.fandom.com/wiki/Bitter_Crusade_(event)): [Sacking of Constantinople](https://en.wikipedia.org/wiki/Sack_of_Constantinople_(1204)). Destruction of Michael, Narses
+
 ### Timeline
 
 65 - Petronius the Arbiter embraced into Toreador by Michael
@@ -229,7 +241,7 @@ The Dream includes most of Greece and Anatolia
 
 947 - Hardestadt embraced into Ventrue
 
-955 - Bulscu Arpad embraced into Ventrue
+955 - Bulscu Arpad stakes Dominic, Bulscu is embraced into Ventrue, 
 
 957 - Helene la Juste embraced into Toreador by Salianna
 
@@ -287,7 +299,7 @@ The Dream includes most of Greece and Anatolia
 
 1550 - Symeon diablerized by Vykos
 
-** Major Cities **
+**Major Cities**
 
 * Baghdad 300K
 * Constantinople 150K
