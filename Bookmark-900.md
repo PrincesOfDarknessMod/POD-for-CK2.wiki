@@ -104,6 +104,9 @@ House Tremere are still mages.   Giovanni are still mages.
 * [Marconius](http://whitewolf.wikia.com/wiki/Marconius). 5th Gen Lasombra. Kiasyd. Abyss Mystic. Oubliette Prisoner in Castel d'Ombro.
 * [Landulf II](https://whitewolf.fandom.com/wiki/Landulf_II), 6th Gen Tzimisce neonate. childe of [Sycorax](https://whitewolf.fandom.com/wiki/Sycorax), Koldunic Sorcerer
 
+** Spain **
+[Silvester de Ruiz](https://whitewolf.fandom.com/wiki/Silvester_de_Ruiz), 5th generation Lasombra, childe of 	
+Cleobolus
 
 **British islands (and its French dependencies): The Baronies of Avalon**
 * [Mithras](http://whitewolf.wikia.com/wiki/Mithras) in Torpor, Ventrue, 4th generation, Saxon (originally Persian), Baronies of Avalon, Prince of London. Cult of Mithras. Cynic, authoritative methuselah, with high diplomatic abilities. 
