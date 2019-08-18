@@ -96,6 +96,7 @@ House Tremere are still mages.   Giovanni are still mages.
 
 **Italy**
 * [Narses](http://whitewolf.wikia.com/wiki/Narses), Archbishop of Nod, Prince of Venice, 6th generation Lasombra, rival of Belisarius.
+* [Constantius](https://whitewolf.fandom.com/wiki/List_of_Princes_(VTM)), 5th Generation Ventrue, Prince of Rome
 
 **Sicily: the City-States and the Sea of Shadows**
 * [Montano](https://whitewolf.fandom.com/wiki/Montano), 4th Gen. Lasombra. First childe of the clan founder of the magisters. Rules Castel d'Ombro in Sicily, seat of his clan in Siracusa. Head of the Amici noctis.
@@ -268,3 +269,30 @@ The Dream includes most of Greece and Anatolia
 1424 - Silvester de Ruiz destroyed by Ambrosio Luis Monçada
 
 1550 - Symeon diablerized by Vykos
+
+** Major Cities **
+
+* Baghdad 300K
+* Constantinople 150K
+* Fustat/Cairo` 150K
+* Cordoba 175K
+* Alexandria (Egypt) 100K
+* Basra 100K
+* Fes 75K (in 1000)
+* Preslav, 60K
+* Benares (Varanasi). 59K
+* Seville, 52K
+* Thessaloniki 50K
+* Kiev 45K (in 1000)
+* Rome 40K
+* Venice 37K
+* Naples 30K
+* Milan 30K
+* Mainz 30K
+* Toledo 28K
+* Verona 25K
+* Regensburg 25K
+* Cologne 21K
+* Paris 20K
+* Granada 20K
+* Poitiers 10K
