@@ -106,8 +106,11 @@ House Tremere are still mages.   Giovanni are still mages.
 
 
 **British islands (and its French dependencies): The Baronies of Avalon**
-* [Mithras](http://whitewolf.wikia.com/wiki/Mithras), Ventrue, 4th generation, Saxon (originally Persian), Baronies of Avalon, Prince of London. Cult of Mithras. Cynic, authoritative methuselah, with high diplomatic abilities. 
+* [Mithras](http://whitewolf.wikia.com/wiki/Mithras) in Torpor, Ventrue, 4th generation, Saxon (originally Persian), Baronies of Avalon, Prince of London. Cult of Mithras. Cynic, authoritative methuselah, with high diplomatic abilities. 
 * [Marcus Verus](http://whitewolf.wikia.com/wiki/Marcus_Verus), 5th Generation Ventrue, Baron of Chester, Childe of Mithras
+* [Duke of Amber](https://whitewolf.fandom.com/wiki/Duke_of_Amber), 5th Generation Ventrue, Childe of Mithras
+* [Duchess of Amber](https://whitewolf.fandom.com/wiki/Duchess_of_Amber), 5th Generation Ventrue, Childe of Mithras
+* [Roger de Camden](https://whitewolf.fandom.com/wiki/Lord_Camden), 6th Generation Cappadocian, Childe of Constancia, Via Ossium
 * [Magda](https://whitewolf.fandom.com/wiki/Magda), 5th generation Lhiannan Gangrel, the "Witch of Connaught" 
 
 **France: The Grand Court**
