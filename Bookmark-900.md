@@ -94,6 +94,9 @@ House Tremere are still mages.   Giovanni are still mages.
 **Syria**
 * [Darshuf](http://whitewolf.wikia.com/wiki/Darshuf), Sultan of Damascus, 6th generation Toreador, Ray'een al-Fen dynasty, childe of Enimachia
 
+**Lebanon**
+* [Tanit](https://whitewolf.fandom.com/wiki/Tanit), shadowruler of Tyre, 5th-generation Baali, Order of Moloch, Childe of Moloch
+
 **Persia**
 * [Shabah](http://whitewolf.wikia.com/wiki/Shabah), 6th generation Assamite, Envoy of Alamut to Michael, in the city of Constantinople. Lover and bloodbonded to Belisarius.
 
