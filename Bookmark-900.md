@@ -82,12 +82,11 @@ House Tremere are still mages.   Giovanni are still mages.
 ### Elsewhere
 
 **Greece**
-*[Dionysius](https://whitewolf.fandom.com/wiki/Dionysius_(VTM)), 5th generation Cappadocian, Childe of Japheth, Prince of Athens, author of the [Pact of Athens](https://whitewolf.fandom.com/wiki/Pact_of_Athens), Road of Humanity
+* [Dionysius](https://whitewolf.fandom.com/wiki/Dionysius_(VTM)), 5th generation Cappadocian, Childe of Japheth, Prince of Athens, author of the [Pact of Athens](https://whitewolf.fandom.com/wiki/Pact_of_Athens), Road of Humanity
 
 **Cappadocia**
 * [Japheth](https://whitewolf.fandom.com/wiki/Japheth), 4th Generation Cappadocian, Erciyes, Via Ossium
 * [Constancia](https://whitewolf.fandom.com/wiki/Constancia), 5th Generation Cappadocian, Priestess of Bones, Matron of the Erciyes Temple, Childe of Japheth, Via Ossium
-
 
 **The Voivodate**
 * [Noriz](http://whitewolf.wikia.com/wiki/Noriz), Corruptor of Legions, Voivode of Voivodes
