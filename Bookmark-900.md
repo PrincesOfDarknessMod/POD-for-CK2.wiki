@@ -119,6 +119,11 @@ House Tremere are still mages.   Giovanni are still mages.
 *[Silvester de Ruiz](https://whitewolf.fandom.com/wiki/Silvester_de_Ruiz), 5th generation Lasombra, childe of 	
 Cleobolus
 * Bishop Vibius Fimbria, Lasombra, Cainite Heresy
+* [Hector Aguilera](https://whitewolf.fandom.com/wiki/Elieser_de_Polanco), 6th Generation Lasombra
+* [Marcellus Rufus](https://whitewolf.fandom.com/wiki/Marcellus_Rufus), 5th Generation Lasombra, Childe of Boukephos, Prince of Las Médulas, Path of Chivalry/Path of the Watchful Gods
+* [Roque](https://whitewolf.fandom.com/wiki/Roque),7th Generation Malkavian, Childe of Taurus, Prince of Pamplona, Ordo Aenigmatis
+* [Badr](https://whitewolf.fandom.com/wiki/Badr_(Lasombra)), 8th Generation Assamite, Childe of Marcos, Sultan of Granada, Ashirra, Tariq el-Sama
+*[Hilel al-Masaari](https://whitewolf.fandom.com/wiki/Hilel_Al-Masaari), 6th Generation Assamite, Sultan of Cordoba, 
 
 **British islands (and its French dependencies): The Baronies of Avalon**
 * [Mithras](http://whitewolf.wikia.com/wiki/Mithras) in Torpor, Ventrue, 4th generation, Saxon (originally Persian), Baronies of Avalon, Prince of London. Cult of Mithras. Cynic, authoritative methuselah, with high diplomatic abilities. 
@@ -135,6 +140,7 @@ Cleobolus
 * [Esclarmonde la Noir ](https://whitewolf.fandom.com/wiki/Esclarmonde_la_Noire), 7th Generation Toreador, Queen of Toulouse
 * [Melusine d'Anjou ](https://whitewolf.fandom.com/wiki/Melusine_d'Anjou), 7th Generation Toreador, childe of Charles of Poitiers. Queen of Anjou
 * [Guillaume](https://whitewolf.fandom.com/wiki/Guillaume), 5th Generation Brujah, Prince of Geneva, Upper Burgundy
+* [Henri Beaucaire](https://whitewolf.fandom.com/wiki/Nastasio), 6th Generation Venture, Baron of Aire
 
 **Germany**
 * [Erik Eigermann](http://whitewolf.wikia.com/wiki/Erik_Eigermann), 4th generation Ventrue, prince of Berlin,  Duke of Brandenburg, sire of Ilse Reinegger
@@ -178,13 +184,14 @@ Cleobolus
 
 
 ### Major Plot Events
+* [Shadow Reconquista](https://whitewolf.fandom.com/wiki/Shadow_Reconquista)
 * 1022: Rise of the [Tremere](https://whitewolf.fandom.com/wiki/Tremere_(VTM)), and the beginning of the [Omen War](https://whitewolf.fandom.com/wiki/Omen_War)
 * Embrace of the [Giovanni](https://whitewolf.fandom.com/wiki/Giovanni) by Clan Cappadocian
 * 1121: Tremere warlocks create [Gargoyles](https://whitewolf.fandom.com/wiki/Gargoyle_(VTM))
 * 1133: Tremere diablerizes [Saulot](https://whitewolf.fandom.com/wiki/Saulot)
 * Formation of the [Inconnu](https://whitewolf.fandom.com/wiki/Inconnu)
 * 1202: Order of Hermes launches a Wizards March against Clan Tremere, starting the [Massasa War](https://whitewolf.fandom.com/wiki/Massasa_War)
-* 1204: [Bitter Crusade](https://whitewolf.fandom.com/wiki/Bitter_Crusade_(event)): [Sacking of Constantinople](https://en.wikipedia.org/wiki/Sack_of_Constantinople_(1204)). Destruction of Michael, Narses
+* 1204: [Bitter Crusade](https://whitewolf.fandom.com/wiki/Bitter_Crusade_(event)): [Sacking of Constantinople](https://en.wikipedia.org/wiki/Sack_of_Constantinople_(1204)). Destruction of Michael, Narses.  [Rodrigue de Navarre](https://whitewolf.fandom.com/wiki/Rodrigue_de_Navarre) forms the [Sword of St. James](https://whitewolf.fandom.com/wiki/Sword_of_St._James)
 
 ### Timeline
 
