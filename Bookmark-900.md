@@ -87,6 +87,7 @@ House Tremere are still mages.   Giovanni are still mages.
 **Cappadocia**
 * [Japheth](https://whitewolf.fandom.com/wiki/Japheth), 4th Generation Cappadocian, Erciyes, Via Ossium
 * [Constancia](https://whitewolf.fandom.com/wiki/Constancia), 5th Generation Cappadocian, Priestess of Bones, Matron of the Erciyes Temple, Childe of Japheth, Via Ossium
+* [Bindusara](https://whitewolf.fandom.com/wiki/Bindusara), 6th Generation Ventrue, Erciyes, 
 
 **The Voivodate**
 * [Noriz](http://whitewolf.wikia.com/wiki/Noriz), Corruptor of Legions, Voivode of Voivodes
