@@ -7,6 +7,8 @@ In game mechanics, Constantinople will be a merchant republic.
 
 ![](https://i.imgur.com/u5clbtj.png)
 
+[900 AD Historical Map](http://worldhistorymaps.info/images/East-Hem_900ad.jpg)
+
 Alexander is the Ventrue Prince of Paris.  Salianna has not yet arrived in the French Court.
 
 Narses, Archbishop of Nod, rules Lasombra Italy from Venice with the Cainite Heresy. 
