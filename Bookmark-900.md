@@ -251,15 +251,49 @@ Pre-800: Alexander establishes his Grand Court in Paris
 900: The Dracon missing, Michael has entered torpor, Antonius was destroyed.  Constantinople ruled by Petronius the Arbiter of the Michaelite Toreador, Gesu and Symeon of the Dracon Tzimisce and Caius of the Antonian Ventrue.  Also present: Khay’tall of the Children of Judas, Lexor Brujah, Magnus Lasombra. Malachite Nosferatu
 The Dream includes most of Greece and Anatolia
 
+910 - Gunnar Skollson, great hero of the Get of Fenris, slays the vampire Starkath, losing his brother Einar Skollson in the battle.
+
+922 - House Díedne strikes a pact with the Faeries of the Kingdom of Heather, the first such pact in history.
+
+927 - The Midnight Circus appears in Baghdad.
+
+939 - The House of Helekar is completed under the direction of Grand Harvester Helekar.
+
+940 - The Duresca scrolls affair. Scrolls are unearthed, purportedly by Guernicus, showing his intent to rule the Order of Hermes and later the world. To no one's surprise, House Quaesitor rules the scrolls fraudulent and burns them.
+
 947 - Hardestadt embraced into Ventrue
 
-955 - Bulscu Arpad stakes Dominic, Bulscu is embraced into Ventrue, 
+955 - Bulscu Arpad stakes Dominic, Bulscu is embraced into Ventrue
+
+955 - Pope John XII becomes a thrall of the Earthbound Ala and begins to turn the Vatican into a "great brothel". Despite her best attempts, however, the demon gains no lasting influence over the Church.
 
 957 - Helene la Juste embraced into Toreador by Salianna
 
+Around 960 AD, the first packs of Northern Fenrir land in Ireland with an interest in taking some (Fianna) Caerns, but fail to do so. Pope John XII is deposed by a council of bishops on charges of being a murderous, incestous traitor to the Church. He flees.
+
+961 - Tasgillia bani Tytalus is convicted of diabolism, helping spark a wave of paranoia throughout the Order of Hermes.
+
+980 - A group of magi of House Tremere, lead by Goratrix and Tremere, convene in the Carpathians to consecrate the ground for their future prime chantry, Ceoris. During the ritual, one of the participating magi, Ponticulus, has to be killed.
+
 983 - Kosczecsyku fakes his own final death by Shadowlord werewolves, and succeeded by Vladimir Rustovich as Voivode
 
+985 - The construction of Ceoris is complete. The mundane workers are either killed or forced to settle around the new chantry.
+
+986 - Bjarni Herjulfson, a Viking Kinfolk of the Corax, gets lost, and sees the New World for the first time, although he does not disembark. He does inform the Corax of what he has seen, however.
+
+988 - Czar Vladimir I of Russia converts to Christianity. Marries Anna, sister of the Byzantine Emperor. Christianity established in Russia, way opened for Tzimisce, Shadow Lords, and Ventrue from Western and Central Europe. Church flourishes despite Garou efforts. Silver Fangs blame Get of Fenris for the new Church, because Vladmir was a distant Get kinfolk.
+
 989 - Jurgen von Verden embraced into Ventrue by Hardestadt the Elder
+
+996 - Etrius proves that the potency of Ceoris' vis is slowly, but steady diminishing.
+
+997 - House Tremere convenes in Ceoris to discuss the weakening of magic. The theories range far and wide about the actual reason. Tremere cautions his followers to proceed as if the worst was to happen. German Artisan Wolfgang von Reismann calls a secret meeting referred to as the Gathering of the Square. Descendants of the Brotherhood of the Rule journey from across Europe to Frankfurt and—using some information pieced together about Thothmes' Sacred Artisans—found La Compagnia: the Craftmasons.
+
+999 -  999 AD, larger forces of Fenrir land in Ireland (after a prior wave around 960 AD), but the Fianna manage to repel them.
+
+1000 - A sorcerer besets the town of Nursia with summoned demons. The people prayed for deliverance and found small amulets that managed to ward off the demons inside their doorways.
+
+1001 - The Ashirra arrives in India alongside Muslim invaders. Septima Dominica dies the Final Death when her haven is set on fire by witch-hunters, lead there by her own childe, Ducas.
 
 1005 - Giovanni embraced into Cappodocian Clan in the hollows of Erciyes 
 
