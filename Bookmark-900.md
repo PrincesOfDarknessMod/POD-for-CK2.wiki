@@ -301,11 +301,39 @@ Around 960 AD, the first packs of Northern Fenrir land in Ireland with an intere
 
 1005 - Augustus Giovanni was brought into clan Cappadocian
 
-1002 - Sascha Vykos embraced into Tzimisce by Symeon
+1002 - Sascha Vykos embraced into Tzimisce by Symeon. Leif Ericson's navigator, a Corax named Einarr Flies-Like-Smoke, joins Ericson’s expedition in order to steer him away from the Pure Lands, at the behest of the New World Corax. However, a storm forces him to steer the ship to the safety of American shores. Einarr eventually feels that he has no choice but to help Ericson, who eventually visits the areas that Bjarni Herjólfsson described. Ericson returns home a hero, but Einarr is derided among the Corax for his failure.
 
-1022 - House Tremere become vampires
+1003 - House Tremere accuses the Druidic House Diedne of diabolism. After a Wizards' March is declared on them, the Schism War erupts. The War is mostly a distraction to keep the other Houses from noticing Tremere's investigation of vampirism. Etrius' attempts to summon and control demons as a way to substain the fading magic of his House fail, with a whole floor of Ceoris falling to infernal forces. Etrius is dragged before a conclave of magi and only saved from death thanks to personal intervention from Tremere himself.
+
+1005 - Augustus Giovanni is Embraced into clan Cappadocian, using the blood of the sleeping Antediluvian. Goratrix gains Tremere's approval for his experiments on the Kindred. Salah ibn Qaboos is Embraced. The influential Gangrel Elder Shabaqo converts to Islam and joins the Ashirra. While many of his brethren denounce him as a traitor, Shabaqo's progeny forms the Taifa Gangrel.
+
+1006-1047 - Himinis the Mad of House Verditius crafts Talismans with hidden traps.
+
+1011 - Bajazet Al-Nasir is Embraced. Epistatia accuses Paul Cordwood's apprentice of sabotaging her experiments. When the apprentice is found dead, Goratrix covers for Epistatia in exchange for help with his own research.
+
+1012 - Ragnor Thorvaldson, "Ragnor Red Axe", great hero to the Get of Fenris, is born near Trondheim, Norway. The Schism War ends when House Diedne is destroyed by Houses Tremere, Flambeau, and Tytalus.[2] Diedne leaders escape with the help of the fae.
+
+1016 - Future Batini and member of the First Cabal Daud-Allah Abu-Hisham, Ibn-Muqla al-Baghdadi is reputedly born.
+
+1022 - Goratrix leads Tremere and six other individuals from the sorcerous House Tremere in a ritual to achieve immortality, involving the death of Tzimisce vampires. The ritual results in them all becoming vampires and the first of members of Clan Tremere. They manage to conceal the truth for the next 177 years.
+
+1023 - Trolls open the first transatlantic Trod.
+
+1024 - Ponticulus' shade manages to contact Etrius in Ceoris. Telling him about the origin of Goratrix' experiments and the influence of the Root of All and the Stars Above, the wraith urges him to kill himself and his seven conspirators to free themselves. Etrius betrays Ponticulus' words to Goratrix, who futilely tries to imprison the unruly wraith.
+
+1037 - Tremere blood bonds his seven vampire companions and announces to them a new pyramid structure with himself at the top and them forming the Inner Council of Seven directly beneath him. He then orders them to secretly Embrace all mages within his house, beginning the transformation into Clan Tremere.
 
 1044 - Bela Rusenko embraced into Cappodician
+
+1045 - Ambrogino Giovanni, a bastard of the Giovanni family, is Embraced by Lady Constancia
+
+1063 - Wolfgang von Reismann, having achieved immortality via Solificati alchemy, fakes his own death and fades into the shadows. Von Reismann later becomes one of the first Honori of the Order of Reason.
+
+1066 - Halley's Comet arrives, sending the people of the Dark Medieval into a fearful outcry. Norman Conquest of England. William I the Conqueror invades England without the consent of his liege lord, King Philip I of France. The Normans bring Silver Fangs to England with them. Guernicus, founder of House Quaesitor and discoverer of Gilgul, dies.
+
+1067 - Mistridge Covenant is founded.
+
+1068 - 1068-1086: The reign of Emperor Shenzong of the Sung Dynasty. Sometime during this period, Chinese Artificers discover a Pattern Realm within which they establish a Construct called Qian-Chengshi ("Thousand City"). Soon the Construct encompasses the Realm. According to Vampyr Apocrypha, Julius of Gaul discovers a sarcophagus near Ankara in the Ottoman Empire. It is suspected to contain an ancient vampire.
 
 1069 - Mithras wakens from Torpor
 
@@ -313,7 +341,21 @@ Around 960 AD, the first packs of Northern Fenrir land in Ireland with an intere
 
 1085 - Mithras returns to London
 
-1098 - Etienne de Poitiers embraced into Toreador
+1091 - A great fire devastates Prague, forcing the Přemysl to relocate their court to Vyšehrad.
+
+1093 - Craftmason Stephen Trevanus, the inspiration for Robin Hood, is born.
+
+1095 - 1095-1192, -1272: The Crusades. Many Hermetic magi accompany Crusader regiments to the Middle East, and bring back new scrolls and insights into alchemy and mathematics, invigorating the Houses. One of the crusaders becomes Knight Entropy, the Wyrm’s Spawn, Maeljin of Khaaloobh, the Urge Wyrm of Consumption.
+
+1096 - The War of the Guilds begins in Stygia. It will not be resolved until 1354.
+
+1097 - Antonius Heerenven, a Nosferatu, embraces Rabbi Herschel Salomon.
+
+1098 - Etienne de Poitiers embraced into Toreador by Nicholas the Younger. Lucretia von Hardtz is Embraced by Kuritz. Curaferrum is born in Minsk under the name Yan.
+
+1099 - First Crusaders take Jerusalem, rounding up its inhabitants — Jew, Muslim and Christian alike — and slaughtering them. Cainites call it the Weeks of Blood.
+
+1100: Taking advantage of Byzantium's enlightened atmosphere, Artisan guilds reestablish Ars Praeclarus.
 
 1133 - Tremere diablerizes Saulot
 
