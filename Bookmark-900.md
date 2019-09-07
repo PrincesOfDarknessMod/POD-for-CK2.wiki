@@ -113,6 +113,7 @@ House Tremere are still mages.   Giovanni are still mages.
 * [Cretheus](https://whitewolf.fandom.com/wiki/Cretheus), 5th generation Ventrue, childe of Mithras, student of Saulot, seeking Golconda, forming the Inconnu
 * [Mokur](https://whitewolf.fandom.com/wiki/Mokur), 4th generation Salubri, residing in Tuscany, forming the Inconnu and searching for Golconda
 * [Pentweret](https://whitewolf.fandom.com/wiki/Pentweret), 6th generation Follower of Set, childe of Isenkhebe, student of Mokur, seeking Golconda
+* Caelestius the Heretic, Brujah, Embraced 410 C.E.
 
 **Sicily: the City-States and the Sea of Shadows**
 * [Montano](https://whitewolf.fandom.com/wiki/Montano), 4th Gen. Lasombra. First childe of the clan founder of the magisters. Rules Castel d'Ombro in Sicily, seat of his clan in Siracusa. Head of the Amici noctis.
