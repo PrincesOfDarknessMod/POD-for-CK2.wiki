@@ -177,6 +177,7 @@ Cleobolus
 
 **Arabia**
 * [Suleiman ibn Abdullah](http://whitewolf.wikia.com/wiki/Suleiman_ibn_Abdullah), Mullah of the Ashirra, 7th Generation Lasombra, in Medina (e. 299)
+* [Khalid ibn Sahl](https://whitewolf.fandom.com/wiki/Shepherds_of_Islam), 6th Generation Brujah,  Shepherds of Islam (e. before 632). Rival of Suleiman ibn Abdullah
 
 **Africa**
 * [Antonius](http://whitewolf.wikia.com/wiki/Antonius_(Cairo)), 5th Generation Ventrue, Prince of Cairo (b. 110, e. 130)
