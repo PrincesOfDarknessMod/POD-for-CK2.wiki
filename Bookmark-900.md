@@ -122,7 +122,7 @@ House Tremere are still mages.   Giovanni are still mages.
 * [Landulf II](https://whitewolf.fandom.com/wiki/Landulf_II), 6th Gen Tzimisce neonate. childe of [Sycorax](https://whitewolf.fandom.com/wiki/Sycorax), Koldunic Sorcerer
 
 **Spain**
-*[Silvester de Ruiz](https://whitewolf.fandom.com/wiki/Silvester_de_Ruiz), 5th generation Lasombra, childe of 	
+* [Silvester de Ruiz](https://whitewolf.fandom.com/wiki/Silvester_de_Ruiz), 5th generation Lasombra, childe of 	
 Cleobolus
 * Bishop Vibius Fimbria, Lasombra, Cainite Heresy
 * [Hector Aguilera](https://whitewolf.fandom.com/wiki/Elieser_de_Polanco), 6th Generation Lasombra
@@ -140,7 +140,7 @@ Cleobolus
 * [Magda](https://whitewolf.fandom.com/wiki/Magda), 5th generation Lhiannan Gangrel, the "Witch of Connaught" 
 
 **France: The Grand Court**
-* [Alexaneder](https://whitewolf.fandom.com/wiki/Alexander_(Ventrue)), 4th Generation Toreador, Prince of Paris
+* [Alexander](https://whitewolf.fandom.com/wiki/Alexander_(Ventrue)), 4th Generation Toreador, Prince of Paris
 * [Gaius Marcellus](https://whitewolf.fandom.com/wiki/Gaius_Marcellus), 5th Generation Toreador, childe of Alexander
 * [Geoffrey du Temple](https://whitewolf.fandom.com/wiki/Geoffrey_du_Temple), 5th Generation Toreador, childe of Alexander
 * [Esclarmonde la Noir ](https://whitewolf.fandom.com/wiki/Esclarmonde_la_Noire), 7th Generation Toreador, Queen of Toulouse
