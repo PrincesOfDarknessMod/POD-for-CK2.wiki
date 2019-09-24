@@ -24,6 +24,8 @@
 
 [Buildings](https://github.com/peregrine-collegia/POD/wiki/Buildings)
 
+[Disciplines Powers](https://github.com/peregrine-collegia/POD/wiki/Discipline-Powers)
+
 [Predator Types](https://github.com/peregrine-collegia/POD/wiki/Predator-Types)
 
 [Great People](https://github.com/peregrine-collegia/POD/wiki/Great-People)
