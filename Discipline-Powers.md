@@ -28,7 +28,7 @@ Here are listed the active powers currently implemented in the mod.
 - Daimonion IV : Psychomachia : Kill a prisoner in a horrible way, granting a fear bonus with your court/vassals.
 - Daimonion V: 
 # 
-- Dementation Special : Spymaster with Chimerstry enables Sow Chaos job action and the Give Insanity plot.
+- Dementation Special : Spymaster with Dementation enables Sow Chaos job action and the Give Insanity plot.
 - Dementation I : 
 - Dementation II : 
 - Dementation III : 
