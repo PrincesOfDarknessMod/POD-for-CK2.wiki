@@ -44,7 +44,7 @@ Here are listed the active powers currently implemented in the mod.
 - Dominate V: 
 # 
 - Obeah I : 
-- Obeah II : 
+- Obeah II : Anesthetic Touch : Drill your troops to take advantage of your healing powers.
 - Obeah III : 
 - Obeah IV : 
 - Obeah V: 
