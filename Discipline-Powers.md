@@ -66,7 +66,7 @@ Here are listed the active powers currently implemented in the mod.
 - Presence II : 
 - Presence III : Entrance : Gain a temporary bonus opinion with the target.
 - Presence IV : Summon : Try to force a character to come to your court.
-- Presence V : 
+- Presence V : Majesty : Endear your neighbors or the mortals in your realm.
 # 
 - Protean I : 
 - Protean II : 
