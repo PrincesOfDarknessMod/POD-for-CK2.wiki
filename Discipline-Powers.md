@@ -12,7 +12,7 @@ Here are listed the active powers currently implemented in the mod.
 - Auspex I : 
 - Auspex II : 
 - Auspex III : 
-- Auspex IV : 
+- Auspex IV : Telepathy ; Allow you to crackdown on rebel factions in your realm.
 - Auspex V: 
 # 
 - Chimerstry Special : Spymaster with Chimerstry enables Sow Chaos job action and the Give Insanity plot.
@@ -74,7 +74,7 @@ Here are listed the active powers currently implemented in the mod.
 - Protean IV : Beast Form : A powerful battle form.
 - Protean V : Mist Form : More powerful Beast Form. Allow to escape from prison.
 # 
-- Quietus I : 
+- Quietus I : Blood Essence : Drain a prisoner blood for prestige and scaling loyalty depending on the prisoner's rank.
 - Quietus II : 
 - Quietus III : 
 - Quietus IV : 
