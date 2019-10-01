@@ -47,7 +47,7 @@ Here are listed the active powers currently implemented in the mod.
 - Obeah II : Anesthetic Touch : Drill your troops to take advantage of your healing powers.
 - Obeah III : 
 - Obeah IV : 
-- Obeah V: 
+- Obeah V: Unburdening the Bestial Soul : Help a member of your entourage improve one of their stats.
 # 
 - Obfuscate Special : Spy On ability enabled.
 - Obfuscate I : Hunt mortals : Decrease in blood thirst, temporary stat boost.
