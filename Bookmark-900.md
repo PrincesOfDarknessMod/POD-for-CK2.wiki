@@ -174,6 +174,7 @@ Cleobolus
 * [Elijah Ahmed
 ](https://whitewolf.fandom.com/wiki/Elijah_Ahmed), 6th generation Assamite, childe of Thetmes
 * [Shabah](http://whitewolf.wikia.com/wiki/Shabah), 6th generation Assamite, Envoy of Alamut to Michael, in the city of Constantinople. Lover and bloodbonded to Belisarius.
+* [Nakurtum](https://whitewolf.fandom.com/wiki/Nakurtum) of the [Silsila](https://whitewolf.fandom.com/wiki/Silsila) arrives at Alamut in 1214.
 
 **Arabia**
 * [Suleiman ibn Abdullah](http://whitewolf.wikia.com/wiki/Suleiman_ibn_Abdullah), Mullah of the Ashirra, 7th Generation Lasombra, in Medina (e. 299)
@@ -380,6 +381,8 @@ Around 960 AD, the first packs of Northern Fenrir land in Ireland with an intere
 1204 - Michael of Constantinople is diablerized, Alfonzo of Venice becomes Prince, Khay'tall torpored, Gesu destroyed, Lillian destroyed, Caius destroyed, Petronius the Arbiter likely destroyed
 
 1212 - Narses deposed as Archbishop of Nod by the Crimson Curia; Nikita of Sredetz becomes new Archbishop of Nod
+
+1214 - [Nakurtum](https://whitewolf.fandom.com/wiki/Nakurtum) arrives at Alamut.
 
 1215 - Narses diablerized by his childe Guilelmo Aliprando
 
