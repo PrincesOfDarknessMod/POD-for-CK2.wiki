@@ -168,8 +168,8 @@ Cleobolus
 * [Tanit](https://whitewolf.fandom.com/wiki/Tanit), shadowruler of Tyre, 5th-generation Baali, Order of Moloch, Childe of Moloch
 
 **Persia**
-* [Sha'hiri](http://whitewolf.wikia.com/wiki/Sha%27hiri), [The Old Man of the Mountain](http://whitewolf.wikia.com/wiki/Old_Man_of_the_Mountain), Eldest of the Assamites
-* [Mohara](https://whitewolf.fandom.com/wiki/Mohara), Caliph of Alamut, leader of the Warrior Caste
+* [Sha'hiri](http://whitewolf.wikia.com/wiki/Sha%27hiri), [The Old Man of the Mountain](http://whitewolf.wikia.com/wiki/Old_Man_of_the_Mountain), Eldest of the Assamites, 4th generation Assamite, Childe of Haqim
+* [Mohara](https://whitewolf.fandom.com/wiki/Mohara), Caliph of Alamut, leader of the Warrior Caste, 4th generation Assamite, Child of Ha1im
 * [Jamal](https://whitewolf.fandom.com/wiki/Jamal), 4th generation Assamite, Ashirra
 * [Thetmes](https://whitewolf.fandom.com/wiki/Thetmes), 5th generation Assamite, childe of Sha'hiri
 * [Elijah Ahmed
