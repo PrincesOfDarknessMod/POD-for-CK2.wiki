@@ -169,6 +169,7 @@ Cleobolus
 
 **Persia**
 * [Sha'hiri](http://whitewolf.wikia.com/wiki/Sha%27hiri), [The Old Man of the Mountain](http://whitewolf.wikia.com/wiki/Old_Man_of_the_Mountain), Eldest of the Assamites
+* [Mohara](https://whitewolf.fandom.com/wiki/Mohara), Caliph of Alamut, leader of the Warrior Caste
 * [Jamal](https://whitewolf.fandom.com/wiki/Jamal), 4th generation Assamite, Ashirra
 * [Thetmes](https://whitewolf.fandom.com/wiki/Thetmes), 5th generation Assamite, childe of Sha'hiri
 * [Elijah Ahmed
@@ -195,6 +196,7 @@ Cleobolus
 * [Shadow Reconquista](https://whitewolf.fandom.com/wiki/Shadow_Reconquista)
 * 1022: Rise of the [Tremere](https://whitewolf.fandom.com/wiki/Tremere_(VTM)), and the beginning of the [Omen War](https://whitewolf.fandom.com/wiki/Omen_War)
 * Embrace of the [Giovanni](https://whitewolf.fandom.com/wiki/Giovanni) by Clan Cappadocian
+* 1100s: [Jama](https://whitewolf.fandom.com/wiki/Jamal) rises to the Caliph of Alamut, becoming the leader of the Warrior Caste.
 * 1121: Tremere warlocks create [Gargoyles](https://whitewolf.fandom.com/wiki/Gargoyle_(VTM))
 * 1133: Tremere diablerizes [Saulot](https://whitewolf.fandom.com/wiki/Saulot)
 * Formation of the [Inconnu](https://whitewolf.fandom.com/wiki/Inconnu)
