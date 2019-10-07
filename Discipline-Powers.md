@@ -62,7 +62,7 @@ Here are listed the active powers currently implemented in the mod.
 - Obtenebration IV : 
 - Obtenebration V : Shadow Form : A powerful battle form allowing to escape from prison.
 # 
-- Presence I : 
+- Presence I : Awe : Instantly convert a province to your culture.
 - Presence II : 
 - Presence III : Entrance : Gain a temporary bonus opinion with the target.
 - Presence IV : Summon : Try to force a character to come to your court.
@@ -80,7 +80,7 @@ Here are listed the active powers currently implemented in the mod.
 - Quietus IV : 
 - Quietus V : 
 # 
-- Serpentis I : 
+- Serpentis I : Enchanting Gaze : Instantly convert a province to your religion.
 - Serpentis II : 
 - Serpentis III : 
 - Serpentis IV : 
