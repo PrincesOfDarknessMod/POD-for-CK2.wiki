@@ -10,7 +10,7 @@ Here are listed the active powers currently implemented in the mod.
 # 
 - Auspex Special : See Hidden traits.
 - Auspex I : 
-- Auspex II : 
+- Auspex II : Aura Perception : Look for a promising mortal to bring to your court.
 - Auspex III : 
 - Auspex IV : Telepathy ; Allow you to crackdown on rebel factions in your realm.
 - Auspex V: 
