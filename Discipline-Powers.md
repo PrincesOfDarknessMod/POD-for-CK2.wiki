@@ -3,8 +3,8 @@ A term used by vampires to describe their supernatural powers, disciplines in Pr
 Here are listed the active powers currently implemented in the mod.
 
 - Animalism I : 
-- Animalism II : Beckoning : Gain a pet and the aspirant hunter trait.
-- Animalism III : 
+- Animalism II : Beckoning : Gain a pet and the aspirant hunter trait for an exposure cost.
+- Animalism III : Song of Serenity : Choose a pet between four at no cost.
 - Animalism IV : 
 - Animalism V: 
 # 
@@ -46,7 +46,7 @@ Here are listed the active powers currently implemented in the mod.
 - Obeah I : 
 - Obeah II : Anesthetic Touch : Drill your troops to take advantage of your healing powers.
 - Obeah III : 
-- Obeah IV : 
+- Obeah IV : Mens Sana : Heal a vice trait of the targetted character.
 - Obeah V: Unburdening the Bestial Soul : Help a member of your entourage improve one of their stats.
 # 
 - Obfuscate Special : Spy On ability enabled.
