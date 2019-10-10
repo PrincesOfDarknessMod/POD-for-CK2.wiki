@@ -77,7 +77,7 @@ Here are listed the active powers currently implemented in the mod.
 - Quietus I : Blood Essence : Drain a prisoner blood for prestige and scaling loyalty depending on the prisoner's rank.
 - Quietus II : 
 - Quietus III : 
-- Quietus IV : 
+- Quietus IV : Dagon's Call : Threaten a ruler to obtain a favor.
 - Quietus V : 
 # 
 - Serpentis I : Enchanting Gaze : Instantly convert a province to your religion.
