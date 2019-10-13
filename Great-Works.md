@@ -17,3 +17,11 @@ Alamut is mostly a political Great Work for the Assamite clan. It focuses heavil
 - Unique features : The 13 Imperial Cainite Regions (one for each) and the Templars Headquarters.
 
 Rome is a high risk high reward wonder. With a hefty entry cost and the Templars HQ prebuilt, it will severely hinder the unprepared Prince. But Rome's potential is huge, with an array of powerful bonus in many situations. As a flavor option, a Rome fully mastered by Titus Camille (the original prince of Rome during the Empire's nights) will have access to an unique feature.
+
+# 
+**Ceoris :** 
+
+- For clan Tremere in Feher, Transylvania.
+- Unique features : The Council Chambers, the Gargoyles Pens, the Library, Tosia's faction.
+
+Clan Tremere's chantry is an impressive fortress from the get go, and a major asset for their war against the Tzimisce. But part of the Usurpers' focus is distracted by the still powerful mortal faction, suspecting foul play on their comrades' part. Once Tosia, their leader, has been dealt with, Ceoris will be able to ascend to its rightful position of the most innovative Cainite center of the world.
