@@ -5,7 +5,7 @@ The list of Great Works in Princes of Darkness is as such :
 # 
 **Alamut :** 
 
-- For clan Assamite in Alamut, Persia.
+- Present for clan Assamite in Alamut, Persia.
 - Unique features : Central Vault, Heartsblood, Black Throne of Haqim.
 
 Alamut is mostly a political Great Work for the Assamite clan. It focuses heavily on intrigue related bonus but also provides, with the Black Throne, a way for a successful Assamite Eldest to rein the clan to his will, representing the steadfast unity that the Haqimites are capable of.
@@ -13,7 +13,7 @@ Alamut is mostly a political Great Work for the Assamite clan. It focuses heavil
 # 
 **Rome :** 
 
-- For all clans in Roma, Italia.
+- Present for all clans in Roma, Italia.
 - Unique features : The 13 Imperial Cainite Regions (one for each) and the Templars Headquarters.
 
 Rome is a high risk high reward wonder. With a hefty entry cost and the Templars HQ prebuilt, it will severely hinder the unprepared Prince. But Rome's potential is huge, with an array of powerful bonus in many situations. As a flavor option, a Rome fully mastered by Titus Camille (the original prince of Rome during the Empire's nights) will have access to an unique feature.
@@ -21,7 +21,25 @@ Rome is a high risk high reward wonder. With a hefty entry cost and the Templars
 # 
 **Ceoris :** 
 
-- For clan Tremere in Feher, Transylvania.
+- Present for clan Tremere in Feher, Transylvania.
 - Unique features : The Council Chambers, the Gargoyles Pens, the Library, Tosia's faction.
 
 Clan Tremere's chantry is an impressive fortress from the get go, and a major asset for their war against the Tzimisce. But part of the Usurpers' focus is distracted by the still powerful mortal faction, suspecting foul play on their comrades' part. Once Tosia, their leader, has been dealt with, Ceoris will be able to ascend to its rightful position of the most innovative Cainite center of the world.
+
+# 
+**Carthage :** 
+
+- Buildable for religion Assamite/Brujah/Promethean/Baali/Molochim in Tunis, Tunisia.
+- Unique features : Brujah District. Assamite District. Baali District. Timeloop Prison.
+
+Long gone Carthage is still a powerful rallying cry for the several clans who backed it. An ambitious character rebuilding it would gain the everlasting ire of clan Ventrue and the respect of clans Assamite, Brujah and Baali depending on the district built. Finally, a master of Yemporis could try his hand at unlocking the time bound prison in Carthage's depths, freeing the trapped warriors there.
+
+# 
+**Founding Temple of Set :** 
+
+- Present for clan/religion Setite in Gizeh, Kharga, Aswan, Sarqihya, Cairo
+- Buildable for clan/religion Setite in Alexandria, Tunis, Tangier, Napoli
+- Unique features : Set Statue, Cultists Barracks, Hidden Tunnels.
+
+Strongholds of Clan Setite, these worship centers are home to decadence, luxury and conversion (free or otherwise).
+
