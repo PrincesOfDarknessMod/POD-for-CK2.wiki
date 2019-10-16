@@ -39,7 +39,7 @@ Long gone Carthage is still a powerful rallying cry for the several clans who ba
 
 - Present for clan/religion Setite in Gizeh, Kharga, Aswan, Sarqihya, Cairo
 - Buildable for clan/religion Setite in Alexandria, Tunis, Tangier, Napoli
-- Unique features : Set Statue, Cultists Barracks, Hidden Tunnels.
+- Unique features : Set Statue, Cultists Barracks, Hidden Tunnels, Private Altar.
 
-Strongholds of Clan Setite, these worship centers are home to decadence, luxury and conversion (free or otherwise).
+Strongholds of Clan Setite, these worship centers are home to decadence, luxury and conversion (free or otherwise). They are a versatile tool, providing troops, prestige and loyalty among other bonus. The Egyptian temples are already well built and powerful, allowing a daring Setite ruler to hold several of them from the get go.
 
