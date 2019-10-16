@@ -37,9 +37,17 @@ Long gone Carthage is still a powerful rallying cry for the several clans who ba
 # 
 **Founding Temple of Set :** 
 
-- Present for clan/religion Setite in Gizeh, Kharga, Aswan, Sarqihya, Cairo
-- Buildable for clan/religion Setite in Alexandria, Tunis, Tangier, Napoli
+- Present for clan/religion Setite in Gizeh, Kharga, Aswan, Sarqihya, Cairo.
+- Buildable for clan/religion Setite in Alexandria, Tunis, Tangier, Napoli.
 - Unique features : Set Statue, Cultists Barracks, Hidden Tunnels, Private Altar.
 
 Strongholds of Clan Setite, these worship centers are home to decadence, luxury and conversion (free or otherwise). They are a versatile tool, providing troops, prestige and loyalty among other bonus. The Egyptian temples are already well built and powerful, allowing a daring Setite ruler to hold several of them from the get go.
+
+# 
+**Erciyes :** 
+
+- Present for clan Cappadocian, Giovanni and Malkavian in Kaisereia, Cappadocia.
+- Unique features : Caias' Statue, Altar of Bones, Fragments' Alcove, Cappadocius Chamber.
+
+The Headquarter of Clan Cappadocian is a powerful control tool for the aspirant Master with flexible upgrades and a powerful demesne size bonus. Due to its seclusion, the Erciyes will always gives a plot power malus to its owner though, representing the fateful destiny of the too much inward focused clan Cappadocian.
 
