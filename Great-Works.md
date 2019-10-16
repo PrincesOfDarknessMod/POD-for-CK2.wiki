@@ -49,5 +49,5 @@ Strongholds of Clan Setite, these worship centers are home to decadence, luxury 
 - Present for clan Cappadocian, Giovanni and Malkavian in Kaisereia, Cappadocia.
 - Unique features : Caias' Statue, Altar of Bones, Fragments' Alcove, Cappadocius Chamber.
 
-The Headquarter of Clan Cappadocian is a powerful control tool for the aspirant Master with flexible upgrades and a powerful demesne size bonus. Due to its seclusion, the Erciyes will always gives a plot power malus to its owner though, representing the fateful destiny of the too much inward focused clan Cappadocian.
+The Headquarters of Clan Cappadocian is a powerful control tool for the aspirant Master with flexible upgrades and a powerful demesne size bonus. Due to its seclusion, the Erciyes will always gives a plot power malus to its owner though, representing the fateful destiny of the too much inward focused clan Cappadocian.
 
