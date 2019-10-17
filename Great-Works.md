@@ -51,3 +51,18 @@ Strongholds of Clan Setite, these worship centers are home to decadence, luxury 
 
 The Headquarters of Clan Cappadocian are a powerful control tool for the aspirant Master with flexible upgrades and a powerful demesne size bonus. Due to its seclusion, the Erciyes will always gives a plot power malus to its owner though, representing the fateful destiny of the too much inward focused clan Cappadocian.
 
+# 
+**Cathedral of Flesh :** 
+
+- Present for religion Koldun and Baali characters in Galich, Transylvania.
+- Unique features : Resisting Kupala's Influence (4 stages), Szlachta Barracks, Pool of Blood, Wailing Chorus.
+
+Merely owning the Cathedral will greatly cripple the character's ability to perform outside of it with a massive plot power decrease. Fighting against it is an arduous process, but can permit to "cleanse" the Cathedral, turning it into a powerful tool for loyalty and defense purposes.
+
+# 
+**Castle of Shadows :** 
+
+- Present for clan Lasombra and religion Autarkis characters in Syracusae, Sicily.
+- Unique features : Shadow Walls, Court of Blood, Labyrinth of Darkness, Lasombra's Chamber.
+
+The most straightforward Great Work of the mod is similar to vanilla ones, offering a variety of perks without any malus. As such, it is significantly costlier to upgrade it than other wonders. The rich Lasombra character will be able to enjoy a great control over the clan and an hefty plot efficiency bonus.
