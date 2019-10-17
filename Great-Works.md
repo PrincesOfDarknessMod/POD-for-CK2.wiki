@@ -32,7 +32,7 @@ Clan Tremere's chantry is an impressive fortress from the get go, and a major as
 - Buildable for religion Assamite/Brujah/Promethean/Baali/Molochim in Tunis, Tunisia.
 - Unique features : Brujah District. Assamite District. Baali District. Timeloop Prison.
 
-Long gone Carthage is still a powerful rallying cry for the several clans who backed it. An ambitious character rebuilding it would gain the everlasting ire of clan Ventrue and the respect of clans Assamite, Brujah and Baali depending on the district built. Finally, a master of Yemporis could try his hand at unlocking the time bound prison in Carthage's depths, freeing the trapped warriors there.
+Long gone Carthage is still a powerful rallying cry for the several clans who backed it. An ambitious character rebuilding it would gain the everlasting ire of clan Ventrue and the respect of clans Assamite, Brujah and Baali depending on the district built. Finally, a master of Temporis could try his hand at unlocking the time bound prison in Carthage's depths, freeing the trapped warriors there.
 
 # 
 **Founding Temple of Set :** 
