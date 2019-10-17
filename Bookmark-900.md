@@ -87,6 +87,7 @@ House Tremere are still mages.   Giovanni are still mages.
 
 **Greece**
 * [Dionysius](https://whitewolf.fandom.com/wiki/Dionysius_(VTM)), 5th generation Cappadocian, Childe of Japheth, Prince of Athens, author of the [Pact of Athens](https://whitewolf.fandom.com/wiki/Pact_of_Athens), Road of Humanity
+* Witches of Echidna
 
 **Cappadocia**
 * [Japheth](https://whitewolf.fandom.com/wiki/Japheth), 4th Generation Cappadocian, Erciyes, Via Ossium
