@@ -138,6 +138,8 @@ Cleobolus
 * [Duke of Amber](https://whitewolf.fandom.com/wiki/Duke_of_Amber), 5th Generation Ventrue, Childe of Mithras
 * [Duchess of Amber](https://whitewolf.fandom.com/wiki/Duchess_of_Amber), 5th Generation Ventrue, Childe of Mithras
 * [Roger de Camden](https://whitewolf.fandom.com/wiki/Lord_Camden), 6th Generation Cappadocian, Childe of Constancia, Via Ossium
+* [Rhun of Tintagel](https://whitewolf.fandom.com/wiki/Rhun_of_Tintagel), 6th generation Gangrel, Cornwall
+* [Sir Arthius Morgant](https://whitewolf.fandom.com/wiki/Art_Morgan), 7th generation Gangrel, childe of Rhun of Tintagel, Leader of the [Knights of Avalon](https://whitewolf.fandom.com/wiki/Knights_of_Avalon), pledged to Mithras, Cornwall. 
 * [Magda](https://whitewolf.fandom.com/wiki/Magda), 5th generation Lhiannan Gangrel, the "Witch of Connaught" 
 
 **France: The Grand Court**
