@@ -7,6 +7,7 @@
 
 **Events**
 * Siege of Doissetep, 1448.   Don Terro Gonzaga of Aragon and Duc Francis Nevers of Languedoc (both of the Order of Reason) attack Doissetep
+* Disappearance of the [Psychopomps](https://whitewolf.fandom.com/wiki/Psychopomp_(MTAs)), 1450
 * [Battle of Harz](https://whitewolf.fandom.com/wiki/Battle_of_Harz), 1472
 * [Battle of Naseby](https://en.wikipedia.org/wiki/Battle_of_Naseby) on June 14, 1645 CE, Scourge changed forever. Due to the high levels of vulgar magic being used at the time, the Scourge became a purely negative force, punishing any mage who used too much vulgar magic. It became Paradox.
 
