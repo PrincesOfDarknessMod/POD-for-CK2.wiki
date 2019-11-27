@@ -6,8 +6,13 @@
 [European Map 1400 CE](http://history-world.org/e1400.jpg)
 
 **Events**
-* Siege of Doissetep, 1448.   Don Terro Gonzaga of Aragon and Duc Francis Nevers of Languedoc (both of the Order of Reason) attack Doissetep
+* [First Mistridge Tribunal](https://whitewolf.fandom.com/wiki/Mistridge_Tribunal), December 31, 1439
+* [Second Mistridge Tribunal](https://whitewolf.fandom.com/wiki/Mistridge_Tribunal), 1449
+* Siege of [Doissetep](https://whitewolf.fandom.com/wiki/Doissetep), 1448.   Don Terro Gonzaga of Aragon and Duc Francis Nevers of Languedoc (both of the Order of Reason) attack Doissetep
 * Disappearance of the [Psychopomps](https://whitewolf.fandom.com/wiki/Psychopomp_(MTAs)), 1450
+* Judicium Hermeticum ruled that the [Doissetep Chantry](https://whitewolf.fandom.com/wiki/Doissetep) must allow members of the allied Traditions within its walls. The Decanons enacted the "Autumn of Doissetep" and established that on the Deacons could rule who would enter and leave Doissetep. Initiation tests for being accepted in to the internal cabal would be held elsewhere. 
+* Start of the [Grand Convocation](https://whitewolf.fandom.com/wiki/Grand_Convocation), 1457 
+* End of the Grand Convocation ends with the Resolution of Intent, Establishment of the [Protocols](https://whitewolf.fandom.com/wiki/Protocols), The First Cabal is appointed to spread the message of unity to the world. June 21, 1466
 * [Battle of Harz](https://whitewolf.fandom.com/wiki/Battle_of_Harz), 1472
 * [Battle of Naseby](https://en.wikipedia.org/wiki/Battle_of_Naseby) on June 14, 1645 CE, Scourge changed forever. Due to the high levels of vulgar magic being used at the time, the Scourge became a purely negative force, punishing any mage who used too much vulgar magic. It became Paradox.
 
