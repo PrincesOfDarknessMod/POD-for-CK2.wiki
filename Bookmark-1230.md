@@ -256,6 +256,11 @@ Representatives at the creation of the Diet of Olives
 
 ![Dark Ages Map](http://i.imgur.com/wMUs87T.jpg)
 
+**Notable Events**
+* [1258 Siege of Baghadad](https://en.wikipedia.org/wiki/Siege_of_Baghdad_(1258))
+* [1260-1277 Proclamation of Red Tears](https://whitewolf.fandom.com/wiki/Proclamation_of_Red_Tears)
+
+
 **Major Cities**
 * Baghdad 250K Levantine
 * Cairo 200-250K Egyptian
