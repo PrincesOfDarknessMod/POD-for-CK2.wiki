@@ -104,7 +104,7 @@ House Tremere are still mages.   Giovanni are still mages.
 * [Koban](http://whitewolf.wikia.com/wiki/Koban), Fiend Among Fiends, 6th generation Tzimisce, childe of Noriz, Prince of [Toth](http://whitewolf.wikia.com/wiki/Bodor_Toth) (Slavonia), rival of Zubor
 
 **Hungary**
-* [Dominic](http://whitewolf.wikia.com/wiki/Dominic), Brute Patriarch, War Lord of Hungary, 6th generation Brujah, waging war against the Ventrue of the Holy Roman Empire.  He is allied with Michael and The Dream
+* [Dominic](http://whitewolf.wikia.com/wiki/Dominic), Brute Patriarch of Pannia, War Lord of Hungary, 6th generation Brujah, waging war against the Ventrue of the Holy Roman Empire.  He is allied with Michael and The Dream
 
 **Shadow Curtain**
 * [Baba Yaga](http://whitewolf.wikia.com/wiki/Baba_Yaga), Little Grandmother of the Shadow Curtain, 4th generation Nosferatu Methuselah, Hag Queen of Russia, Prince of Moscow
@@ -254,9 +254,24 @@ Cleobolus
 
 Pre-800: Alexander establishes his Grand Court in Paris
 
+
+810 - Pepin of Italy lays siege to Venice, but is repelled thanks to the diseases from the local swamps and the quick removal of any channel markers or buoys within the city. The Giovani family is credited for their fervor in defending the city.
+
 842 - Michael directly rules the city as Emperor Michael III
 
-876 - Vladimir Rustovich embraced into the Tzimisce by Kosczecsyku.
+843 - Kenneth McAlpin, Kinfolk of the Silver Fangs, assumes power over the Scottish and Pictish kingdoms, establishing the Kingdom of Alba. A combined pack of Silver Fangs and Fianna watch over him, but a combination of tainted blood (by the mingling of White Howler / Black Spiral Kinfolk with their own centuries before) and a spiritual connection to the tainted tribe (their totem, Lion) causes them to fall to the Wyrm, joining the Black Spiral Dancers. Flambeau, founder of House Flambeau, dies. A copy of the Malleus Nefandorum is burned in Constantinople.
+
+848 - House Tremere attempts to establish itself as supreme over the other Houses in the Order of Hermes, but is thwarted by a group of unknown independent magi. A warning to the other Houses goes unheeded.
+
+862 - Unification of Slavic tribes of Novogrod, under the Scandinavian chief Rurik, Kinfolk to the Get of Fenris
+
+872 - Paulician leader Chrysocheir is met in battle and beheaded by byzantine officials. In an effort to curb the Paulician heresy, multiple communities of the heretics are forcefully relocated to Bulgaria
+
+876 - Vladimir Rustovich embraced into the Tzimisce by Kosczecsyku. 
+
+876 - Mages (belonging to the Bonisagus, Flambeau, Quaesitor and Tytalus Houses) seize the Covenant of a powerful Nephandus, at Nemrut Dagi in Turkey. The Covenant, called Doissetep, is later moved to the Pyrenees.
+
+879 - The Cainite Heresy becomes formalized and continues in more or less this form for several centuries.
 
 888 - The Dracon disappears
 
@@ -264,6 +279,8 @@ Pre-800: Alexander establishes his Grand Court in Paris
 
 900: The Dracon missing, Michael has entered torpor, Antonius was destroyed.  Constantinople ruled by Petronius the Arbiter of the Michaelite Toreador, Gesu and Symeon of the Dracon Tzimisce and Caius of the Antonian Ventrue.  Also present: Khay’tall of the Children of Judas, Lexor Brujah, Magnus Lasombra. Malachite Nosferatu
 The Dream includes most of Greece and Anatolia
+
+Early 900s, [Matasuntha](https://whitewolf.fandom.com/wiki/Matasuntha_(VTM)) the Hun, emerges from Torpor in the Alps, wanting to rebuild her army against Rome. She intends to call a Great Gather of the Gangrel.
 
 910 - Gunnar Skollson, great hero of the Get of Fenris, slays the vampire Starkath, losing his brother Einar Skollson in the battle.
 
