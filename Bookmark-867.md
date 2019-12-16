@@ -82,6 +82,9 @@ House Tremere are still mages.   Giovanni are still mages.
 * [Achmet](http://whitewolf.wikia.com/wiki/Achmet) the Dreamer, 7th Generation Salubri
 * [Gregorius Lakeritos](http://whitewolf.wikia.com/wiki/Gregorius_Lakeritos) the Wonder-Maker, 9th generation Ravnos
 
+**Others**
+* [Gregorius Dimities](https://whitewolf.fandom.com/wiki/Gregorius_Dimities), 6th generation Malkavian, childe of Demtius, Inconnu secret, lover of Michael
+* [Sabah](https://whitewolf.fandom.com/wiki/Shabah), 6th generation Assamite, will not arrive until 1174.
 ### Elsewhere
 
 **Greece**
