@@ -51,7 +51,7 @@ See also the [Roman Kindred Timeline](http://bloodandcircuses.forumotion.com/t10
 **Classic World of Darkness**
 * [300 BCE/454 AUC](https://github.com/peregrine-collegia/POD/wiki/Bookmark-300BC) Start Date for Imperator: Rome
 * 200 CE Dance of the Black Spiral: White Howlers Descend into Malfeas (WTA/CWOD)
-* [900 CE Constantinople By Night](https://github.com/peregrine-collegia/POD/wiki/Bookmark-900) Vampire: the Masquerade, Dark Ages Vampire (VTM/DAV/CWOD)
+* [867 CE Constantinople By Night](https://github.com/peregrine-collegia/POD/wiki/Bookmark-867) Vampire: the Masquerade, Dark Ages Vampire (VTM/DAV/CWOD)
 * [990 CE War of the Fenrir](https://github.com/peregrine-collegia/POD/wiki/Bookmark-990) Werewolf: the Apocalypse, Dark Ages Werewolf (WTA/DAW/CWOD)
 * [1096 CE War of the Guilds](https://github.com/peregrine-collegia/POD/wiki/Bookmark-1096) Wraith: the Oblivion (WTO/CWOD)
 * [1242 CE V20 Dark Ages](https://www.kickstarter.com/projects/200664283/deluxe-v20-dark-ages) (V20DA/DAV/CWOD)
