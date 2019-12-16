@@ -34,6 +34,7 @@ House Tremere are still mages.   Giovanni are still mages.
 ### The Dream
 
 **Michaelite Toreador**
+* [Michael](http://whitewolf.wikia.com/wiki/Michael_(Toreador)), 4th generation Toreador, Emperor of the Dream and masquerading as [Michael III](https://en.wikipedia.org/wiki/Michael_III) to restore the Eastern Roman Empire.  
 * [Petronius](http://whitewolf.wikia.com/wiki/Petronius), the Arbiter, 5th generation Toreador, childe of [Michael](http://whitewolf.wikia.com/wiki/Michael_(Toreador))
 * [Anthemios of Thralles](http://whitewolf.wikia.com/wiki/Anthemios_of_Thralles), Muse of Architecture, 5th generation Toreador, childe of [Michael](http://whitewolf.wikia.com/wiki/Michael_(Toreador))
 * [Pakourianis](http://whitewolf.wikia.com/wiki/Pakourianis), the Dove, 5th generation Toreador, childe of [Michael](http://whitewolf.wikia.com/wiki/Michael_(Toreador))
@@ -42,6 +43,8 @@ House Tremere are still mages.   Giovanni are still mages.
 * [Vashtai](http://whitewolf.wikia.com/wiki/Vashtai), 5th generation Toreador, childe of [Michael](http://whitewolf.wikia.com/wiki/Michael_(Toreador))
 
 **Dracon Tzimisce**
+
+* [Dracon](http://whitewolf.wikia.com/wiki/Dracon), 4th Generation Tzimisce, Depressed over the death of Antoninus
 * [Gesu](http://whitewolf.wikia.com/wiki/Gesu), the Saint of Divinity Within, 5th generation Tzimisce, childe of [The Dracon](http://whitewolf.wikia.com/wiki/Dracon) 
 * [Symeon](http://whitewolf.wikia.com/wiki/Symeon), 6th generation Tzimisce, childe of Gesu, twin of Gesu
 * [Zubor](http://whitewolf.wikia.com/wiki/Zubor), 6th generation Tzimisce, childe of Gesu, building Obertus monasteries within Transylvania, rival of Koban
@@ -97,7 +100,7 @@ House Tremere are still mages.   Giovanni are still mages.
 * [Bindusara](https://whitewolf.fandom.com/wiki/Bindusara), 6th Generation Ventrue, Erciyes, 
 
 **The Voivodate**
-* [Noriz](http://whitewolf.wikia.com/wiki/Noriz), Corruptor of Legions, Voivode of Voivodes
+* [Noriz](http://whitewolf.wikia.com/wiki/Noriz), Corruptor of Legions, 5th generation Tzimisce, Voivode of Voivodes
 * [Koban](http://whitewolf.wikia.com/wiki/Koban), Fiend Among Fiends, 6th generation Tzimisce, childe of Noriz, Prince of [Toth](http://whitewolf.wikia.com/wiki/Bodor_Toth) (Slavonia), rival of Zubor
 
 **Hungary**
@@ -135,7 +138,7 @@ Cleobolus
 *[Hilel al-Masaari](https://whitewolf.fandom.com/wiki/Hilel_Al-Masaari), 6th Generation Assamite, Sultan of Cordoba, 
 
 **British islands (and its French dependencies): The Baronies of Avalon**
-* [Mithras](http://whitewolf.wikia.com/wiki/Mithras) in Torpor, Ventrue, 4th generation, Saxon (originally Persian), Baronies of Avalon, Prince of London. Cult of Mithras. Cynic, authoritative methuselah, with high diplomatic abilities. 
+* [Mithras](http://whitewolf.wikia.com/wiki/Mithras) in Torpor, Ventrue, 4th generation, Saxon (originally Persian), Baronies of Avalon, Prince of London. Cult of Mithras. Cynic, authoritative methuselah, with high diplomatic abilities. In Torpor.
 * [Marcus Verus](http://whitewolf.wikia.com/wiki/Marcus_Verus), 5th Generation Ventrue, Baron of Chester, Childe of Mithras
 * [Duke of Amber](https://whitewolf.fandom.com/wiki/Duke_of_Amber), 5th Generation Ventrue, Childe of Mithras
 * [Duchess of Amber](https://whitewolf.fandom.com/wiki/Duchess_of_Amber), 5th Generation Ventrue, Childe of Mithras
@@ -198,6 +201,7 @@ Cleobolus
 
 
 ### Major Plot Events
+* Dracon leaves Constantinople
 * [Shadow Reconquista](https://whitewolf.fandom.com/wiki/Shadow_Reconquista)
 * 1022: Rise of the [Tremere](https://whitewolf.fandom.com/wiki/Tremere_(VTM)), and the beginning of the [Omen War](https://whitewolf.fandom.com/wiki/Omen_War)
 * Embrace of the [Giovanni](https://whitewolf.fandom.com/wiki/Giovanni) by Clan Cappadocian
