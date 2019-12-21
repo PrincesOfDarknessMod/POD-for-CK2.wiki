@@ -276,7 +276,7 @@ There are more than 600 canon characters in the mod.
 * [Aconia Messalina](http://whitewolf.wikia.com/wiki/Aconia_Messalina), of clan Lasombra, dynasty of Sybil , following the Road of Sin, of Ancona, in 350 - Ancona                       
 * [Haroun el-La'il](http://whitewolf.wikia.com/wiki/Haroun_el-La%27il), of clan Lasombra, dynasty of Qabilat al-Khayal , following the Tariq el-Sama , in 860 - Sanaa    
 
-## Malkavain, Clan of the Moon                   
+## Malkavian, Clan of the Moon                   
 
 ![](https://i.imgur.com/X8o6z0C.png)
 
