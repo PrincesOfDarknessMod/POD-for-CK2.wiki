@@ -162,3 +162,6 @@ Sabbat control Mexico and much of Eastern Europe.
 [Rasputin](http://whitewolf.wikia.com/wiki/Rasputin) is Rasputin.
 
 ![](https://i.imgur.com/AwGTVRN.png)
+
+![](https://i.redd.it/q2u7ph5crl741.jpg)
+
