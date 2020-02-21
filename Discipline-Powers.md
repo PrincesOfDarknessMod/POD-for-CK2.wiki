@@ -62,11 +62,11 @@ Here are listed the active powers currently implemented in the mod.
 - Obtenebration IV : 
 - Obtenebration V : Shadow Form : A powerful battle form allowing to escape from prison.
 # 
-- Presence I : Awe : Instantly convert a province to your culture.
-- Presence II : 
-- Presence III : Entrance : Gain a temporary bonus opinion with the target.
-- Presence IV : Summon : Try to force a character to come to your court.
-- Presence V : Majesty : Endear your neighbors or the mortals in your realm.
+- Majesty I : Awe : Instantly convert a province to your culture.
+- Majesty II : 
+- Majesty III : Entrance : Gain a temporary bonus opinion with the target.
+- Majesty IV : Summon : Try to force a character to come to your court.
+- Majesty V : Majesty : Endear your neighbors or the mortals in your realm.
 # 
 - Protean I : 
 - Protean II : 
