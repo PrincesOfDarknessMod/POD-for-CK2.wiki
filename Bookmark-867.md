@@ -157,7 +157,7 @@ Cleobolus
 * [Henri Beaucaire](https://whitewolf.fandom.com/wiki/Nastasio), 6th Generation Venture, Baron of Aire
 
 **Germany**
-* [Erik Eigermann](http://whitewolf.wikia.com/wiki/Erik_Eigermann), 4th generation Ventrue, prince of Berlin,  Duke of Brandenburg, sire of Ilse Reinegger
+* [Erik Eigermann](http://whitewolf.wikia.com/wiki/Erik_Eigermann), 4th generation Ventrue, prince of Berlin,  Duke of Brandenburg (Kingdom of Saxony), sire of Ilse Reinegger
 * [Ilse_Reinegger](http://whitewolf.wikia.com/wiki/Ilse_Reinegger), 5th generation Ventrue, prince of Belitz, Salzwedel, Altmark; childe of Erik Eigermann, sire of Gustav Breidenstein.
 * [Julia Antasia](http://whitewolf.wikia.com/wiki/Julia_Antasia), 5th Generation, Ventrue, Dictator of the Eternal Senate, Prince of Frankfurt,  “the roman relic”  Head of the Antasian faction in Frankfurt. Roman, Paragon in the Road of humanity, high learning, for she sees the ventrue as lorekeepers. Embraced Agrippa. Protects the Nosferatu in exchange for secrets and support.
 * [Angiwar](http://whitewolf.wikia.com/wiki/Angiwar), 5th Generation Nosferatu, friend of Julia Antasia and her spymaster.
