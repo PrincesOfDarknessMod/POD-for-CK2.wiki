@@ -79,6 +79,7 @@ _The Neonates (Khozhdeniye v Narod)_
 * [Sophia](https://en.wikipedia.org/wiki/Sophia_Perovskaya), Brujah, 12th generation, B. 1853, E. 1881, childe of Zarubin, grandchilde of Kudeyar, great grandchilde of Ontisfor
 * [Sergey](https://en.wikipedia.org/wiki/Sergey_Nechayev), 12th generation,  Brujah, B. 1847, E. 1882, childe of Bäxtiär, grandchilde of Bolotnikov, great grandchilde of Ontisfor, Province 583 Suzdal
 * [Chernyshevsky](https://en.wikipedia.org/wiki/Nikolay_Chernyshevsky) "Nikolay C.", Brujah, 12th generation,  B. 1828, E. 1889, childe of Salawat, grandchilde of Alena, great grandchilde of Kudeyar, great great grandchilde of Ontisfor, Province 594 Sarkel
+* Oksana Dimitrovna Domasheva, Brujah, B. 1885, E. 1905, domain in Lubyanka, Moscow, once universalist humanist faction turned kindred elitist by 1930s. Influence on Cheka/KGB. Survives rise of Baba Yaga and flees to Central Asia.
 * [Vera](https://en.wikipedia.org/wiki/Vera_Zasulich), Brujah, 11th generation,  B. 1849, E. 1919, childe of Alena, grandchilde of Kudeyar, great grandchilde of Ontisfor, Province 568 Smolensk
 * [Anatoly](https://en.wikipedia.org/wiki/Anatoly_Lamanov), Brujah, 12th generation, E. 1921, childe of Dobrolyubov, grandchilde of Kondraty,  great grandchilde of Bolotnikov, great great grandchilde of Ontisfor
 * [Nestor](https://libcom.org/history/anarchists-who-turned-bolsheviks-1), Brujah, ? Generation, B. 1876, E. 1922, childe of ?
