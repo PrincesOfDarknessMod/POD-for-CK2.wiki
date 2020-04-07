@@ -7,6 +7,7 @@
 ### Timeline
 ![](https://i.imgur.com/KBaDSid.png)
 
+* 1905 - Revolution in Russia
 * 1911 - The Mexican Revolution begins as the Anarchs rise up against the Camarilla, marking
 the start of the second anarch revolution.
 * 1914 - German Ventrue and French Toreadors start WW I. 
