@@ -59,17 +59,20 @@ _The Elders (Bolbulniks)_
 * [Kudeyar](https://en.wikipedia.org/wiki/Kudeyar), Brujah, E. 1580?, 9th generation, childe of Ontisfor, Province 563 Lower Don.
 * [Bolotnikov](https://en.wikipedia.org/wiki/Ivan_Bolotnikov) "Ivan B.", Brujah, 9th generation, E. 1608, childe of Ontisform, Tula, Province 577 Pronsk
 * [Dmitri II](https://en.wikipedia.org/wiki/False_Dmitry_II), Malkavian, E.  1610, childe of Ivan the Fool, Barony of Tushino in Moscow, Province 570 Tver
+* [Leonid Borisovich Barofsky](http://whitewolf.wikia.com/wiki/Takuya_Shiraiwa), Brujah, 9th generation, childe of Ontisfor, Disappeared into Siberia during Stalin's reign
 * [Alena](https://en.wikipedia.org/wiki/Alena_Arzamasskaia), Brujah, E. 1670. "На, красавицу возьми!", 10th generation, childe of Kudeyar, grandchilde of Ontisfor, Culture Mordvinian, Arzamas, Province 591 Mountain Cheremisia
 * [Kondraty](https://en.wikipedia.org/wiki/Bulavin_Rebellion), Brujah, E. 1708, 10th generation, childe of Bolotnikov, grandchilde of Ontisfor, Bakhmut, Province 564 Dest-I-Kipchak
 
 _The Ancilla (Pugacheviks)_
 
-* [Leonid Borisovich Barofsky](http://whitewolf.wikia.com/wiki/Takuya_Shiraiwa), Brujah, 9th generation, childe of Ontisfor, Disappeared into Siberia during Stalin's reign
 * [Zarubin](https://en.wikipedia.org/wiki/Pugachev%27s_Rebellion), Brujah, 11th generation, E. 1775, childe of Kudeyar, grandchilde of Ontisfor, Province 511 Qazan/Kazan
 * [Bäxtiär](https://en.wikipedia.org/wiki/B%C3%A4xti%C3%A4r_Qanqay%C4%B1v), 11th generation, E. 1774? childe of Bolotnikov, grandchilde of Ontisfor,  Commissar of Kazan, Kungur and Ufa. Province 886 Perm.
 * [Salawat](https://en.wikipedia.org/wiki/Salawat_Yulayev), Brujah, 11th generation, B. 1754, E. 1800, childe of Alena, grandchilde of Kudeyar, great grandchilde of Ontisfor, Bashkir folk hereo, Culture Pecheneg, Province 615 Bashkirs
+* Antonin Zilkha, Brujah, 10th generation, childe of Barofsky, grandchilde of Ontisfor, Leningrad (St. Petersburg), Staked and destroyed by Sunrise during Stalin's reign
 
 _The Neonates (Khozhdeniye v Narod)_
+* Svetlana Petrova, Brujah, 11th generation, Childe of Zilkha, grandchilde of Barofksy, great grandchilde of Ontisfor, Leningrad (St. Petersburg)
+* Piotr Sielanovitch, Brujah, 11th generation, Childe of Zilkha, grandchilde of Ontisfor, great grandchilde of Ontisfor
 * [Tatiana](https://crimethinc.com/2019/07/30/remembering-tatiana-bakunin-and-all-the-other-women-invisible-to-history), Brujah, B. 1817, E. 1871
 * [Dobrolyubov](https://en.wikipedia.org/wiki/Nikolay_Dobrolyubov) "Nikolay B.", 11th generation, Brujah, B. 1836, E. 1861, childe of Kondraty,  grandchilde of Bolotnikov, great grandchilde of Ontisfor, Province 584 Nizhny Novgorod
 * [Ishutin](https://en.wikipedia.org/wiki/Nikolai_Ishutin) "Nikolai I.", Malkavian, B. 1840, E. 1879, childe of Dmitri II, grandchilde of Ivan the Fool, Province 592 Burtasy
@@ -79,13 +82,9 @@ _The Neonates (Khozhdeniye v Narod)_
 * [Vera](https://en.wikipedia.org/wiki/Vera_Zasulich), Brujah, 11th generation,  B. 1849, E. 1919, childe of Alena, grandchilde of Kudeyar, great grandchilde of Ontisfor, Province 568 Smolensk
 * [Anatoly](https://en.wikipedia.org/wiki/Anatoly_Lamanov), Brujah, 12th generation, E. 1921, childe of Dobrolyubov, grandchilde of Kondraty,  great grandchilde of Bolotnikov, great great grandchilde of Ontisfor
 * [Nestor](https://libcom.org/history/anarchists-who-turned-bolsheviks-1), Brujah, ? Generation, B. 1876, E. 1922, childe of ?
-* [Popov](https://en.wikipedia.org/wiki/Dmitry_Ivanovich_Popov) "Dmitry P.", Brujah, 10th generation, B. 1892, E. 1921, childe of Leonid Barofsky, granchilde of Ontisfor
+* [Popov](https://en.wikipedia.org/wiki/Dmitry_Ivanovich_Popov) "Dmitry P.", Brujah, 12th generation, B. 1892, E. 1921, childe of Piotr Sielanovitch, grandchilde of Zilkha, great grandchilde of Leonid Barofsky, great great grandchilde of Ontisfor
 * [Schedrin.](https://en.wikipedia.org/wiki/Nikolai_Schedrin) "Nikolai S", Malkavian, B. 1858, E. 1919, childe of Nikolai Ishutin, grandchilde of Dmitri II, Omsk
-* [Takuya Shiraiwa](http://whitewolf.wikia.com/wiki/Takuya_Shiraiwa), Brujah, B. 1919, E. 1942, 10th generation, childe of Leonid Barofsky, granchilde of Ontisfor
-
-* Piotr Sielanovitch, Brujah
-* Antonin Zilkha, Brujah, Leningrad (St. Petersburg), Staked and destroyed by Sunrise during Stalin's reign
-* Svetlana Petrova, Brujah, Leningrad (St. Petersburg)
+* [Takuya Shiraiwa](http://whitewolf.wikia.com/wiki/Takuya_Shiraiwa), Brujah, B. 1919, E. 1942, 10th generation, childe of Leonid Barofsky, grandchilde of Ontisfor
 
 _Tributary_
 
