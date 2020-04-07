@@ -5,6 +5,7 @@
 ["The Rise of Soviet Vampirism"](https://www.worldofdarkness.com/article/5a5c0ac4e3764146ddb8c143/The_Rise_of_Soviet_Vampirism)
 
 ### Timeline
+![https://i.imgur.com/KBaDSid.png]
 * 1911 - The Mexican Revolution begins as the Anarchs rise up against the Camarilla, marking
 the start of the second anarch revolution.
 * 1914 - German Ventrue and French Toreadors start WW I. 
@@ -82,9 +83,14 @@ _The Neonates (Khozhdeniye v Narod)_
 * [Takuya Shiraiwa](http://whitewolf.wikia.com/wiki/Takuya_Shiraiwa), Brujah, B. 1919, E. 1942, 10th generation, childe of Leonid Barofsky, granchilde of Ontisfor
 
 
+
+* Antonin Zilkha, Brujah, Leningrad (St. Petersburg)
+* Svetlana Petrova, Brujah, Leningrad (St. Petersburg)
+
+
 _Tributary_
 
-* [Nikolai](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), Ventrue, Childe of Anya Dyomin, Prince of St. Petersburg, Architect.  The Brujah Council allows him to remain in power as a puppet prince and a congenial face to Kindred and Camarilla from the west. He is a Tributary to the Brujah Soviet. Province 411 Vodi.
+* [Nikolai](http://whitewolf.wikia.com/wiki/List_of_Princes_(VTM)), Ventrue, Childe of Anya Dyomin, Prince of St. Petersburg (Leningrad), Architect.  The Brujah Council allows him to remain in power as a puppet prince and a congenial face to Kindred and Camarilla from the west. He is a Tributary to the Brujah Soviet. Province 411 Vodi.
 
 * [The Sept of the People's Will](http://whitewolf.wikia.com/wiki/Sept_of_the_People%27s_Will): an experimental Russian sept in Gorky Park, Moscow, formed in 1902 by a number Bone Gnawer leaders who seized upon Lenin's ideas. This sept follows the social teachings of Marx. It has about 100 Bone Gnawers in it. Totem: "Marx", symbolizing the egalitarian principles of communism. True name unknown.
 
