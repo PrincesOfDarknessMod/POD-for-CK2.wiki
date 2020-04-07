@@ -5,7 +5,8 @@
 ["The Rise of Soviet Vampirism"](https://www.worldofdarkness.com/article/5a5c0ac4e3764146ddb8c143/The_Rise_of_Soviet_Vampirism)
 
 ### Timeline
-![https://i.imgur.com/KBaDSid.png]
+![](https://i.imgur.com/KBaDSid.png)
+
 * 1911 - The Mexican Revolution begins as the Anarchs rise up against the Camarilla, marking
 the start of the second anarch revolution.
 * 1914 - German Ventrue and French Toreadors start WW I. 
