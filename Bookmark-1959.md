@@ -83,7 +83,7 @@ _The Neonates (Khozhdeniye v Narod)_
 * [Schedrin.](https://en.wikipedia.org/wiki/Nikolai_Schedrin) "Nikolai S", Malkavian, B. 1858, E. 1919, childe of Nikolai Ishutin, grandchilde of Dmitri II, Omsk
 * [Takuya Shiraiwa](http://whitewolf.wikia.com/wiki/Takuya_Shiraiwa), Brujah, B. 1919, E. 1942, 10th generation, childe of Leonid Barofsky, granchilde of Ontisfor
 
-
+* Piotr Sielanovitch, Brujah
 * Antonin Zilkha, Brujah, Leningrad (St. Petersburg), Staked and destroyed by Sunrise during Stalin's reign
 * Svetlana Petrova, Brujah, Leningrad (St. Petersburg)
 * Leonid Borisovich, Brujah, Disappeared into Siberia during Stalin's reign
