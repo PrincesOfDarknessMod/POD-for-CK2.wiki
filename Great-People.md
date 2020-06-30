@@ -54,7 +54,6 @@ One technical limitation to how these great people are spawned into the game is 
 * [Lucrezia Borgia](https://en.wikipedia.org/wiki/Lucrezia_Borgia)
 * [Marco Polo](https://en.wikipedia.org/wiki/Marco_Polo)
 * [Margaret I](https://en.wikipedia.org/wiki/Margaret_I,_Countess_of_Burgundy)
-* [Matilda of Ringelheim](https://en.wikipedia.org/wiki/Matilda_of_Ringelheim)
 * [Michael Scot](https://en.wikipedia.org/wiki/Michael_Scot)
 * [Mindaugas](https://en.wikipedia.org/wiki/Mindaugas)
 * [Niccolo Machiavelli](https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli)
