@@ -72,7 +72,6 @@ One technical limitation to how these great people are spawned into the game is 
 * [Thibaud IV](https://en.wikipedia.org/wiki/Theobald_I_of_Navarre)
 * [Thomas Aquinas](https://en.wikipedia.org/wiki/Thomas_Aquinas)
 * [Thomas Müntzer](https://en.wikipedia.org/wiki/Thomas_M%C3%BCntzer), the Eternal 
-* [Thomas Pain](https://en.wikipedia.org/wiki/Thomas_Paine)
 * [Timur](https://en.wikipedia.org/wiki/Timur)
 * [Tomas de Torquemada](https://en.wikipedia.org/wiki/Tom%C3%A1s_de_Torquemada)
 * [Ulrich von Liechtenstein](https://en.wikipedia.org/wiki/Ulrich_von_Liechtenstein)
