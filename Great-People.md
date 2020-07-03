@@ -76,7 +76,6 @@ One technical limitation to how these great people are spawned into the game is 
 * [Tomas de Torquemada](https://en.wikipedia.org/wiki/Tom%C3%A1s_de_Torquemada)
 * [Ulrich von Liechtenstein](https://en.wikipedia.org/wiki/Ulrich_von_Liechtenstein)
 * [Vasco da Gama](https://en.wikipedia.org/wiki/Vasco_da_Gama)
-* [Vesse Lepitamatu](http://althistory.wikia.com/wiki/Vesse_of_Oeselia_(St._George%27s_Night))
 * [Wat Tyler](https://en.wikipedia.org/wiki/Wat_Tyler)
 * [William Wallace](https://en.wikipedia.org/wiki/William_Wallace)
 
