@@ -1,3 +1,12 @@
+**Princes of Darkness for CK3**
+
+[Forum](https://forum.paradoxplaza.com/forum/threads/mod-princes-of-darkness.1414717)
+
+[Discord](https://discord.gg/2E4CGEQ)
+
+
+
+
 **Princes of Darkness for CK2**
 
 [Forum](http://forum.paradoxplaza.com/forum/showthread.php?808621-MOD-Princes-of-Darkness-(Vampires-Werewolves-etc...))
