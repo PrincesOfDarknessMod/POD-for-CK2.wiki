@@ -1,4 +1,4 @@
-**Princes of Darkness**
+**Princes of Darkness for CK2**
 
 [Forum](http://forum.paradoxplaza.com/forum/showthread.php?808621-MOD-Princes-of-Darkness-(Vampires-Werewolves-etc...))
 
