@@ -6,7 +6,7 @@
 
 [Great Persons](https://github.com/peregrine-collegia/POD/wiki/Great-Persons)
 
-
+[Objectives in 1230](https://github.com/peregrine-collegia/POD/wiki/Objectives-in-1230)
 
 **Princes of Darkness for CK2**
 
