@@ -4,6 +4,7 @@
 
 [Discord](https://discord.gg/2E4CGEQ)
 
+[Great Persons](https://github.com/peregrine-collegia/POD/wiki/Great-Persons)
 
 
 
