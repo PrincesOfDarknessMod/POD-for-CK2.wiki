@@ -1,5 +1,5 @@
 Buildings in PoD represent your influence over the mortal populace of a specific county. You are playing a supernatural ruler and, as such, must take care that you can pull as much resources from the sleeping masses as you can in order to win over your competition.
-
+# 
 **List of buildings chains :**
 # 
 - Quick and Dirty : 
