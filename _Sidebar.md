@@ -8,6 +8,10 @@
 
 [Objectives in 1230](https://github.com/peregrine-collegia/POD/wiki/Objectives-in-1230)
 
+[Buildings](https://github.com/peregrine-collegia/POD/wiki/Buildings-for-Vampires)
+
+
+
 **Princes of Darkness for CK2**
 
 [Forum](http://forum.paradoxplaza.com/forum/showthread.php?808621-MOD-Princes-of-Darkness-(Vampires-Werewolves-etc...))
