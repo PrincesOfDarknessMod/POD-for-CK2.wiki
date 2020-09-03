@@ -265,7 +265,7 @@ Noiad :
         Controlled province Advantage = 20
 
 # 
-** Lasombra :**
+**Lasombra :**
 
 Montano :
 
