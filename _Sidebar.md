@@ -14,6 +14,8 @@
 
 [Investigations](https://github.com/peregrine-collegia/POD/wiki/Investigations)
 
+[Predator Types](https://github.com/peregrine-collegia/POD/wiki/Predator-types-for-Vampires)
+
 
 # 
 
