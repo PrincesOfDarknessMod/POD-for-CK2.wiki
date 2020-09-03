@@ -1,4 +1,6 @@
 Each canon House in PoD comes with a modifier, representing the specific “blood resonance” of this lineage, often inherited from the actions/behaviour of the House progenitor. It is a rule of the source material in Dark Ages V20 Companion, specifically for Clan Ventrue but adapted to all Clans in the mod.
+This modifier affects each character of the House and can often lead to some big differences gameplay wise.
+
 
 # 
 **Assamite :**
