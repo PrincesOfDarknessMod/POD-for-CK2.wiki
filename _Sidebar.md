@@ -20,6 +20,7 @@
 
 [Disciplines](https://github.com/peregrine-collegia/POD/wiki/Vampiric-Disciplines)
 
+[Religions](https://github.com/peregrine-collegia/POD/wiki/Vampiric-Religions)
 
 
 # 
