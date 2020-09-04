@@ -206,7 +206,7 @@ To spend points in a discipline tree, you need the corresponding discipline trai
 
     The Forgetful Mind - rewrite memories - reduce masquerade exposure
 
-    Submerged Directive - make obey commands with delay - 
+    Submerged Directive - make obey commands with delay - adds agent acceptance
 
     Rationalize - dominated target believes was own will - scheme 
 
