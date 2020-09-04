@@ -18,6 +18,9 @@
 
 [Adventurers](https://github.com/peregrine-collegia/POD/wiki/Adventurers)
 
+[Disciplines](https://github.com/peregrine-collegia/POD/wiki/Vampiric-Disciplines)
+
+
 
 # 
 
