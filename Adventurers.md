@@ -1,13 +1,13 @@
 Adventurers are based on important vampires from the lore embraced after 1230. They somewhat take the role of “invasions” in the vanilla game as well. 
 Adventurers follow this pattern :
 
-Spawns at a specific year in a specific county (usurping it, but avoiding stealing players’ counties) with event troops and claims all around their spawning area.
+Spawns at a specific year in a specific county (usurping it) with event troops and claims all around their spawning area.
 After a small delay, they will make demands of leaders of the area, different depending on the characters. Meeting those demands will most of the time vassalize the adventurer's character. If not placated, they will continue as normal, with a particularly aggressive AI.
 
 # 
 **Tyler :**
 
-Spawns in 1381 in England (priority : Essex)
+Spawns in 1381 in England (priority : Derby)
 
 Will demand prestige, piety and a conversion to Via Furores to be placated.
 
