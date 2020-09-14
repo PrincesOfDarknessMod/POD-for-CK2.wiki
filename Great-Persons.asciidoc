@@ -6,9 +6,9 @@ Their appearance in the game also helps give players a sense of historical progr
 
 Here, we will provide a list of great people in the mod here with their wiki links.  Good hunting!
 
-* (https://en.wikipedia.org/wiki/Abd_al-Latif_al-Baghdadi)[Abd al-Latif al-Baghdadi]
-* [Alice Kyteler](https://en.wikipedia.org/wiki/Alice_Kyteler)
-* [Jalāl ad-Dīn Muhammad Rūmī ](https://en.wikipedia.org/wiki/Rumi)
+* https://en.wikipedia.org/wiki/Abd_al-Latif_al-Baghdadi[Abd al-Latif al-Baghdadi]
+* https://en.wikipedia.org/wiki/Alice_Kyteler[Alice Kyteler]
+* https://en.wikipedia.org/wiki/Rumi[Jalāl ad-Dīn Muhammad Rūmī ]
 * [Black Agnes of Dunbar](https://en.wikipedia.org/wiki/Agnes,_Countess_of_Dunbar)
 * [Agnes Sorel](https://en.wikipedia.org/wiki/Agn%C3%A8s_Sorel)
 * [Alexander Nevsky](https://en.wikipedia.org/wiki/Alexander_Nevsky)
