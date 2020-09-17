@@ -9,11 +9,11 @@ Here, we will provide a list of great people in the mod here with their wiki lin
 * https://en.wikipedia.org/wiki/Abd_al-Latif_al-Baghdadi[Abd al-Latif al-Baghdadi]
 * https://en.wikipedia.org/wiki/Alice_Kyteler[Alice Kyteler]
 * https://en.wikipedia.org/wiki/Rumi[Jalāl ad-Dīn Muhammad Rūmī ]
-* [Black Agnes of Dunbar](https://en.wikipedia.org/wiki/Agnes,_Countess_of_Dunbar)
-* [Agnes Sorel](https://en.wikipedia.org/wiki/Agn%C3%A8s_Sorel)
-* [Alexander Nevsky](https://en.wikipedia.org/wiki/Alexander_Nevsky)
-* [Anthony of Padua](https://en.wikipedia.org/wiki/Anthony_of_Padua)
-* [Antonio Martinez de Cala](https://en.wikipedia.org/wiki/Antonio_de_Nebrija)
+* https://en.wikipedia.org/wiki/Agnes,_Countess_of_Dunbar[Black Agnes of Dunbar]
+* https://en.wikipedia.org/wiki/Agn%C3%A8s_Sorel[Agnes Sorel]
+* https://en.wikipedia.org/wiki/Alexander_Nevsky[Alexander Nevsky]
+* https://en.wikipedia.org/wiki/Anthony_of_Padua[Anthony of Padua]
+* https://en.wikipedia.org/wiki/Antonio_de_Nebrija)[Antonio Martinez de Cala]
 * [Baba Ishak](https://en.wikipedia.org/wiki/Baba_Ishak)
 * [Beatriz de Menezes da Silva](https://en.wikipedia.org/wiki/Beatrice_of_Silva)
 * [Birgitta Birgersdotter](https://en.wikipedia.org/wiki/Bridget_of_Sweden)
