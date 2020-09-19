@@ -115,5 +115,12 @@ Sherwood Forest : In Nottingham, England. Requires Via Furores. Gives +Same fait
 
 Vigiles Francia : In Berry, France. Requires French culture. Gives +Knight limit +Levies +French opinion. -Domain limit.
 
+Shrine of Telyavel : In Kernave, Lithuania. Requires Road of Beast religion. Gives +Knight limit +Levies +Monthly piety. -Different faith opinion.
 
+Giovanni Mausoleum : In Veneto, Italy. Requires Cappadocian. Gives +Knight limit +Levies +Monthly piety. -Hostile scheme resistance.
 
+Pit of Malkav : In Jerusalem, Levant. Gives +Stat per stress level +stress gain.
+
+Well of Sacrifice : In Mosul, Damascus, Chorazin, Carthage. Requires Via Diabolis. Gives +knight limit, +Knight effectiveness, +Stress gain
+
+Loondon Mithraeum : In London, England. Requires Via Mithras. Gives +monthly piety, -Army maintenance, -Domain tax different faith
