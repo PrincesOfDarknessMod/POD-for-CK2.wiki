@@ -52,41 +52,41 @@ Various bonus ranging from +knights to +prestige, depending on the level. Also t
 
 The following chains are the “unique” chains requiring a specific religion to be build. 
 
-Road of Set : Temple of Set. +Courtier opinion. +Seduce scheme power. Cost piety. Only in Temple holdings.
+Road of Set : Temple of Set. +Courtier opinion. +Seduce scheme power. Cost piety. 
 
-Raktasadhus : Control the Devasthana : +Monthly piety. +Martial per piety. Cost prestige. Only in Temple holdings.
+Raktasadhus : Control the Devasthana : +Monthly piety. +Martial per piety. Cost prestige.
 
-Naktanchara : Mentors of the Brahmavihara : +Monthly piety. -Stress gain multi. Cost prestige. Only in Temple holdings.
+Naktanchara : Mentors of the Brahmavihara : +Monthly piety. -Stress gain multi. Cost prestige. 
 
-Kuei Jin : Low War : +Intrigue per stress level. +Prowess per stress level. Cost gold. Only in City holdings.
+Kuei Jin : Low War : +Intrigue per stress level. +Prowess per stress level. Cost gold. 
 
-Code of Tremere : Chantry : Monthly intrigue lifestyle xp multiplier. +Same Faith opinion. Cost prestige. Temple and City holdings.
+Code of Tremere : Chantry : Monthly intrigue lifestyle xp multiplier. +Same Faith opinion. Cost prestige. 
 
-Ashirra : Influence the Tribes : Bonus to light cav. +Martial per piety. Cost piety. All holdings.
+Ashirra : Influence the Tribes : Bonus to light cav. +Martial per piety. Cost piety. 
 
-Talmahera : Portal to the Underworld : +Controlled province advantage. +Enemy Hard casualty modifier. Cost prestige. All holdings.
+Talmahera : Portal to the Underworld : +Controlled province advantage. +Enemy Hard casualty modifier. Cost prestige. 
 
-Zarathustra : Pairidaeza : +Piety level impact. +Stewardship per piety. Cost gold. All holdings.
+Zarathustra : Pairidaeza : +Piety level impact. +Stewardship per piety. Cost gold. 
 
-Road of Sin : Unending Party : +Seduce scheme power. -Stress gain multi. Cost prestige. All holdings.
+Road of Sin : Unending Party : +Seduce scheme power. -Stress gain multi. Cost prestige. 
 
-Road of Night : Church of the Fallen : +Dread gain mult. +Intrigue per piety. Cost piety. Only in Temple holdings. 
+Road of Night : Church of the Fallen : +Dread gain mult. +Intrigue per piety. Cost piety. 
 
-Road of Metamorphosis : Laboratory : -Men at arms maintenance per dread. +Defender advantage. Cost gold. Only in temple holdings.
+Road of Metamorphosis : Laboratory : -Men at arms maintenance per dread. +Defender advantage. Cost gold. 
 
-Road of Lilith : Garden of Lilith: +Close relative opinion. +Sway scheme power. Cost prestige. All holdings.
+Road of Lilith : Garden of Lilith: +Close relative opinion. +Sway scheme power. Cost prestige. 
 
-Road of Laibon : Gathering of the Legacies : +Monthly diplomacy lifestyle xp. +Courtier and guest opinion. Cost prestige. All holdings.
+Road of Laibon : Gathering of the Legacies : +Monthly diplomacy lifestyle xp. +Courtier and guest opinion. Cost prestige. 
 
-Road of Kings : Throne Room : +Monthly prestige. +Vassal tax contribution. Cost gold. Only in Castle holdings.
+Road of Kings : Throne Room : +Monthly prestige. +Vassal tax contribution. Cost gold. 
 
-Road of Humanity : Influence the People : +Monthly lifestyle xp gain. +Befriend scheme power. Cost prestige. Only in City holdings.
+Road of Humanity : Influence the People : +Monthly lifestyle xp gain. +Befriend scheme power. Cost prestige. 
 
-Road of Heaven : Influence the Clergy : +Piety level impact. +Monthly piety mult. Cost prestige. Temple and City holdings.
+Road of Heaven : Influence the Clergy : +Piety level impact. +Monthly piety mult. Cost prestige. 
 
-Road of Bones : Crypt : +Learning from piety. -Enemy hostile scheme success chance. Cost prestige. Only in temple holdings.
+Road of Bones : Crypt : +Learning from piety. -Enemy hostile scheme success chance. Cost prestige. 
 
-Road of Blood : Assassins’ Cell : +Owned hostile scheme success. +Prowess per piety level. Cost prestige. All holdings.
+Road of Blood : Assassins’ Cell : +Owned hostile scheme success. +Prowess per piety level. Cost prestige. 
 
 Road of Beast : Night Terror : A replacement “quick and dirty” building (see above)
 
