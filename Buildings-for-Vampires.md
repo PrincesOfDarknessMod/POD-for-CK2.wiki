@@ -121,6 +121,6 @@ Giovanni Mausoleum : In Veneto, Italy. Requires Cappadocian. Gives +Knight limit
 
 Pit of Malkav : In Jerusalem, Levant. Gives +Stat per stress level +stress gain.
 
-Well of Sacrifice : In Mosul, Damascus, Chorazin, Carthage. Requires Via Diabolis. Gives +knight limit, +Knight effectiveness, +Stress gain
+Well of Sacrifice : In Mosul, Damascus, Chorazin, Kairouan. Requires Via Diabolis. Gives +knight limit, +Knight effectiveness, +Stress gain
 
 London Mithraeum : In London, England. Requires Via Mithras. Gives +monthly piety, -Army maintenance, -Domain tax different faith
