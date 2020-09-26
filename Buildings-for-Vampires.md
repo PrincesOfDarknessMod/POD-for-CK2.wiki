@@ -4,7 +4,7 @@ Buildings in PoD represent your influence over the mortal populace of a specific
 # 
 - Quick and Dirty : 
 
-Some Vampires still cling to the open rule over the masses of olde times. These buildings chains represent this, all having a big drawback, but being cheap in a pinch. They cold gold and are available in all holdings. Favorite of the Tzimisce/Sadistic AI.
+Some Vampires still cling to the open rule over the masses of olde times. These buildings chains represent this, all having a big drawback, but being cheap in a pinch. They cost gold and are available in all holdings. Favorite of the Tzimisce/Sadistic AI.
 
 Open Rule :
 Gives Dread, Dread by Tyranny at higher levels. -monthly popular opinion as mortals start plotting against your tyrannical rule.
