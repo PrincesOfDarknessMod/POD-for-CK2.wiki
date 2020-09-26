@@ -77,6 +77,27 @@ Here, we will provide a list of great people in the mod here with their wiki lin
 * https://en.wikipedia.org/wiki/Wat_Tyler[Wat Tyler]
 * https://en.wikipedia.org/wiki/William_Wallace[William Wallace]
 
+GP by regions :
+
+- Middle East : 1
+- Italy : 15
+- Germany : 11
+- Asia Minor : 2
+- Scandinavia : 2
+- Steppes : 1
+- Iberia : 7
+- Russia : 1
+- Persia : 2
+- Greece : 2
+- British Isles : 8
+- Maghreb : 1
+- Central Europe : 2
+- France : 8
+- Balkans : 3
+- Levant : 2
+- Baltic : 1
+- India : 1
+
 There may also be some easter egg characters to find!
 
 image::https://forumcontent.paradoxplaza.com/public/593777/1596815726099.png[An example]
