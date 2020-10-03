@@ -17,12 +17,12 @@ This mod is inspired by Vampire: the Requiem, Vampire: the Masquerade, Dark Ages
 
 ## [Download for CK2, Version 0.4.3 from Steam Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=1333219891)
 
-Read the [New Player Guide for CK2 Version](https://docs.google.com/viewer?url=https://github.com/peregrine-collegia/POD/raw/master/Current/PoD%20-%20New%20Player%20Guide.pdf).
+Read the [New Player Guide for CK2 Version](https://docs.google.com/viewer?url=https://github.com/PrincesOfDarknessMod/POD-for-CK2/blob/master/Current/PoD%20-%20New%20Player%20Guide.pdf).
 
 Review the [Reference Manual for CK2 Version](https://github.com/peregrine-collegia/POD/wiki/Reference-Manual).
 
 Chat with us on [Discord](https://discord.gg/2E4CGEQ).
 
-[Change Log](https://github.com/peregrine-collegia/POD/wiki/Change-Log)
+Our [Patrons](https://github.com/PrincesOfDarknessMod/POD-for-CK2/wiki/Patrons) support us through [Patreon](https://www.patreon.com/princesofdarkness)
 
 ![Screenshot/Map of Princes of Darkness](http://i.imgur.com/DlF0qZH.jpg)
