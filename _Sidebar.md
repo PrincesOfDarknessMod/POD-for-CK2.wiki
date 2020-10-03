@@ -22,7 +22,7 @@
 
 [Religions](https://github.com/peregrine-collegia/POD/wiki/Vampiric-Religions)
 
-
+[Patrons](https://github.com/PrincesOfDarknessMod/POD-for-CK2/wiki/Patrons)
 # 
 
 **Princes of Darkness for CK2**
