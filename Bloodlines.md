@@ -1,63 +1,63 @@
 ## Kindred Bloodlines:
 ### Assamite
-* **Abu Ilaf**: A seeker of Golconda, Abu Ilaf is aloof of Alamut politics and seek worthy students and teachers.
-* **Anath**: The Queen of War and Love is the mysterious progenitor of some of the more famous, and infamous, Assamite to have ever walked the Earth.
+* **Abu Ilaf**: A seeker of Golconda, Abu Ilaf stands aloof from Alamut politics and seeks worthy students and teachers.
+* **Anath**: The Queen of War and Love is the mysterious progenitor of some of the more famous, and infamous, Assamites to have ever walked the Earth.
 * **Anosh**: The heretic follower of Lilith is a man stuck between the main clan and the fearsome True Black Hand. Still, he endures and even prospers.
 * **Azrael**: Izhim is the Thrice Cursed, the first victim of the Baali Curse and one of the founders of the True Black Hand.
 * **Nakurtum**: One of the rare female embraced by Haqim, Nakurtum is ambitious and wishes for grand sweeping changes to the old order of the clan.
 * **Jamal**: This Childe of Haqim is the most fervent proponent of Islam among the clan. In the coming schism, he is the favorite.
 * **Nabonidus**: A loyal agent of the Tal'Mahe'Ra, Nabonidus isn't above using personal feelings and manipulation to achieve his goals.
-* **Sha'Hiri**: This ancient Assamite has kept the clan together since the disappearance of Haqim. Some says his presence is the only barrier between stability and a brutal schism.
+* **Sha'Hiri**: This ancient Assamite has kept the clan together since the disappearance of Haqim. Some say his presence is the only barrier between stability and a brutal schism.
 * **Thetmes**: The loyal right hand of Ur-Shulgi and leader of the Web of Knives is a powerful vampire, but has serious issues keeping his progeny in line.
-* **Ur-Shulgi**: The Herald of Destruction is probably the most fearsome vampire to still been active to this night. No one knows if he still only a vampire anymore.
+* **Ur-Shulgi**: The Herald of Destruction is probably the most fearsome vampire to still active to this night. No one knows if he is still only a vampire anymore.
 
 ### Baali
-* **Molochim**: The heirs of Carthage's true legacy are utter monsters or unlikely guardians of humanity, depending on who you ask.
-* **Nergalite**: The devil worshippers want to see the world burn after a long, screaming agony.
+* **Molochim**: The heirs of Carthage's true legacy are either utter monsters or unlikely guardians of humanity, depending on who you ask.
+* **Nergalite**: These devil worshippers want to see the world burn after a long, screaming agony.
 
 ### Brujah
-* **Azif**: The conniving Jerusalemite known as Azif is a known diablerist and his lineage carry this shame in their veins.
+* **Azif**: The conniving Jerusalemite known as Azif is a known diablerist. His lineage carries this shame in their veins.
 * **Bay't Mushakis**: The Children of Carthage pushed back the Ventrue after their great atrocity. They still protect the Middle East and beyond from their ancient foe.
 * **Dominic**: The Mercenary Lord of Carthage burns with hatred for all the cowardly Ventrue who destroyed his beloved utopia.
 * **Gersakkun**: A mysterious part of Troile's legacy, the children of Gersakkun are respected for their ancient link to the Phoenician cradle of the clan.
-* **Guillaume**: The master of Burgundy is a shrewd and efficient administrator, and a seeker of Golconda.
-* **Hannibal**: The lineage of the great foe of Rome is made of great strategists… but often oblivious to political intrigues.
-* **Losario**: An oddity of their clan, this Italian lineage is made of astute, wise and political Brujah, often seen as princes or kingmakers.
+* **Guillaume**: The master of Burgundy is a shrewd and efficient administrator and a seeker of Golconda.
+* **Hannibal**: The lineage of the great foe of Rome is made of great strategists, but are often oblivious to political intrigues.
+* **Losario**: An oddity of their clan, this Italian lineage is made of astute, wise, and political Brujah, often seen as princes or kingmakers.
 * **Leeland**: The centerpiece of any Anarch movement, the Leeland lineage will never relent until all Tyrants have been dealt with permanently.
-* **Menele**: The philosopher King was a paragon of Carthage. His dynasty respects wisdom and cunning, but takes a very hard stance on any hints of betrayal.* True Brujah: The true Childrens of Brujah are recluse scholars, watching the pitiful 'main clan' angering himself into oblivion.
+* **Menele**: The philosopher King was a paragon of Carthage. His dynasty respects wisdom and cunning but takes a very hard stance on any hints of betrayal.* True Brujah: The true Children of Brujah are recluse scholars, watching the pitiful 'main clan' angering themselves into oblivion.
 
 ### Caitiff
-* **Unbound**: The lineage of the Stoneman shuns the very ties of the blood that makes the Cainite society what it is.
+* **Unbound**: The lineage of the Stoneman shuns the very ties of the blood that makes Cainite society what it is.
 
 
 ### Cappadocian
-* **Byzar**: The reclusive Childe is the founder of one of the greatest city of the world, and operates behind the shadows to keep it his.
-* **Giovanni**: The Italian necromancers are a very close knit family and hide many unsavory secrets.
-* **Japhet**: The loyal Childe is a peace loving and reclusive man, but if slighted, he will go to great lengths to obtain revenge.
+* **Byzar**: This reclusive Childe is the founder of one of the greatest cities of the world, and operates behind the shadows to keep it his own.
+* **Giovanni**: The Italian necromancers are a very close-knit family and hide many unsavory secrets.
+* **Japhet**: This loyal Childe is a peace-loving and reclusive man, but if slighted, he will go to great lengths to obtain revenge.
 * **Lamia**: The Cappadocian clan female bodyguards are fearsome warriors, and devoted worshipers of Lilith.
-* **Lazarene**: The rebel Childe is a man of strange alliances, untold knowledge and few friends.
-* **Premascine**: Utterly loyal to Ambrogino Giovanni, this small subgroup of the Giovanni family is single minded in its research of knowledge and power.
+* **Lazarene**: The rebel Childe is a man of strange alliances, untold knowledge, and few friends.
+* **Premascine**: Utterly loyal to Ambrogino Giovanni, this small subgroup of the Giovanni family is single-minded in its research of knowledge and power.
 
 ### Followers of Set
 * **Jormungandr**: This strange breed of Norse Setite is divided between the true believers of the great serpent and the greedy opportunists.
 * **Kahina**: This mistress of the Dream Court is a scheming sorceress working for her mysterious sire, the Sleeping Lord.
-* **Khaibit**: The main Setite lineage is the blood of a God, the founders of nations and the leaders of the only true religion.
-* **Isis**: The infamous Kemintiri, consort of Set, is one of the most well known and feared opponent of the Setite clan. Her schemes are the scale of legends.
-* **Nefertiti**: This consort of Set is prone to succumb to random and inefficient scheming, often finding herself outwitted by the most unlikely of opponent.
-* **Sarrasine**: Ambitious and ruthless, Sarrasine was always his own man, never to be tied to only allegiance besides himself.
-* **Tawaret**: The fierce rival of Kemintiri famously defeated her during an epic battle, earning the fame of a Goddess of War for herself.
+* **Khaibit**: The main Setite lineage is the blood of a God, the founders of nations, and the leaders of the only true religion.
+* **Isis**: The infamous Kemintiri, consort of Set, is one of the most well known and feared opponent of the Setite clan. Her schemes are the stuff of legends.
+* **Nefertiti**: This consort of Set is prone to succumb to random and inefficient scheming, often finding herself outwitted by the most unlikely of opponents.
+* **Sarrasine**: Ambitious and ruthless, Sarrasine was always his own man, never to be tied to any allegiance besides himself.
+* **Tawaret**: The fierce rival of Kemintiri famously defeated her during an epic battle, earning the title of a Goddess of War for herself.
 
 ### Gangrel
-* **Aajav**: This mongol lineage is one of impressive dueling and leadership skills, perhaps the last hurrah of the dying pagan world.
+* **Aajav**: This Mongol lineage is one of impressive dueling and leadership skills, perhaps the last hurrah of the dying pagan world.
 * **Anda Gangrel**: The Anda themselves believed they were scions of Itügen, the earth goddess of Mongolian religion. Dobrul was her favored son, cursed by the Wan Kuei.
 * **Hukros**: This theologian is responsible for the creation of the Path of Lilith, an aberration to many Cainites prizing their biblical origin story.
 * **Kurru**: The God-King of Nubia was soundly beaten by the Setite clan long before Christ. His lineage is still one of pride and empire building.
-* **Lhiannan**: The druidic bloodline is fighting a losing battle against Christianity and all its followers, living or not.
+* **Lhiannan**: This druidic bloodline is fighting a losing battle against Christianity and all its followers, living or not.
 * **Odin**: The Einherjar, children of Caharl, are slowly losing ground to the followers of the Cross. But they won't go down without a brutal, epic final battle.
-* **Matasuntha**: The Hun nearly destroyed Rome once and is still whispered among the Ventrue as one of the greatest foe the clan has ever defeated.
-* **Rufus**: Solitary and brooding, the Basque vampire is only interested on being left alone.
+* **Matasuntha**: The Hun nearly destroyed Rome once and is still whispered among the Ventrue as one of the greatest foes the clan has ever defeated.
+* **Rufus**: Solitary and brooding, the Basque vampire is only interested in being left alone.
 * **Vola**: A wild woman of the Icelandic wastes, Vola 'the Red' is a consummate raider and an uncaring mistress.
-* **Wah'Sheen**: Near-Asian Gangrel friendly, but wary, towards Islam, these vampires are nomadic and decentralized by nature.
+* **Wah'Sheen**: Near-Asian Gangrel. Friendly, but wary, towards Islam, these vampires are nomadic and decentralized by nature.
 
 ### Lasombra
 * **al-L'ama**: Of dubious loyalty to any sect, this lineage is plagued by internal conflicts akin to the clan as a whole.
