@@ -25,4 +25,4 @@ Chat with us on [Discord](https://discord.gg/2E4CGEQ).
 
 Our [Patrons](https://github.com/PrincesOfDarknessMod/POD-for-CK2/wiki/Patrons) support us through [Patreon](https://www.patreon.com/princesofdarkness)
 
-![Screenshot/Map of Princes of Darkness](http://i.imgur.com/DlF0qZH.jpg)
+![Screenshot/Map of Princes of Darkness](https://i.imgur.com/72DfMI9.png)
