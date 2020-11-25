@@ -449,6 +449,6 @@ Dyanang
 
 Milarepa*
 
-
-* Added in the Transmogrification : Endgame patch
+# 
+*Added in the Transmogrification : Endgame patch
 
