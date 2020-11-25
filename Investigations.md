@@ -23,6 +23,8 @@ Guilelmo Aliprando
 
 Aconia Messalina
 
+Lucretia Giovanni*
+
 
 # 
 **British Isles :**
@@ -46,6 +48,8 @@ Marcus Verus
 Thomas Camden
 
 Siegfried
+
+Arcadius*
 
 # 
 
@@ -71,6 +75,8 @@ Veronique d’Orleans
 Anatole
 
 Etienne de Poitiers
+
+Beatrix*
 
 # 
 
@@ -98,6 +104,8 @@ Gerushah bint Yoav
 
 Roque
 
+Guillermo*
+
 # 
 
 
@@ -113,6 +121,8 @@ Sophoniba
 Maatkare
 
 Datura
+
+Usama ibn Jabar*
 
 # 
 
@@ -130,6 +140,8 @@ Neferu
 
 Angelique
 
+Kahina*
+
 # 
 
 
@@ -144,6 +156,8 @@ Catubodua
 Hukros
 
 Demdemeh
+
+Inyanga*
 
 # 
 
@@ -160,6 +174,8 @@ Lucius Aelius Sejanus
 Regis
 
 Dark Selina
+
+Marc deBrabant*
 
 
 # 
@@ -187,6 +203,10 @@ Shaagra
 
 Gustav Breidenstein
 
+Adana di Sforza*
+
+Alexander*
+
 # 
 
 
@@ -203,6 +223,8 @@ Razkoljna
 
 Hedeon Yaroslavich
 
+Yitzhak ben Avraham*
+
 # 
 
 
@@ -218,6 +240,8 @@ Valborg Crooked-Eye
 Arnulf Jörmungandrsson
 
 Ludwik Dymitr
+
+Rutor*
 
 # 
 
@@ -245,6 +269,8 @@ Velya
 
 Zelios
 
+Grimgroth*
+
 # 
 
 
@@ -260,6 +286,8 @@ Andreas Aegyptus
 Ambrogino Giovanni
 
 Bela Rusenko
+
+Markus Musa Giovanni*
 
 # 
 
@@ -287,6 +315,8 @@ Malachite
 
 Gondemar
 
+Dionysius*
+
 # 
 
 
@@ -302,6 +332,8 @@ Ulfsdottir
 Louhi
 
 Durga Syn
+
+Eirik Longtooth*
 
 # 
 
@@ -334,6 +366,8 @@ Talaq
 
 Shamshit
 
+Khalid al-Rashid*
+
 # 
 
 
@@ -350,6 +384,8 @@ Darshuf
 
 Annazir
 
+Bistakh*
+
 # 
 
 
@@ -365,6 +401,8 @@ Sahar-Hanibaal
 Mary the Black
 
 Mritunjay
+
+Arishat*
 
 # 
 
@@ -392,6 +430,8 @@ Eshmunazar
 
 Karim
 
+Sha'Hiri*
+
 # 
 
 **India** :
@@ -406,4 +446,9 @@ Kartarirya
 Kiaan
 
 Dyanang
+
+Milarepa*
+
+
+* Added in the Transmogrification : Endgame patch
 
