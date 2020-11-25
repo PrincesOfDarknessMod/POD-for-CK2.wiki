@@ -38,6 +38,24 @@ Mix of bonus to men at arms and monthly tax. Gives a popular opinion malus.
 Rabble and Thugs :
 Small numbers of basic levies. Gives a monthly prestige malus. Gated by development (more developed province = more thugs to go around).
 
+Influencing the Lawgivers : 
+Needs Innovation : Hoardings. Gives monthly control flat and multiplier.
+
+Haven Defenses : 
+Needs Innovation : Castle Baileys. Gives garrison, fort level, levy replenishment rate.
+
+Remote Haven : 
+Needs Innovation : Windmills. Gives prestige, stress loss and scheme defense.
+
+Mercenary Companies : 
+Needs Innovation : Machicolations. Gives Heavy Infantry bonuses.
+
+Influencing the Barracks : 
+Needs Innovation : Royal Armory. Gives MaA bonuses.
+
+Influencing the Burghers : 
+Needs Innovation : Crane and high development. Gives tax.
+
 # 
 - Population buildings : 
 
@@ -70,7 +88,7 @@ Zarathustra : Pairidaeza : +Piety level impact. +Stewardship per piety. Cost gol
 
 Road of Sin : Unending Party : +Seduce scheme power. -Stress gain multi. Cost prestige. 
 
-Road of Night : Church of the Fallen : +Dread gain mult. +Intrigue per piety. Cost piety. 
+Road of Night and Blood Gnosticism : Church of the Fallen : +Dread gain mult. +Intrigue per piety. Cost piety. 
 
 Road of Metamorphosis : Laboratory : -Men at arms maintenance per dread. +Defender advantage. Cost gold. 
 
