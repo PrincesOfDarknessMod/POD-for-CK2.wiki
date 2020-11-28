@@ -25,6 +25,8 @@ Aconia Messalina
 
 Lucretia Giovanni*
 
+Tryphosa**
+
 
 # 
 **British Isles :**
@@ -50,6 +52,8 @@ Thomas Camden
 Siegfried
 
 Arcadius*
+
+Robert of Edinburgh**
 
 # 
 
@@ -77,6 +81,8 @@ Anatole
 Etienne de Poitiers
 
 Beatrix*
+
+Eon de l'Etoile**
 
 # 
 
@@ -106,6 +112,8 @@ Roque
 
 Guillermo*
 
+Melinda Galbraith**
+
 # 
 
 
@@ -123,6 +131,8 @@ Maatkare
 Datura
 
 Usama ibn Jabar*
+
+Iontius**
 
 # 
 
@@ -142,6 +152,8 @@ Angelique
 
 Kahina*
 
+Nefertiti**
+
 # 
 
 
@@ -158,6 +170,8 @@ Hukros
 Demdemeh
 
 Inyanga*
+
+The Dionysian**
 
 # 
 
@@ -176,6 +190,8 @@ Regis
 Dark Selina
 
 Marc deBrabant*
+
+Alacrinis**
 
 
 # 
@@ -207,6 +223,8 @@ Adana di Sforza*
 
 Alexander*
 
+Lanzo von Sachsen**
+
 # 
 
 
@@ -225,6 +243,8 @@ Hedeon Yaroslavich
 
 Yitzhak ben Avraham*
 
+Horst de Novara**
+
 # 
 
 
@@ -242,6 +262,8 @@ Arnulf Jörmungandrsson
 Ludwik Dymitr
 
 Rutor*
+
+Absalon**
 
 # 
 
@@ -271,6 +293,8 @@ Zelios
 
 Grimgroth*
 
+Malgorzata**
+
 # 
 
 
@@ -288,6 +312,8 @@ Ambrogino Giovanni
 Bela Rusenko
 
 Markus Musa Giovanni*
+
+Pietro Giovanni**
 
 # 
 
@@ -317,6 +343,8 @@ Gondemar
 
 Dionysius*
 
+Claudius Giovanni**
+
 # 
 
 
@@ -335,6 +363,8 @@ Durga Syn
 
 Eirik Longtooth*
 
+Gutka**
+
 # 
 
 **The Steppes** :
@@ -350,6 +380,8 @@ Morrow
 
 Hippolyta
 
+Lugoj**
+
 # 
 
 
@@ -364,9 +396,11 @@ Zayyat
 
 Talaq
 
-Shamshit
+Shamit
 
 Khalid al-Rashid*
+
+Anushin-Rawan**
 
 # 
 
@@ -386,6 +420,8 @@ Annazir
 
 Bistakh*
 
+Etienne de Fauberge**
+
 # 
 
 
@@ -403,6 +439,8 @@ Mary the Black
 Mritunjay
 
 Arishat*
+
+Mirabelle**
 
 # 
 
@@ -432,6 +470,8 @@ Karim
 
 Sha'Hiri*
 
+Karil al-Numair**
+
 # 
 
 **India** :
@@ -449,6 +489,9 @@ Dyanang
 
 Milarepa*
 
+Feng Kaiying**
+
 # 
 *Added in the Transmogrification : Endgame patch
+**Dev Build only for now
 
