@@ -31,7 +31,7 @@ To spend points in a discipline tree, you need the corresponding discipline trai
 
     Weight of the Feather - murder_scheme_resistance_add = 15 and diablerize_scheme_resistance_add = 5
 
-    Feral Weapons - As a character interaction, you can grow your clans into deadly weapons.
+    Feral Weapons - As a character interaction, you can grow your claws into deadly weapons.
 
     Earth Meld - abduct_scheme_resistance_add = 15 and murder_scheme_resistance_add = 15 and diablerize_scheme_resistance_add = 15
 
