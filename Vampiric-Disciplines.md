@@ -152,23 +152,23 @@ To spend points in a discipline tree, you need the corresponding discipline trai
 
 **Oblivion**
 
-    Shadow Cloak - shadows to hide and cause fear in mortals - +find secrets
+    Shadow Cloak - Improve your spymaster Find Secrets task
 
-    Oblivion's Sight - see in darkness and ghosts, spooky eyes - +dread, know ghost secret (when relevant)
+    Oblivion's Sight - As a character interaction, you can command wraith against other characters
 
-    Ashes to Ashes - make corpses go poof, including zombu - less chance of exposure (tbd), 
+    Ashes to Ashes - Nothing for now
 
-    Shadow Cast - summon shadow stuff to use Oblivion in light (not daylight), cause extra willpower damage in it - +5 hostile plot power
+    Shadow Cast - hostile_scheme_power_add = 10
 
-    Touch of Oblivion - aggravated damage and crippling injury - bigger chance to kill in battle, +5 murder plot power
+    Touch of Oblivion - As a character interaction, you can bind wraiths
 
-    Shadow Perspective - see through shadows being detected only by supernatural means - +find secrets
+    Shadow Perspective - Improve your spymaster Find Secrets task
 
-    Stygian Shroud - create big shadow that blinds all and suffocates mortals - 25% more casualties for enemy
+    Stygian Shroud - enemy_hard_casualty_modifier = 0.25
 
-    Shadow Step - LOS blink through shadows - +5 advantage
+    Shadow Step - advantage = 5
 
-    Tenebrous Avatar - can assume shadow form 
+    Tenebrous Avatar - As a character interaction, you can transform into shadows
 
     Advanced Oblivion
 
@@ -176,21 +176,21 @@ To spend points in a discipline tree, you need the corresponding discipline trai
         
 **Auspex**
 
-    Heightened Senses - perceive stuff better - +find secrets, +5 murder plot resistance
+    Heightened Senses - You can escape from prison through a decision
 
-    Sense the Unseen - perceive supernaturally hidden stuff - +5 hostile plot protection
+    Sense the Unseen - hostile_scheme_resistance_add = 10
 
-    Premonition - get tips from DM, can force it to happen - +10 hostile plot protection
+    Premonition - Improve your spymaster Find Secrets task
 
-    Scry the Soul - see auras - +find secrets, +personal plot power
+    Scry the Soul - You can choose what type of resonance the mortals found via the Find Mortals character interaction will have
 
-    Share the Senses - use the senses of another - +find secrets, +5 advantage
+    Share the Senses - advantage = 5
 
-    Spirit's Touch - touch stuff, get info from it - +find secrets, +5 personal plot power
+    Spirit's Touch - personal_scheme_power_add = 15
 
-    Clairvoyance - learn info about surrounding area - +5 advantage
+    Clairvoyance - advantage = 5
 
-    Telepathy - read minds, talk into them - +5 hostile plot protection, +find secrets
+    Telepathy - You can use the Telepathy character interaction to find secrets
 
     Advanced Auspex
 
@@ -198,21 +198,21 @@ To spend points in a discipline tree, you need the corresponding discipline trai
         
 **Dominate**
 
-    Cloud Memory - make forget recent memories - reduce masquerade exposure 
+    Cloud Memory - You unlock choices to make people forget in specific events
 
-    Compel - make obey one simple command immediately - +bloodbound power
+    Compel - PODbloodbond_scheme_power_add = 30
 
-    Mesmerize - make obey more complex commands immediately - +abduct & vamphunt power
+    Mesmerize - You unlock the abduct scheme
 
-    The Forgetful Mind - rewrite memories - reduce masquerade exposure
+    The Forgetful Mind - You unlock a better option for the cover masquerade character interaction
 
-    Submerged Directive - make obey commands with delay - adds agent acceptance
+    Submerged Directive - You have better odds at recruiting agents for your murder schemes
 
-    Rationalize - dominated target believes was own will - scheme 
+    Rationalize - Enables the rationalize character interaction and scheme
 
-    Mass Manipulation - raise mobs 
+    Mass Manipulation - As a character interaction, you can spawn an army of maniacs
 
-    Terminal Decree - make obey self-destructive commands - +power and pursuit for levies/cultists/mobs
+    Terminal Decree - advantage = 5
 
     Advanced Dominate
 
@@ -220,21 +220,21 @@ To spend points in a discipline tree, you need the corresponding discipline trai
 
 **Blood Sorcery**
 
-    Corrosive Vitae - turns blood into super acid to melt stuff - +siege bonus
+    Corrosive Vitae - You unlock a better option for the cover masquerade character interaction
 
-    A Taste of Blood - find information through tasting blood - +find secrets
+    A Taste of Blood - Improve the spymaster Find Secrets task
 
-    Extinguish Vitae - make target hungry - +plot power to influence hunger/feeding (TBD)
+    Extinguish Vitae - diablerize_scheme_power_add = 10
  
-    Blood of Potency - raise blood potency temporarily - decision to temp. raise blood potency (TBD)
+    Blood of Potency - prowess = 1
 
-    Scorpion's Touch - turn own blood undo aggravated poison for mortals, regular for vamps - +chance of killing in combat
+    Scorpion's Touch - murder_scheme_power_add = 10
 
-    Theft of Vitae - feed faster from a mortal by being showy - 0 hunger in combat - (TBD)
+    Theft of Vitae - prowess = 1
 
-    Baal's Curse (caress?) - blood now better poison, aggravated for vamps, insta-death for mortals - +5 murder plot power, +chance of killing in combat
+    Baal's Curse - murder_scheme_power_add = 10
 
-    Cauldron of Blood - touch victim, boil blood. Hurts like a motherfucker - +chance of killing in combat
+    Cauldron of Blood - prowess = 1
 
     Advanced Blood Sorcery
 
@@ -242,18 +242,33 @@ To spend points in a discipline tree, you need the corresponding discipline trai
 
 **Presence**
 
-    Awe - persuade/performance better - Can use Befriend scheme, +5 mortal opinion
+    Awe - Unlock the Befriend scheme
 
-    Daunt - intimidate better - +5 dread
+    Daunt - dread_gain_mult = 0.2
 
-    Lingering Kiss - Kiss better (herd easier to form) - bigger chance herd feeding without consequences
+    Lingering Kiss - Nothing for now
 
-    Dread Gaze - intimidate, but more - +5 dread, +5 combat advantage
+    Dread Gaze - dread_gain_mult = 0.1 and advantage = 5
 
-    Entrancement - make someone think you're the best thing since blood bags - + Befriend scheme power, +5 mortal opinion
+    Entrancement - Unlock the Entrancement scheme
 
-    Summon - compel Awe/Entrance/Majesty/tasted your blood targets to come to you (allows for Summon scheme)
+    Summon - Unlock the Summon scheme
 
-    Majesty - be so cool people can only gawk at you - lessen combat deaths, much less chance to die, staking/murder resistance
+    Majesty - You unlock a better option for the cover masquerade character interaction
 
     Advanced Presence
+
+# 
+
+**True Faith**
+
+A small number of blessed few individuals in the World of Darkness manifest strange powers that seem born from their unshakeable faith. Often seen in the Inquisitors ranks, a very small numbers of vampires also possesses True Faith. Inquisitors gain True Faith XP by hunting vampires (find the monster lair scheme). Vampires gain True Faith XP by a "Go into seclusion" decision.
+
+1. Dominus Vobiscum : Bless another character as a character interaction for a stat boosts
+1. Intercession : As a character interaction, give piety to another character and possibly true faith
+2. Holy Bulwark : Gains unboundable
+2. Holy Heal : As a character interaction, heal
+3. Penance : Debuff a vampire as a character interaction
+4. Conversion : As a decision, instantly convert your realm counties to your religion.
+5. Shield of faith : knight effectiveness 
+6. Beatific trait
