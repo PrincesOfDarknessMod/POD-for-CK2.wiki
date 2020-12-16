@@ -6,42 +6,42 @@ To spend points in a discipline tree, you need the corresponding discipline trai
 
 **Animalism**
 
-    Bound Famulus - find secrets bonus, Stress recovery increase - pet 
+    Bound Famulus - You can bind famulus. It is a character interaction giving you a pet.
 
-    Sense the Beast - automatically know Vampire and Werewolf secrets. Bonus on hunger/prey-influencing scheme power, when it exists
+    Sense the Beast - Enemy_hostile_scheme_success_chance_add = -15
 
-    Feral Whispers - +5 plot power (commanding animals is quite resourceful)
+    Feral Whispers - hostile_scheme_power_add = 15
 
-    Animal Succulence - better feeding from animals, can temporarily suppress Bound Famulus buff for a statt buff and slaking Thirst 
+    Animal Succulence - As a character interaction, you can drain animals to satiate your hunger.
 
-    Quell the Beast - Big advantage on duels against mortals (future), less chance on masquerade breach from vassals
+    Quell the Beast - personal_scheme_power_add = 15
 
-    Subsume the Spirit - +5 combat advantage (spying as an animal before the battle)
+    Subsume the Spirit - advantage = 5
 
-    Animal Domonion - +5 plot power, can summon a animal MAA with rouse check 
+    Animal Dominion - As a character interaction, you can spawn an army of animals.
 
-    Drawing out the Beast - enables cause frenzy scheme, duel advantage against vampires (when implemented)
+    Drawing out the Beast - prowess = 1
 
     Advanced Animalism
 
 #     
 **Protean**
 
-    Eyes of the Beast - +5 hostile plot defense, +dread against mortals (if possible, else against all)
+    Eyes of the Beast - enemy_hostile_scheme_success_chance_add = -15
 
-    Weight of the Feather - +15 resistance to murder schemes (can't push from high places, makes it more complicated)
+    Weight of the Feather - murder_scheme_resistance_add = 15 and diablerize_scheme_resistance_add = 5
 
-    Feral Weapons - enables grow claws decision
+    Feral Weapons - As a character interaction, you can grow your clans into deadly weapons.
 
-    Earth Meld - +10 resistance to abduction, diablerie and murder schemes (protection during the day)
+    Earth Meld - abduct_scheme_resistance_add = 15 and murder_scheme_resistance_add = 15 and diablerize_scheme_resistance_add = 15
 
-    Shapechange - Can assume animal form 
+    Shapechange - As a character interaction, you can now shapeshift into a bestial form.
 
-    Metamorphosis - Can assume bigger animal forms
+    Metamorphosis - As a character interaction, you can now shapeshift into a bigger bestial form.
 
-    Mist Form - Can assume mist form 
+    Mist Form - As a character interaction, you can now shift into an elusive mist form.
 
-    Unfettered Heart - +50 staking plot resistance
+    Unfettered Heart - murder_scheme_resistance_add = 30 and diablerize_scheme_resistance_add = 30
 
     Advanced Protean
 
@@ -49,42 +49,42 @@ To spend points in a discipline tree, you need the corresponding discipline trai
     
 **Celerity**
 
-    Cat's Grace - +10 resistance to murder schemes (can't push from high places, makes it more complicated)
+    Cat's Grace - murder_scheme_resistance_add = 15
 
-    Rapid Reflexes - +5 hostile plot defense
+    Rapid Reflexes - hostile_scheme_resistance_add = 15
 
-    Fleetness - really dexterous, can dodge arrows - less chance to die in combat, murder plot resistance
+    Fleetness - murder_scheme_resistance_add = 10 and abduct_scheme_resistance_add = 10
 
-    Blink - move really fast in bursts - +5 Command advantage (be around the battlefield)
+    Blink - advantage = 5
 
-    Traversal - cam run on water/up walls - +10 resistance to murder schemes (catch the motherlicker running across the river, I dare you)
+    Traversal - murder_scheme_resistance_add = 10 and abduct_scheme_resistance_add = 10
 
-    Draught of Elegance - Can give Draught to vassals 
+    Draught of Elegance - As a character interaction, you can gift someone with your supernatural quickness.
 
-    Lightning Strike - can punch really fast - bigger chance to kill in combat
+    Lightning Strike - prowess = 2
 
-    Split Second -  MUCH smaller chance of dying in battle
+    Split Second - prowess = 2
 
     Advanced Celerity
 # 
         
 **Potence**
 
-    Lethal Body - deal aggravated with punch to mortals, penetrate armor - bigger chance to kill in combat
+    Lethal Body - prowess = 1
 
-    Soaring Leap - jumps real good - +5 command advantage (be around the battlefield)
+    Soaring Leap - advantage = 5
 
-    Prowess - get stronger for punching - bigger chance to kill in combat
+    Prowess - prowess = 1
 
-    Brutal Feed - feed brutally, messier but faster. Zero hunger while in combat
+    Brutal Feed - prowess = 1
 
-    Uncanny Grip - spiderman by strong hands - +10 murder plot resistance
+    Uncanny Grip - murder_scheme_resistance_add = 15 and abduct_scheme_resistance_add = 15
 
-    Draught of Might - Can give Draught to vassals
+    Draught of Might - As a character interaction, you can gift someone with your supernatural strength.
 
-    Earthshock - punch ground, knock people and everything down - +5 advantage, huge siege bonus
+    Earthshock - advantage = 5 and siege_phase_time = -0.3
 
-    Fist of Caine - deal aggravated with punch to everything - bigger chance to kill in combat
+    Fist of Caine - prowess = 1
 
     Advanced Potence
 
@@ -92,17 +92,17 @@ To spend points in a discipline tree, you need the corresponding discipline trai
         
 **Vicissitude**
 
-    Malleable Visage - can change meat and cartilage on self - +10 attraction bonus
+    Malleable Visage - As a character interaction, you can now tweak your face, or your ghouls'.
 
-    Transmogrify the Mortal Clay - can change meat and cartilage on others - +thoughness and pursuit for szlachta
+    Transmogrify the Mortal Clay - szlachta_toughness_mult = 0.15 and szlachta_pursuit_add = 10
 
-    Rend the Osseous Frame - can change bones on others - +power and screening for szlachta
+    Rend the Osseous Frame - As a character interaction, you can now spawn Szlachta Men at Arms.
 
-    Awaken the Zulo Shape - can assume Zulo form 
+    Awaken the Zulo Shape - As a character interaction, you can now shapeshift into the fearsome Zulo form.
 
-    Bloodform - can assume blood form 
+    Bloodform - As a character interaction, you can now shapeshift into the elusive blood form.
 
-    The Body Impolitic - can detach pieces of your body for shenanigans and survive death - +15 murder and staking plot resistance
+    The Body Impolitic - Your spymaster Find Secrets task is more efficient. murder_scheme_resistance_add = 15 and    abduct_scheme_resistance_add = 15
 
     Advanced Vicissitude
 
@@ -110,21 +110,21 @@ To spend points in a discipline tree, you need the corresponding discipline trai
     
 **Fortitude**
 
-    Resilience - has more health
+    Resilience - health = 5
 
-    Unswayable Mind - resistance to being influenced, mundane and supernatural - sway plot resistance, supernatural influence resistance
+    Unswayable Mind - PODbloodbond_scheme_resistance_add = 5 and sway_scheme_resistance_add = 15
 
-    Toughness - takes less mundane damage - harder to kill in combat, +10 murder plot resistance
+    Toughness - murder_scheme_resistance_add = 15 and diablerize_scheme_resistance_add = 10
 
-    Defy Bane - turns aggravated into superficial - +15 murder plot resistance, harder to kill in combat, counters bane advantage
+    Defy Bane - murder_scheme_resistance_add = 20 and diablerize_scheme_resistance_add = 10
 
-    Fortify the Inner Facade - resist supernatural mind effects more
+    Fortify the Inner Facade - Nothing right now
 
-    Draught of Endurance - Can give Draught to vassals 
+    Draught of Endurance - As a character interaction, you can give your supernatural toughness to someone.
 
-    Flesh of Marble - ignore 1 damage source/turn - murder plot resistance, much harder to kill in combat
+    Flesh of Marble - murder_scheme_resistance_add = 20 and diablerize_scheme_resistance_add = 10
 
-    Prowess from Pain - turns wound penalties into buffs - wound traits give prowess bonus instead of malus
+    Prowess from Pain - Nothing right now
 
     Advanced Fortitude
 
@@ -132,19 +132,19 @@ To spend points in a discipline tree, you need the corresponding discipline trai
 
 **Obfuscate**
 
-    Cloak of Shadows - hide if standing still - +5 plot resistance
+    Cloak of Shadows - 	hostile_scheme_resistance_add = 10 and personal_scheme_resistance_add = 10
 
-    Silence of Death - silence self - +5 hostile plot power
+    Silence of Death - hostile_scheme_power_add = 10
 
-    Unseen Passage - hide if moving quietly - +chance of finding secrets, +5 plot resistance
+    Unseen Passage - Improve your spymaster Find Secrets task
 
-    Mask of a Thousand Faces - become bland, be treated as part of the scenery - +find secrets, +plot resistance
+    Mask of a Thousand Faces - hostile_scheme_resistance_add = 10 and personal_scheme_resistance_add = 10
 
-    Vanish - hide in plain sight by making people forget (vamps don't forget) - +5 hostile plot power
+    Vanish - hostile_scheme_power_add = 10
 
-    Cloak the Gathering - obfuscate the entire party - +5 advantage
+    Cloak the Gathering - advantage = 5
 
-    Imposter's Guise - pass as other, super disguise - +5 hostile plot power, +5 hostile plot resistance
+    Imposter's Guise - 	hostile_scheme_power_add = 10 and hostile_scheme_resistance_add = 10 and personal_scheme_resistance_add = 10
 
     Advanced Obfuscate
 
