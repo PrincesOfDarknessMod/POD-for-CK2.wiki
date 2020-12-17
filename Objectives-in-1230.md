@@ -198,3 +198,11 @@ Rewards: Unify your de jure title under the "India" empire title. Personal prest
 Available to: Laibon characters.
 Requirements: Realm Size at least 100. Prestige at least 1000.
 Rewards: "Ebony Kingdom" title. 1000 gold. Personal Prestige. "First Magaji" character modifier.
+
+**Beginning the End:**  *
+
+Available to: Tal'mahe'Ra religion characters.
+Requirements: You completely control Persia OR Rajputana. You control the Lost Tribe or nobody does. Dastur Anosh is dead or in torpor.
+Rewards: A claim on Armenia and the Tal'mahe'Ra titles. "Portal to Enoch" county modifier for your capital. "Seed of Rebellion" modifier on vassals not of the TMR faith for 50 years.
+
+*Only in dev build
