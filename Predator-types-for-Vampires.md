@@ -98,10 +98,6 @@ Gain Dominate or Obfuscate
 
 Gain Melancholy or Phlegmatic Resonance
 
-Generate thief
-
-Herd hook thief
-
 # 
 
 **Gentry**
