@@ -205,4 +205,10 @@ Available to: Tal'mahe'Ra religion characters.
 Requirements: You completely control Persia OR Rajputana. You control the Lost Tribe or nobody does. Dastur Anosh is dead or in torpor.
 Rewards: A claim on Armenia and the Tal'mahe'Ra titles. "Portal to Enoch" county modifier for your capital. "Seed of Rebellion" modifier on vassals not of the TMR faith for 50 years.
 
+**Under the Black Cross:**  *
+
+Available to: Ventrue characters with their capital in Germany.
+Requirements: Control Pomerania. Either you or nobody control the Ferals of Livonia and the Voivodate.
+Rewards: A claim on the Black Cross, Courts of Love and Avalon. Lucinde appears at your court.
+
 *Only in dev build
