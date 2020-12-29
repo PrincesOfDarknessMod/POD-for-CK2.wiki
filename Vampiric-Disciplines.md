@@ -286,3 +286,4 @@ Possess - the process through which a Wraith takes ownership of a body. Wheter o
 Haunt - Send a Wraith to harass a victim, giving them a debuff out of several options. Or do it yourself if you play a wraith.
 
 Spy - send a ghost to reveal a secret the victim is keeping to you. 
+#
