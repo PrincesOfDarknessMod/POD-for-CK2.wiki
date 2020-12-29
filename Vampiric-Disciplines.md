@@ -273,9 +273,9 @@ A small number of blessed few individuals in the World of Darkness manifest stra
 5. Shield of faith : knight effectiveness 
 6. Beatific trait
 
-
-**Oblivion and Wraiths**
 #
+**Oblivion and Wraiths**
+
 Bind Wraith - bind a ghost to your service and gain access to use it's powers on the living and undead.
 
 Possess - the process through which a Wraith takes ownership of a body. Wheter or not possession succeeds depends on a duel between the **wraith** and the victim, so make sure to pick wraiths with good stats. Possession is divided into three stages, and so can be used several times against the same person (if you use the same wraith, of course). Make sure to bind the ghost first for maximum effect.
