@@ -172,6 +172,19 @@ To spend points in a discipline tree, you need the corresponding discipline trai
 
     Advanced Oblivion
 
+**Oblivion and Wraiths**
+
+Bind Wraith - bind a ghost to your service and gain access to use it's powers on the living and undead.
+
+Possess - the process through which a Wraith takes ownership of a body. Wheter or not possession succeeds depends on a duel between the **wraith** and the victim, so make sure to pick wraiths with good stats. Possession is divided into three stages, and so can be used several times against the same person (if you use the same wraith, of course). Make sure to bind the ghost first for maximum effect.
+1. In stage one, the victim gains the prowess of the wraith on top of their own, and the necromancer (And Wraith!) gains influence over the victim.
+2. Stage two imparts some of the Wraiths skills upon the victim, giving them a part of the ghosts stats. The necromancer gains more control over the victim.
+3. In stage three, the possession is complete. The Victim in enthralled to the wraith and gains more of it's skills as the ghost acts through them. The necromancer's control grows even further.
+
+Haunt - Send a Wraith to harass a victim, giving them a debuff out of several options. Or do it yourself if you play a wraith.
+
+Spy - send a ghost to reveal a secret the victim is keeping to you. 
+
 # 
         
 **Auspex**
@@ -273,17 +286,5 @@ A small number of blessed few individuals in the World of Darkness manifest stra
 5. Shield of faith : knight effectiveness 
 6. Beatific trait
 
-#
-**Oblivion and Wraiths**
 
-Bind Wraith - bind a ghost to your service and gain access to use it's powers on the living and undead.
-
-Possess - the process through which a Wraith takes ownership of a body. Wheter or not possession succeeds depends on a duel between the **wraith** and the victim, so make sure to pick wraiths with good stats. Possession is divided into three stages, and so can be used several times against the same person (if you use the same wraith, of course). Make sure to bind the ghost first for maximum effect.
-1. In stage one, the victim gains the prowess of the wraith on top of their own, and the necromancer (And Wraith!) gains influence over the victim.
-2. Stage two imparts some of the Wraiths skills upon the victim, giving them a part of the ghosts stats. The necromancer gains more control over the victim.
-3. In stage three, the possession is complete. The Victim in enthralled to the wraith and gains more of it's skills as the ghost acts through them. The necromancer's control grows even further.
-
-Haunt - Send a Wraith to harass a victim, giving them a debuff out of several options. Or do it yourself if you play a wraith.
-
-Spy - send a ghost to reveal a secret the victim is keeping to you. 
 #
