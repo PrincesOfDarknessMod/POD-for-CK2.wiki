@@ -219,7 +219,7 @@ To spend points in a discipline tree, you need the corresponding discipline trai
 
     Mesmerize - You unlock the abduct scheme
 
-    The Forgetful Mind - You unlock a better option for the cover masquerade character interaction
+    The Forgetful Mind - You unlock a better option for the cover masquerade character interaction. Allows a Character Interaction that can lead the victim to a specific derangement. *
 
     Submerged Directive - You have better odds at recruiting agents for your murder schemes
 
@@ -290,3 +290,4 @@ A small number of blessed few individuals in the World of Darkness manifest stra
 
 
 #
+* Only in ded build for now
