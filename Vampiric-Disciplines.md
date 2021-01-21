@@ -156,7 +156,7 @@ To spend points in a discipline tree, you need the corresponding discipline trai
 
     Oblivion's Sight - As a character interaction, you can command wraith against other characters
 
-    Ashes to Ashes - Nothing for now
+    Ashes to Ashes - As a character interaction, you can try to destroy a ghoul from afar.*
 
     Shadow Cast - hostile_scheme_power_add = 10
 
