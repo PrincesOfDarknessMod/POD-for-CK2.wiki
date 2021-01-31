@@ -50,6 +50,8 @@ USSR and much of the Eastern Bloc is under control of the Brujah Soviet (Sect: A
 
 **Brujah Soviet**
 
+![](https://i.imgur.com/vMgW41Q.jpg)
+
 _The Ancient_
 
 * [Ivan the Fool](https://en.wikipedia.org/wiki/Ivan_the_Fool), Malkavian, E. ? in torpor
