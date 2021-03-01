@@ -211,4 +211,4 @@ Available to: Ventrue characters with their capital in Germany.
 Requirements: Control Pomerania. Either you or nobody control the Ferals of Livonia and the Voivodate.
 Rewards: A claim on the Black Cross, Courts of Love and Avalon. Lucinde appears at your court.
 
-*Only in dev build
+* added in The Inquisition patch
