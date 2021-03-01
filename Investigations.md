@@ -27,6 +27,8 @@ Lucretia Giovanni*
 
 Tryphosa**
 
+Titus Brutus Caesar***
+
 
 # 
 **British Isles :**
@@ -54,6 +56,8 @@ Siegfried
 Arcadius*
 
 Robert of Edinburgh**
+
+Aelfred***
 
 # 
 
@@ -83,6 +87,8 @@ Etienne de Poitiers
 Beatrix*
 
 Eon de l'Etoile**
+
+Iago Castille***
 
 # 
 
@@ -114,6 +120,8 @@ Guillermo*
 
 Melinda Galbraith**
 
+Tabitha al-Masri***
+
 # 
 
 
@@ -133,6 +141,8 @@ Datura
 Usama ibn Jabar*
 
 Iontius**
+
+Aratz Labarde***
 
 # 
 
@@ -154,6 +164,8 @@ Kahina*
 
 Nefertiti**
 
+Marcellus***
+
 # 
 
 
@@ -172,6 +184,8 @@ Demdemeh
 Inyanga*
 
 The Dionysian**
+
+Impundulu***
 
 # 
 
@@ -192,6 +206,8 @@ Dark Selina
 Marc deBrabant*
 
 Alacrinis**
+
+Vera***
 
 
 # 
@@ -225,6 +241,8 @@ Alexander*
 
 Lanzo von Sachsen**
 
+Milov Petrenkov***
+
 # 
 
 
@@ -245,6 +263,8 @@ Yitzhak ben Avraham*
 
 Horst de Novara**
 
+Jolanta***
+
 # 
 
 
@@ -264,6 +284,8 @@ Ludwik Dymitr
 Rutor*
 
 Absalon**
+
+Wulfgar***
 
 # 
 
@@ -295,6 +317,8 @@ Grimgroth*
 
 Malgorzata**
 
+Virstania***
+
 # 
 
 
@@ -314,6 +338,8 @@ Bela Rusenko
 Markus Musa Giovanni*
 
 Pietro Giovanni**
+
+Symeon***
 
 # 
 
@@ -345,6 +371,8 @@ Dionysius*
 
 Claudius Giovanni**
 
+Belisarius***
+
 # 
 
 
@@ -365,6 +393,8 @@ Eirik Longtooth*
 
 Gutka**
 
+Lacplesis***
+
 # 
 
 **The Steppes** :
@@ -381,6 +411,8 @@ Morrow
 Hippolyta
 
 Lugoj**
+
+Yael***
 
 # 
 
@@ -402,6 +434,8 @@ Khalid al-Rashid*
 
 Anushin-Rawan**
 
+Haroun el-La'il***
+
 # 
 
 
@@ -422,6 +456,8 @@ Bistakh*
 
 Etienne de Fauberge**
 
+Nahum ben Enosh***
+
 # 
 
 
@@ -441,6 +477,8 @@ Mritunjay
 Arishat*
 
 Mirabelle**
+
+Khalid ibn Sahd***
 
 # 
 
@@ -472,6 +510,8 @@ Sha'Hiri*
 
 Karil al-Numair**
 
+Phaedyme***
+
 # 
 
 **India** :
@@ -491,8 +531,12 @@ Milarepa*
 
 Feng Kaiying**
 
+Pariksit***
+
 # 
 *Added in the Transmogrification : Endgame patch
 
-**Dev Build only for now
+**Added in the Inquisition patch
+
+***Devbuild only for now
 
