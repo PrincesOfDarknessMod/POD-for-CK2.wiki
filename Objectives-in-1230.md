@@ -11,7 +11,7 @@ Rewards: Mithras' Bane character modifier. Dynastic prestige. A free Holy Order.
 
 Available to: Toreador, Via Archangeli, Myka Vykos, and Natalya Syatoslav
 Requirements: Hold the Dream title (which in turn requires the control of Thessalonika and a realm size of 50). Control Venezia. More than 500 prestige.
-Rewards: A / You and most of your vassals convert to (and resurrect) the Codex of Legacies faith. Piety boost. B / Gain the "Politically Secure" character modifier. Prestige boost.
+ Rewards: A / You and most of your vassals convert to (and resurrect) the Codex of Legacies faith. Piety boost. B / Gain the "Politically Secure" character modifier. Prestige boost.
 
 **The Scepter and the Sun Objective:**
 
