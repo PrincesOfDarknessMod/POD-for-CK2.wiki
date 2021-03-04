@@ -212,3 +212,10 @@ Requirements: Control Pomerania. Either you or nobody control the Ferals of Livo
 Rewards: A claim on the Black Cross, Courts of Love and Avalon. Lucinde appears at your court.
 
 * added in The Inquisition patch
+
+
+**Power of Blood:**  *
+
+Available to: Caitiff characters.
+Requirements: Have 25.000 prestige, 2.000 piety(NOTE: you won't spend prestige and piety). Be independant, be dynasty head, be of fifth generation or lower.
+Rewards: Creating your own bloodline, with ability to choose bloodline's "in-clan" disciplines, custom COA and bloodline specialization that will add a dynasty modifier representing said specializations. Name of your newly created bloodline will be taken from your dynasty name, and will be dynamic, so you could change it any time you want.
