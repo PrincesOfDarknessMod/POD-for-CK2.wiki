@@ -89,10 +89,12 @@ Dev build only for now :
 
 * https://en.wikipedia.org/wiki/Seguin_de_Badefol[Seguin de Badefol]
 * https://en.wikipedia.org/wiki/Owain_Lawgoch[Owain Lawgoch]
-* Roger de Flor[https://en.wikipedia.org/wiki/Roger_de_Flor]
-* Adam the Leper[https://en.wikipedia.org/wiki/Adam_the_Leper]
-* Momchil[https://en.wikipedia.org/wiki/Momchil#Ruler_in_the_Rhodopes_and_death]
+* https://en.wikipedia.org/wiki/Roger_de_Flor[Roger de Flor]
+* https://en.wikipedia.org/wiki/Adam_the_Leper[Adam the Leper]
+* https://en.wikipedia.org/wiki/Momchil[Momchil]
 * https://en.wikipedia.org/wiki/Arnaud_de_Cervole[Arnaud de Cerole]
+* https://en.wikipedia.org/wiki/Antipope_Clement_VII[Robert of Geneva]
+* https://fr.wikipedia.org/wiki/Louis_d%27Estouteville[Louis d'Estouteville]
 
 GP by regions :
 
@@ -109,7 +111,7 @@ GP by regions :
 - British Isles : 9
 - Maghreb : 2
 - Central Europe : 3
-- France : 9
+- France : 11
 - Balkans : 3
 - Levant : 2
 - Baltic : 1
