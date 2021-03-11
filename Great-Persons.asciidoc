@@ -85,23 +85,31 @@ Added in the Transmogrification : Endgame patch :
 * https://en.wikipedia.org/wiki/Birger_Jarl[Birger Jarl]
 * https://www.ancientpages.com/2016/04/26/zawisza-czarny-most-famous-polish-knight-and-the-quest-for-his-family-home/[Zawisza Czarny]
 
+Dev build only for now :
+
+* https://en.wikipedia.org/wiki/Seguin_de_Badefol[Seguin de Badefol]
+* https://en.wikipedia.org/wiki/Owain_Lawgoch[Owain Lawgoch]
+* Roger de Flor[https://en.wikipedia.org/wiki/Roger_de_Flor]
+* Adam the Leper[https://en.wikipedia.org/wiki/Adam_the_Leper]
+* Momchil[https://en.wikipedia.org/wiki/Momchil#Ruler_in_the_Rhodopes_and_death]
+* https://en.wikipedia.org/wiki/Arnaud_de_Cervole[Arnaud de Cerole]
 
 GP by regions :
 
 - Middle East : 1
 - Italy : 15
-- Germany : 11
-- Asia Minor : 3
+- Germany : 12
+- Asia Minor : 4
 - Scandinavia : 3
 - Steppes : 1
-- Iberia : 7
+- Iberia : 8
 - Russia : 1
 - Persia : 3
-- Greece : 2
-- British Isles : 8
+- Greece : 3
+- British Isles : 9
 - Maghreb : 2
 - Central Europe : 3
-- France : 8
+- France : 9
 - Balkans : 3
 - Levant : 2
 - Baltic : 1
