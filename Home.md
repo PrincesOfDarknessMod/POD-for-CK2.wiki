@@ -11,9 +11,9 @@ The Dark Ages just got a whole lot darker.  Play Crusader Kings as an immortal v
 
 This mod is inspired by Vampire: the Requiem, Vampire: the Masquerade, Dark Ages: Vampire, etc...  
 
-## [Download for CK3, Version 1.1 from Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2216659254)
+## [Download for CK3, Version 1.2.4 from Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2216659254)
 
-## [Download for CK3, Version 1.1. from Paradox Plaza](https://mods.paradoxplaza.com/mods/11356/Any)
+## [Download for CK3, Version 1.2.4 from Paradox Plaza](https://mods.paradoxplaza.com/mods/11356/Any)
 
 ## [Download for CK2, Version 0.4.3 from Steam Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=1333219891)
 
