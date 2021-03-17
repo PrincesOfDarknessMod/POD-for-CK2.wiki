@@ -540,5 +540,5 @@ Pariksit***
 
 **Added in the Inquisition patch
 
-***Devbuild only for now
+***Added in the Northern Lords compatibility patch
 
