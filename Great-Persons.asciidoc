@@ -85,7 +85,7 @@ Added in the Transmogrification : Endgame patch :
 * https://en.wikipedia.org/wiki/Birger_Jarl[Birger Jarl]
 * https://www.ancientpages.com/2016/04/26/zawisza-czarny-most-famous-polish-knight-and-the-quest-for-his-family-home/[Zawisza Czarny]
 
-Dev build only for now :
+Added in the Northern Lords compatibility patch :
 
 * https://en.wikipedia.org/wiki/Seguin_de_Badefol[Seguin de Badefol]
 * https://en.wikipedia.org/wiki/Owain_Lawgoch[Owain Lawgoch]
