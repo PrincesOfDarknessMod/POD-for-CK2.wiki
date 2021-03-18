@@ -1,30 +1,3 @@
-**Princes of Darkness for CK3**
-
-[Forum](https://forum.paradoxplaza.com/forum/threads/mod-princes-of-darkness.1414717)
-
-[Discord](https://discord.gg/2E4CGEQ)
-
-[Great Persons](https://github.com/peregrine-collegia/POD/wiki/Great-Persons)
-
-[Objectives in 1230](https://github.com/peregrine-collegia/POD/wiki/Objectives-in-1230)
-
-[Buildings](https://github.com/peregrine-collegia/POD/wiki/Buildings-for-Vampires)
-
-[Houses](https://github.com/peregrine-collegia/POD/wiki/Houses)
-
-[Investigations](https://github.com/peregrine-collegia/POD/wiki/Investigations)
-
-[Predator Types](https://github.com/peregrine-collegia/POD/wiki/Predator-types-for-Vampires)
-
-[Adventurers](https://github.com/peregrine-collegia/POD/wiki/Adventurers)
-
-[Disciplines](https://github.com/peregrine-collegia/POD/wiki/Vampiric-Disciplines)
-
-[Religions](https://github.com/peregrine-collegia/POD/wiki/Vampiric-Religions)
-
-[Patrons](https://github.com/PrincesOfDarknessMod/POD-for-CK2/wiki/Patrons)
-# 
-
 **Princes of Darkness for CK2**
 
 [Forum](http://forum.paradoxplaza.com/forum/showthread.php?808621-MOD-Princes-of-Darkness-(Vampires-Werewolves-etc...))
