@@ -262,6 +262,7 @@ Representatives at the creation of the Diet of Olives
 
 
 **Major Cities**
+* Cordoba 350K Andalusian
 * Baghdad 250K Levantine
 * Cairo 200-250K Egyptian
 * Fes 200K Maghreb
