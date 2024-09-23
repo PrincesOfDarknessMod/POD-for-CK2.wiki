@@ -212,13 +212,13 @@
 * Fes 305K 60K Maghreb
 * Tabriz 250K Persian
 * Istanbul 200K Turkish
-* Paris 185K French
 * Ghent 175K Flemish
 * Granada 165K Spanish
 * Genoa 150K Italian
 * Bursa 130K Turkish Anatolia
 * Samarkand 130K Tajik(Persian)
 * Venice 110K Italian
+* Paris 100K French
 * Moscow 100K Russian
 * Milan 80K Italian
 * London 50-100K English
