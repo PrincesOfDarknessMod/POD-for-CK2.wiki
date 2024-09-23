@@ -81,14 +81,13 @@ Other Tradition Mages
 
 **Nephandus**
 * [Tezghul the Insane](https://whitewolf.fandom.com/wiki/Tezghul_the_Insane) leads a horde out of LIthuania in 1453.
-* [Gilles de Rais] arrested and executed in 1440. Chateau de Rais becomes powerful Infernal Cray)
+* [Gilles de Rais](https://whitewolf.fandom.com/wiki/1440_(WOD)) arrested and executed in 1440. Chateau de Rais becomes powerful Infernal Cray)
 * [Jodi Blake](https://whitewolf.fandom.com/wiki/Jodi_Blake)
 
 **Major Cities**
 * Cairo 380K Egyptian
 * Constantinople 200K Greek
 * Tabriz 200K Persian
-* Paris 185K French
 * Granada 165K Spanish
 * Paris 150K French
 * Bursa 130K Turkish Anatolia
